@@ -1,0 +1,130 @@
+rang	fichier attendu	titre
+1	pdf\ePrint_2017-396.pdf	SecureML: A System for Scalable Privacy-Preserving Machine Learning
+2	pdf\DBLP_journals-popets-WaghGC19.pdf	SecureNN: 3-Party Secure Computation for Neural Network Training
+3	pdf\ePrint_2018-403.pdf	ABY3: A Mixed Protocol Framework for Machine Learning
+4	pdf\ePrint_2025-716.pdf	Shark: Actively Secure Inference using Function Secret Sharing
+5	pdf\ePrint_2023-100.pdf	Meteor: Improved Secure 3-Party Neural Network Inference with Reducing Online Communication Costs
+8	pdf\IEEE Xplore_10224651.pdf	Private Inference for Deep Neural Networks: A Secure, Adaptive, and Efficient Realization
+9	pdf\IEEE Xplore_11150591.pdf	PrivTF: Efficient and Privacy-Preserving Transformer Inference With Optimized Protocols for Secure NLP
+11	pdf\ePrint_2017-1164.pdf	Chameleon: A Hybrid Secure Computation Framework for Machine Learning Applications
+14	pdf\IEEE Xplore_10824864.pdf	Panther: Practical Secure Two-Party Neural Network Inference
+15	pdf\IEEE Xplore_10323702.pdf	RNA-ViT: Reduced-Dimension Approximate Normalized Attention Vision Transformers for Latency Efficient Private Inference
+16	pdf\ScienceDirect_S0925231226020941.pdf	Privacy-preserving and efficient two-party inference for transformer
+17	pdf\ScienceDirect_S0020025524003761.pdf	StreamliNet: Cost-aware layer-wise neural network linearization for fast and accurate private inference
+18	pdf\ePrint_2021-459.pdf	SIRNN: A Math Library for Secure RNN Inference
+21	pdf\IEEE Xplore_9750222.pdf	Towards Faster Functional Encryption for Privacy-preserving Machine Learning
+22	pdf\ePrint_2020-721.pdf	MP2ML: A Mixed-Protocol Machine Learning Framework for Private Inference
+23	pdf\ePrint_2020-1002.pdf	CrypTFlow2: Practical 2-Party Secure Inference
+24	pdf\ePrint_2025-1510.pdf	Mosformer: Maliciously Secure Three-Party Inference Framework for Large Transformers
+25	pdf\ScienceDirect_S0167404823000524.pdf	SecureRC: A system for privacy-preserving relation classification using secure multi-party computation
+29	pdf\IEEE Xplore_10377720.pdf	SAL-ViT: Towards Latency Efficient Private Inference on ViT using Selective Attention Search with a Learnable Softmax Approximation
+32	pdf\ePrint_2026-503.pdf	SwiftSNNI: Optimized Scheduling for Secure Neural Network Inference (SNNI) on Multi-Core Systems
+34	pdf\ScienceDirect_S0020025524003426.pdf	SecureTLM: Private inference for transformer-based large model with MPC
+35	pdf\IEEE Xplore_10081492.pdf	FastSecNet: An Efficient Cryptographic Framework for Private Neural Network Inference
+37	pdf\ePrint_2018-442.pdf	SecureNN: Efficient and Private Neural Network Training
+38	pdf\IEEE Xplore_9169889.pdf	Effective Activation Functions for Homomorphic Evaluation of Deep Neural Networks
+39	pdf\DBLP_journals-fi-NguyenDSCT23.pdf	HeFUN: Homomorphic Encryption for Unconstrained Secure Neural Network Inference
+40	pdf\IEEE Xplore_11322760.pdf	FSAT: A Faster Secure Convolutional Neural Network Inference Framework With Adversarial Training in Resource-Constrained Scenarios
+41	pdf\ScienceDirect_S0957417425033822.pdf	Optimized homomorphic linear computation in privacy-preserving CNN inference
+42	pdf\IEEE Xplore_10190506.pdf	Privformer: Privacy-preserving Transformer with MPC
+43	pdf\IEEE Xplore_11202400.pdf	CryptDNN: A Fast Privacy-Preserving Deep Neural Network Inference Architecture Based on Cloud-Edge-Client Collaboration
+44	pdf\ePrint_2024-1047.pdf	Improved Multi-Party Fixed-Point Multiplication
+49	pdf\IEEE Xplore_11354949.pdf	Hamster: Private Transformer Inference via Fully Homomorphic Encryption
+50	pdf\IEEE Xplore_9729111.pdf	Lightweight Privacy-Preserving GAN Framework for Model Training and Image Synthesis
+51	pdf\IEEE Xplore_10908996.pdf	Swift: Fast Secure Neural Network Inference With Fully Homomorphic Encryption
+52	pdf\IEEE Xplore_10606091.pdf	CrossNet: A Low-Latency MLaaS Framework for Privacy-Preserving Neural Network Inference on Resource-Limited Devices
+56	pdf\IEEE Xplore_11119433.pdf	$\mathtt {Antelope}$: Fast and Secure Neural Network Inference
+57	pdf\IEEE Xplore_11480171.pdf	TFMD: General and Fast Secure Neural Network Inference Framework With Threshold FHE
+59	pdf\ePrint_2020-050.pdf	Delphi: A Cryptographic Inference Service for Neural Networks
+60	pdf\IEEE Xplore_11165207.pdf	FLUTE: FSS-Based Secure Two-Party LLM Inference Using Partial Transformer Encryption
+63	pdf\ePrint_2021-1603.pdf	CHEX-MIX: Combining Homomorphic Encryption with Trusted Execution Environments for Two-party Oblivious Inference in the Cloud
+64	pdf\IEEE Xplore_10058204.pdf	Manto: A Practical and Secure Inference Service of Convolutional Neural Networks for IoT
+65	pdf\ScienceDirect_S0957417425019049.pdf	Preventing collusion in secure computation with preprocessing via function secret sharing
+66	pdf\ePrint_2025-1729.pdf	GuardianMPC: Backdoor-resilient Neural Network Computation
+67	pdf\IEEE Xplore_10945083.pdf	THEF: A Privacy-Preserving Framework for Transformer Inference leveraging HE and TEE
+68	pdf\IEEE Xplore_10093909.pdf	FlexBNN: Fast Private Binary Neural Network Inference With Flexible Bit-Width
+69	pdf\ePrint_2025-1063.pdf	MIZAR: Boosting Secure Three-Party Deep Learning with Co-Designed Sign-Bit Extraction and GPU Acceleration
+70	pdf\IEEE Xplore_10645757.pdf	Fregata: Fast Private Inference With Unified Secure Two-Party Protocols
+71	pdf\ePrint_2021-1538.pdf	SIMC: ML Inference Secure Against Malicious Clients at Semi-Honest Cost
+72	pdf\ScienceDirect_S1568494625004612.pdf	Efficient and performant Transformer private inference with heterogeneous attention mechanisms
+73	pdf\IEEE Xplore_11354732.pdf	Zephyr: Secure and Non-interactive Two-Party Inference for Transformers
+76	pdf\ePrint_2023-1893.pdf	BOLT: Privacy-Preserving, Accurate and Efficient Inference for Transformers
+77	pdf\IEEE Xplore_10538551.pdf	SecGAN: Honest-Majority Maliciously 3PC Framework for Privacy-Preserving Image Synthesis
+78	pdf\IEEE Xplore_11192338.pdf	PrivMLLM: Efficient Three-Party Multimodal Large Language Model Secure Inference Supported Prompt Privacy
+80	pdf\ePrint_2023-493.pdf	Force: Highly Efficient Four-Party Privacy-Preserving Machine Learning on GPU
+81	pdf\ScienceDirect_S0167404822001778.pdf	LEGO: A hybrid toolkit for efficient 2PC-based privacy-preserving machine learning
+82	pdf\IEEE Xplore_9674792.pdf	Securely Outsourcing Neural Network Inference to the Cloud With Lightweight Techniques
+83	pdf\IEEE Xplore_11638131.pdf	FASTI: Fast and Accurate Secure Transformer Inference
+84	pdf\ScienceDirect_S156849462501172X.pdf	MPCMamba: Privacy-preserving inference for Mamba models via secure multi-party computation
+85	pdf\ePrint_2020-1392.pdf	Function Secret Sharing for Mixed-Mode and Fixed-Point Secure Computation
+86	pdf\ScienceDirect_S1383762124000936.pdf	DReP: Deep ReLU pruning for fast private inference
+87	pdf\DBLP_journals-cj-LiYZSHX25.pdf	F2PQNN: a fast and secure two-party inference on quantized convolutional neural networks
+88	pdf\ScienceDirect_S0925231226024367.pdf	Malicious 3PC secure neural network inference system with efficient communication and low round complexity via dynamic ring and bit-injection
+89	pdf\ePrint_2024-1196.pdf	Client-Aided Privacy-Preserving Machine Learning
+90	pdf\ePrint_2022-899.pdf	Deep Learning-Based Medical Diagnostic Services: A Secure, Lightweight, and Accurate Realization
+91	pdf\IEEE Xplore_10488366.pdf	PPTIF: Privacy-Preserving Transformer Inference Framework for Language Translation
+92	pdf\IEEE Xplore_11391788.pdf	Octopus: Fast Homomorphic Convolution for Secure Neural Network Inference
+94	pdf\IEEE Xplore_10154059.pdf	Efficient Privacy-Preserving Inference Outsourcing for Convolutional Neural Networks
+95	pdf\ScienceDirect_S2214212625000973.pdf	Vertin: Fast, Communication-friendly and Key-compact secure inference system for NNs and LLMs
+97	pdf\IEEE Xplore_10426774.pdf	PPGloVe: Privacy-Preserving GloVe for Training Word Vectors in the Dark
+98	pdf\IEEE Xplore_10089847.pdf	Optimized Privacy-Preserving CNN Inference With Fully Homomorphic Encryption
+99	pdf\ePrint_2024-1611.pdf	Rhombus: Fast Homomorphic Matrix-Vector Multiplication for Secure Two-Party Inference
+102	pdf\IEEE Xplore_8476948.pdf	Information Leakage Analysis of Inner-Product Functional Encryption Based Data Classification
+103	pdf\IEEE Xplore_10829676.pdf	EPBNN: Efficient and Private Inference for Binary Neural Network
+104	pdf\ePrint_2026-046.pdf	Euston: Efficient and User-Friendly Secure Transformer Inference with Non-Interactivity
+109	pdf\IEEE Xplore_10136177.pdf	PolyKervNets: Activation-free Neural Networks For Efficient Private Inference
+110	pdf\ScienceDirect_S0893608024000510.pdf	SecBERT: Privacy-preserving pre-training based neural network inference system
+111	pdf\IEEE Xplore_11314627.pdf	Conan: Secure and Reliable Machine Learning Inference Against Malicious Service Providers
+113	pdf\IEEE Xplore_10261183.pdf	Optimizations of Privacy-Preserving DNN for Low-Latency Inference on Encrypted Data
+114	pdf\ePrint_2023-1678.pdf	BumbleBee: Secure Two-party Inference Framework for Large Transformers
+116	pdf\ScienceDirect_S0893608025001868.pdf	PrivCore: Multiplication-activation co-reduction for efficient private inference
+119	pdf\ScienceDirect_S095741742401697X.pdf	Privacy-preserving inference resistant to model extraction attacks
+121	pdf\ScienceDirect_S1383762126003504.pdf	ESPRIT: Efficient sparse privacy-preserving transformer inference
+123	pdf\IEEE Xplore_10230199.pdf	SecureGAN: Secure Three-Party GAN Training
+124	pdf\ScienceDirect_S0957417426041229.pdf	PINE: Efficient Privacy-Preserving Fine-Tuning and Inference for Pre-Trained Language Models
+125	pdf\ePrint_2019-1365.pdf	FLASH: Fast and Robust Framework for Privacy-preserving Machine Learning
+126	pdf\ePrint_2022-793.pdf	LLAMA: A Low Latency Math Library for Secure Inference
+128	pdf\ePrint_2019-1315.pdf	Trident: Efficient 4PC Framework for Privacy Preserving Machine Learning
+129	pdf\IEEE Xplore_11760196.pdf	Development of transformer models for homomorphic encrypted data: privacy-preserving approach
+130	pdf\ScienceDirect_S0950705123009310.pdf	FPCNN: A fast privacy-preserving outsourced convolutional neural network with low-bandwidth
+132	pdf\ScienceDirect_S0167739X24005247.pdf	Privacy-preserving and verifiable convolution neural network inference and training in cloud computing
+133	pdf\ScienceDirect_S0020025521005260.pdf	SieveNet: Decoupling activation function neural network for privacy-preserving deep learning
+134	pdf\IEEE Xplore_10646772.pdf	Hyena: Balancing Packing, Reuse, and Rotations for Encrypted Inference
+135	pdf\ePrint_2018-1041.pdf	Secure Outsourced Matrix Computation and Application to Neural Networks
+140	pdf\IEEE Xplore_10856424.pdf	EPCNN: Efficient and Practical Privacy-Preserving Convolutional Neural Network Inference
+141	pdf\IEEE Xplore_10411350.pdf	AQ2PNN: Enabling Two-party Privacy-Preserving Deep Neural Network Inference with Adaptive Quantization
+142	pdf\ePrint_2023-632.pdf	Batch Inference on Deep Convolutional Neural Networks With Fully Homomorphic Encryption Using Channel-By-Channel Convolutions
+143	pdf\IEEE Xplore_11177552.pdf	Privacy-Preserving Automated Deep Learning for Secure Inference Service
+148	pdf\IEEE Xplore_10924655.pdf	MD-SONIC: Maliciously-Secure Outsourcing Neural Network Inference With Reduced Online Communication
+149	pdf\ScienceDirect_S1474034625009747.pdf	Efficient privacy-preserving convolutional neural network inference with skip-perm
+150	pdf\ePrint_2020-463.pdf	Leia: A Lightweight Cryptographic Neural Network Inference System at the Edge
+151	pdf\IEEE Xplore_10323851.pdf	THE-V: Verifiable Privacy-Preserving Neural Network via Trusted Homomorphic Execution
+152	pdf\IEEE Xplore_10750887.pdf	SecBNN: Efficient Secure Inference on Binary Neural Networks
+154	pdf\ScienceDirect_S1383762126000056.pdf	An efficient privacy-preserving transformer inference scheme for cloud-based intelligent decision-making in AIoT
+155	pdf\ePrint_2021-045.pdf	Banners: Binarized Neural Networks with Replicated Secret Sharing
+156	pdf\ePrint_2023-073.pdf	FssNN: Communication-Efficient Secure Neural Network Training via Function Secret Sharing
+158	pdf\IEEE Xplore_9523195.pdf	On the Application of Binary Neural Networks in Oblivious Inference
+160	pdf\ePrint_2025-956.pdf	LEAF: A Low-Latency Evaluation Architecture for Feedforward Block in Privacy-Preserving Transformer Inference
+162	pdf\IEEE Xplore_10630913.pdf	PIPO: Privacy-Preserving Convolutional Neural Network Inference with Plaintext Operations
+163	pdf\ScienceDirect_S0893608026005940.pdf	Mapp: A model-agnostic privacy-preserving framework for two-party graph neural network inference
+164	pdf\IEEE Xplore_11471057.pdf	Privacy-Preserving Continuous Authentication of Smartphone Users via Secret Sharing
+166	pdf\ScienceDirect_S0169260725000161.pdf	Towards practical and privacy-preserving CNN inference service for cloud-based medical imaging analysis: A homomorphic encryption-based approach
+167	pdf\ePrint_2026-1399.pdf	CHIP: Efficient Homomorphic Encryption-Based CNN Batch Inference Using Channel-Interleaved Packing with Small Rotation Key Set
+168	pdf\ScienceDirect_S030645732500384X.pdf	Ophiuchus: Privacy-preserving training service with user-controlled pseudo-noise information generation
+170	pdf\IEEE Xplore_10829796.pdf	MedShield: A Fast Cryptographic Framework for Private Multi-Service Medical Diagnosis
+171	pdf\IEEE Xplore_11231191.pdf	SecLMM: Towards Secure and Lightweight Inference Service for Large Multimodal Models
+172	pdf\ePrint_2020-1225.pdf	ABY2.0: Improved Mixed-Protocol Secure Two-Party Computation
+173	pdf\ePrint_2022-322.pdf	SecFloat: Accurate Floating-Point meets Secure 2-Party Computation
+178	pdf\IEEE Xplore_11187352.pdf	VSecNN: Verifiable and Privacy-Preserving Neural Network Inference in Cloud Service
+179	pdf\ScienceDirect_S0920548922000460.pdf	PPNNP: A privacy-preserving neural network prediction with separated data providers using multi-client inner-product encryption
+181	pdf\IEEE Xplore_11297783.pdf	M&M: Secure Two-Party Machine Learning Through Modulus Conversion and Mixed-Mode Protocols
+182	pdf\IEEE Xplore_11735051.pdf	Maliciously Secure and Scalable Privacy-Preserving Machine Learning with an Honest Majority
+185	pdf\IEEE Xplore_10271866.pdf	NPNNL: A Non-interactive Privacy-preserving Neural Network Learning Scheme
+186	pdf\ScienceDirect_S0925231224005654.pdf	Private-preserving language model inference based on secure multi-party computation
+187	pdf\IEEE Xplore_10780672.pdf	SeP2CNN: A Simple and Efficient Privacy-Preserving CNN for AIoT Applications
+190	pdf\ePrint_2025-2271.pdf	ARION: Attention-Optimized Transformer Inference on Encrypted Data
+194	pdf\IEEE Xplore_10901297.pdf	Benchmark GELU in Secure Multi-Party Computation
+195	pdf\IEEE Xplore_11268832.pdf	Piecewise Linear Activations for Efficient and Secure Neural Networks with GPU Acceleration
+197	pdf\IEEE Xplore_9391544.pdf	Privacy Preserving Inference with Convolutional Neural Network Ensemble
+199	pdf\IEEE Xplore_10945002.pdf	A GPU-Based Privacy-Preserving Machine Learning Acceleration Scheme
+200	pdf\IEEE Xplore_10622609.pdf	Roger: A Round Optimized GPU-Friendly Secure Inference Framework

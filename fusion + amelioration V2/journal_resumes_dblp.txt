@@ -1,0 +1,2 @@
+2026-12-02 12:37:37 UTC  Notices DBLP : 180 ; avec DOI : 162 (fiches déjà en cache : 0) ; résumé trouvé chez Crossref : 39 ; sans résumé : 141
+2026-12-02 12:42:18 UTC  Notices DBLP : 180 ; avec DOI : 162 (fiches déjà en cache : 162) ; résumé trouvé chez Crossref : 39 ; sans résumé : 141

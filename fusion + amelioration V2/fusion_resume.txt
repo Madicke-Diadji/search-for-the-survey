@@ -1,0 +1,8 @@
+Notices classées : 1538 (dont 67 frameworks du corpus) ; N = 200
+Top 100 : 28/67 frameworks du corpus ; 72 nouveaux
+Top 150 : 37/67 frameworks du corpus ; 113 nouveaux
+Top 200 : 39/67 frameworks du corpus ; 161 nouveaux
+Top 250 : 45/67 frameworks du corpus ; 205 nouveaux
+Top 300 : 47/67 frameworks du corpus ; 253 nouveaux
+Liste « amélioration annoncée » (résumé ou conclusion) : 99 notices, dont 57 hors du top 200
+Retenus (top 200 + sauvegarde) : 257 ; frameworks du corpus 43/67 ; nouveaux candidats 214

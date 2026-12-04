@@ -1,0 +1,67 @@
+2026-12-02 05:20:36 UTC  Début : étape=doi, k=3, délai=1.0 s
+2026-12-02 05:20:44 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Low+latency+privacy+preserving+inference&rows=5&select=DOI%2Ctitle%2C
+2026-12-02 05:21:30 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Reading+in+the+dark%3A+Classifying+encrypted+digits+with+functional+e
+2026-12-02 05:22:04 UTC  [doi] corpus.csv : 93 notices ; DOI publié connu avant 66, après 66
+2026-12-02 05:22:05 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=LSTM+based+Conversation+Models&rows=5&select=DOI%2Ctitle%2Ctype%2Ccon
+2026-12-02 05:23:07 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Private+Speech+Classification+with+Secure+Multiparty+Computation&rows
+2026-12-02 05:23:52 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Privacy-Preserving+Video+Classification+with+Convolutional+Neural+Net
+2026-12-02 05:24:31 UTC  [doi] candidats.csv : 100/1630
+2026-12-02 05:24:43 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Does+Fully+Homomorphic+Encryption+Need+Compute+Acceleration%3F&rows=5
+2026-12-02 05:25:44 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=When+approximate+design+for+fast+homomorphic+computation+provides+dif
+2026-12-02 05:26:23 UTC  [doi] candidats.csv : 200/1630
+2026-12-02 05:26:24 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Hide+and+Seek+%28HaS%29%3A+A+Lightweight+Framework+for+Prompt+Privacy
+2026-12-02 05:27:08 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Privacy+Preserving+Multi-Agent+Reinforcement+Learning+in+Supply+Chain
+2026-12-02 05:27:39 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Smuche%3A+Scalar-Multiplicative+Caching+in+Homomorphic+Encryption&row
+2026-12-02 05:28:17 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Accelerating+Distributed+Deep+Learning+using+Lossless+Homomorphic+Com
+2026-12-02 05:29:25 UTC  [doi] candidats.csv : 300/1630
+2026-12-02 05:29:41 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=Differentially+Private+Empirical+Cumulative+Distribution+Functions&ro
+2026-12-02 05:30:27 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=IDCloak%3A+A+Practical+Secure+Multi-party+Dataset+Join+Framework+for+
+2026-12-02 05:31:29 UTC  [doi] candidats.csv : 400/1630
+2026-12-02 05:31:32 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=PraxiMLP%3A+A+Threshold-based+Framework+for+Efficient+Three-Party+MLP
+2026-12-02 05:32:47 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=FlexServe%3A+A+Fast+and+Secure+LLM+Serving+System+for+Mobile+Devices+
+2026-12-02 05:34:50 UTC  [doi] candidats.csv : 500/1630
+2026-12-02 05:35:36 UTC  [doi] candidats.csv : 600/1630
+2026-12-02 05:37:14 UTC  [doi] candidats.csv : 700/1630
+2026-12-02 05:37:14 UTC  [doi] candidats.csv : 800/1630
+2026-12-02 05:37:14 UTC  [doi] candidats.csv : 900/1630
+2026-12-02 05:37:14 UTC  [doi] candidats.csv : 1000/1630
+2026-12-02 05:37:15 UTC  [doi] candidats.csv : 1100/1630
+2026-12-02 05:37:16 UTC  HTTP 429 ; pause 30 s : https://api.crossref.org/works?query.bibliographic=DynaMO%3A+Protecting+Mobile+DL+Models+through+Coupling+Obfuscated+DL+
+2026-12-02 05:37:46 UTC  [doi] candidats.csv : 1200/1630
+2026-12-02 05:37:51 UTC  [doi] candidats.csv : 1300/1630
+2026-12-02 05:37:51 UTC  [doi] candidats.csv : 1400/1630
+2026-12-02 05:37:54 UTC  [doi] candidats.csv : 1500/1630
+2026-12-02 05:38:39 UTC  [doi] candidats.csv : 1600/1630
+2026-12-02 05:38:49 UTC  [doi] candidats.csv : 1630 notices ; DOI publié connu avant 1401, après 968
+2026-12-02 05:38:49 UTC  Fin
+2026-12-02 05:40:59 UTC  Début : étape=liens, k=3, délai=1.0 s
+2026-12-02 05:40:59 UTC  [liens] 1848 DOI à interroger
+2026-12-02 05:46:01 UTC  [liens] 100/1848
+2026-12-02 05:51:04 UTC  [liens] 200/1848
+2026-12-02 05:56:07 UTC  [liens] 300/1848
+2026-12-02 06:01:24 UTC  [liens] 400/1848
+2026-12-02 06:06:28 UTC  [liens] 500/1848
+2026-12-02 06:11:31 UTC  [liens] 600/1848
+2026-12-02 06:16:43 UTC  [liens] 700/1848
+2026-12-02 06:21:46 UTC  [liens] 800/1848
+2026-12-02 06:26:49 UTC  [liens] 900/1848
+2026-12-02 06:32:04 UTC  [liens] 1000/1848
+2026-12-02 06:37:09 UTC  [liens] 1100/1848
+2026-12-02 06:42:12 UTC  [liens] 1200/1848
+2026-12-02 06:47:15 UTC  [liens] 1300/1848
+2026-12-02 06:52:18 UTC  [liens] 1400/1848
+2026-12-02 06:57:21 UTC  [liens] 1500/1848
+2026-12-02 07:02:24 UTC  [liens] 1600/1848
+2026-12-02 07:08:40 UTC  [liens] 1700/1848
+2026-12-02 07:13:43 UTC  [liens] 1800/1848
+2026-12-02 07:17:10 UTC  [liens] graphe écrit : 1848 DOI
+2026-12-02 07:17:10 UTC  Fin
+2026-12-02 10:37:48 UTC  Début : étape=analyse, k=3, délai=1.0 s
+2026-12-02 10:37:50 UTC  [analyse] seuil déclaré k = 3
+2026-12-02 10:37:50 UTC  [analyse] k=1 : candidats retenus 686 ; sensibilité sur les 93 frameworks du corpus (chacun laissé de côté) 78/93
+2026-12-02 10:37:50 UTC  [analyse] k=2 : candidats retenus 562 ; sensibilité sur les 93 frameworks du corpus (chacun laissé de côté) 75/93
+2026-12-02 10:37:50 UTC  [analyse] k=3 : candidats retenus 468 ; sensibilité sur les 93 frameworks du corpus (chacun laissé de côté) 70/93
+2026-12-02 10:37:50 UTC  [analyse] k=4 : candidats retenus 388 ; sensibilité sur les 93 frameworks du corpus (chacun laissé de côté) 65/93
+2026-12-02 10:37:50 UTC  [analyse] k=5 : candidats retenus 313 ; sensibilité sur les 93 frameworks du corpus (chacun laissé de côté) 57/93
+2026-12-02 10:37:50 UTC  [analyse] candidats sans DOI (non évaluables) : 84
+2026-12-02 10:37:50 UTC  Fin

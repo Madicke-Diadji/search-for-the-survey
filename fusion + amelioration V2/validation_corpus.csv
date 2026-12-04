@@ -1,0 +1,94 @@
+cadre,doi,liens,cite,cite_par
+CryptoNets,,29,,APAS; ARIANN; BOLT; Berry and Komninos; CHET; Chameleon; CrypTFlow; CryptGPU; CryptoNN; DReP; EPCNN; FALCON; FENet; FastSecNet; HCNN; HELiKs; HT2ML; Hyena; Lee et al.; MOTION; Manto; MiniONN; Phoenix; PrivFT; QuripfeNet; SPHYNX; SecureML; SecureNN; Sphinx
+MiniONN,10.1145/3133956.3134056,32,CryptoNets; SecureML,ABY3; APAS; ARIANN; Brüggemann et al.; CHET; Chameleon; CrypTFlow; CrypTFlow2; CryptGPU; DReP; E2DM; EPCNN; FALCON; FastSecNet; HCNN; Hyena; LP-GAN; MKHE; Manto; NeuJeans; Phoenix; PrivFT; PrivFormer; Puma; SEPPDL; SPHYNX; SecureDL; SecureNN; Sphinx; nGraph-HE
+CryptoDL,,14,,ABY3; Berry and Komninos; CHET; Chameleon; FALCON; FENet; FastSecNet; HCNN; Hyena; Lee et al.; Manto; NeuJeans; Sphinx; nGraph-HE
+E2DM,10.1145/3243734.3243837,11,Chameleon; GAZELLE; MiniONN; SecureML,BOLT; CHET; CryptoNN; HCNN; HT2ML; Hyena; MKHE
+HCNN,10.1109/tetc.2020.3014636,12,CryptoDL; CryptoNets; DELPHI; E2DM; GAZELLE; MiniONN,CryptGPU; DReP; Hyena; Lee et al.; Phoenix; PrivFT
+PrivFT,10.1109/access.2020.3045465,4,CryptoNets; GAZELLE; HCNN; MiniONN,
+GAZELLE,,32,,APAS; ARIANN; BOLT; CHET; CrypTFlow; CrypTFlow2; CryptGPU; E2DM; EPCNN; FALCON; FENet; FastSecNet; HCNN; HELiKs; HT2ML; Hyena; LP-GAN; Lee et al.; MKHE; Manto; NeuJeans; Phoenix; Primer; PrivFT; PrivFormer; SAL-ViT; SEPPDL; SecureNN; SecureTLM; SecureV2X; Sphinx; nGraph-HE
+DELPHI,,17,,APAS; CrypTFlow; CrypTFlow2; CryptGPU; DReP; EPCNN; FALCON; HCNN; MPCViT; Manto; NeuJeans; Phoenix; Primer; Puma; SAL-ViT; SecureV2X; Sphinx
+Muse,,5,,BOLT; Brüggemann et al.; EPCNN; FastSecNet; SecGAN
+nGraph-HE,10.1145/3310273.3323047,8,CryptoDL; GAZELLE; MiniONN,ARIANN; CrypTFlow; CrypTFlow2; Lee et al.; Phoenix
+SHE,,3,,Lee et al.; Phoenix; Primer
+TAPAS,,2,,Hyena; PrivFormer
+CHET,10.1145/3314221.3314628,12,Chameleon; CryptoDL; CryptoNets; E2DM; GAZELLE; MiniONN; SecureML,CrypTFlow; CrypTFlow2; FastSecNet; Manto; Phoenix
+Glyph,,2,,FENet; HE-SecureNet
+SecureDL,10.1145/3427228.3427232,3,Chameleon; MiniONN; SecureML,
+BAYHENN,10.24963/ijcai.2019/671,0,,
+LoLa,,4,,APAS; Hyena; Phoenix; Primer
+Falcon (HE),,0,,
+NASS,10.3233/faia200288,1,,APAS
+MKHE,10.1145/3319535.3363207,6,E2DM; GAZELLE; MiniONN; SecureML,HE-SecureNet; Sphinx
+Phoenix,10.1145/3548606.3560709,12,CHET; CryptoNAS; CryptoNets; DELPHI; GAZELLE; HCNN; Lee et al.; LoLa; MiniONN; SHE; SecureML; nGraph-HE,
+EPCNN,10.1109/tnse.2025.3534834,11,ABY3; Chameleon; Cheetah (Huang et al.); CrypTFlow2; CryptoNets; DELPHI; GAZELLE; GForce; MiniONN; Muse; SecureML,
+THE-X,10.18653/v1/2022.findings-acl.277,6,,BOLT; MLFormer; MPCViT; Primer; PrivFormer; Puma
+REDsec,10.14722/ndss.2023.24034,0,,
+Manto,10.1109/jiot.2023.3251982,12,ABY3; CHET; CrypTFlow; CrypTFlow2; CryptoDL; CryptoNAS; CryptoNets; DELPHI; GAZELLE; MiniONN; SecureML; SecureNN,
+CipherGPT,,2,,Puma; SecureTLM
+HELiKs,10.1145/3576915.3623136,4,Cheetah (Huang et al.); CrypTFlow2; CryptoNets; GAZELLE,
+BOLT,10.1109/sp54263.2024.00130,16,Cheetah (Huang et al.); CrypTFlow; CrypTFlow2; CrypTen; CryptGPU; CryptoNets; E2DM; GAZELLE; Iron; MPCFormer; Muse; PrivFormer; Puma; SecureML; THE-X,Puma; SecureTLM
+Hyena,10.1109/sp54263.2024.00107,13,ABY3; Cheetah (Huang et al.); CrypTFlow; CrypTFlow2; CryptoDL; CryptoNets; E2DM; GAZELLE; HCNN; Lee et al.; LoLa; MiniONN; TAPAS,
+Sphinx,10.1109/sp46214.2022.9833648,10,ABY3; CryptoDL; CryptoNets; DELPHI; FALCON; GAZELLE; MKHE; MiniONN; SecureML; SecureNN,
+Nappa,10.1109/tdsc.2026.3673100,0,,
+NeuJeans,10.1145/3658644.3690375,8,Cheetah (Huang et al.); CrypTFlow2; CryptoDL; DELPHI; GAZELLE; GForce; Lee et al.; MiniONN,
+CryptoNAS,,6,,DReP; FastSecNet; MPCViT; Manto; Phoenix; SPHYNX
+SPHYNX,10.1109/msec.2022.3165475,3,CryptoNAS; CryptoNets; MiniONN,
+AutoFHE,,0,,
+DReP,10.1016/j.sysarc.2024.103156,6,CryptoNAS; CryptoNets; DELPHI; HCNN; MPCViT; MiniONN,
+APAS,10.1109/tifs.2021.3114032,7,CryptoNets; DELPHI; GAZELLE; LoLa; MiniONN; NASS; SecureML,
+TurboHE,10.1109/ipdps54959.2023.00084,0,,
+HT2ML,10.1016/j.cose.2023.103509,6,ABY3; Cheetah (Huang et al.); CryptoNets; E2DM; GAZELLE; SecureML,
+GForce,,5,,EPCNN; FastSecNet; NeuJeans; PrivFormer; SEPPDL
+BumbleBee,10.14722/ndss.2025.230057,2,,Puma; SecureTLM
+Power-Softmax,,0,,
+HE-SecureNet,10.1145/3733802.3764063,5,Brüggemann et al.; Glyph; Keller and Sun; MKHE; SecureML,
+CryptoKAN,10.36227/techrxiv.173030575.54999087/v1,0,,
+CryptoKAN+,10.36227/techrxiv.175321938.87804319/v1,0,,
+SecureML,10.1109/sp.2017.12,37,CryptoNets,ABY3; APAS; ARIANN; BOLT; Brüggemann et al.; CHET; Chameleon; CrypTFlow; CrypTFlow2; CryptGPU; CryptoNN; E2DM; EPAuto; EPCNN; FALCON; FENet; FastSecNet; HE-SecureNet; HT2ML; LP-GAN; MKHE; MLFormer; MOTION; MPCViT; Manto; MiniONN; Phoenix; PrivFormer; Puma; SAL-ViT; SEPPDL; SecureDL; SecureGAN; SecureNLP; SecureNN; Sphinx
+CrypTen,,10,,BOLT; Brüggemann et al.; CryptGPU; MLFormer; MPCViT; Puma; SAL-ViT; SEPPDL; SecGAN; SecureV2X
+Keller and Sun,,2,,HE-SecureNet; SecureGAN
+Berry and Komninos,10.1016/j.cose.2022.102679,5,ABY3; CryptoDL; CryptoNets; FALCON; SecureNN,
+FastSecNet,10.1109/tifs.2023.3262149,14,ARIANN; CHET; Chameleon; CrypTFlow; CrypTFlow2; CryptoDL; CryptoNAS; CryptoNets; GAZELLE; GForce; MiniONN; Muse; SecureML,SecureTLM
+ABY3,10.1145/3243734.3243760,24,Chameleon; CryptoDL; MiniONN; SecureML,ARIANN; Berry and Komninos; Brüggemann et al.; CrypTFlow; CrypTFlow2; CryptGPU; EPAuto; EPCNN; FALCON; HT2ML; Hyena; MPCViT; Manto; PrivFormer; Puma; SEPPDL; SecGAN; SecureGAN; SecureNN; Sphinx
+SecureNN,10.2478/popets-2019-0035,19,ABY3; Chameleon; CryptoNets; GAZELLE; MiniONN; SecureML,Berry and Komninos; CrypTFlow; CrypTFlow2; CryptGPU; EPAuto; FALCON; FENet; Manto; PrivFormer; SEPPDL; SecGAN; SecureGAN; Sphinx
+FALCON,10.2478/popets-2021-0011,19,ABY3; Chameleon; CrypTFlow; CryptoDL; CryptoNets; DELPHI; GAZELLE; MiniONN; SecureML; SecureNN,ARIANN; Berry and Komninos; CryptGPU; EPAuto; Puma; SEPPDL; SecGAN; SecureGAN; Sphinx
+EPAuto,10.1145/3718743,8,ABY3; CrypTFlow; CrypTFlow2; FALCON; Liu et al.; MOTION; SecureML; SecureNN,
+SEPPDL,10.1145/3708505,13,ABY3; Chameleon; Cheetah (Huang et al.); CrypTFlow; CrypTFlow2; CrypTen; CryptGPU; FALCON; GAZELLE; GForce; MiniONN; SecureML; SecureNN,
+Diaa et al.,,0,,
+Brüggemann et al.,10.1109/sp54263.2024.00164,8,ABY3; CrypTFlow2; CrypTen; MOTION; MiniONN; Muse; SecureML,HE-SecureNet
+MD-ML,,0,,
+SecureNLP,10.1109/tifs.2020.2997134,4,SecureML,MLFormer; PrivFormer; SecureTLM
+CrypTFlow,10.1109/sp40000.2020.00092,24,ABY3; CHET; Chameleon; CryptoNets; DELPHI; GAZELLE; MiniONN; SecureML; SecureNN; nGraph-HE,ARIANN; BOLT; CrypTFlow2; CryptGPU; EPAuto; FALCON; FastSecNet; Hyena; MLFormer; Manto; PrivFormer; Puma; SEPPDL; SecureTLM
+CrypTFlow2,10.1145/3372297.3417274,24,ABY3; CHET; Chameleon; CrypTFlow; DELPHI; GAZELLE; MiniONN; SecureML; SecureNN; nGraph-HE,BOLT; Brüggemann et al.; EPAuto; EPCNN; FastSecNet; HELiKs; Hyena; MPCViT; Manto; NeuJeans; PrivFormer; Puma; SEPPDL; SecureV2X
+MPCViT,10.1109/iccv51070.2023.00466,10,ABY3; Cheetah (Huang et al.); CrypTFlow2; CrypTen; CryptoNAS; DELPHI; Iron; SecureML; THE-X,DReP
+Iron,10.52202/068431-1143,5,,BOLT; MPCViT; Puma; SAL-ViT; SecureTLM
+SecFormer,,0,,
+SecureTLM,10.1016/j.ins.2024.120429,10,BOLT; BumbleBee; CipherGPT; CrypTFlow; CryptGPU; FastSecNet; GAZELLE; Iron; PrivFormer; SecureNLP,
+Sigma,10.56553/popets-2024-0107,1,,Puma
+PrivFormer,10.1109/eurosp57164.2023.00031,17,ABY3; Chameleon; Cheetah (Huang et al.); CrypTFlow; CrypTFlow2; CryptGPU; GAZELLE; GForce; MiniONN; SecureML; SecureNLP; SecureNN; TAPAS; THE-X,BOLT; Puma; SecureTLM
+MPCFormer,,4,,BOLT; Primer; Puma; SAL-ViT
+Puma,10.1051/sands/2025014,19,ABY3; BOLT; BumbleBee; Cheetah (Huang et al.); CipherGPT; CrypTFlow; CrypTFlow2; CrypTen; CryptGPU; DELPHI; FALCON; Iron; MOTION; MPCFormer; MiniONN; PrivFormer; SecureML; Sigma; THE-X,BOLT
+Primer,10.1109/dac56929.2023.10247719,6,DELPHI; GAZELLE; LoLa; MPCFormer; SHE; THE-X,
+PriViT,,0,,
+SAL-ViT,10.1109/iccv51070.2023.00472,8,Cheetah (Huang et al.); CrypTen; CryptGPU; DELPHI; GAZELLE; Iron; MPCFormer; SecureML,
+MLFormer,10.1007/s13389-024-00365-1,7,Chameleon; CrypTFlow; CrypTen; CryptGPU; SecureML; SecureNLP; THE-X,
+SecureV2X,10.1145/3748522.3779738,4,CrypTFlow2; CrypTen; DELPHI; GAZELLE,
+SecGAN,10.1109/trustcom60117.2023.00154,6,ABY3; CrypTen; FALCON; LP-GAN; Muse; SecureNN,
+SecureGAN,10.1109/icccn58024.2023.10230199,6,ABY3; FALCON; Keller and Sun; LP-GAN; SecureML; SecureNN,
+LP-GAN,10.1109/tifs.2022.3156818,6,Chameleon; GAZELLE; MiniONN; SecureML,SecGAN; SecureGAN
+ARIANN,10.2478/popets-2022-0015,10,ABY3; Chameleon; CrypTFlow; CryptoNets; FALCON; GAZELLE; MiniONN; SecureML; nGraph-HE,FastSecNet
+Chameleon,10.1145/3196494.3196522,21,CryptoDL; CryptoNets; MiniONN; SecureML,ABY3; ARIANN; CHET; CrypTFlow; CrypTFlow2; CryptGPU; E2DM; EPCNN; FALCON; FastSecNet; LP-GAN; MLFormer; MOTION; PrivFormer; SEPPDL; SecureDL; SecureNN
+MOTION,10.1145/3490390,6,Chameleon; CryptoNets; SecureML,Brüggemann et al.; EPAuto; Puma
+Liu et al.,,1,,EPAuto
+Dufour-Sans et al.,,3,,Carpov et al.; FENet; QuripfeNet
+CryptoNN,10.1109/icdcs.2019.00121,5,CryptoNets; E2DM; SecureML,FENet; QuripfeNet
+Carpov et al.,10.2478/popets-2020-0015,4,Dufour-Sans et al.; Ryffel et al.,Chen et al.; FENet
+FENet,10.1145/3579987.3586566,12,Carpov et al.; CryptoDL; CryptoNN; CryptoNets; Dufour-Sans et al.; GAZELLE; Glyph; Ryffel et al.; SecureML; SecureNN,Chen et al.; QuripfeNet
+QuripfeNet,10.1109/tetc.2024.3479193,5,CryptoNN; CryptoNets; Dufour-Sans et al.; FENet; Ryffel et al.,
+Zhang et al.,10.1016/j.csi.2023.103734,0,,
+Chen et al.,10.1109/tdsc.2025.3605835,3,Carpov et al.; FENet; Ryffel et al.,
+Hong et al.,,0,,
+Cheetah (Huang et al.),,11,,BOLT; EPCNN; HELiKs; HT2ML; Hyena; MPCViT; NeuJeans; PrivFormer; Puma; SAL-ViT; SEPPDL
+Lee et al.,10.1109/access.2022.3159694,9,CryptoDL; CryptoNets; GAZELLE; HCNN; SHE; nGraph-HE,Hyena; NeuJeans; Phoenix
+CryptGPU,10.1109/sp40001.2021.00098,19,ABY3; Chameleon; CrypTFlow; CrypTen; CryptoNets; DELPHI; FALCON; GAZELLE; HCNN; MiniONN; SecureML; SecureNN,BOLT; MLFormer; PrivFormer; Puma; SAL-ViT; SEPPDL; SecureTLM
+Ryffel et al.,,4,,Carpov et al.; Chen et al.; FENet; QuripfeNet

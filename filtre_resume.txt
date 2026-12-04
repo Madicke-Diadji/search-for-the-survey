@@ -1,0 +1,8 @@
+Notices : 3495
+Comptes par code : E0-FL 740, E0-nocrypto 17, E0-nonneural 263, E0-survey 104, E1-noproposal 649, E2-noevaluation 205, F 1167, S 350
+Retenues (F + S) : 1517
+Cadres du corpus présents : 71 ; retenus : 67 (94.4 %)
+  perdu : HCNN (E1-noproposal ; ni proposition dans le résumé ni nom de système dans le titre)
+  perdu : Dufour-Sans et al. (E1-noproposal ; ni proposition dans le résumé ni nom de système dans le titre)
+  perdu : Carpov et al. (E1-noproposal ; ni proposition dans le résumé ni nom de système dans le titre)
+  perdu : Brüggemann et al. (E2-noevaluation ; aucun marqueur d’évaluation)

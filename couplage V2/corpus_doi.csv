@@ -1,0 +1,94 @@
+cadre,titre,annee,doi,source_doi,doi_publie,sim_titre
+CryptoNets,CryptoNets: Applying Neural Networks to Encrypted Data with High Throughput and Accuracy,,,,,0.590
+MiniONN,Oblivious neural network predictions via MiniONN transformations,,10.1145/3133956.3134056,Crossref,,
+CryptoDL,CryptoDL: Deep Neural Networks over Encrypted Data,,,,,0.843
+E2DM,Secure outsourced matrix computation and application to neural networks,,10.1145/3243734.3243837,Crossref,,
+HCNN,"Towards the AlexNet Moment for Homomorphic Encryption: HCNN, the First Homomorphic CNN on Encrypted Data with GPUs",,10.1109/tetc.2020.3014636,Crossref,,
+PrivFT,Privft: Private and fast text classification with homomorphic encryption,,10.1109/access.2020.3045465,Crossref,,
+GAZELLE,GAZELLE: A low latency framework for secure neural network inference,,,,,0.761
+DELPHI,Delphi: A Cryptographic Inference Service for Neural Networks,,,,,0.593
+Muse,Muse: Secure inference resilient to malicious clients,,,,,0.767
+nGraph-HE,nGraph-HE: A Graph Compiler for Deep Learning on Homomorphically Encrypted Data,,10.1145/3310273.3323047,DBLP,,
+SHE,SHE: A fast and accurate deep neural network for encrypted data,,,,,0.671
+TAPAS,TAPAS: Tricks to Accelerate (encrypted) Prediction As a Service,,,,,0.464
+CHET,CHET: an optimizing compiler for fully-homomorphic neural-network inferencing,,10.1145/3314221.3314628,Crossref,,
+Glyph,Glyph: Fast and accurately training deep neural networks on encrypted data,,,,,0.742
+SecureDL,Secure and verifiable inference in deep neural networks,,10.1145/3427228.3427232,Crossref,,
+BAYHENN,BAYHENN: Combining Bayesian Deep Learning and Homomorphic Encryption for Secure DNN Inference,,10.24963/ijcai.2019/671,Crossref,,
+LoLa,Low latency privacy preserving inference,,,,,0.696
+Falcon (HE),Falcon: Fast spectral inference on encrypted data,,,,,0.729
+NASS,NASS: Optimizing Secure Inference via Neural Architecture Search,,10.3233/faia200288,Crossref,,
+MKHE,Efficient Multi-Key Homomorphic Encryption with Packed Ciphertexts with Application to Oblivious Neural Network Inference,,10.1145/3319535.3363207,Crossref,,
+Phoenix,Private and reliable neural network inference,,10.1145/3548606.3560709,Crossref,,
+EPCNN,EPCNN: Efficient and Practical Privacy-Preserving Convolutional Neural Network Inference,,10.1109/tnse.2025.3534834,notice QV,,
+THE-X,The-x: Privacy-preserving transformer inference with homomorphic encryption,,10.18653/v1/2022.findings-acl.277,DBLP,,
+REDsec,Redsec: Running encrypted discretized neural networks in seconds,,10.14722/ndss.2023.24034,Crossref,,
+Manto,Manto: A practical and secure inference service of convolutional neural networks for IoT,,10.1109/jiot.2023.3251982,notice QV,,
+CipherGPT,CipherGPT: Secure Two-Party GPT Inference,,,,,0.825
+HELiKs,HELiKs: HE Linear Algebra Kernels for Secure Inference,,10.1145/3576915.3623136,Crossref,,
+BOLT,"BOLT: Privacy-Preserving, Accurate and Efficient Inference for Transformers",,10.1109/sp54263.2024.00130,Crossref,,
+Hyena,"Hyena: balancing packing, reuse, and rotations for encrypted inference",,10.1109/sp54263.2024.00107,notice QV,,
+Sphinx,Sphinx: Enabling privacy-preserving online learning over the cloud,,10.1109/sp46214.2022.9833648,notice QV,,
+Nappa,Nappa: NNA-Compatible and Privacy-Preserving DNN Training Framework via Vector Decomposition,,10.1109/tdsc.2026.3673100,notice QV,,
+NeuJeans,NeuJeans: Private Neural Network Inference with Joint Optimization of Convolution and FHE Bootstrapping,,10.1145/3658644.3690375,Crossref,,
+CryptoNAS,CryptoNAS: Private Inference on a ReLU Budget,,,,,0.495
+SPHYNX,Sphynx: A deep neural network design for private inference,,10.1109/msec.2022.3165475,Crossref,,
+AutoFHE,AutoFHE: Automated Adaption of CNNs for Efficient Evaluation over FHE,,,,,0.413
+DReP,DReP: Deep ReLU pruning for fast private inference,,10.1016/j.sysarc.2024.103156,notice QV,,
+APAS,APAS: Application-specific accelerators for RLWE-based homomorphic linear transformations,,10.1109/tifs.2021.3114032,Crossref,,
+TurboHE,TurboHE: Accelerating Fully Homomorphic Encryption Using FPGA Clusters,,10.1109/ipdps54959.2023.00084,notice QV,,
+HT2ML,HT2ML: An efficient hybrid framework for privacy-preserving Machine Learning using HE and TEE,,10.1016/j.cose.2023.103509,notice QV,,
+GForce,GForce: GPU-Friendly oblivious and rapid neural network inference,,,,,0.722
+BumbleBee,BumbleBee: Secure Two-Party Inference Framework for Large Transformers,,10.14722/ndss.2025.230057,Crossref,,
+Power-Softmax,Power-softmax: Towards secure LLM inference over encrypted data,,,,,0.627
+HE-SecureNet,HE-SecureNet: An Efficient and Usable Framework for Model Training via Homomorphic Encryption,,10.1145/3733802.3764063,Crossref,,
+CryptoKAN,CryptoKANs: Enhancing Privacy-Preserving Machine Learning in IoT Environments using Kolmogorov-Arnold Networks over Encrypted Data,,10.36227/techrxiv.173030575.54999087/v1,Crossref,,
+CryptoKAN+,CryptoKANs+: CAN KAN Be Just an MLP? Towards a Fast and Accurate Privacy-Preserving Machine Learning Solution,,10.36227/techrxiv.175321938.87804319/v1,Crossref,,
+SecureML,SecureML: A System for Scalable Privacy-Preserving Machine Learning,,10.1109/sp.2017.12,Crossref,,
+CrypTen,CrypTen: Secure Multi-Party Computation Meets Machine Learning,,,,,0.819
+Keller and Sun,Secure quantized training for deep learning,,,,,0.571
+Berry and Komninos,Efficient optimisation framework for convolutional neural networks with secure multiparty computation,,10.1016/j.cose.2022.102679,notice QV,,
+FastSecNet,FastSecNet: An efficient cryptographic framework for private neural network inference,,10.1109/tifs.2023.3262149,notice QV,,
+ABY3,ABY3: A mixed protocol framework for machine learning,,10.1145/3243734.3243760,DBLP,,
+SecureNN,SecureNN: 3-party secure computation for neural network training,,10.2478/popets-2019-0035,Crossref,,
+FALCON,FALCON: Honest-Majority Maliciously Secure Framework for Private Deep Learning,,10.2478/popets-2021-0011,Crossref,,
+EPAuto,EPAuto: Efficient Privacy-Preserving Machine Learning on AI-Powered Autonomous Driving Systems Using Multi-Party Computation,,10.1145/3718743,Crossref,,
+SEPPDL,SEPPDL: A Secure and Efficient Privacy-Preserving Deep Learning Inference Framework for Autonomous Driving,,10.1145/3708505,Crossref,,
+Diaa et al.,Fast and private inference of deep neural networks by co-designing activation functions,,,,,0.586
+Brüggemann et al.,Don't eject the impostor: fast three-party computation with a known cheater,,10.1109/sp54263.2024.00164,Crossref,,
+MD-ML,MD-ML: Super Fast Privacy-Preserving Machine Learning for Malicious Security with a Dishonest Majority,,,,,0.596
+SecureNLP,SecureNLP: A System for Multi-Party Privacy-Preserving Natural Language Processing,,10.1109/tifs.2020.2997134,notice QV,,
+CrypTFlow,Cryptflow: Secure tensorflow inference,,10.1109/sp40000.2020.00092,Crossref,,
+CrypTFlow2,Cryptflow2: Practical 2-party secure inference,,10.1145/3372297.3417274,Crossref,,
+MPCViT,Mpcvit: Searching for accurate and efficient mpc-friendly vision transformer with heterogeneous attention,,10.1109/iccv51070.2023.00466,Crossref,,
+Iron,Iron: Private inference on transformers,,10.52202/068431-1143,Crossref,,
+SecFormer,Secformer: Towards fast and accurate privacy-preserving inference for large language models,,,,,0.809
+SecureTLM,SecureTLM: Private inference for transformer-based large model with MPC,,10.1016/j.ins.2024.120429,notice QV,,
+Sigma,Sigma: Secure GPT inference with function secret sharing,,10.56553/popets-2024-0107,Crossref,,
+PrivFormer,Privformer: Privacy-preserving Transformer with MPC,,10.1109/eurosp57164.2023.00031,notice QV,,
+MPCFormer,"Mpcformer: fast, performant and private transformer inference with MPC",,,,,0.677
+Puma,Puma: Secure inference of llama-7b in five minutes,,10.1051/sands/2025014,Crossref,,
+Primer,Primer: Fast private transformer inference on encrypted data,,10.1109/dac56929.2023.10247719,Crossref,,
+PriViT,Privit: Vision transformers for fast private inference,,,,,0.634
+SAL-ViT,Sal-vit: Towards latency efficient private inference on vit using selective attention search with a learnable softmax approximation,,10.1109/iccv51070.2023.00472,notice QV,,
+MLFormer,MLFormer: a high performance MPC linear inference framework for transformers,,10.1007/s13389-024-00365-1,Crossref,,
+SecureV2X,SecureV2X: An Efficient and Privacy-Preserving System for Vehicle-to-Everything (V2X) Applications,,10.1145/3748522.3779738,Crossref,,
+SecGAN,SecGAN: Honest-Majority Maliciously 3PC Framework for Privacy-Preserving Image Synthesis,,10.1109/trustcom60117.2023.00154,notice QV,,
+SecureGAN,SecureGAN: Secure Three-Party GAN Training,,10.1109/icccn58024.2023.10230199,notice QV,,
+LP-GAN,Lightweight privacy-preserving GAN framework for model training and image synthesis,,10.1109/tifs.2022.3156818,notice QV,,
+ARIANN,Ariann: Low-interaction privacy-preserving deep learning via function secret sharing,,10.2478/popets-2022-0015,Crossref,,
+Chameleon,Chameleon: A hybrid secure computation framework for machine learning applications,,10.1145/3196494.3196522,DBLP,,
+MOTION,MOTION-A Framework for Mixed-Protocol Multi-Party Computation,,10.1145/3490390,Crossref,,
+Liu et al.,Scalable multi-party computation protocols for machine learning in the honest-majority setting,,,,,0.652
+Dufour-Sans et al.,Reading in the dark: Classifying encrypted digits with functional encryption,,,,,0.640
+CryptoNN,CryptoNN: Training Neural Networks over Encrypted Data,,10.1109/icdcs.2019.00121,Crossref,,
+Carpov et al.,Illuminating the Dark or how to recover what should not be seen in FE-based classifiers,,10.2478/popets-2020-0015,Crossref,,
+FENet,FENet: Privacy-Preserving Neural Network Training with Functional Encryption,,10.1145/3579987.3586566,refs.bib,,
+QuripfeNet,QuripfeNet: Quantum-Resistant IPFE-Based Neural Network,,10.1109/tetc.2024.3479193,notice QV,,
+Zhang et al.,A secure and privacy-preserving word vector training scheme based on functional encryption with inner-product predicates,,10.1016/j.csi.2023.103734,notice QV,,
+Chen et al.,An Unbounded Multi-input Quadratic Functional Encryption Scheme for Secure Cloud-based Machine Learning,,10.1109/tdsc.2025.3605835,notice QV,,
+Hong et al.,Fully Encrypted Machine Learning Protocol using Functional Encryption,,,,,0.805
+Cheetah (Huang et al.),Cheetah: Lean and Fast Secure Two-Party Deep Neural Network Inference,,,,,0.740
+Lee et al.,Privacy-Preserving Machine Learning With Fully Homomorphic Encryption for Deep Neural Network,,10.1109/access.2022.3159694,Crossref,,
+CryptGPU,CryptGPU: Fast Privacy-Preserving Machine Learning on the GPU,,10.1109/sp40001.2021.00098,Crossref,,
+Ryffel et al.,Partially Encrypted Machine Learning using Functional Encryption,,,,,0.671

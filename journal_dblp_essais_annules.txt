@@ -1,0 +1,16 @@
+2026-12-01 22:20:50 UTC  Début : tâche=statut, serveur=https://dblp.org, délai=1.5 s, Python 3.10.10
+2026-12-01 22:20:50 UTC  [statut] 1335 préprints à vérifier
+2026-12-01 22:26:22 UTC  Début : tâche=tout, export=dblp.xml.gz (1126341512 octets, modifié le 2026-12-01 22:26 UTC), Python 3.10.10
+2026-12-01 22:26:23 UTC  SHA-256 dblp.xml.gz : 49ba8531b9308ccd230226e57eb1e8ac323bed2caab4c36d00f4cc1db5e8f7b5
+2026-12-01 22:26:23 UTC  [statut] 1335 préprints à vérifier
+2026-12-01 22:28:35 UTC    1000000 notices lues (132 s)
+2026-12-01 22:31:13 UTC    2000000 notices lues (290 s)
+2026-12-01 22:34:47 UTC    3000000 notices lues (503 s)
+2026-12-01 22:38:09 UTC    4000000 notices lues (706 s)
+2026-12-01 22:38:33 UTC  Export lu : 4154991 notices (hors pages d'auteurs) en 730 s ; par type : {'Parts in Books or Collections': 24738, 'Books and Theses': 87121, 'Data and Artifacts': 26275, 'Informal and Other Publications': 650170, 'Editorship': 28555, 'Conference and Workshop Papers': 1833124, 'Journal Articles': 1505008}
+2026-12-01 22:38:33 UTC  [statut] 251388 comparaisons difflib ; résultat : {'aucune version publiée trouvée': 903, 'publié': 369, 'à vérifier': 63}
+2026-12-01 22:38:34 UTC  [source] 355 notices DBLP satisfont QV sur le titre (toutes années) ; 231 en 2015-2026 hors CoRR/IACR ; par type : {'Data and Artifacts': 1, 'Conference and Workshop Papers': 130, 'Journal Articles': 96, 'Books and Theses': 4}
+2026-12-01 22:38:34 UTC  SHA-256 statut_preprints.csv : 387234047c4a151847fcbc168722d887cc3bffe8f032babe3949913fa22e97e7
+2026-12-01 22:38:34 UTC  SHA-256 dblp_notices.csv : c315e7bda0299ca4186b7d08150a42c15ee1e1cf3887a5e006bcc5705b9481fd
+2026-12-01 22:38:34 UTC  SHA-256 dblp_qv_titres.csv : dabb4d34d7c9bbcb1a67a05a2cc258c7e2ce11b7189422d45643e24ad18bc876
+2026-12-01 22:38:34 UTC  Fin

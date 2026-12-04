@@ -1,0 +1,20 @@
+# Anciennes versions, remplacées par « couplage V2 » et « fusion + amelioration V2 »
+/couplage/
+/fusion/
+/fusion + amelioration/
+
+# Export DBLP (1,1 Go, retéléchargeable ; empreinte SHA-256 dans journal_dblp.txt)
+dblp.xml.gz
+dblp.xml.gz.md5
+dblp.dtd
+
+# Caches des API (réponses brutes, se reconstruisent en relançant les scripts)
+cache_dblp/
+cache_couplage/
+
+# PDF téléchargés (volumineux, droits des éditeurs)
+pdf/
+
+# Python
+__pycache__/
+*.pyc

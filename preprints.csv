@@ -1,0 +1,1336 @@
+source,identifiant,annee,titre
+arXiv,1508.06574,2015,A review of homomorphic encryption and software tools for encrypted statistical machine learning
+arXiv,1508.06845,2015,Encrypted statistical machine learning: new privacy preserving methods
+arXiv,1602.02899,2016,Secure Multi-Party Computation Based Privacy Preserving Extreme Learning Machine Algorithm Over Vertically Distributed Data
+arXiv,1602.04579,2016,Secure Approximation Guarantee for Cryptographically Private Empirical Risk Minimization
+arXiv,1603.03081,2016,Two-Party Privacy Games: How Users Perturb When Learners Preempt
+arXiv,1603.09457,2016,LSTM based Conversation Models
+arXiv,1612.05236,2016,Private Learning on Networks
+arXiv,1612.05974,2016,An IoT Endpoint System-on-Chip for Secure and Energy-Efficient Near-Sensor Analytics
+arXiv,1703.00899,2017,Bounded-Loss Private Prediction Markets
+arXiv,1703.00839,2017,Encrypted accelerated least squares regression
+arXiv,1703.01504,2017,Minimizing Latency for Secure Distributed Computing
+arXiv,1705.08963,2017,DeepSecure: Scalable Provably-Secure Deep Learning
+arXiv,1705.11056,2017,LRSE: A Lightweight Efficient Searchable Encryption Scheme using Local and Global Representations
+arXiv,1706.08231,2017,Between Homomorphic Signal Processing and Deep Neural Networks: Constructing Deep Algorithms for Polyphonic Music Transcription
+arXiv,1708.05811,2017,Secure Search on the Cloud via Coresets and Sketches
+arXiv,1710.00390,2017,Computation on Encrypted Data using Data Flow Authentication
+arXiv,1711.01392,2017,A Learnable Despeckling Framework for Optical Coherence Tomography Images
+arXiv,1711.01587,2017,Inference-Based Similarity Search in Randomized Montgomery Domains for Privacy-Preserving Biometric Identification
+arXiv,1711.05189,2017,CryptoDL: Deep Neural Networks over Encrypted Data
+arXiv,1711.05893,2017,On Communication Complexity of Classification Problems
+arXiv,1711.10123,2017,Homomorphic Parameter Compression for Distributed Deep Learning Training
+arXiv,1801.05507,2018,Gazelle: A Low Latency Framework for Secure Neural Network Inference
+arXiv,1801.07301,2018,Secure $k$-ish Nearest Neighbors Classifier
+arXiv,1801.10117,2018,PrivPy: Enabling Scalable and General Privacy-Preserving Machine Learning
+arXiv,1802.01138,2018,Secure Range Queries for Multiple Users
+arXiv,1802.02432,2018,CryptoRec: Privacy-preserving Recommendation as a Service
+arXiv,1802.02640,2018,Minimizing Latency for Secure Coded Computing Using Secret Sharing via Staircase Codes
+arXiv,1803.03559,2018,Homomorphic Encryption for Speaker Recognition: Protection of Biometric Templates and Vendor Model Parameters
+arXiv,1805.02722,2018,Detecting Compressed Cleartext Traffic from Consumer Internet of Things Devices
+arXiv,1806.03281,2018,Blind Justice: Fairness with Encrypted Sensitive Attributes
+arXiv,1806.03287,2018,"Slalom: Fast, Verifiable and Private Execution of Neural Networks in Trusted Hardware"
+arXiv,1806.03461,2018,TAPAS: Tricks to Accelerate (encrypted) Prediction As a Service
+arXiv,1806.06507,2018,A Hierarchical Approach to Encrypted Data Packet Classification in Smart Home Gateways
+arXiv,1807.02515,2018,Blockchain as a Service: A Decentralized and Secure Computing Paradigm
+arXiv,1807.08459,2018,2P-DNN : Privacy-Preserving Deep Neural Networks Based on Homomorphic Cryptosystem
+arXiv,1807.11655,2018,Security and Privacy Issues in Deep Learning
+arXiv,1808.03819,2018,Secure Convolutional Neural Network using FHE
+arXiv,1809.07914,2018,Secure Phrase Search for Intelligent Processing of Encrypted Data in Cloud-Based IoT
+arXiv,1809.08438,2018,Trusted Multi-Party Computation and Verifiable Simulations: A Scalable Blockchain Approach
+arXiv,1810.00845,2018,CHET: Compiler and Runtime for Homomorphic Evaluation of Tensor Programs
+arXiv,1810.08130,2018,Private Machine Learning in TensorFlow using Secure Computation
+arXiv,1810.10121,2018,nGraph-HE: A Graph Compiler for Deep Learning on Homomorphically Encrypted Data
+arXiv,1810.12380,2018,Conditionals in Homomorphic Encryption and Machine Learning Applications
+arXiv,1811.00778,2018,"Towards the AlexNet Moment for Homomorphic Encryption: HCNN, theFirst Homomorphic CNN on Encrypted Data with GPUs"
+arXiv,1811.04017,2018,A generic framework for privacy preserving deep learning
+arXiv,1811.08257,2018,FALCON: A Fourier Transform Based Approach for Fast and Secure Convolutional Neural Network Predictions
+arXiv,1811.09951,2018,A Fully Private Pipeline for Deep Learning on Electronic Health Records
+arXiv,1811.09953,2018,Faster CryptoNets: Leveraging Sparsity for Real-World Encrypted Inference
+arXiv,1811.10296,2018,Distributed and Secure ML with Self-tallying Multi-party Aggregation
+arXiv,1811.12028,2018,MOBIUS: Model-Oblivious Binarized Neural Networks
+arXiv,1812.02292,2018,When Homomorphic Cryptosystem Meets Differential Privacy: Training Machine Learning Classifier with Privacy Protection
+arXiv,1812.03224,2018,A Hybrid Approach to Privacy-Preserving Federated Learning
+arXiv,1812.03288,2018,No Peek: A Survey of private distributed deep learning
+arXiv,1812.05979,2018,Scaling shared model governance via model splitting
+arXiv,1812.10659,2018,Low Latency Privacy Preserving Inference
+arXiv,1901.00329,2019,Secure Computation for Machine Learning With SPDZ
+arXiv,1901.00832,2019,Secure Two-Party Feature Selection
+arXiv,1901.04100,2019,LEP-CNN: A Lightweight Edge Device Assisted Privacy-preserving CNN Inference Solution for IoT
+arXiv,1901.07852,2019,Homomorphic Sensing
+arXiv,1901.09281,2019,A Practical Scheme for Two-Party Private Linear Least Squares
+arXiv,1901.10074,2019,CaRENets: Compact and Resource-Efficient CNN for Homomorphic Inference on Encrypted Medical Images
+arXiv,1902.01870,2019,Stabilizing Inputs to Approximated Nonlinear Functions for Inference with Homomorphic Encryption in Deep Neural Networks
+arXiv,1902.01878,2019,Disguised-Nets: Image Disguising for Privacy-preserving Outsourced Deep Learning
+arXiv,1902.03785,2019,"Drynx: Decentralized, Secure, Verifiable System for Statistical Queries and Machine Learning on Distributed Datasets"
+arXiv,1902.07342,2019,XONN: XNOR-based Oblivious Deep Neural Network Inference
+arXiv,1904.04475,2019,Private Hierarchical Clustering and Efficient Approximation
+arXiv,1904.07303,2019,CryptoNN: Training Neural Networks over Encrypted Data
+arXiv,1904.09896,2019,Privacy-Enhancing Fall Detection from Remote Sensor Data Using Multi-Party Computation
+arXiv,1904.12840,2019,SEALion: a Framework for Neural Network Inference on Encrypted Data
+arXiv,1904.13206,2019,Harmonic Coding: An Optimal Linear Code for Privacy-Preserving Gradient-Type Computation
+arXiv,1905.10214,2019,Partially Encrypted Machine Learning using Functional Encryption
+arXiv,1905.13637,2019,GSN: A Graph-Structured Network for Multi-Party Dialogues
+arXiv,1906.00148,2019,SHE: A Fast and Accurate Deep Neural Network for Encrypted Data
+arXiv,1906.00639,2019,BAYHENN: Combining Bayesian Deep Learning and Homomorphic Encryption for Secure DNN Inference
+arXiv,1906.02004,2019,Interpretable and Differentially Private Predictions
+arXiv,1906.05108,2019,Secure Federated Matrix Factorization
+arXiv,1906.07148,2019,CheckNet: Secure Inference on Untrusted Devices
+arXiv,1907.01586,2019,Protecting Privacy of Users in Brain-Computer Interface Applications
+arXiv,1907.03372,2019,QUOTIENT: Two-Party Secure Neural Network Training and Prediction
+arXiv,1907.04246,2019,Security for Distributed Deep Neural Networks Towards Data Confidentiality & Intellectual Property Protection
+arXiv,1907.07212,2019,Helen: Maliciously Secure Coopetitive Learning for Linear Models
+arXiv,1907.10218,2019,Boosting Privately: Privacy-Preserving Federated Extreme Boosting for Mobile Crowdsensing
+arXiv,1908.04172,2019,nGraph-HE2: A High-Throughput Framework for Neural Network Inference on Encrypted Data
+arXiv,1909.07445,2019,"Truthful and Faithful Monetary Policy for a Stablecoin Conducted by a Decentralised, Encrypted Artificial Intelligence"
+arXiv,1909.07814,2019,CrypTFlow: Secure TensorFlow Inference
+arXiv,1909.08362,2019,Non-Interactive Private Decision Tree Evaluation
+arXiv,1909.09147,2019,Differentially Private Regression and Classification with Sparse Gaussian Processes
+arXiv,1910.01865,2019,PINFER: Privacy-Preserving Inference for Machine Learning
+arXiv,1910.03861,2019,Private Protocols for U-Statistics in the Local Model and Beyond
+arXiv,1910.11680,2019,A Note on Our Submission to Track 4 of iDASH 2019
+arXiv,1910.11478,2019,Towards Distributed Privacy-Preserving Prediction
+arXiv,1910.13271,2019,Secure and Efficient Federated Transfer Learning
+arXiv,1911.03242,2019,Revocable Federated Learning: A Benchmark of Federated Forest
+arXiv,1911.04101,2019,Collaborative Homomorphic Computation on Data Encrypted under Multiple Keys
+arXiv,1911.04206,2019,Practical Federated Gradient Boosting Decision Trees
+arXiv,1911.05184,2019,"CHEETAH: An Ultra-Fast, Approximation-Free, and Privacy-Preserved Neural Network Framework based on Joint Obscure Linear and Nonlinear Computations"
+arXiv,1911.07101,2019,Glyph: Fast and Accurately Training Deep Neural Networks on Encrypted Data
+arXiv,1911.10291,2019,Invert and Defend: Model-based Approximate Inversion of Generative Adversarial Networks for Secure Inference
+arXiv,1911.11377,2019,Privacy preserving Neural Network Inference on Encrypted Data with GPUs
+arXiv,1911.11997,2019,SecureGBM: Secure Multi-Party Gradient Boosting
+arXiv,1911.12322,2019,Crypto-Oriented Neural Architecture Design
+arXiv,1912.00513,2019,A Quasi-Newton Method Based Vertical Federated Learning Framework for Logistic Regression
+arXiv,1912.03485,2019,Privacy-Preserving Inference in Machine Learning Services Using Trusted Execution Environments
+arXiv,1912.05897,2019,HybridAlpha: An Efficient Approach for Privacy-Preserving Federated Learning
+arXiv,1912.11951,2019,EVA: An Encrypted Vector Arithmetic Language and Compiler for Efficient Homomorphic Computation
+arXiv,2001.10893,2020,Privacy-Preserving Gaussian Process Regression -- A Modular Approach to the Application of Homomorphic Encryption
+arXiv,2001.11854,2020,NASS: Optimizing Secure Inference via Neural Architecture Search
+arXiv,2002.00801,2020,CryptoSPN: Privacy-preserving Sum-Product Network Inference
+arXiv,2002.01647,2020,Knowledge Federation: A Unified and Hierarchical Privacy-Preserving AI Framework
+arXiv,2002.02088,2020,Secure Social Recommendation based on Secret Sharing
+arXiv,2002.02091,2020,Privacy Preserving PCA for Multiparty Modeling
+arXiv,2002.03261,2020,Privacy-Preserving Image Classification in the Local Setting
+arXiv,2002.03793,2020,Adversarial Data Encryption
+arXiv,2002.04156,2020,Turbo-Aggregate: Breaking the Quadratic Aggregation Barrier in Secure Federated Learning
+arXiv,2002.04344,2020,Privacy-preserving collaborative machine learning on genomic data using TensorFlow
+arXiv,2002.08423,2020,PrivacyFL: A simulator for privacy-preserving and secure federated learning
+arXiv,2002.10944,2020,Optimizing Privacy-Preserving Outsourced Convolutional Neural Network Predictions
+arXiv,2003.05328,2020,ENSEI: Efficient Secure Inference via Frequency-Domain Homomorphic Convolution for Privacy-Preserving Visual Recognition
+arXiv,2003.07630,2020,Privacy-preserving Weighted Federated Learning within Oracle-Aided MPC Framework
+arXiv,2003.12052,2020,Corella: A Private Multi Server Learning Approach based on Correlated Queries
+arXiv,2003.13541,2020,A Privacy-Preserving Distributed Architecture for Deep-Learning-as-a-Service
+arXiv,2004.02229,2020,FALCON: Honest-Majority Maliciously Secure Framework for Private Deep Learning
+arXiv,2004.05574,2020,PrivEdge: From Local to Distributed Private Training and Prediction
+arXiv,2004.06700,2020,Secure Federated Learning in 5G Mobile Networks
+arXiv,2004.13263,2020,Attacks on Image Encryption Schemes for Privacy-Preserving Deep Neural Networks
+arXiv,2004.13598,2020,Private Dataset Generation Using Privacy Preserving Collaborative Learning
+arXiv,2005.05304,2020,Cloud-based Federated Boosting for Mobile Crowdsensing
+arXiv,2005.08479,2020,Large-Scale Secure XGB for Vertical Federated Learning
+arXiv,2005.09532,2020,Scalable Privacy-Preserving Distributed Learning
+arXiv,2005.10296,2020,SWIFT: Super-fast and Robust Privacy-Preserving Machine Learning
+arXiv,2005.11901,2020,Two-Phase Multi-Party Computation Enabled Privacy-Preserving Federated Learning
+arXiv,2005.13793,2020,Efficient Privacy-Preserving Electricity Theft Detection with Dynamic Billing and Load Monitoring for AMI Networks
+arXiv,2006.00505,2020,Cheetah: Optimizing and Accelerating Homomorphic Encryption for Private Inference
+arXiv,2006.02894,2020,Secure Sum Outperforms Homomorphic Encryption in (Current) Collaborative Deep Learning
+arXiv,2006.04219,2020,AutoPrivacy: Automated Layer-wise Parameter Selection for Secure Neural Network Inference
+arXiv,2006.04593,2020,ARIANN: Low-Interaction Privacy-Preserving Deep Learning via Function Secret Sharing
+arXiv,2006.07267,2020,Leakage of Dataset Properties in Multi-Party Machine Learning
+arXiv,2006.08299,2020,Cryptotree: fast and accurate predictions on encrypted structured data
+arXiv,2006.08733,2020,CryptoNAS: Private Inference on a ReLU Budget
+arXiv,2006.09475,2020,"SPEED: Secure, PrivatE, and Efficient Deep learning"
+arXiv,2006.09532,2020,BoMaNet: Boolean Masking of an Entire Neural Network
+arXiv,2006.13016,2020,Rotation-Equivariant Neural Networks for Privacy Protection
+arXiv,2006.16908,2020,MDP Homomorphic Networks: Group Symmetries in Reinforcement Learning
+arXiv,2007.00253,2020,Private Speech Classification with Secure Multiparty Computation
+arXiv,2007.03975,2020,MPC Protocol for G-module and its Application in Secure Compare and ReLU
+arXiv,2007.05089,2020,The Trade-Offs of Private Prediction
+arXiv,2007.05553,2020,Differentially private cross-silo federated learning
+arXiv,2007.06751,2020,SESAME: Software defined Enclaves to Secure Inference Accelerators with Multi-tenant Execution
+arXiv,2007.06849,2020,Additively Homomorphical Encryption based Deep Neural Network for Asymmetrically Collaborative Machine Learning
+arXiv,2007.06855,2020,BUNET: Blind Medical Image Segmentation Based on Secure UNET
+arXiv,2007.06953,2020,PrivColl: Practical Privacy-Preserving Collaborative Machine Learning
+arXiv,2007.07296,2020,FedBoosting: Federated Learning with Gradient Protected Boosting for Text Recognition
+arXiv,2007.08775,2020,A Privacy-Preserving Machine Learning Scheme Using EtC Images
+arXiv,2007.10560,2020,FPGA-Based Hardware Accelerator of Homomorphic Encryption for Efficient Federated Learning
+arXiv,2007.12557,2020,MPC-enabled Privacy-Preserving Neural Network Training against Malicious Attack
+arXiv,2007.12934,2020,SOTERIA: In Search of Efficient Neural Networks for Private Inference
+arXiv,2007.14861,2020,Efficient Sparse Secure Aggregation for Federated Learning
+arXiv,2008.04137,2020,SplitNN-driven Vertical Partitioning
+arXiv,2008.04469,2020,Key-Nets: Optical Transformation Convolutional Networks for Privacy Preserving Vision Sensors
+arXiv,2008.07758,2020,Efficient Private Machine Learning by Differentiable Random Transformations
+arXiv,2008.08753,2020,When Homomorphic Encryption Marries Secret Sharing: Secure Large-Scale Sparse Logistic Regression and Applications in Risk Control
+arXiv,2009.00349,2020,POSEIDON: Privacy-Preserving Federated Neural Network Learning
+arXiv,2009.03727,2020,Highly Accurate CNN Inference Using Approximate Activation Functions over Homomorphic Encryption
+arXiv,2009.04587,2020,A brief history on Homomorphic learning: A privacy-focused approach to machine learning
+arXiv,2009.05566,2020,Accelerating 2PC-based ML with Limited Trusted Hardware
+arXiv,2009.05778,2020,Micro-Facial Expression Recognition Based on Deep-Rooted Learning Algorithm
+arXiv,2009.06893,2020,Privacy-Preserving Image Retrieval Based on Additive Secret Sharing
+arXiv,2009.08552,2020,Structured Attention for Unsupervised Dialogue Structure Induction
+arXiv,2009.09691,2020,Privacy-Preserving Machine Learning Training in Aggregation Scenarios
+arXiv,2009.10453,2020,Privacy Preserving K-Means Clustering: A Secure Multi-Party Computation Approach
+arXiv,2009.11680,2020,Privacy-preserving Transfer Learning via Secure Maximum Mean Discrepancy
+arXiv,2009.11762,2020,Secure Data Sharing With Flow Model
+arXiv,2009.13153,2020,STR: Secure Computation on Additive Shares Using the Share-Transform-Reveal Strategy
+arXiv,2009.13940,2020,MS-RANAS: Multi-Scale Resource-Aware Neural Architecture Search
+arXiv,2010.05867,2020,Differentially Private Secure Multi-Party Computation for Federated Learning in Financial Applications
+arXiv,2010.06834,2020,Bankrupting Sybil Despite Churn
+arXiv,2010.06667,2020,Chasing Your Long Tails: Differentially Private Prediction in Health Care Settings
+arXiv,2010.09258,2020,From Distributed Machine Learning To Federated Learning: In The View Of Data Privacy And Security
+arXiv,2010.09293,2020,Privacy-preserving Data Sharing on Vertically Partitioned Data
+arXiv,2010.11796,2020,CryptoGRU: Low Latency Privacy-Preserving Text Analysis With GRU
+arXiv,2010.12288,2020,Graph-Homomorphic Perturbations for Private Decentralized Learning
+arXiv,2011.01805,2020,HeLayers: A Tile Tensors Framework for Large Neural Networks on Encrypted Data
+arXiv,2011.05296,2020,A Systematic Comparison of Encrypted Machine Learning Solutions for Image Classification
+arXiv,2011.06191,2020,Revisiting Secure Computation Using Functional Encryption: Opportunities and Research Directions
+arXiv,2011.11202,2020,Effectiveness of MPC-friendly Softmax Replacement
+arXiv,2011.12061,2020,Constant-round Multi-party Quantum Computation for Constant Parties
+arXiv,2011.12623,2020,Distributed Additive Encryption and Quantization for Privacy Preserving Federated Deep Learning
+arXiv,2012.00740,2020,"MYSTIKO : : Cloud-Mediated, Private, Federated Gradient Descent"
+arXiv,2012.04163,2020,Privacy-Preserving Spam Filtering using Functional Encryption
+arXiv,2012.05064,2020,Secure Medical Image Analysis with CrypTFlow
+arXiv,2012.05433,2020,Communication-Computation Efficient Secure Aggregation for Federated Learning
+arXiv,2012.06430,2020,Data Appraisal Without Data Sharing
+arXiv,2012.09364,2020,Towards Scalable and Privacy-Preserving Deep Neural Network via Algorithmic-Cryptographic Co-design
+arXiv,2012.10547,2020,NN-EMD: Efficiently Training Neural Networks using Encrypted Multi-Sourced Datasets
+arXiv,2012.10692,2020,"Confused Modulo Projection based Somewhat Homomorphic Encryption -- Cryptosystem, Library and Applications on Secure Smart Cities"
+arXiv,2012.13552,2020,Neural Network Training With Homomorphic Encryption
+arXiv,2101.04194,2021,Protecting Big Data Privacy Using Randomized Tensor Network Decomposition and Dispersed Tensor Computation
+arXiv,2101.05504,2021,Reliability Check via Weight Similarity in Privacy-Preserving Multi-Party Machine Learning
+arXiv,2101.09428,2021,Vertical federated learning based on DFP and BFGS
+arXiv,2101.12078,2021,S++: A Fast and Deployable Secure-Computation Framework for Privacy-Preserving Neural Network Training
+arXiv,2101.12476,2021,Beyond traditional assumptions in fair machine learning
+arXiv,2102.00319,2021,Efficient CNN Building Blocks for Encrypted Data
+arXiv,2102.03494,2021,FFConv: Fast Factorized Convolutional Neural Network Inference on Encrypted Data
+arXiv,2102.03513,2021,Privacy-Preserving Video Classification with Convolutional Neural Networks
+arXiv,2102.03517,2021,Privacy-Preserving Feature Selection with Secure Multiparty Computation
+arXiv,2102.05188,2021,CaPC Learning: Confidential and Private Collaborative Learning
+arXiv,2102.06202,2021,Private Prediction Sets
+arXiv,2102.09751,2021,PRICURE: Privacy-Preserving Collaborative Inference in a Multi-Party Setting
+arXiv,2103.03411,2021,Efficient Encrypted Inference on Ensembles of Decision Trees
+arXiv,2103.03918,2021,FedV: Privacy-Preserving Federated Learning over Vertically Partitioned Data
+arXiv,2103.16139,2021,Enabling Homomorphically Encrypted Inference for Large DNN Models
+arXiv,2103.16898,2021,Perun: Secure Multi-Stakeholder Machine Learning Framework with GPU Support
+arXiv,2104.01281,2021,Monte Carlo execution time estimation for Privacy-preserving Distributed Function Evaluation protocols
+arXiv,2104.03152,2021,TenSEAL: A Library for Encrypted Tensor Operations Using Homomorphic Encryption
+arXiv,2104.04709,2021,Practical Two-party Privacy-preserving Neural Network Based on Secret Sharing
+arXiv,2104.06824,2021,Privacy-preserving Federated Learning based on Multi-key Homomorphic Encryption
+arXiv,2104.09164,2021,Secure Human Action Recognition by Encrypted Neural Network Inference
+arXiv,2104.09583,2021,Vectorized Secure Evaluation of Decision Forests
+arXiv,2104.10949,2021,CryptGPU: Fast Privacy-Preserving Machine Learning on the GPU
+arXiv,2104.11632,2021,Encrypted Distributed Lasso for Sparse Data Predictive Control
+arXiv,2104.12385,2021,Syft 0.5: A Platform for Universally Deployable Structured Transparency
+arXiv,2105.00529,2021,GRNN: Generative Regression Neural Network -- A Data Leakage Attack for Federated Learning
+arXiv,2105.01827,2021,GALA: Greedy ComputAtion for Linear Algebra in Privacy-Preserved Neural Networks
+arXiv,2105.05717,2021,An Efficient Learning Framework For Federated XGBoost Using Secret Sharing And Distributed Optimization
+arXiv,2105.05734,2021,The FeatureCloud AI Store for Federated Learning in Biomedicine and Beyond
+arXiv,2105.09540,2021,Fed-EINI: An Efficient and Interpretable Inference Framework for Decision Tree Ensembles in Federated Learning
+arXiv,2105.10879,2021,Precise Approximation of Convolutional Neural Networks for Homomorphically Encrypted Data
+arXiv,2106.00038,2021,HEMET: A Homomorphic-Encryption-Friendly Privacy-Preserving Mobile Neural Network Architecture
+arXiv,2106.02769,2021,Privacy-Preserving Training of Tree Ensembles over Continuous Data
+arXiv,2106.02850,2021,Tetrad: Actively Secure 4PC for Secure Training and Inference
+arXiv,2106.08475,2021,Circa: Stochastic ReLUs for Private Deep Learning
+arXiv,2106.11755,2021,Sphynx: ReLU-Efficient Network Design for Private Inference
+arXiv,2106.11593,2021,A Vertical Federated Learning Framework for Graph Convolutional Network
+arXiv,2106.12753,2021,DeepAuditor: Distributed Online Intrusion Detection System for IoT devices via Power Side-channel Auditing
+arXiv,2106.13076,2021,Privacy Threats Analysis to Secure Federated Learning
+arXiv,2107.00501,2021,Secure Quantized Training for Deep Learning
+arXiv,2107.01786,2021,Popcorn: Paillier Meets Compression For Efficient Oblivious Neural Network Inference
+arXiv,2107.10230,2021,Multi-institution encrypted medical imaging AI validation without data sharing
+arXiv,2107.12342,2021,Sisyphus: A Cautionary Tale of Using Low-Degree Polynomial Activations in Privacy-Preserving Deep Learning
+arXiv,2107.12997,2021,Fully Homomorphically Encrypted Deep Learning as a Service
+arXiv,2107.14338,2021,Blind Faith: Privacy-Preserving Machine Learning using Function Approximation
+arXiv,2108.03437,2021,Secure Neuroimaging Analysis using Federated Learning with Homomorphic Encryption
+arXiv,2108.07463,2021,Towards Secure and Practical Machine Learning via Secret Sharing and Random Permutation
+arXiv,2108.10067,2021,Deep-learning-based recognition of multi-singularity structured light
+arXiv,2108.11444,2021,PIVODL: Privacy-preserving vertical federated learning over distributed labels
+arXiv,2109.00984,2021,CrypTen: Secure Multi-Party Computation Meets Machine Learning
+arXiv,2109.02731,2021,FDFB: Full Domain Functional Bootstrapping Towards Practical Fully Homomorphic Encryption
+arXiv,2109.04253,2021,Dubhe: Towards Data Unbiasedness with Homomorphic Encryption in Federated Learning Client Selection
+arXiv,2109.05371,2021,F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption (Extended Version)
+arXiv,2109.06538,2021,Challenging Instances are Worth Learning: Generating Valuable Negative Samples for Response Selection Training
+arXiv,2109.06861,2021,Nonlinearities in Steerable SO(2)-Equivariant CNNs
+arXiv,2109.09955,2021,DeSMP: Differential Privacy-exploited Stealthy Model Poisoning Attacks in Federated Learning
+arXiv,2109.11200,2021,Secure PAC Bayesian Regression via Real Shamir Secret Sharing
+arXiv,2109.11726,2021,Morse-STF: Improved Protocols for Privacy-Preserving Machine Learning
+arXiv,2109.13012,2021,Federated Deep Learning with Bayesian Privacy
+arXiv,2109.14704,2021,Accelerating Encrypted Computing on Intel GPUs
+arXiv,2109.14806,2021,Secure Machine Learning over Relational Data
+arXiv,2110.03649,2021,"Neural Networks, Inside Out: Solving for Inputs Given Parameters (A Preliminary Investigation)"
+arXiv,2110.07768,2021,Application of Homomorphic Encryption in Medical Imaging
+arXiv,2110.08321,2021,Efficient privacy-preserving inference for convolutional neural networks
+arXiv,2110.11446,2021,ML with HE: Privacy Preserving Machine Learning Inferences for Genome Studies
+arXiv,2110.11578,2021,PRECAD: Privacy-Preserving and Robust Federated Learning via Crypto-Aided Differential Privacy
+arXiv,2110.13638,2021,EDLaaS: Fully Homomorphic Encryption Over Neural Network Graphs for Vision and Private Strawberry Yield Forecasting
+arXiv,2110.15440,2021,HD-cos Networks: Efficient Neural Architectures for Secure Multi-Party Computation
+arXiv,2111.02583,2021,CryptoNite: Revealing the Pitfalls of End-to-End Private Inference at Scale
+arXiv,2111.03125,2021,Secure Machine Learning in the Cloud Using One Way Scrambling by Deconvolution
+arXiv,2111.03362,2021,A methodology for training homomorphicencryption friendly neural networks
+arXiv,2111.06867,2021,Flatee: Federated Learning Across Trusted Execution Environments
+arXiv,2111.08211,2021,FedCG: Leverage Conditional GAN for Protecting Privacy and Maintaining Competitive Performance in Federated Learning
+arXiv,2112.03654,2021,Secure learning-based MPC via garbled circuit
+arXiv,2112.06396,2021,Does Fully Homomorphic Encryption Need Compute Acceleration?
+arXiv,2112.06872,2021,Efficient Differentially Private Secure Aggregation for Federated Learning via Hardness of Learning with Errors
+arXiv,2112.09436,2021,Privacy preserving n-party scalar product protocol
+arXiv,2112.12855,2021,SoK: Privacy-preserving Deep Learning with Homomorphic Encryption
+arXiv,2112.13338,2021,MPCLeague: Robust MPC Platform for Privacy-Preserving Machine Learning
+arXiv,2201.00864,2022,Secret Sharing Sharing For Highly Scalable Secure Aggregation
+arXiv,2201.00971,2022,Submix: Practical Private Prediction for Large-Scale Language Models
+arXiv,2201.07730,2022,SCOTCH: An Efficient Secure Computation Framework for Secure Aggregation
+arXiv,2201.09186,2022,pvCNN: Privacy-Preserving and Verifiable Convolutional Neural Network Testing
+arXiv,2201.10182,2022,Pre-Trained Language Transformers are Universal Image Classifiers
+arXiv,2201.11406,2022,Report: State of the Art Solutions for Privacy Preserving Machine Learning in the Medical Context
+arXiv,2201.12433,2022,FedGCN: Convergence-Communication Tradeoffs in Federated Training of Graph Convolutional Networks
+arXiv,2201.12577,2022,Volley Revolver: A Novel Matrix-Encoding Method for Privacy-Preserving Neural Networks (Inference)
+arXiv,2202.02625,2022,Training Differentially Private Models with Secure Multiparty Computation
+arXiv,2202.02928,2022,ABG: A Multi-Party Mixed Protocol Framework for Privacy-Preserving Cooperative Learning
+arXiv,2202.03023,2022,CECILIA: Comprehensive Secure Machine Learning Framework
+arXiv,2202.03245,2022,Scalable Multi-Party Privacy-Preserving Gradient Tree Boosting over Vertically Partitioned Dataset with Outsourced Computations
+arXiv,2202.04058,2022,PrivFair: a Library for Privacy-Preserving Fairness Auditing
+arXiv,2202.06326,2022,Highly Scalable Beaver Triple Generator from Additive-only Homomorphic Encryption
+arXiv,2202.07994,2022,Privacy-preserving Similarity Calculation of Speaker Features Using Fully Homomorphic Encryption
+arXiv,2202.13351,2022,Split HE: Fast Secure Inference Combining Split Learning and Homomorphic Encryption
+arXiv,2203.02833,2022,Tabula: Efficiently Computing Nonlinear Activation Functions for Secure Neural Network Inference
+arXiv,2203.06759,2022,Adaptive Gap Entangled Polynomial Coding for Multi-Party Computation at the Edge
+arXiv,2203.07687,2022,Compressing Sentence Representation for Semantic Retrieval via Homomorphic Projective Distillation
+arXiv,2203.07728,2022,Securing the Classification of COVID-19 in Chest X-ray Images: A Privacy-Preserving Deep Learning Approach
+arXiv,2203.08500,2022,HeterMPC: A Heterogeneous Graph Neural Network for Response Generation in Multi-Party Conversations
+arXiv,2203.14299,2022,Adversarial Representation Sharing: A Quantitative and Secure Collaborative Learning Framework
+arXiv,2203.17044,2022,Efficient Dropout-resilient Aggregation for Privacy-preserving Machine Learning
+arXiv,2204.00032,2022,Truth Serum: Poisoning Machine Learning Models to Reveal Their Secrets
+arXiv,2204.05136,2022,SoK: Privacy Preserving Machine Learning using Functional Encryption: Opportunities and Challenges
+arXiv,2204.05496,2022,Scalable privacy-preserving cancer type prediction with homomorphic encryption
+arXiv,2204.05765,2022,Membership-Mappings for Practical Secure Distributed Deep Learning
+arXiv,2204.07752,2022,Homomorphic Encryption and Federated Learning based Privacy-Preserving CNN Training: COVID-19 Detection Use-Case
+arXiv,2204.10958,2022,Towards Privacy-Preserving Neural Architecture Search
+arXiv,2204.12557,2022,MemFHE: End-to-End Computing with Fully Homomorphic Encryption in Memory
+arXiv,2205.03040,2022,Fusion: Efficient and Secure Inference Resilient to Malicious Servers
+arXiv,2205.05249,2022,Secure & Private Federated Neuroimaging
+arXiv,2205.05825,2022,Privacy-Preserving Distributed Machine Learning Made Faster
+arXiv,2205.06437,2022,"Impala: Low-Latency, Communication-Efficient Private Deep Learning Inference"
+arXiv,2205.09513,2022,"Federated learning: Applications, challenges and future directions"
+arXiv,2205.09986,2022,SafeNet: The Unreasonable Effectiveness of Ensembles in Private Collaborative Learning
+arXiv,2205.11584,2022,PrivFairFL: Privacy-Preserving Group Fairness in Federated Learning
+arXiv,2205.11935,2022,"CryptoTL: Private, Efficient and Secure Transfer Learning"
+arXiv,2205.13265,2022,Privacy-Preserving Wavelet Neural Network with Fully Homomorphic Encryption
+arXiv,2205.14759,2022,Radial Spike and Slab Bayesian Neural Networks for Sparse Data in Ransomware Attacks
+arXiv,2206.00216,2022,THE-X: Privacy-Preserving Transformer Inference with Homomorphic Encryption
+arXiv,2206.02384,2022,Towards Practical Privacy-Preserving Solution for Outsourced Neural Network Inference
+arXiv,2207.00263,2022,Effect of Homomorphic Encryption on the Performance of Training Federated Learning Generative Adversarial Networks
+arXiv,2207.03384,2022,Efficient Pruning for Machine Learning Under Homomorphic Encryption
+arXiv,2207.04604,2022,Privacy-preserving Decentralized Deep Learning with Multiparty Homomorphic Encryption
+arXiv,2207.04620,2022,Hercules: Boosting the Performance of Privacy-preserving Federated Learning
+arXiv,2207.05350,2022,Dynamics based Privacy Preservation in Decentralized Optimization
+arXiv,2207.07177,2022,Characterizing and Optimizing End-to-End Systems for Private Inference
+arXiv,2207.07779,2022,DeTrust-FL: Privacy-Preserving Federated Learning in Decentralized Trust Setting
+arXiv,2207.09080,2022,MUD-PQFed: Towards Malicious User Detection in Privacy-Preserving Quantized Federated Learning
+arXiv,2207.13947,2022,Privacy-Preserving Federated Recurrent Neural Networks
+arXiv,2207.14071,2022,Verifiable Encodings for Secure Homomorphic Analytics
+arXiv,2208.02587,2022,Privacy-Preserving Chaotic Extreme Learning Machine with Fully Homomorphic Encryption
+arXiv,2208.03806,2022,HWGN2: Side-channel Protected Neural Networks through Secure and Private Function Evaluation
+arXiv,2208.08662,2022,"Private, Efficient, and Accurate: Protecting Models Trained by Multi-party Learning with Differential Privacy"
+arXiv,2208.14510,2022,Reversible Data hiding in Encrypted Domain with Public Key Embedding Mechanism
+arXiv,2208.14627,2022,Application of Data Encryption in Chinese Named Entity Recognition
+arXiv,2209.09424,2022,PolyMPCNet: Towards ReLU-free Neural Architecture Search in Two-party Computation Based Private Inference
+arXiv,2209.09996,2022,Audit and Improve Robustness of Private Neural Networks on Encrypted Data
+arXiv,2209.11904,2022,CryptoGCN: Fast and Scalable Homomorphically Encrypted Graph Convolutional Network Inference
+arXiv,2209.13643,2022,MPC-Pipe: an Efficient Pipeline Scheme for Secure Multi-party Machine Learning Inference
+arXiv,2210.00486,2022,pMPL: A Robust Multi-Party Learning Framework with a Privileged Party
+arXiv,2210.01639,2022,SecureFedYJ: a safe feature Gaussianization protocol for Federated Learning
+arXiv,2210.01988,2022,Bicoptor: Two-round Secure Three-party Non-linear Computation without Preprocessing for Privacy-preserving Machine Learning
+arXiv,2210.02910,2022,Federated Boosted Decision Trees with Differential Privacy
+arXiv,2210.04777,2022,mPSAuth: Privacy-Preserving and Scalable Authentication for Mobile Web Applications
+arXiv,2210.08418,2022,VerifyML: Obliviously Checking Model Fairness Resilient to Malicious Model Holder
+arXiv,2210.08421,2022,New Secure Sparse Inner Product with Applications to Machine Learning
+arXiv,2210.08723,2022,Private Data Valuation and Fair Payment in Data Marketplaces
+arXiv,2210.12418,2022,MILD: Multimodal Interactive Latent Dynamics for Learning Human-Robot Interaction
+arXiv,2210.13291,2022,NVIDIA FLARE: Federated Learning from Simulation to Real-World
+arXiv,2210.15189,2022,Partially Oblivious Neural Network Inference
+arXiv,2210.15614,2022,Private and Reliable Neural Network Inference
+arXiv,2210.15853,2022,Speech Enhancement with Intelligent Neural Homomorphic Synthesis
+arXiv,2210.16917,2022,PHY-Fed: An Information-Theoretic Secure Aggregation in Federated Learning in Wireless Communications
+arXiv,2210.17155,2022,"Mahiru: a federated, policy-driven data processing and exchange system"
+arXiv,2211.00188,2022,Adaptive Compression for Communication-Efficient Distributed Training
+arXiv,2211.01452,2022,"MPCFormer: fast, performant and private Transformer inference with MPC"
+arXiv,2211.06675,2022,Privacy-Preserving Credit Card Fraud Detection using Homomorphic Encryption
+arXiv,2211.07138,2022,Watermarking in Secure Federated Learning: A Verification Framework Based on Client-Side Backdooring
+arXiv,2211.09353,2022,SFPDML: Securer and Faster Privacy-Preserving Distributed Machine Learning based on MKTFHE
+arXiv,2211.11565,2022,IEEE Big Data Cup 2022: Privacy Preserving Matching of Encrypted Images with Deep Learning
+arXiv,2211.13955,2022,MPCViT: Searching for Accurate and Efficient MPC-Friendly Vision Transformer with Heterogeneous Attention
+arXiv,2212.00325,2022,HashVFL: Defending Against Data Reconstruction Attacks in Vertical Federated Learning
+arXiv,2212.01629,2022,Generating Synthetic Data in a Secure Federated General Adversarial Networks for a Consortium of Health Registries
+arXiv,2212.01944,2022,Automaton-Based Representations of Task Knowledge from Generative Language Models
+arXiv,2212.04322,2022,Encrypted machine learning of molecular quantum properties
+arXiv,2212.04371,2022,Skellam Mixture Mechanism: a Novel Approach to Federated Learning with Differential Privacy
+arXiv,2212.11475,2022,CHEM: Efficient Secure Aggregation with Cached Homomorphic Encryption in Federated Machine Learning Systems
+arXiv,2301.04875,2023,Color-NeuraCrypt: Privacy-Preserving Color-Image Classification Using Extended Random Neural Networks
+arXiv,2301.07393,2023,Using Topological Data Analysis to classify Encrypted Bits
+arXiv,2301.08778,2023,Split Ways: Privacy-Preserving Training of Encrypted Data Using Split Learning
+arXiv,2301.09254,2023,Learning to Linearize Deep Neural Networks for Secure and Efficient Private Inference
+arXiv,2301.13513,2023,Privacy Preserving Ultra-Short-term Wind Power Prediction Based on Secure Multi Party Computation
+arXiv,2302.01584,2023,TT-TFHE: a Torus Fully Homomorphic Encryption-Friendly Neural Network Architecture
+arXiv,2302.02292,2023,RRNet: Towards ReLU-Reduced Neural Network for Two-party Computation Based Private Inference
+arXiv,2302.02407,2023,HyPHEN: A Hybrid Packing Method and Optimizations for Homomorphic Encryption-Based Neural Networks
+arXiv,2302.05323,2023,On Achieving Privacy-Preserving State-of-the-Art Edge Intelligence
+arXiv,2302.06361,2023,Dash: Accelerating Distributed Private Convolutional Neural Network Inference with Arithmetic Garbled Circuits
+arXiv,2302.10906,2023,Deep Neural Networks for Encrypted Inference with TFHE
+arXiv,2302.08260,2023,HE-MAN -- Homomorphically Encrypted MAchine learning with oNnx models
+arXiv,2302.08545,2023,THC: Accelerating Distributed Deep Learning Using Tensor Homomorphic Compression
+arXiv,2302.09904,2023,WW-FL: Secure and Private Large-Scale Federated Learning
+arXiv,2302.11571,2023,Personalized and privacy-preserving federated heterogeneous medical image analysis with PPPML-HMI
+arXiv,2302.11918,2023,Smaller Is Bigger: Rethinking the Embedding Rate of Deep Hiding
+arXiv,2302.12150,2023,A Survey of Secure Computation Using Trusted Execution Environments
+arXiv,2303.00343,2023,SMPC Task Decomposition: A Theory for Accelerating Secure Multi-party Computation Task
+arXiv,2303.03488,2023,A Comparison of Methods for Neural Network Aggregation
+arXiv,2303.04178,2023,SALSA PICANTE: a machine learning attack on LWE with binary secrets
+arXiv,2303.04574,2023,Distributed and Deep Vertical Federated Learning with Big Data
+arXiv,2303.08886,2023,vFHE: Verifiable Fully Homomorphic Encryption with Blind Hash
+arXiv,2303.10837,2023,FedML-HE: An Efficient Homomorphic-Encryption-Based Privacy-Preserving Federated Learning System
+arXiv,2303.13679,2023,Primer: Fast Private Transformer Inference on Encrypted Data
+arXiv,2303.16603,2023,Federated Learning in MIMO Satellite Broadcast System
+arXiv,2304.00083,2023,A Generative Framework for Low-Cost Result Validation of Machine Learning-as-a-Service Inference
+arXiv,2304.03228,2023,FedBot: Enhancing Privacy in Chatbots with Federated Learning
+arXiv,2304.02959,2023,When approximate design for fast homomorphic computation provides differential privacy guarantees
+arXiv,2304.03807,2023,Privacy-Preserving CNN Training with Transfer Learning: Multiclass Logistic Regression
+arXiv,2304.03841,2023,Efficient Secure Aggregation for Privacy-Preserving Federated Machine Learning
+arXiv,2304.10442,2023,Securing Neural Networks with Knapsack Optimization
+arXiv,2304.10593,2023,DeepReShape: Redesigning Neural Networks for Efficient Private Inference
+arXiv,2304.11511,2023,QuMoS: A Framework for Preserving Security of Quantum Machine Learning Model
+arXiv,2304.13266,2023,C2PI: An Efficient Crypto-Clear Two-Party Neural Network Private Inference
+arXiv,2304.13274,2023,Making Models Shallow Again: Jointly Learning to Reduce Non-Linearity and Depth for Latency-Efficient Private Inference
+arXiv,2304.13352,2023,SMPC-based Federated Learning for 6G enabled Internet of Medical Things
+arXiv,2304.13360,2023,Blockchain-based Federated Learning with SMPC Model Verification Against Poisoning Attack for Healthcare Systems
+arXiv,2304.13835,2023,Multi-Party Chat: Conversational Agents in Group Settings with Humans and Models
+arXiv,2304.14836,2023,Training Large Scale Polynomial CNNs for E2E Inference over Homomorphic Encryption
+arXiv,2305.00645,2023,GTree: GPU-Friendly Privacy-preserving Decision Tree Training and Inference
+arXiv,2305.00690,2023,slytHErin: An Agile Framework for Encrypted Deep Neural Network Inference
+arXiv,2305.02225,2023,Data Privacy with Homomorphic Encryption in Neural Networks Training and Inference
+arXiv,2305.03497,2023,Training Natural Language Processing Models on Encrypted Text for Enhanced Privacy
+arXiv,2305.07142,2023,Efficient Coded Multi-Party Computation at Edge Networks
+arXiv,2305.08358,2023,Quadratic Functional Encryption for Secure Training in Vertical Federated Learning
+arXiv,2305.08599,2023,ESAFL: Efficient Secure Additively Homomorphic Encryption for Cross-Silo Federated Learning
+arXiv,2305.11423,2023,Strix: An End-to-End Streaming Architecture with Two-Level Ciphertext Batching for Fully Homomorphic Encryption with Programmable Bootstrapping
+arXiv,2305.12412,2023,EM Pre-training for Multi-party Dialogue Response Generation
+arXiv,2305.13878,2023,Fair Differentially Private Federated Learning Framework
+arXiv,2305.15769,2023,MERGE: Fast Private Text Generation
+arXiv,2305.17341,2023,Improved Privacy-Preserving PCA Using Optimized Homomorphic Matrix Multiplication
+arXiv,2305.18396,2023,LLMs Can Understand Encrypted Prompt: Towards Privacy-Computing Friendly Transformers
+arXiv,2306.01963,2023,Over-the-Air Federated Learning In Broadband Communication
+arXiv,2306.04564,2023,Differentially Private Selection from Secure Distributed Computing
+arXiv,2306.05112,2023,FheFL: Fully Homomorphic Encryption Friendly Privacy-Preserving Federated Learning with Byzantine Users
+arXiv,2306.06736,2023,Efficient Skip Connections Realization for Secure Inference on Encrypted Data
+arXiv,2306.07381,2023,"""Private Prediction Strikes Back!'' Private Kernelized Nearest Neighbors with Individual Renyi Filter"
+arXiv,2306.08538,2023,Fast and Private Inference of Deep Neural Networks by Co-designing Activation Functions
+arXiv,2306.09189,2023,High-Resolution Convolutional Neural Networks on Homomorphically Encrypted Data via Sharding Ciphertexts
+arXiv,2306.11641,2023,SALSA VERDE: a machine learning attack on Learning With Errors with sparse small secrets
+arXiv,2306.15513,2023,PASNet: Polynomial Architecture Search Framework for Two-party Computation-based Secure Neural Network Deployment
+arXiv,2306.16139,2023,VERTICES: Efficient Two-Party Vertical Federated Linear Model with TTP-aided Secret Sharing
+arXiv,2307.01923,2023,An Algorithm for Persistent Homology Computation Using Homomorphic Encryption
+arXiv,2307.04077,2023,Towards Fast and Scalable Private Inference
+arXiv,2307.07012,2023,CryptoQFL: Quantum Federated Learning on Encrypted Data
+arXiv,2307.07756,2023,Real-time Traffic Classification for 5G NSA Encrypted Data Flows With Physical Channel Records
+arXiv,2307.08847,2023,Privacy-preserving patient clustering for personalized federated learning
+arXiv,2307.12533,2023,PUMA: Secure Inference of LLaMA-7B in Five Minutes
+arXiv,2308.04442,2023,Blockchain-based Optimized Client Selection and Privacy Preserved Framework for Federated Learning
+arXiv,2307.16447,2023,Confidential Computing across Edge-to-Cloud for Machine Learning: A Survey Study
+arXiv,2308.00963,2023,Integrating Homomorphic Encryption and Trusted Execution Technology for Autonomous and Confidential Model Refining in Cloud
+arXiv,2308.01512,2023,Erase and Repair: An Efficient Box-Free Removal Attack on High-Capacity Deep Hiding
+arXiv,2308.02648,2023,Privacy Preserving In-memory Computing Engine
+arXiv,2308.03734,2023,Labeling without Seeing? Blind Annotation for Privacy-Preserving Entity Resolution
+arXiv,2308.04648,2023,Communication-Efficient Search under Fully Homomorphic Encryption for Federated Machine Learning
+arXiv,2308.05629,2023,Inhibitor Transformers and Gated RNNs for Torus Efficient Fully Homomorphic Encryption
+arXiv,2308.05636,2023,A Homomorphic Encryption Framework for Privacy-Preserving Spiking Neural Networks
+arXiv,2308.08164,2023,Privacy-Preserving Push-Pull Method for Decentralized Optimization via State Decomposition
+arXiv,2310.06840,2023,Hyperdimensional Computing as a Rescue for Efficient Privacy-Preserving Machine Learning-as-a-Service
+arXiv,2308.09531,2023,Privacy-Preserving 3-Layer Neural Network Training
+arXiv,2308.10134,2023,AutoReP: Automatic ReLU Replacement for Fast Private Network Inference
+arXiv,2308.12529,2023,Privacy-Preserving Discretized Spiking Neural Networks
+arXiv,2308.15783,2023,Split Without a Leak: Reducing Privacy Leakage in Split Learning
+arXiv,2309.03057,2023,Hide and Seek (HaS): A Lightweight Framework for Prompt Privacy Protection
+arXiv,2309.04427,2023,Robust Representation Learning for Privacy-Preserving Machine Learning: A Multi-Objective Autoencoder Approach
+arXiv,2309.04664,2023,Compact: Approximating Complex Activation Functions for Secure Computation
+arXiv,2309.04875,2023,Approximating ReLU on a Reduced Ring for Efficient MPC-based Private Inference
+arXiv,2309.05395,2023,SABLE: Secure And Byzantine robust LEarning
+arXiv,2309.05525,2023,Advancing Federated Learning in 6G: A Trusted Architecture with Graph-based Analysis
+arXiv,2309.06496,2023,Level Up: Private Non-Interactive Decision Tree Evaluation using Levelled Homomorphic Encryption
+arXiv,2309.07284,2023,Toward Lossless Homomorphic Encryption for Scientific Computation
+arXiv,2311.06255,2023,Privacy-Engineered Value Decomposition Networks for Cooperative Multi-Agent Reinforcement Learning
+arXiv,2309.08190,2023,Learning in the Dark: Privacy-Preserving Machine Learning using Function Approximation
+arXiv,2309.08697,2023,A More Secure Split: Enhancing the Security of Privacy-Preserving Split Learning
+arXiv,2309.09025,2023,Efficient Privacy-Preserving Convolutional Spiking Neural Networks with FHE
+arXiv,2309.10517,2023,Love or Hate? Share or Split? Privacy-Preserving Training Using Split Learning and Homomorphic Encryption
+arXiv,2309.14331,2023,LinGCN: Structural Linearized Graph Convolutional Network for Homomorphically Encrypted Inference
+arXiv,2310.01664,2023,Artemis: HE-Aware Training for Efficient Privacy-Preserving Machine Learning
+arXiv,2310.02041,2023,The Inhibitor: ReLU and Addition-Based Attention for Efficient Transformers under Fully Homomorphic Encryption on the Torus
+arXiv,2310.02113,2023,FLEDGE: Ledger-based Federated Learning Resilient to Inference and Backdoor Attacks
+arXiv,2310.02373,2023,SelectFormer: Private and Practical Data Selection for Transformers
+arXiv,2310.02563,2023,"Practical, Private Assurance of the Value of Collaboration via Fully Homomorphic Encryption"
+arXiv,2310.04035,2023,A privacy-preserving method using secret key for convolutional neural network-based speech classification
+arXiv,2310.04513,2023,A Survey of Data Security: Practices from Cybersecurity and Challenges of Machine Learning
+arXiv,2310.04546,2023,Privacy-Preserving Financial Anomaly Detection via Federated Learning & Multi-Party Computation
+arXiv,2310.04604,2023,PriViT: Vision Transformers for Fast Private Inference
+arXiv,2310.09101,2023,Privacy-Preserving Encrypted Low-Dose CT Denoising
+arXiv,2310.09130,2023,Split-and-Denoise: Protect large language model inference with local differential privacy
+arXiv,2310.10133,2023,"Empowering SMPC: Bridging the Gap Between Scalability, Memory Efficiency and Privacy in Neural Network Inference"
+arXiv,2310.10349,2023,Optimized Layerwise Approximation for Efficient Private Inference on Fully Homomorphic Encryption
+arXiv,2310.13140,2023,Blind Evaluation Framework for Fully Homomorphic Encryption and Privacy-Preserving Machine Learning
+arXiv,2310.13384,2023,Salted Inference: Enhancing Privacy while Maintaining Efficiency of Split Inference in Mobile Computing
+arXiv,2310.14669,2023,B^2SFL: A Bi-level Blockchained Architecture for Secure Federated Learning-based Traffic Prediction
+arXiv,2310.16530,2023,Toward Practical Privacy-Preserving Convolutional Neural Networks Exploiting Fully Homomorphic Encryption
+arXiv,2311.01737,2023,CoPriv: Network/Protocol Co-Optimization for Communication-Efficient Private Inference
+arXiv,2311.03470,2023,Orion: A Fully Homomorphic Encryption Framework for Deep Learning
+arXiv,2311.04346,2023,SaFL: Sybil-aware Federated Learning with Application to Face Recognition
+arXiv,2311.04406,2023,CompactTag: Minimizing Computation Overheads in Actively-Secure MPC for Deep Neural Networks
+arXiv,2312.00025,2023,Secure Transformer Inference Protocol
+arXiv,2311.08610,2023,Converting Transformers to Polynomial Form for Secure Inference Over Homomorphic Encryption
+arXiv,2311.12519,2023,Hyena: Optimizing Homomorphically Encrypted Convolution for Private CNN Inference
+arXiv,2311.12955,2023,Don't forget private retrieval: distributed private similarity search for large language models
+arXiv,2311.13686,2023,Private Inference in Quantized Models
+arXiv,2312.02509,2023,When PETs misbehave: A Contextual Integrity analysis
+arXiv,2312.05264,2023,All Rivers Run to the Sea: Private Learning with Asymmetric Flows
+arXiv,2312.04596,2023,Feature Analysis of Encrypted Malicious Traffic
+arXiv,2312.04356,2023,NeuJeans: Private Neural Network Inference with Joint Optimization of Convolution and FHE Bootstrapping
+arXiv,2312.05686,2023,Privacy Preserving Multi-Agent Reinforcement Learning in Supply Chains
+arXiv,2312.11575,2023,Blind-Touch: Homomorphic Encryption-Based Distributed Neural Network Inference for Privacy-Preserving Fingerprint Authentication
+arXiv,2312.16352,2023,Smuche: Scalar-Multiplicative Caching in Homomorphic Encryption
+arXiv,2312.17342,2023,SentinelLMs: Encrypted Input Adaptation and Fine-tuning of Language Models for Private and Secure Inference
+arXiv,2401.00870,2023,ConfusionPrompt: Practical Private Inference for Online Large Language Models
+arXiv,2401.00794,2024,Privacy-Preserving Data in IoT-based Cloud Systems: A Comprehensive Survey with AI Integration
+arXiv,2401.03748,2024,Towards Efficient Communication and Secure Federated Recommendation System via Low-rank Training
+arXiv,2401.09604,2024,MedBlindTuner: Towards Privacy-preserving Fine-tuning on Biomedical Images with Transformers and Fully Homomorphic Encryption
+arXiv,2401.13386,2024,Privacy-Preserving Face Recognition in Hybrid Frequency-Color Domain
+arXiv,2401.14840,2024,GuardML: Efficient Privacy-Preserving Machine Learning Services Through Hybrid Homomorphic Encryption
+arXiv,2401.15970,2024,HEQuant: Marrying Homomorphic Encryption and Quantization for Communication-Efficient Private Inference
+arXiv,2401.16136,2024,Neural Network Training on Encrypted Data with TFHE
+arXiv,2401.16583,2024,Data-Oblivious ML Accelerators using Hardware Security Extensions
+arXiv,2401.16732,2024,Flash: A Hybrid Private Inference Protocol for Deep CNNs with High Accuracy and Low Latency on CPU
+arXiv,2402.00913,2024,Institutional Platform for Secure Self-Service Large Language Model Exploration
+arXiv,2402.01082,2024,Salsa Fresca: Angular Embeddings and Pre-Training for ML Attacks on Learning With Errors
+arXiv,2402.01154,2024,Towards Quantum-Safe Federated Learning via Homomorphic Encryption: Learning with Gradients
+arXiv,2402.01296,2024,Bi-CryptoNets: Leveraging Different-Level Privacy for Encrypted Inference
+arXiv,2402.02320,2024,Spin: An Efficient Secure Computation Framework with GPU Acceleration
+arXiv,2402.03060,2024,UniHENN: Designing Faster and More Versatile Homomorphic Encryption-based CNNs without im2col
+arXiv,2402.03629,2024,Disparate Impact on Group Accuracy of Linearization for Private Inference
+arXiv,2402.07529,2024,Accelerating Distributed Deep Learning using Lossless Homomorphic Compression
+arXiv,2402.09059,2024,I can't see it but I can Fine-tune it: On Encrypted Fine-tuning of Transformers using Fully Homomorphic Encryption
+arXiv,2402.09403,2024,Auditing Private Prediction
+arXiv,2402.09710,2024,Preserving Data Privacy for ML-driven Applications in Open Radio Access Networks
+arXiv,2402.09795,2024,An advanced data fabric architecture leveraging homomorphic encryption and federated learning
+arXiv,2402.11303,2024,FViT: A Focal Vision Transformer with Gabor Filter
+arXiv,2402.15780,2024,Holding Secrets Accountable: Auditing Privacy-Preserving Machine Learning
+arXiv,2403.00239,2024,OPAF: Optimized Secure Two-Party Computation Protocols for Nonlinear Activation Functions in Recurrent Neural Network
+arXiv,2403.01008,2024,BasedAI: A decentralized P2P network for Zero Knowledge Large Language Models (ZK-LLMs)
+arXiv,2403.03592,2024,Wildest Dreams: Reproducible Research in Privacy-preserving Neural Network Training
+arXiv,2403.06143,2024,Fluent: Round-efficient Secure Aggregation for Private Federated Learning
+arXiv,2403.08024,2024,xMLP: Revolutionizing Private Inference with Exclusive Square Activation
+arXiv,2403.10827,2024,Multi-party Response Generation with Relation Disentanglement
+arXiv,2403.10920,2024,Batch-oriented Element-wise Approximate Activation for Privacy-Preserving Neural Networks
+arXiv,2403.11166,2024,Pencil: Private and Extensible Collaborative Learning without the Non-Colluding Assumption
+arXiv,2403.13507,2024,FMM-Attack: A Flow-based Multi-modal Adversarial Attack on Video-based LLMs
+arXiv,2403.13592,2024,Llama meets EU: Investigating the European Political Spectrum through the Lens of LLMs
+arXiv,2403.14111,2024,HETAL: Efficient Privacy-preserving Transfer Learning with Homomorphic Encryption
+arXiv,2403.15638,2024,Differentially Private Next-Token Prediction of Large Language Models
+arXiv,2403.16860,2024,CipherFormer: Efficient Transformer Private Inference with Low Round Complexity
+arXiv,2403.17296,2024,Hawk: Accurate and Fast Privacy-Preserving Machine Learning Using Secure Lookup Table Computation
+arXiv,2403.18326,2024,Privacy-Preserving Distributed Nonnegative Matrix Factorization
+arXiv,2403.20190,2024,Homomorphic WiSARDs: Efficient Weightless Neural Network training over encrypted data
+arXiv,2404.03216,2024,Accurate Low-Degree Polynomial Approximation of Non-polynomial Operators for Fast Private Inference in Homomorphic Encryption
+arXiv,2404.05985,2024,Boosting Digital Safeguards: Blending Cryptography and Steganography
+arXiv,2404.07437,2024,Privacy preserving layer partitioning for Deep Neural Network models
+arXiv,2404.09265,2024,"Make Split, not Hijack: Preventing Feature-Space Hijacking Attacks in Split Learning"
+arXiv,2404.09404,2024,EQO: Exploring Ultra-Efficient Private Inference with Winograd-Based Protocol and Quantization Co-Optimization
+arXiv,2404.12730,2024,PATE-TripleGAN: Privacy-Preserving Image Synthesis with Gaussian Differential Privacy
+arXiv,2404.16232,2024,SECO: Secure Inference With Model Splitting Across Multi-Server Hierarchy
+arXiv,2404.16255,2024,Enhancing Privacy in Face Analytics Using Fully Homomorphic Encryption
+arXiv,2404.17225,2024,Enhancing Privacy and Security of Autonomous UAV Navigation
+arXiv,2404.17970,2024,Privacy-Preserving Aggregation for Decentralized Learning with Byzantine-Robustness
+arXiv,2404.17984,2024,"Privacy-Preserving, Dropout-Resilient Aggregation in Decentralized Learning"
+arXiv,2405.00482,2024,PackVFL: Efficient HE Packing for Vertical Federated Learning
+arXiv,2405.01704,2024,Privacy-aware Berrut Approximated Coded Computing for Federated Learning
+arXiv,2405.02790,2024,Confidential and Protected Disease Classifier using Fully Homomorphic Encryption
+arXiv,2405.03136,2024,FOBNN: Fast Oblivious Inference via Binarized Neural Networks
+arXiv,2405.03775,2024,Secure Inference for Vertically Partitioned Data Using Multiparty Homomorphic Encryption
+arXiv,2405.05525,2024,Ditto: Quantization-aware Secure Inference of Transformers upon MPC
+arXiv,2405.06038,2024,From Algorithm to Hardware: A Survey on Efficient and Safe Deployment of Deep Neural Networks
+arXiv,2405.08698,2024,Byzantine-Resilient Secure Aggregation for Federated Learning Without Privacy Compromises
+arXiv,2405.14569,2024,PrivCirNet: Efficient Private Inference via Block Circulant Transformation
+arXiv,2405.15201,2024,A Simple Solution for Homomorphic Evaluation on Large Intervals
+arXiv,2405.17485,2024,Comet: A Communication-efficient and Performant Approximation for Private Transformer Inference
+arXiv,2405.16241,2024,FastQuery: Communication-efficient Embedding Table Query for Private LLM Inference
+arXiv,2405.18744,2024,PermLLM: Private Inference of Large Language Models within 3 Seconds under WAN
+arXiv,2405.18802,2024,Enhancing Security and Privacy in Federated Learning using Low-Dimensional Update Representation and Proximity-Based Defense
+arXiv,2405.18878,2024,Privacy Preserving Data Imputation via Multi-party Computation for Medical Applications
+arXiv,2405.19683,2024,A Machine Learning-Based Framework for Assessing Cryptographic Indistinguishability of Lightweight Block Ciphers
+arXiv,2405.20483,2024,Hiding Your Awful Online Choices Made More Efficient and Secure: A New Privacy-Aware Recommender System
+arXiv,2405.20990,2024,Locking Machine Learning Models into Hardware
+arXiv,2406.01080,2024,No Vandalism: Privacy-Preserving and Byzantine-Robust Federated Learning
+arXiv,2406.02629,2024,SSNet: A Lightweight Multi-Party Computation Scheme for Practical Privacy-Preserving Machine Learning Service in the Cloud
+arXiv,2406.04438,2024,TexIm FAST: Text-to-Image Representation for Semantic Similarity Evaluation using Transformers
+arXiv,2406.09682,2024,Privacy-preserving Quantification of Non-IID Degree in Federated Learning
+arXiv,2406.09716,2024,Speed-up of Data Analysis with Kernel Trick in Encrypted Domain
+arXiv,2406.12003,2024,P3GNN: A Privacy-Preserving Provenance Graph-Based Model for APT Detection in Software Defined Networking
+arXiv,2406.13186,2024,A Federated Learning Approach for Multi-stage Threat Analysis in Advanced Persistent Threat Campaigns
+arXiv,2406.13221,2024,Privacy-Preserving Logistic Regression Training on Large Datasets
+arXiv,2406.14318,2024,The Fire Thief Is Also the Keeper: Balancing Usability and Privacy in Prompts
+arXiv,2406.19418,2024,A Quantization-based Technique for Privacy Preserving Distributed Learning
+arXiv,2406.19964,2024,Secure Outsourced Decryption for FHE-based Privacy-preserving Cloud Computing
+arXiv,2407.05045,2024,Robust Skin Color Driven Privacy Preserving Face Recognition via Function Secret Sharing
+arXiv,2407.08977,2024,CURE: Privacy-Preserving Split Learning Done Right
+arXiv,2407.09955,2024,LFFR: Logistic Function For (single-output) Regression
+arXiv,2407.12108,2024,Private prediction for large-scale synthetic text generation
+arXiv,2407.13881,2024,Privacy-preserving gradient-based fair federated learning
+arXiv,2407.16504,2024,Language-Based Security for Low-Level MPC
+arXiv,2407.18982,2024,Low-Latency Privacy-Preserving Deep Learning Design via Secure MPC
+arXiv,2407.18096,2024,Privacy Threats and Countermeasures in Federated Learning for Internet of Things: A Systematic Review
+arXiv,2407.18353,2024,Privacy-Preserving Hierarchical Model-Distributed Inference
+arXiv,2408.00243,2024,A Survey on the Applications of Zero-Knowledge Proofs
+arXiv,2408.03561,2024,MPC-Minimized Secure LLM Inference
+arXiv,2408.05629,2024,Quantum-secure multiparty deep learning
+arXiv,2408.06197,2024,Lancelot: Towards Efficient and Privacy-Preserving Byzantine-Robust Federated Learning within Fully Homomorphic Encryption
+arXiv,2408.08904,2024,Privacy in Federated Learning
+arXiv,2408.08684,2024,Research on Personalized Compression Algorithm for Pre-trained Models Based on Homomorphic Entropy Increase
+arXiv,2408.09593,2024,Osiris: A Systolic Approach to Accelerating Fully Homomorphic Encryption
+arXiv,2408.15281,2024,NeR-VCP: A Video Content Protection Method Based on Implicit Neural Representation
+arXiv,2408.15231,2024,DCT-CryptoNets: Scaling Private Inference in the Frequency Domain
+arXiv,2408.16387,2024,"Enhancing MOTION2NX for Efficient, Scalable and Secure Image Inference using Convolutional Neural Networks"
+arXiv,2409.04040,2024,A First Look At Efficient And Secure On-Device LLM Inference Against KV Leakage
+arXiv,2409.05205,2024,Efficient Homomorphically Encrypted Convolutional Neural Network Without Rotation
+arXiv,2409.06422,2024,"A Pervasive, Efficient and Private Future: Realizing Privacy-Preserving Machine Learning Through Hybrid Homomorphic Encryption"
+arXiv,2409.07631,2024,HERL: Tiered Federated Learning with Adaptive Homomorphic Encryption using Reinforcement Learning
+arXiv,2409.07751,2024,Efficient Privacy-Preserving KAN Inference Using Homomorphic Encryption
+arXiv,2409.08904,2024,AnyBipe: An End-to-End Framework for Training and Deploying Bipedal Robots Guided by Large Language Models
+arXiv,2409.11430,2024,Federated Learning with Quantum Computing and Fully Homomorphic Encryption: A Novel Computing Paradigm Shift in Privacy-Preserving ML
+arXiv,2409.12055,2024,Artemis: Efficient Commit-and-Prove SNARKs for zkML
+arXiv,2409.13133,2024,CorBin-FL: A Differentially Private Federated Learning Mechanism using Common Randomness
+arXiv,2409.13669,2024,A Spatiotemporal Perspective on Dynamical Computation in Neural Information Processing Systems
+arXiv,2409.15126,2024,UTrace: Poisoning Forensics for Private Collaborative Learning
+arXiv,2409.15558,2024,Stalactite: Toolbox for Fast Prototyping of Vertical Federated Learning Systems
+arXiv,2409.17283,2024,Investigating Privacy Attacks in the Gray-Box Setting to Enhance Collaborative Learning Schemes
+arXiv,2409.19334,2024,OnePath: Efficient and Privacy-Preserving Decision Tree Inference in the Cloud
+arXiv,2410.02486,2024,Encryption-Friendly LLM Architecture
+arXiv,2410.06340,2024,FedGraph: A Research Library and Benchmark for Federated Graph Learning
+arXiv,2410.09457,2024,Power-Softmax: Towards Secure LLM Inference over Encrypted Data
+arXiv,2410.09531,2024,PrivQuant: Communication-Efficient Private Inference with Quantized Network/Protocol Co-Optimization
+arXiv,2410.09637,2024,ReLU's Revival: On the Entropic Overload in Normalization-Free Large Language Models
+arXiv,2410.11184,2024,Fast and Accurate Homomorphic Softmax Evaluation
+arXiv,2410.11317,2024,Deciphering the Chaos: Enhancing Jailbreak Attacks via Adversarial Prompt Translation
+arXiv,2410.13060,2024,AERO: Entropy-Guided Framework for Private LLM Inference
+arXiv,2410.13905,2024,P4GCN: Vertical Federated Social Recommendation with Privacy-Preserving Two-Party Graph Convolution Network
+arXiv,2410.13272,2024,FRAG: Toward Federated Vector Database Management for Collaborative and Secure Retrieval-Augmented Generation
+arXiv,2410.13545,2024,Three-Input Ciphertext Multiplication for Homomorphic Encryption
+arXiv,2410.17459,2024,Data Obfuscation through Latent Space Projection (LSP) for Privacy-Preserving AI Governance: Case Studies in Medical Diagnosis and Finance Fraud Detection
+arXiv,2410.17986,2024,Federated Transformer: Multi-Party Vertical Federated Learning on Practical Fuzzily Linked Data
+arXiv,2410.20003,2024,Federated Anomaly Detection for Early-Stage Diagnosis of Autism Spectrum Disorders using Serious Game Data
+arXiv,2410.20575,2024,Encrypted system identification as-a-service via reliable encrypted matrix inversion
+arXiv,2410.21164,2024,Differentially Private Learned Indexes
+arXiv,2410.21192,2024,On Homomorphic Encryption Based Strategies for Class Imbalance in Federated Learning
+arXiv,2410.21840,2024,New Permutation Decomposition Techniques for Efficient Homomorphic Permutation
+arXiv,2410.21993,2024,A Machine Learning-Based Secure Face Verification Scheme and Its Applications to Digital Surveillance
+arXiv,2411.01310,2024,Advancing Biomedical Signal Security: Real-Time ECG Monitoring with Chaotic Encryption
+arXiv,2411.01533,2024,Enhancing LLM Evaluations: The Garbling Trick
+arXiv,2411.02926,2024,Privacy-Preserving Graph-Based Machine Learning with Fully Homomorphic Encryption for Collaborative Anti-Money Laundering
+arXiv,2411.03404,2024,"EVA-S3PC: Efficient, Verifiable, Accurate Secure Matrix Multiplication Protocol Assembly and Its Application in Regression"
+arXiv,2411.04558,2024,Experimental Secure Multiparty Computation from Quantum Oblivious Transfer with Bit Commitment
+arXiv,2411.05260,2024,QuanCrypt-FL: Quantized Homomorphic Encryption with Pruning for Secure Federated Learning
+arXiv,2411.06729,2024,Reverse Prompt Engineering
+arXiv,2411.07128,2024,ZT-RIC:A Zero Trust RIC Framework for ensuring data Privacy and Confidentiality in Open RAN
+arXiv,2411.07468,2024,Privacy-Preserving Verifiable Neural Network Inference Service
+arXiv,2411.09287,2024,The Communication-Friendly Privacy-Preserving Machine Learning against Malicious Adversaries
+arXiv,2411.11113,2024,Calculational Design of Hyperlogics by Abstract Interpretation
+arXiv,2411.15707,2024,Nimbus: Secure and Efficient Two-Party Inference for Transformers
+arXiv,2412.01042,2024,TruncFormer: Private LLM Inference Using Only Truncations
+arXiv,2412.01650,2024,Privacy-Preserving Federated Learning via Homomorphic Adversarial Networks
+arXiv,2412.03160,2024,Byte BPE Tokenization as an Inverse string Homomorphism
+arXiv,2412.03924,2024,Privacy-Preserving in Medical Image Analysis: A Review of Methods and Applications
+arXiv,2412.04901,2024,Encryption-Aware Anomaly Detection in Power Grid Communication Networks
+arXiv,2412.05342,2024,Multi-Party Supervised Fine-tuning of Language Models for Multi-Party Dialogue Generation
+arXiv,2412.07187,2024,A New Federated Learning Framework Against Gradient Inversion Attacks
+arXiv,2412.07954,2024,MOFHEI: Model Optimizing Framework for Fast and Efficient Homomorphically Encrypted Neural Network Inference
+arXiv,2412.08145,2024,A Survey on Private Transformer Inference
+arXiv,2412.09259,2024,Multi-client Functional Encryption for Set Intersection with Non-monotonic Access Structures in Federated Learning
+arXiv,2412.10652,2024,"CENTAUR: Bridging the Impossible Trinity of Privacy, Efficiency, and Performance in Privacy-Preserving Transformer Inference"
+arXiv,2412.13269,2024,TETRIS: Composing FHE Techniques for Private Functional Exploration Over Large Datasets
+arXiv,2412.13522,2024,Privacy-Preserving Cyberattack Detection in Blockchain-Based IoT Systems Using AI and Homomorphic Encryption
+arXiv,2412.14392,2024,Nemesis: Noise-randomized Encryption with Modular Efficiency and Secure Integration in Machine Learning Systems
+arXiv,2412.16449,2024,CBNN: 3-Party Secure Framework for Customized Binary Neural Networks Inference
+arXiv,2412.16537,2024,Accelerating Private Large Transformers Inference through Fine-grained Collaborative Computation
+arXiv,2412.16669,2024,Label Privacy in Split Learning for Large Models with Parameter-Efficient Training
+arXiv,2412.18046,2024,Emoji Retrieval from Gibberish or Garbled Social Media Text: A Novel Methodology and A Case Study
+arXiv,2501.01187,2025,NET-SA: An Efficient Secure Aggregation Architecture Based on In-Network Computing
+arXiv,2501.01672,2025,Practical Secure Inference Algorithm for Fine-tuned Large Language Model Based on Fully Homomorphic Encryption
+arXiv,2501.02981,2025,CONTINUUM: Detecting APT Attacks through Spatial-Temporal Graph Neural Networks
+arXiv,2501.03489,2025,Entropy-Guided Attention for Private LLMs
+arXiv,2501.04058,2025,Homomorphic Encryption in Healthcare Industry Applications for Protecting Data Privacy
+arXiv,2501.05053,2025,TAPFed: Threshold Secure Aggregation for Privacy-Preserving Federated Learning
+arXiv,2501.05223,2025,EVA-S2PLoR: Decentralized Secure 2-party Logistic Regression with A Subtly Hadamard Product Protocol (Full Version)
+arXiv,2501.06807,2025,MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference
+arXiv,2501.08970,2025,Trusted Machine Learning Models Unlock Private Inference for Problems Currently Infeasible with Cryptography
+arXiv,2501.12911,2025,A Selective Homomorphic Encryption Approach for Faster Privacy-Preserving Federated Learning
+arXiv,2501.15363,2025,AI-Driven Secure Data Sharing: A Trustworthy and Privacy-Preserving Approach
+arXiv,2501.17292,2025,Enabling Low-Cost Secure Computing on Untrusted In-Memory Architectures
+arXiv,2502.00840,2025,Activation Approximations Can Incur Safety Vulnerabilities Even in Aligned LLMs: Comprehensive Analysis and Defense
+arXiv,2502.00847,2025,SecPE: Secure Prompt Ensembling for Private and Robust Large Language Models
+arXiv,2502.01013,2025,Encrypted Large Model Inference: The Equivariant Encryption Paradigm
+arXiv,2502.03589,2025,HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference
+arXiv,2502.05765,2025,Privacy-Preserving Dataset Combination
+arXiv,2502.06651,2025,Differentially Private Empirical Cumulative Distribution Functions
+arXiv,2502.07284,2025,VLWE: Variety-based Learning with Errors for Vector Encryption through Algebraic Geometry
+arXiv,2502.08989,2025,"Setup Once, Secure Always: A Single-Setup Secure Federated Learning Aggregation Protocol with Forward and Backward Secrecy for Dynamic Users"
+arXiv,2502.09808,2025,VIRGOS: Secure Graph Convolutional Network on Vertically Split Data from Sparse Matrix Decomposition
+arXiv,2502.10599,2025,Federated Learning-Driven Cybersecurity Framework for IoT Networks with Privacy-Preserving and Real-Time Threat Detection Capabilities
+arXiv,2502.11029,2025,HawkEye: Statically and Accurately Profiling the Communication Cost of Models in Multi-party Learning
+arXiv,2502.11110,2025,Ramp Up NTT in Record Time using GPU-Accelerated Algorithms and LLM-based Code Generation
+arXiv,2502.13379,2025,"Automated TEE Adaptation with LLMs: Identifying, Transforming, and Porting Sensitive Functions in Programs"
+arXiv,2502.14291,2025,A Note on Efficient Privacy-Preserving Similarity Search for Encrypted Vectors
+arXiv,2502.16176,2025,An End-to-End Homomorphically Encrypted Neural Network
+arXiv,2502.16782,2025,CipherPrune: Efficient and Scalable Private Transformer Inference
+arXiv,2502.16877,2025,APINT: A Full-Stack Framework for Acceleration of Privacy-Preserving Inference of Transformers based on Garbled Circuits
+arXiv,2502.18697,2025,H-FLTN: A Privacy-Preserving Hierarchical Framework for Electric Vehicle Spatio-Temporal Charge Prediction
+arXiv,2503.02559,2025,TFHE-SBC: Software Designs for Fully Homomorphic Encryption over the Torus on Single Board Computers
+arXiv,2503.03146,2025,PriFFT: Privacy-preserving Federated Fine-tuning of Large Language Models via Hybrid Secret Sharing
+arXiv,2503.05136,2025,The Beginner's Textbook for Fully Homomorphic Encryption
+arXiv,2503.05850,2025,Encrypted Vector Similarity Computations Using Partially Homomorphic Encryption: Applications and Performance Analysis
+arXiv,2503.09184,2025,Exploiting Unstructured Sparsity in Fully Homomorphic Encrypted DNNs
+arXiv,2503.12217,2025,TFHE-Coder: Evaluating LLM-agentic Fully Homomorphic Encryption Code Generation
+arXiv,2503.12992,2025,Intra-neuronal attention within language models Relationships between activation and semantics
+arXiv,2503.16193,2025,Affective Polarization Amongst Swedish Politicians
+arXiv,2503.23674,2025,Large Language Models Pass the Turing Test
+arXiv,2503.23949,2025,AMB-FHE: Adaptive Multi-biometric Fusion with Fully Homomorphic Encryption
+arXiv,2504.00563,2025,Adaptive Federated Learning with Functional Encryption: A Comparison of Classical and Quantum-safe Options
+arXiv,2504.01240,2025,Towards Resilient Federated Learning in CyberEdge Networks: Recent Advances and Future Trends
+arXiv,2504.03002,2025,Improving Efficiency in Federated Learning with Optimized Homomorphic Encryption
+arXiv,2504.05638,2025,TAGC: Optimizing Gradient Communication in Distributed Transformer Training
+arXiv,2504.11604,2025,SoK: Can Fully Homomorphic Encryption Support General AI Computation? A Functional and Cost Analysis
+arXiv,2504.12623,2025,Privacy-Preserving CNN Training with Transfer Learning: Two Hidden Layers
+arXiv,2504.13267,2025,Leveraging Functional Encryption and Deep Learning for Privacy-Preserving Traffic Forecasting
+arXiv,2504.14497,2025,Fast Plaintext-Ciphertext Matrix Multiplication from Additively Homomorphic Encryption
+arXiv,2504.15817,2025,EFFACT: A Highly Efficient Full-Stack FHE Acceleration Platform
+arXiv,2504.16269,2025,COBRA: Algorithm-Architecture Co-optimized Binary Transformer Accelerator for Edge Inference
+arXiv,2505.01273,2025,Anti-adversarial Learning: Desensitizing Prompts for Large Language Models
+arXiv,2504.18974,2025,SONNI: Secure Oblivious Neural Network Inference
+arXiv,2504.19093,2025,CipherBank: Exploring the Boundary of LLM Reasoning Capabilities through Cryptography Challenges
+arXiv,2504.19101,2025,Privacy-Preserving Federated Embedding Learning for Localized Retrieval-Augmented Generation
+arXiv,2504.20414,2025,Enhancing Leakage Attacks on Searchable Symmetric Encryption Using LLM-Based Synthetic Data Generation
+arXiv,2504.21543,2025,CryptoUNets: Applying Convolutional Networks to Encrypted Data for Biomedical Image Segmentation
+arXiv,2505.00746,2025,Entropy Heat-Mapping: Localizing GPT-Based OCR Errors with Sliding-Window Shannon Analysis
+arXiv,2505.01788,2025,Privacy Preserving Machine Learning Model Personalization through Federated Personalized Learning
+arXiv,2505.05843,2025,Enhancing Noisy Functional Encryption for Privacy-Preserving Machine Learning
+arXiv,2505.05920,2025,Privacy-Preserving Credit Card Approval Using Homomorphic SVM: Toward Secure Inference in FinTech Applications
+arXiv,2505.07239,2025,Comet: Accelerating Private Inference for Large Language Model by Predicting Activation Sparsity
+arXiv,2505.07329,2025,Private LoRA Fine-tuning of Open-Source LLMs with Homomorphic Encryption
+arXiv,2505.08237,2025,Privacy-Preserving Analytics for Smart Meter (AMI) Data: A Hybrid Approach to Comply with CPUC Privacy Regulations
+arXiv,2505.10315,2025,Private Transformer Inference in MLaaS: A Survey
+arXiv,2505.10500,2025,Quantized Approximate Signal Processing (QASP): Towards Homomorphic Encryption for audio
+arXiv,2505.11058,2025,Side Channel Analysis in Homomorphic Encryption
+arXiv,2505.11589,2025,A Training Framework for Optimal and Stable Training of Polynomial Neural Networks
+arXiv,2507.21060,2025,Privacy-Preserving AI for Encrypted Medical Imaging: A Framework for Secure Diagnosis and Learning
+arXiv,2505.12688,2025,Shielding Latent Face Representations From Privacy Attacks
+arXiv,2505.14323,2025,Securing Transfer-Learned Networks with Reverse Homomorphic Encryption
+arXiv,2505.15124,2025,A Survey On Secure Machine Learning
+arXiv,2505.15252,2025,An Efficient Private GPT Never Autoregressively Decodes
+arXiv,2505.17092,2025,Covert Attacks on Machine Learning Training in Passively Secure MPC
+arXiv,2505.16371,2025,Privacy-Aware Cyberterrorism Network Analysis using Graph Neural Networks and Federated Learning
+arXiv,2505.18332,2025,An Attack to Break Permutation-Based Private Third-Party Inference Schemes for LLMs
+arXiv,2505.18845,2025,Multi-Party Conversational Agents: A Survey
+arXiv,2505.21051,2025,SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA
+arXiv,2505.22447,2025,Privacy-preserving Prompt Personalization in Federated Learning for Multimodal Large Language Models
+arXiv,2506.01072,2025,IDCloak: A Practical Secure Multi-party Dataset Join Framework for Vertical Privacy-preserving Machine Learning
+arXiv,2506.04566,2025,Clustering and Median Aggregation Improve Differentially Private Inference
+arXiv,2506.05640,2025,FedShield-LLM: A Secure and Scalable Federated Fine-Tuned Large Language Model
+arXiv,2506.07894,2025,Secure Distributed Learning for CAVs: Defending Against Gradient Leakage with Leveled Homomorphic Encryption
+arXiv,2506.07957,2025,Understanding the Error Sensitivity of Privacy-Aware Computing
+arXiv,2506.10399,2025,FicGCN: Unveiling the Homomorphic Encryption Efficiency from Irregular Graph Convolutional Networks
+arXiv,2506.11586,2025,SecONNds: Secure Outsourced Neural Network Inference on ImageNet
+arXiv,2506.11954,2025,Technical Evaluation of a Disruptive Approach in Homomorphic AI
+arXiv,2506.14489,2025,ReDASH: Fast and efficient Scaling in Arithmetic Garbled Circuits for Secure Outsourced Inference
+arXiv,2506.15102,2025,EVA-S2PMLP: Secure and Scalable Two-Party MLP via Spatial Transformation
+arXiv,2506.15258,2025,Privacy-Preserving Chest X-ray Classification in Latent Space with Homomorphically Encrypted Neural Inference
+arXiv,2506.15307,2025,SecP-Tuning: Efficient Privacy-Preserving Prompt Tuning for Large Language Models via MPC
+arXiv,2506.17336,2025,PPMI: Privacy-Preserving LLM Interaction with Socratic Chain-of-Thought Reasoning and Homomorphically Encrypted Vector Databases
+arXiv,2506.18087,2025,Federated Learning-Based Data Collaboration Method for Enhancing Edge Cloud AI System Security Using Large Language Models
+arXiv,2506.18150,2025,HE-LRM: Encrypted Deep Learning Recommendation Models using Fully Homomorphic Encryption
+arXiv,2506.19693,2025,ReBoot: Encrypted Training of Deep Neural Networks with CKKS Bootstrapping
+arXiv,2507.02206,2025,EIM-TRNG: Obfuscating Deep Neural Network Weights with Encoding-in-Memory True Random Number Generator via RowHammer
+arXiv,2507.04531,2025,DP-Fusion: Token-Level Differentially Private Inference for Large Language Models
+arXiv,2507.04775,2025,FIDESlib: A Fully-Fledged Open-Source FHE Library for Efficient CKKS on GPUs
+arXiv,2507.05228,2025,Cascade: Token-Sharded Private LLM Inference
+arXiv,2507.05649,2025,DESIGN: Encrypted GNN Inference via Server-Side Input Graph Pruning
+arXiv,2507.07316,2025,AdeptHEQ-FL: Adaptive Homomorphic Encryption for Federated Learning of Hybrid Classical-Quantum Models with Dynamic Layer Sparing
+arXiv,2507.09607,2025,Efficient and High-Accuracy Private CNN Inference with Helper-Assisted Malicious Security
+arXiv,2507.09678,2025,Conformal Prediction for Privacy-Preserving Machine Learning
+arXiv,2507.09860,2025,Secure and Efficient UAV-Based Face Detection via Homomorphic Encryption and Edge Computing
+arXiv,2507.10162,2025,HASSLE: A Self-Supervised Learning Enhanced Hijacking Attack on Vertical Federated Learning
+arXiv,2507.10494,2025,Split Happens: Combating Advanced Threats with Split Learning and Function Secret Sharing
+arXiv,2507.12143,2025,"Overview of the Sensemaking Task at the ELOQUENT 2025 Lab: LLMs as Teachers, Students and Evaluators"
+arXiv,2507.14629,2025,VMask: Tunable Label Privacy Protection for Vertical Federated Learning via Layer Masking
+arXiv,2507.16391,2025,Ironman: Accelerating Oblivious Transfer Extension for Privacy-Preserving AI with Near-Memory Processing
+arXiv,2507.20226,2025,Improving Subgraph Matching by Combining Algorithms and Graph Neural Networks
+arXiv,2507.20891,2025,Characterizing the Sensitivity to Individual Bit Flips in Client-Side Operations of the CKKS Scheme
+arXiv,2507.22216,2025,Representation biases: will we achieve complete understanding by analyzing representations?
+arXiv,2508.02836,2025,Agentic Privacy-Preserving Machine Learning
+arXiv,2508.01636,2025,Privacy-Preserving Inference for Quantized BERT Models
+arXiv,2508.04155,2025,Evaluating Selective Encryption Against Gradient Inversion Attacks
+arXiv,2508.04346,2025,PrivDFS: Private Inference via Distributed Feature Sharing against Data Reconstruction Attacks
+arXiv,2508.04583,2025,"Energy Consumption of TLS, Searchable Encryption and Fully Homomorphic Encryption"
+arXiv,2508.07960,2025,VOIDFace: A Privacy-Preserving Multi-Network Face Recognition With Enhanced Security
+arXiv,2508.11419,2025,Training-free Dimensionality Reduction via Feature Truncation: Enhancing Efficiency in Privacy-preserving Multi-Biometric Systems
+arXiv,2508.11575,2025,Activate Me!: Designing Efficient Activation Functions for Privacy-Preserving Machine Learning with Fully Homomorphic Encryption
+arXiv,2508.12264,2025,CryptPEFT: Efficient and Private Neural Network Inference via Parameter-Efficient Fine-Tuning
+arXiv,2508.12832,2025,Efficient and Verifiable Privacy-Preserving Convolutional Computation for CNN Inference with Untrusted Clouds
+arXiv,2508.13357,2025,Silentflow: Leveraging Trusted Execution for Resource-Limited MPC via Hardware-Algorithm Co-design
+arXiv,2508.13715,2025,Trans-XFed: An Explainable Federated Learning for Supply Chain Credit Assessment
+arXiv,2508.19115,2025,SecureV2X: An Efficient and Privacy-Preserving System for Vehicle-to-Everything (V2X) Applications
+arXiv,2508.19525,2025,Breaking the Layer Barrier: Remodeling Private Transformer Inference with Hybrid CKKS and MPC
+arXiv,2509.00085,2025,"Private, Verifiable, and Auditable AI Systems"
+arXiv,2509.00332,2025,CryptoFace: End-to-End Encrypted Face Recognition
+arXiv,2509.03122,2025,From Construction to Injection: Edit-Based Fingerprints for Large Language Models
+arXiv,2509.03427,2025,Federated Learning: An approach with Hybrid Homomorphic Encryption
+arXiv,2509.05162,2025,Verifiability and Privacy in Federated Learning through Context-Hiding Multi-Key Homomorphic Authenticators
+arXiv,2509.05552,2025,Secure and Efficient $L^p$-Norm Computation for Two-Party Learning Applications
+arXiv,2509.08383,2025,Efficient Decoding Methods for Language Models on Encrypted Data
+arXiv,2509.09091,2025,Towards Confidential and Efficient LLM Inference with Dual Privacy Protection
+arXiv,2509.09107,2025,CryptGNN: Enabling Secure Inference for Graph Neural Networks
+arXiv,2509.09424,2025,ENSI: Efficient Non-Interactive Secure Inference for Large Language Models
+arXiv,2509.12676,2025,A Scalable Architecture for Efficient Multi-bit Fully Homomorphic Encryption
+arXiv,2509.12899,2025,EByFTVeS: Efficient Byzantine Fault Tolerant-based Verifiable Secret-sharing in Distributed Privacy-preserving Machine Learning
+arXiv,2509.13625,2025,Privacy Preserving In-Context-Learning Framework for Large Language Models
+arXiv,2509.25205,2025,Polynomial Contrastive Learning for Privacy-Preserving Representation Learning on Graphs
+arXiv,2509.21497,2025,Functional Encryption in Secure Neural Network Training: Data Leakage and Practical Mitigations
+arXiv,2509.22857,2025,PAPER: Privacy-Preserving Convolutional Neural Networks using Low-Degree Polynomial Approximations and Structural Optimizations on Leveled FHE
+arXiv,2509.24624,2025,PRIVMARK: Private Large Language Models Watermarking with MPC
+arXiv,2509.25072,2025,Optimizing Privacy-Preserving Primitives to Support LLM-Scale Applications
+arXiv,2510.03565,2025,CryptOracle: A Modular Framework to Characterize Fully Homomorphic Encryption
+arXiv,2510.03891,2025,Toward Co-adapting Machine Learning Job Shape and Cluster Topology
+arXiv,2510.03995,2025,PrivSpike: Employing Homomorphic Encryption for Private Inference of Deep Spiking Neural Networks
+arXiv,2510.03996,2025,FHEON: A Configurable Framework for Developing Privacy-Preserving Neural Networks Using Homomorphic Encryption
+arXiv,2510.05946,2025,N-Parties Private Structure and Parameter Learning for Sum-Product Networks
+arXiv,2510.14991,2025,The Role of Federated Learning in Improving Financial Security: A Survey
+arXiv,2510.06719,2025,Differentially Private Synthetic Text Generation for Retrieval-Augmented Generation (RAG)
+arXiv,2510.07457,2025,Comparison of Fully Homomorphic Encryption and Garbled Circuit Techniques in Privacy-Preserving Machine Learning Inference
+arXiv,2510.09985,2025,Prismo: A Decision Support System for Privacy-Preserving ML Framework Selection
+arXiv,2510.12343,2025,Traveling Salesman-Based Token Ordering Improves Stability in Homomorphically Encrypted Language Models
+arXiv,2510.14894,2025,Secure Sparse Matrix Multiplications and their Applications to Privacy-Preserving Machine Learning
+arXiv,2510.15367,2025,Flexible Threshold Multi-client Functional Encryption for Inner Product in Federated Learning
+arXiv,2510.16331,2025,Efficient and Privacy-Preserving Binary Dot Product via Multi-Party Computation
+arXiv,2510.20243,2025,HHEML: Hybrid Homomorphic Encryption for Privacy-Preserving Machine Learning on Edge
+arXiv,2510.23034,2025,Efficient and Encrypted Inference using Binarized Neural Networks within In-Memory Computing Architectures
+arXiv,2510.24498,2025,Design and Optimization of Cloud Native Homomorphic Encryption Workflows for Privacy-Preserving ML Inference
+arXiv,2510.24999,2025,SLIP-SEC: Formalizing Secure Protocols for Model IP Protection
+arXiv,2511.00737,2025,EP-HDC: Hyperdimensional Computing with Encrypted Parameters for High-Throughput Privacy-Preserving Inference
+arXiv,2511.02185,2025,PrivGNN: High-Performance Secure Inference for Cryptographic Graph Neural Networks
+arXiv,2511.06064,2025,A Privacy-Preserving Federated Learning Method for Heterogeneous Clients
+arXiv,2511.06104,2025,PraxiMLP: A Threshold-based Framework for Efficient Three-Party MLP with Practical Security
+arXiv,2511.07505,2025,FedRW: Efficient Privacy-Preserving Data Reweighting for Enhancing Federated Learning of Language Models
+arXiv,2511.07807,2025,PRISM: Privacy-preserving Inference System with Homomorphic Encryption and Modular Activation
+arXiv,2511.09855,2025,Unlearning Imperative: Securing Trustworthy and Responsible LLMs through Engineered Forgetting
+arXiv,2511.12313,2025,An Improved Quantum Anonymous Notification Protocol for Quantum-Augmented Networks
+arXiv,2511.17042,2025,Asymmetry and coverage dependence in two-pulse correlation measurements of CO photodesorption from Pd(111): Insights from theory
+arXiv,2511.18653,2025,FHE-Agent: Automating CKKS Configuration for Practical Encrypted Inference via an LLM-Guided Agentic Framework
+arXiv,2511.18976,2025,Peregrine: One-Shot Fine-Tuning for FHE Inference of General Deep CNNs
+arXiv,2511.19711,2025,CrypTorch: Unified PyTorch-based Auto-tuning Compiler for Private Machine Learning Inference
+arXiv,2511.20983,2025,Privacy-Preserving Federated Vision Transformer Learning Leveraging Lightweight Homomorphic Encryption in Medical AI
+arXiv,2511.22434,2025,FastFHE: Packing-Scalable and Depthwise-Separable CNN Inference Over FHE
+arXiv,2511.23252,2025,One-Shot Secure Aggregation: A Hybrid Cryptographic Protocol for Private Federated Learning in IoT
+arXiv,2512.06033,2025,Sell Data to AI Algorithms Without Revealing It: Secure Data Valuation and Sharing via Homomorphic Encryption
+arXiv,2512.06747,2025,PrivLLMSwarm: Privacy-Preserving LLM-Driven UAV Swarms for Secure IoT Surveillance
+arXiv,2512.08104,2025,AgentCrypt: Advancing Privacy and (Secure) Computation in AI Agent Collaboration
+arXiv,2512.08862,2025,Secure and Privacy-Preserving Federated Learning for Next-Generation Underground Mine Safety
+arXiv,2512.11135,2025,Network and Compiler Optimizations for Efficient Linear Algebra Kernels in Private Transformer Inference
+arXiv,2512.11269,2025,Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference
+arXiv,2512.15515,2025,FAME: FPGA Acceleration of Secure Matrix Multiplication with Homomorphic Encryption
+arXiv,2512.17398,2025,DeepShare: Sharing ReLU Across Channels and Layers for Efficient Private Inference
+arXiv,2512.18646,2025,Volley Revolver: A Novel Matrix-Encoding Method for Privacy-Preserving Deep Learning (Inference++)
+arXiv,2601.04912,2026,Decentralized Privacy-Preserving Federal Learning of Computer Vision Models on Edge Devices
+arXiv,2601.06213,2026,Cyber Threat Detection and Vulnerability Assessment System using Generative AI and Large Language Model
+arXiv,2601.05635,2026,Continual Pretraining on Encrypted Synthetic Data for Privacy-Preserving LLMs
+arXiv,2601.06790,2026,SecMoE: Communication-Efficient Secure MoE Inference via Select-Then-Compute
+arXiv,2601.09460,2026,SoK: Enhancing Cryptographic Collaborative Learning with Differential Privacy
+arXiv,2601.12331,2026,Efficient Privacy-Preserving Retrieval Augmented Generation with Distance-Preserving Encryption
+arXiv,2601.13041,2026,High-Throughput and Scalable Secure Inference Protocols for Deep Learning with Packed Secret Sharing
+arXiv,2601.14033,2026,Private Prediction via PAC Privacy
+arXiv,2601.15401,2026,Multi-Input Ciphertext Multiplication for Homomorphic Encryption
+arXiv,2601.16589,2026,Emerging Threats and Countermeasures in Neuromorphic Systems: A Survey
+arXiv,2601.18511,2026,"Scaling up FHE-based Privacy-Preserving ML: Higher Throughput, Longer Inputs for LLama-3-8B"
+arXiv,2601.19367,2026,CHEHAB RL: Learning to Optimize Fully Homomorphic Encryption Computations
+arXiv,2601.21287,2026,Towards Zero Rotation and Beyond: Architecting Neural Networks for Fast Secure Inference with Homomorphic Encryption
+arXiv,2602.01225,2026,Bifrost: A Much Simpler Secure Two-Party Data Join Protocol for Secure Data Analytics
+arXiv,2602.01621,2026,CGF-Softmax: A Cumulant-Based Softmax Reformulation for Efficient Inference under Homomorphic Encryption
+arXiv,2602.08798,2026,CryptoGen: Secure Transformer Generation with Encrypted KV-Cache Reuse
+arXiv,2602.22229,2026,FHECore: Rethinking GPU Microarchitecture for Fully Homomorphic Encryption
+arXiv,2602.11470,2026,Cachemir: Fully Homomorphic Encrypted Inference of Generative Large Language Model with KV Cache
+arXiv,2602.12712,2026,Reverse Delegated Training and Private Inference via Perfectly-Secure Quantum Homomorphic Encryption
+arXiv,2602.14397,2026,LRD-MPC: Efficient MPC Inference through Low-rank Decomposition
+arXiv,2602.18758,2026,UFO: Unlocking Ultra-Efficient Quantized Private Inference with Protocol and Algorithm Co-Optimization
+arXiv,2602.19604,2026,Efficient Multi-Party Secure Comparison over Different Domains with Preprocessing Assistance
+arXiv,2602.19918,2026,RobPI: Robust Private Inference against Malicious Client
+arXiv,2603.02799,2026,Understanding the Resource Cost of Fully Homomorphic Encryption in Quantum Federated Learning
+arXiv,2603.02969,2026,Integrating Homomorphic Encryption and Synthetic Data in FL for Privacy and Learning Quality
+arXiv,2603.04742,2026,Efficient Privacy-Preserving Sparse Matrix-Vector Multiplication Using Homomorphic Encryption
+arXiv,2603.05035,2026,Good-Enough LLM Obfuscation (GELO)
+arXiv,2603.06263,2026,SPOILER: TEE-Shielded DNN Partitioning of On-Device Secure Inference with Poison Learning
+arXiv,2603.09046,2026,FlexServe: A Fast and Secure LLM Serving System for Mobile Devices with Flexible Resource Isolation
+arXiv,2603.12946,2026,Almost-Free Queue Jumping for Prior Inputs in Private Neural Inference
+arXiv,2603.13570,2026,Privacy-Preserving Machine Learning for IoT: A Cross-Paradigm Survey and Future Roadmap
+arXiv,2603.13670,2026,SecDTD: Dynamic Token Drop for Secure Transformers Inference
+arXiv,2603.14778,2026,P$^2$RAG: Efficient Privacy-Preserving RAG Service Supporting Arbitrary Top-$k$ Retrieval
+arXiv,2603.15842,2026,Informationally Compressive Anonymization: Non-Degrading Sensitive Input Protection for Privacy-Preserving Supervised Machine Learning
+arXiv,2603.21654,2026,"Towards Secure Retrieval-Augmented Generation: A Comprehensive Review of Threats, Defenses and Benchmarks"
+arXiv,2603.22954,2026,Privacy-Preserving EHR Data Transformation via Geometric Operators: A Human-AI Co-Design Technical Report
+arXiv,2603.24861,2026,TAMI-MPC:Trusted Acceleration of Minimal-Interaction MPC for Efficient Nonlinear Inference
+arXiv,2603.26781,2026,Efficient Encrypted Computation in Convolutional Spiking Neural Networks with TFHE
+arXiv,2603.28143,2026,Silent Guardians: Independent and Secure Decision Tree Evaluation Without Chatter
+arXiv,2604.00169,2026,Beyond Latency: A System-Level Characterization of MPC and FHE for PPML
+arXiv,2604.02623,2026,"Poison Once, Exploit Forever: Environment-Injected Memory Poisoning Attacks on Web Agents"
+arXiv,2604.03425,2026,AEGIS: Scaling Long-Sequence Homomorphic Encrypted Transformer Inference via Hybrid Parallelism on Multi-GPU Systems
+arXiv,2604.04783,2026,GPU Acceleration of TFHE-Based High-Precision Nonlinear Layers for Encrypted LLM Inference
+arXiv,2604.07853,2026,QaRL: Rollout-Aligned Quantization-Aware RL for Fast and Stable Training under Training--Inference Mismatch
+arXiv,2604.09541,2026,Trans-RAG: Query-Centric Vector Transformation for Secure Cross-Organizational Retrieval
+arXiv,2604.09975,2026,EncFormer: Secure and Efficient Transformer Inference over Encrypted Data
+arXiv,2604.11659,2026,GPU Acceleration of Sparse Fully Homomorphic Encrypted DNNs
+arXiv,2604.12064,2026,LLM-Redactor: An Empirical Evaluation of Eight Techniques for Privacy-Preserving LLM Requests
+arXiv,2604.12168,2026,Fully Homomorphic Encryption on Llama 3 model for privacy preserving LLM inference
+arXiv,2604.15499,2026,SecureRouter: Encrypted Routing for Efficient Secure Inference
+arXiv,2604.15728,2026,Privacy-Preserving LLMs Routing
+arXiv,2604.16834,2026,"Towards Deep Encrypted Training: Low-Latency, Memory-Efficient, and High-Throughput Inference for Privacy-Preserving Neural Networks"
+arXiv,2604.17238,2026,Breaking Euston: Recovering Private Inputs from Secure Inference by Exploiting Subspace Leakage
+arXiv,2604.17816,2026,Privacy-Preserving Product-Quantized Approximate Nearest Neighbor Search Framework for Large-scale Datasets via A Hybrid of Fully Homomorphic Encryption and Trusted Execution Environment
+arXiv,2604.17827,2026,Local-First Intelligence via Proactive SLM Collaborating with Feedback-Providing LLM
+arXiv,2604.23245,2026,Training Machine Learning Models on Encrypted Data: A Privacy-Preserving Framework using Homomorphic Encryption
+arXiv,2604.26525,2026,PRAG: End-to-End Privacy-Preserving Retrieval-Augmented Generation
+arXiv,2604.27598,2026,Privacy-Preserving Federated Learning via Differential Privacy and Homomorphic Encryption for Cardiovascular Disease Risk Modeling
+arXiv,2604.28043,2026,"Collaborative Agent Reasoning Engineering (CARE): A Three-Party Design Methodology for Systematically Engineering AI Agents with Subject Matter Experts, Developers, and Helper Agents"
+arXiv,2605.08198,2026,FairHealth: An Open-Source Python Library for Trustworthy Healthcare AI in Low-Resource Settings
+arXiv,2605.04858,2026,A Pragmatic Comparison of Cryptographic Computation Technologies for Machine Learning
+arXiv,2605.04901,2026,On the (In-)Security of the Shuffling Defense in the Transformer Secure Inference
+arXiv,2605.05751,2026,A Privacy-Preserving Machine Learning Framework for Edge Intelligence: An Empirical Analysis
+arXiv,2605.06660,2026,Verifier-Backed Hard Problem Generation for Mathematical Reasoning
+arXiv,2605.08343,2026,Private Vertical Federated Inference for Time-Series
+arXiv,2605.12841,2026,HE-PIM: Demystifying Homomorphic Operations on a Real-world Processing-in-Memory System
+arXiv,2605.14718,2026,Adapting AlphaEvolve to Optimize Fully Homomorphic Encryption on TPUs
+arXiv,2605.16647,2026,Public-Decay Homomorphic State Space Models for Private Sequence Inference
+arXiv,2605.17222,2026,Triple-Hoisted Baby-Step Giant-Step Linear Transformation over CKKS Homomorphic Encryption and Hardware Accelerator
+arXiv,2605.19127,2026,POLAR-Bench: A Diagnostic Benchmark for Privacy-Utility Trade-offs in LLM Agents
+arXiv,2605.22237,2026,Decision-Aware Quadratic ReLU Replacement for HE-Friendly Inference
+arXiv,2605.22604,2026,Innovations in Cardless Artificial Intelligence Banking: A Comprehensive Framework for Cyber Secure and Fraud Mitigation using Machine Learning Algorithms
+arXiv,2605.23096,2026,Encrypted Neural Networks without Overflows
+arXiv,2605.23641,2026,Kernel-Based ReLU Approximation for Homomorphic Encryption-Compatible Privacy-preserving Deep Learning Models
+arXiv,2605.24716,2026,Physics-Guided Self-Supervised Statistical Residual Learning for Sonar Despeckling with Improved Generalization
+arXiv,2607.20471,2026,Benchmarking the Personalization Capabilities of Large Language Models
+arXiv,2605.26882,2026,Privacy-Preserving Screening for Record Linkage
+arXiv,2605.26903,2026,Practical Anonymous Two-Party Gradient Boosting Decision Tree
+arXiv,2605.27782,2026,"Revisiting ML Training under Fully Homomorphic Encryption: Convergence Guarantees, Differential Privacy, and Efficient Algorithms"
+arXiv,2605.29450,2026,Protecting On-Device AI Inference: A Systematic Review of Attacks and Defence Mechanisms
+arXiv,2605.31337,2026,When Entropy Is Not Enough: Multi-Modal Classification of Encrypted and Compressed Data Fragments
+arXiv,2606.01225,2026,Privacy-Preserving Smart Surveillance with Cross-Dataset Violence Detection and Decentralized Evidence Governance
+arXiv,2606.07470,2026,Verifiable and Confidential DNN Inference on Low-End Edge Devices
+arXiv,2606.09551,2026,FuseFSS: Efficient Secure LLM Inference with Function Secret Sharing
+arXiv,2606.10477,2026,HE-DAP: Homomorphic Encryption-based Dynamic Adaptive Parameter Optimization for Statistical Computation
+arXiv,2606.11416,2026,MPC-Patch-Bench: Security-Aware LLM Code Patch for Multi-Party Computation
+arXiv,2606.11827,2026,Jaguar: Fast Private Neural Network Inference with Power-of-Two Homomorphic Arithmetic
+arXiv,2606.16359,2026,FEnc$^2$: Unifying Data Packing for Efficient Private Inference via Convolution and Architecture-Aware Fragment Encoding
+arXiv,2606.17421,2026,Bifrost: Hybrid TEE-FHE Inference for Privacy-Preserving Transformer and LLM Serving
+arXiv,2606.19129,2026,Giskard : Byzantine Robust and Private Aggregation for Large-Scale Decentralized Learning
+arXiv,2606.22928,2026,HADES: Privacy-Preserving Federated Learning via Selective Feature Encryption and Hybrid Model Fusion
+arXiv,2606.23370,2026,FlexServe: A Fast and Secure LLM Serving System for Mobile Devices with Flexible Resource Isolation
+arXiv,2606.25216,2026,Homomorphic Encryptions for Privacy Preserving Vision
+arXiv,2606.25349,2026,General Linear-Layer Algorithms for Privacy-Preserving Transformer Inference
+arXiv,2606.27027,2026,ShareLock: A Stealthy Multi-Tool Threshold Poisoning Attack Against MCP
+arXiv,2607.04819,2026,Layer-Parallel Inference Reduces Encrypted Nonlinear Depth in Transformers
+arXiv,2607.05251,2026,Privacy-Preserving Robustness Verification for Neural Networks
+arXiv,2607.06612,2026,PRoVeFL: Private Robust and Verifiable Aggregation in Federated Learning
+arXiv,2608.14613,2026,Do LLM Agents Negotiate Rationally? A Mechanism-Design Framework for Verifiable Multi-Agent Interaction over A2A/MCP
+arXiv,2607.10428,2026,"Enjoy Your Talk: A Human-Centered Benchmark for Multi-Turn Dialogue with Decoupled User Simulation, Target Modeling, and Judging"
+arXiv,2607.14499,2026,"Contextualized Evaluation of Vision Language Models through Dynamic, Multi-turn Interactions"
+arXiv,2607.18342,2026,PRISM: Sensitivity-Aware PolynoMial PRuning for EffIcient Neural Network Encryption
+arXiv,2607.21162,2026,"Agree on the Model, Verify the Inference: GKR Protocols for HND-Based Transformer Inference"
+arXiv,2607.21449,2026,QuantumChain: Blockchain-Backed Quantum Federated Learning for Financial Fraud Detection
+arXiv,2607.21895,2026,PrivDNN: A Secure Multi-Party Computation Framework for Deep Learning using Partial DNN Encryption
+arXiv,2607.23478,2026,ATLAS: Automated Approximation of Transformers for Efficient Homomorphic Inference in One Hour
+arXiv,2607.25222,2026,Ciphertext-Native Watermarking for RLWE-Based Homomorphic Encryption
+arXiv,2607.25430,2026,SafeStats: Efficient 2PC Protocols for Data Statistic-Related Functions
+arXiv,2607.25633,2026,Construction-Driven Injection: Linguistically-Grounded Edit-Based Code-Mixing Fingerprints for Large Language Models
+arXiv,2607.29019,2026,GoldenRetriever: Non-Interactive Homomorphic Encrypted Retrieval for Privacy-Preserving RAG
+arXiv,2608.01148,2026,Latency-Optimal Adaptive Split Inference for Privacy-Preserving Cloud-Edge-End Collaboration
+arXiv,2608.02378,2026,Gecko: Fast Private Inference via Secure Public Encoder Offloading
+arXiv,2608.04255,2026,PriDyG: Privacy-preserving Dynamic Graph Inference with LLM-GNN Collaboration
+arXiv,2608.05028,2026,Language Models Generalize to Human-like Word Order Preferences
+arXiv,2608.11155,2026,On the Sensitivity to Errors in Homomorphic Computing: Single Transient Bit-flip Client-side Error Characterization
+arXiv,2608.17442,2026,FESC: Remodeling Long-Context Private Inference with Encrypted State-Space Models
+arXiv,2608.20097,2026,TrustRAG: Blockchain-Enhanced RAG via Committee-Based Credibility Scoring
+arXiv,2608.20118,2026,Privacy-Preserving Detection of Rare Disease-Associated Cell Subsets via Secure Multi-Party Computation
+arXiv,2608.24958,2026,"Can We Read the Mind of an Audio LLM? A Verbalizable, Multilingual Middle-Layer Workspace"
+arXiv,2608.26324,2026,Privacy Without Regret: Differentially Private Inference-Time Alignment
+ePrint,2015/178,2015,How to Incentivize Data-Driven Collaboration Among Competing Parties
+ePrint,2015/1194,2015,HOMOMORPHIC AUTOCOMPLETE
+ePrint,2016/111,2016,Scalable and Secure Logistic Regression via Homomorphic Encryption
+ePrint,2016/892,2016,Privacy-Preserving Distributed Linear Regression on High-Dimensional Data
+ePrint,2016/1117,2016,Privacy-friendly Forecasting for the Smart Grid using Homomorphic Encryption and the Group Method of Data Handling
+ePrint,2017/035,2017,Privacy-Preserving Classification on Deep Neural Network
+ePrint,2017/396,2017,SecureML: A System for Scalable Privacy-Preserving Machine Learning
+ePrint,2017/643,2017,Private Data Aggregation on a Budget
+ePrint,2017/715,2017,Privacy-Preserving Deep Learning via Additively Homomorphic Encryption
+ePrint,2017/728,2017,Evidence-Based Trust Mechanism Using Clustering Algorithms for Distributed Storage Systems
+ePrint,2017/732,2017,Privacy-Preserving Ridge Regression Without Garbled Circuits
+ePrint,2017/762,2017,Private Collaborative Neural Network Learning
+ePrint,2017/857,2017,Image Classification using non-linear Support Vector Machines on Encrypted Data
+ePrint,2017/996,2017,Large FHE gates from Tensored Homomorphic Accumulator
+ePrint,2017/1078,2017,The Tao of Inference in Privacy-Protected Databases
+ePrint,2017/1109,2017,"EzPC: Programmable, Efficient, and Scalable Secure Two-Party Computation for Machine Learning"
+ePrint,2017/1114,2017,Fast Homomorphic Evaluation of Deep Discretized Neural Networks
+ePrint,2017/1164,2017,Chameleon: A Hybrid Secure Computation Framework for Machine Learning Applications
+ePrint,2017/1190,2017,EPIC: Efficient Private Image Classification (or: Learning from the Masters)
+ePrint,2018/074,2018,Secure Logistic Regression Based on Homomorphic Encryption: Design and Evaluation
+ePrint,2018/201,2018,Efficient Parallel Binary Operations on Homomorphic Encrypted Real Numbers
+ePrint,2018/206,2018,Reading in the Dark: Classifying Encrypted Digits with Functional Encryption
+ePrint,2018/233,2018,Privacy-Preserving Logistic Regression Training
+ePrint,2018/254,2018,Logistic Regression Model Training based on the Approximate Homomorphic Encryption
+ePrint,2018/289,2018,Secure and Scalable Document Similarity on Distributed Databases: Differential Privacy to the Rescue
+ePrint,2018/403,2018,ABY3: A Mixed Protocol Framework for Machine Learning
+ePrint,2018/411,2018,Unsupervised Machine Learning on Encrypted Data
+ePrint,2018/442,2018,SecureNN: Efficient and Private Neural Network Training
+ePrint,2018/589,2018,Implementation and Performance Evaluation of RNS Variants of the BFV Homomorphic Encryption Scheme
+ePrint,2018/622,2018,New techniques for Multi-value input Homomorphic Evaluation and Applications
+ePrint,2018/662,2018,Efficient Logistic Regression on Large Encrypted Data
+ePrint,2018/663,2018,Fast Secure Matrix Multiplications over Ring-Based Homomorphic Encryption
+ePrint,2018/744,2018,BAdASS: Preserving Privacy in Behavioural Advertising with Applied Secret Sharing
+ePrint,2018/931,2018,A Full RNS Variant of Approximate Homomorphic Encryption
+ePrint,2018/952,2018,Approximate Homomorphic Encryption over the Conjugate-invariant Ring
+ePrint,2018/1001,2018,Illuminating the Dark or how to recover what should not be seen in FE-based classifiers
+ePrint,2018/1041,2018,Secure Outsourced Matrix Computation and Application to Neural Networks
+ePrint,2018/1043,2018,Improved Bootstrapping for Approximate Homomorphic Encryption
+ePrint,2018/1099,2018,SoK: Modular and Efficient Private Decision Tree Evaluation
+ePrint,2018/1236,2018,Fast Secure Comparison for Medium-Sized Integers and Its Application in Binarized Neural Networks
+ePrint,2018/1245,2019,Multi-dimensional Packing for HEAAN for Approximate Matrix Arithmetics
+ePrint,2019/101,2019,Privacy-preserving semi-parallel logistic regression training with Fully Homomorphic Encryption
+ePrint,2019/178,2019,LucidiTEE: A TEE-Blockchain System for Policy-Compliant Multiparty Computation with Fairness
+ePrint,2019/281,2019,Make Some ROOM for the Zeros: Data Sparsity in Secure Distributed Machine Learning
+ePrint,2019/338,2019,Garbled Neural Networks are Practical
+ePrint,2019/429,2019,ASTRA: High Throughput 3PC over Rings with Application to Secure Prediction
+ePrint,2019/465,2019,Towards a Practical Cluster Analysis over Encrypted Data
+ePrint,2019/521,2019,Fully Homomorphic Encryption with k-bit Arithmetic Operations
+ePrint,2019/524,2019,Efficient Multi-Key Homomorphic Encryption with Packed Ciphertexts with Application to Oblivious Neural Network Inference
+ePrint,2019/578,2019,Deep Learning based Side Channel Attacks in Practice
+ePrint,2019/591,2019,Simulating Homomorphic Evaluation of Deep Learning Predictions
+ePrint,2019/599,2019,New Primitives for Actively-Secure MPC over Rings with Applications to Private Machine Learning
+ePrint,2019/819,2019,Blindfolded Evaluation of Random Forests with Multi-Key Homomorphic Encryption
+ePrint,2019/961,2019,Computing across Trust Boundaries using Distributed Homomorphic Cryptography
+ePrint,2019/976,2019,Towards real-time hidden speaker recognition by means of fully homomorphic encryption
+ePrint,2019/979,2019,PrivFL: Practical Privacy-preserving Federated Regressions on High-dimensional Data over Mobile Networks
+ePrint,2019/1095,2019,Secure Computation with Preprocessing via Function Secret Sharing
+ePrint,2019/1113,2019,Towards a Homomorphic Machine Learning Big Data Pipeline for the Financial Services Sector
+ePrint,2019/1129,2019,Privacy-Enhanced Machine Learning with Functional Encryption
+ePrint,2019/1238,2019,Linear-Regression on Packed Encrypted Data in the Two-Server Model
+ePrint,2019/1282,2019,Privacy-Preserving Decision Tree Training and Prediction against Malicious Server
+ePrint,2019/1315,2019,Trident: Efficient 4PC Framework for Privacy Preserving Machine Learning
+ePrint,2019/1334,2019,Privacy-Preserving Distributed Machine Learning based on Secret Sharing
+ePrint,2019/1365,2019,FLASH: Fast and Robust Framework for Privacy-preserving Machine Learning
+ePrint,2020/050,2020,Delphi: A Cryptographic Inference Service for Neural Networks
+ePrint,2020/155,2020,Low Latency Privacy-preserving Outsourcing of Deep Neural Network Inference
+ePrint,2020/272,2020,Privacy-Preserving Fast and Exact Linear Equations Solver with Fully Homomorphic Encryption
+ePrint,2020/300,2020,Secure Multiparty Computation (MPC)
+ePrint,2020/338,2020,Improved Primitives for MPC over Mixed Arithmetic-Binary Circuits
+ePrint,2020/393,2020,LevioSA: Lightweight Secure Arithmetic Computation
+ePrint,2020/451,2020,Maliciously Secure Matrix Multiplication with Applications to Private Deep Learning
+ePrint,2020/463,2020,Leia: A Lightweight Cryptographic Neural Network Inference System at the Edge
+ePrint,2020/488,2020,Near-optimal Polynomial for Modulus Reduction Using L2-norm for Approximate Homomorphic Encryption
+ePrint,2020/550,2020,Practical MPC+FHE with Applications in Secure Multi-PartyNeural Network Evaluation
+ePrint,2020/565,2020,Homomorphic Computation in Reed-Muller Codes
+ePrint,2020/721,2020,MP2ML: A Mixed-Protocol Machine Learning Framework for Private Inference
+ePrint,2020/834,2020,Minimax Approximation of Sign Function by Composite Polynomial for Homomorphic Comparison
+ePrint,2020/961,2020,Enable Dynamic Parameters Combination to Boost Linear Convolutional Neural Network for Sensitive Data Inference
+ePrint,2020/1002,2020,CrypTFlow2: Practical 2-Party Secure Inference
+ePrint,2020/1013,2020,A Study on Privacy-Preserving GRU Inference Framework
+ePrint,2020/1053,2020,Circuit Amortization Friendly Encodings and their Application to Statistically Secure Multiparty Computation
+ePrint,2020/1118,2020,Approximate Homomorphic Encryption with Reduced Approximation Error
+ePrint,2020/1130,2020,Secure training of decision trees with continuous attributes
+ePrint,2020/1137,2020,MOTION - A Framework for Mixed-Protocol Multi-Party Computation
+ePrint,2020/1157,2020,Secure Massively Parallel Computation for Dishonest Majority
+ePrint,2020/1181,2020,"TinyGarble2: Smart, Efficient, and Scalable Yao’s Garble Circuit"
+ePrint,2020/1225,2020,ABY2.0: Improved Mixed-Protocol Secure Two-Party Computation
+ePrint,2020/1392,2020,Function Secret Sharing for Mixed-Mode and Fixed-Point Secure Computation
+ePrint,2020/1483,2020,A Low-Depth Homomorphic Circuit for Logistic Regression Model Training
+ePrint,2020/1514,2020,Improved privacy-preserving training using fixed-Hessian minimisation
+ePrint,2020/1533,2020,On the Security of Homomorphic Encryption on Approximate Numbers
+ePrint,2020/1577,2020,Multi-Party Replicated Secret Sharing over a Ring with Applications to Privacy-Preserving Machine Learning
+ePrint,2021/045,2021,Banners: Binarized Neural Networks with Replicated Secret Sharing
+ePrint,2021/091,2021,Programmable Bootstrapping Enables Efficient Homomorphic Inference of Deep Neural Networks
+ePrint,2021/200,2021,Manticore: Efficient Framework for Scalable Secure Multiparty Computation Protocols
+ePrint,2021/266,2021,VOLE-PSI: Fast OPRF and Circuit-PSI from Vector-OLE
+ePrint,2021/303,2021,The More The Merrier: Reducing the Cost of Large Scale MPC
+ePrint,2021/324,2021,Private AI: Machine Learning on Encrypted Data
+ePrint,2021/342,2021,MPCAuth: Multi-factor Authentication for Distributed-trust Systems
+ePrint,2021/386,2021,SAFELearn: Secure Aggregation for private FEderated Learning
+ePrint,2021/459,2021,SIRNN: A Math Library for Secure RNN Inference
+ePrint,2021/500,2021,Order-C Secure Multiparty Computation for Highly Repetitive Circuits
+ePrint,2021/612,2021,Privacy-preserving Density-based Clustering
+ePrint,2021/654,2021,"Non-Interactive, Secure Verifiable Aggregation for Decentralized, Privacy-Preserving Learning"
+ePrint,2021/730,2021,Mystique: Efficient Conversions for Zero-Knowledge Proofs with Applications to Machine Learning
+ePrint,2021/733,2021,GenoPPML – a framework for genomic privacy-preserving machine learning
+ePrint,2021/736,2021,Adam in Private: Secure and Fast Training of Deep Neural Networks with Adaptive Moment Estimation
+ePrint,2021/759,2021,Cerebro: A Platform for Multi-Party Cryptographic Collaborative Learning
+ePrint,2021/768,2021,Privacy-Preserving Decision Trees Training and Prediction
+ePrint,2021/783,2021,Privacy-Preserving Machine Learning with Fully Homomorphic Encryption for Deep Neural Network
+ePrint,2021/825,2021,Balancing Quality and Efficiency in Private Clustering with Affinity Propagation
+ePrint,2021/835,2021,"Practical, Label Private Deep Learning Training based on Secure Multiparty Computation and Differential Privacy"
+ePrint,2021/857,2021,Secure Computation for G-Module and its Applications
+ePrint,2021/914,2021,Principal Component Analysis using CKKS Homomorphic Encryption Scheme
+ePrint,2021/1040,2021,MUSE: Secure Inference Resilient to Malicious Clients
+ePrint,2021/1100,2021,REDsec: Running Encrypted Discretized Neural Networks in Seconds
+ePrint,2021/1284,2021,APAS: Application-Specific Accelerators for RLWE-based Homomorphic Linear Transformations
+ePrint,2021/1337,2021,Large-Precision Homomorphic Sign Evaluation using FHEW/TFHE Bootstrapping
+ePrint,2021/1390,2021,UC Secure Private Branching Program and Decision Tree Evaluation
+ePrint,2021/1414,2021,Exploring Feature Selection Scenarios for Deep Learning-based Side-Channel Analysis
+ePrint,2021/1448,2021,Secure Featurization and Applications to Secure Phishing Detection
+ePrint,2021/1517,2021,HOLMES: Efficient Distribution Testing for Secure Collaborative Learning
+ePrint,2021/1538,2021,SIMC: ML Inference Secure Against Malicious Clients at Semi-Honest Cost
+ePrint,2021/1603,2021,CHEX-MIX: Combining Homomorphic Encryption with Trusted Execution Environments for Two-party Oblivious Inference in the Cloud
+ePrint,2021/1642,2021,SecNDP: Secure Near-Data Processing with Untrusted Memory
+ePrint,2021/1688,2021,Low-Complexity Deep Convolutional Neural Networks on Fully Homomorphic Encryption Using Multiplexed Parallel Convolutions
+ePrint,2022/067,2022,Parallel Operations over TFHE-Encrypted Multi-Digit Integers
+ePrint,2022/149,2022,Putting up the swiss army knife of homomorphic calculations by means of TFHE functional bootstrapping
+ePrint,2022/180,2022,Towards Globally Optimized Hybrid Homomorphic Encryption - Featuring the Elisabeth Stream Cipher
+ePrint,2022/186,2022,Overflow-detectable Floating-point Fully Homomorphic Encryption
+ePrint,2022/202,2022,Through the Looking-Glass: Benchmarking Secure Multi-Party Computation Comparisons for ReLU's
+ePrint,2022/207,2022,Cheetah: Lean and Fast Secure Two-Party Deep Neural Network Inference
+ePrint,2022/295,2022,Quantum Proofs of Deletion for Learning with Errors
+ePrint,2022/322,2022,SecFloat: Accurate Floating-Point meets Secure 2-Party Computation
+ePrint,2022/423,2022,Polynomial Approximation of Inverse sqrt Function for FHE
+ePrint,2022/471,2022,Breaking Masked Implementations of the Clyde-Cipher by Means of Side-Channel Analysis - A Report on the CHES Challenge Side-Channel Contest 2020
+ePrint,2022/482,2022,cuFE: High Performance Privacy Preserving Support Vector Machine with Inner-Product Functional Encryption
+ePrint,2022/532,2022,Rotation Key Reduction for Client-Server Systems of Deep Neural Network on Fully Homomorphic Encryption
+ePrint,2022/675,2022,MPClan: Protocol Suite for Privacy-Conscious Computations
+ePrint,2022/757,2022,SortingHat: Efficient Private Decision Tree Evaluation via Homomorphic Encryption and Transciphering
+ePrint,2022/793,2022,LLAMA: A Low Latency Math Library for Secure Inference
+ePrint,2022/826,2022,Pika: Secure Computation using Function Secret Sharing over Rings
+ePrint,2022/892,2022,Piranha: A GPU Platform for Secure Computation
+ePrint,2022/899,2022,"Deep Learning-Based Medical Diagnostic Services: A Secure, Lightweight, and Accurate Realization"
+ePrint,2022/936,2022,PROBONITE : PRivate One-Branch-Only Non-Interactive decision Tree Evaluation
+ePrint,2022/1023,2022,SIM: Secure Interval Membership Testing and Applications to Secure Comparison
+ePrint,2022/1087,2022,I Know What Your Layers Did: Layer-wise Explainability of Deep Learning Side-channel Analysis
+ePrint,2022/1118,2022,PentaGOD: Stepping beyond Traditional GOD with Five Parties
+ePrint,2022/1200,2022,SEEK: model extraction attack against hybrid secure inference protocols
+ePrint,2022/1207,2022,Attaining GOD Beyond Honest Majority With Friends and Foes
+ePrint,2022/1483,2022,Towards Practical Secure Neural Network Inference: The Journey So Far and the Road Ahead
+ePrint,2022/1532,2022,Dynamic Decentralized Functional Encryption with Strong Security
+ePrint,2022/1602,2022,"Survey on Fully Homomorphic Encryption, Theory, and Applications"
+ePrint,2022/1688,2022,Funshade: Function Secret Sharing for Two-Party Secure Thresholded Distance Evaluation
+ePrint,2022/1766,2022,Systematically Quantifying Cryptanalytic Non-Linearities in Strong PUFs
+ePrint,2023/001,2023,"Time is money, friend! Timing Side-channel Attack against Garbled Circuit Constructions"
+ePrint,2023/060,2023,Silph: A Framework for Scalable and Accurate Generation of Hybrid MPC Protocols
+ePrint,2023/073,2023,FssNN: Communication-Efficient Secure Neural Network Training via Function Secret Sharing
+ePrint,2023/100,2023,Meteor: Improved Secure 3-Party Neural Network Inference with Reducing Online Communication Costs
+ePrint,2023/149,2023,Demystifying Bootstrapping in Fully Homomorphic Encryption
+ePrint,2023/162,2023,AutoFHE: Automated Adaption of CNNs for Efficient Evaluation over FHE
+ePrint,2023/359,2023,Convolutions in Overdrive: Maliciously Secure Convolutions for MPC
+ePrint,2023/442,2023,Non-interactive privacy-preserving naive Bayes classifier using homomorphic encryption
+ePrint,2023/467,2023,Secure Floating-Point Training
+ePrint,2023/493,2023,Force: Highly Efficient Four-Party Privacy-Preserving Machine Learning on GPU
+ePrint,2023/499,2023,FLUTE: Fast and Secure Lookup Table Evaluations (Full Version)
+ePrint,2023/503,2023,Neural Network Quantisation for Faster Homomorphic Encryption
+ePrint,2023/568,2023,Enhancing the Privacy of Machine Learning via faster arithmetic over Torus FHE
+ePrint,2023/593,2023,Implementing and Optimizing Matrix Triples with Homomorphic Encryption
+ePrint,2023/632,2023,Batch Inference on Deep Convolutional Neural Networks With Fully Homomorphic Encryption Using Channel-By-Channel Convolutions
+ePrint,2023/647,2023,Efficient FHE-based Privacy-Enhanced Neural Network for AI-as-a-Service
+ePrint,2023/804,2023,Falkor: Federated Learning Secure Aggregation Powered by AES-CTR GPU Implementation
+ePrint,2023/810,2023,MAPLE: MArkov Process Leakage attacks on Encrypted Search
+ePrint,2023/909,2023,Efficient 3PC for Binary Circuits with Application to Maliciously-Secure DNN Inference
+ePrint,2023/1010,2023,End-to-end Privacy Preserving Training and Inference for Air Pollution Forecasting with Data from Rival Fleets
+ePrint,2023/1040,2023,E2E near-standard and practical authenticated transciphering
+ePrint,2023/1128,2023,Leaking Secrets in Homomorphic Encryption with Side-Channel Attacks
+ePrint,2023/1159,2023,Semi-Honest 2-Party Faithful Truncation from Two-Bit Extraction
+ePrint,2023/1190,2023,REED: Chiplet-Based Accelerator for Fully Homomorphic Encryption
+ePrint,2023/1219,2023,A Note on “Secure Quantized Training for Deep Learning”
+ePrint,2023/1252,2023,Towards Private Deep Learning-based Side-Channel Analysis using Homomorphic Encryption
+ePrint,2023/1269,2023,SIGMA: Secure GPT Inference with Function Secret Sharing
+ePrint,2023/1307,2023,Constant-Round Private Decision Tree Evaluation for Secret Shared Data
+ePrint,2023/1310,2023,FHEDA: Efficient Circuit Synthesis with Reduced Bootstrapping for Torus FHE
+ePrint,2023/1320,2023,Practical Privacy-Preserving Machine Learning using Fully Homomorphic Encryption
+ePrint,2023/1354,2023,Privacy Preserving Feature Selection for Sparse Linear Regression
+ePrint,2023/1382,2023,HELM: Navigating Homomorphic Encryption through Gates and Lookup Tables
+ePrint,2023/1428,2023,XNET: A Real-Time Uniﬁed Secure Inference Framework Using Homomorphic Encryption
+ePrint,2023/1462,2023,High-precision RNS-CKKS on fixed but smaller word-size architectures: theory and application
+ePrint,2023/1544,2023,Arithmetic PCA for Encrypted Data
+ePrint,2023/1644,2023,An End-to-End Framework for Private DGA Detection as a Service
+ePrint,2023/1665,2023,Model Stealing Attacks On FHE-based Privacy-Preserving Machine Learning through Adversarial Examples
+ePrint,2023/1678,2023,BumbleBee: Secure Two-party Inference Framework for Large Transformers
+ePrint,2023/1684,2023,Nomadic: Normalising Maliciously-Secure Distance with Cosine Similarity for Two-Party Biometric Authentication
+ePrint,2023/1744,2023,Don't Eject the Impostor: Fast Three-Party Computation With a Known Cheater (Full Version)
+ePrint,2023/1807,2023,Entrada to Secure Graph Convolutional Networks
+ePrint,2023/1859,2023,XorSHAP: Privacy-Preserving Explainable AI for Decision Tree Models
+ePrint,2023/1863,2023,Efficient Secure Multiparty Computation for Multidimensional Arithmetics and Its Application in Privacy-Preserving Biometric Identification
+ePrint,2023/1890,2023,Lightning Fast Secure Comparison for 3PC PPML
+ePrint,2023/1893,2023,"BOLT: Privacy-Preserving, Accurate and Efficient Inference for Transformers"
+ePrint,2023/1912,2023,Dishonest Majority Multiparty Computation over Matrix Rings
+ePrint,2023/1917,2023,Regularized PolyKervNets: Optimizing Expressiveness and Efficiency for Private Inference in Deep Neural Networks
+ePrint,2023/1918,2023,FANNG-MPC: Framework for Artificial Neural Networks and Generic MPC
+ePrint,2024/005,2024,The Multiple Millionaires' Problem: New Algorithmic Approaches and Protocols
+ePrint,2024/032,2024,Verifiable FHE via Lattice-based SNARKs
+ePrint,2024/118,2024,Data Privacy Made Easy: Enhancing Applications with Homomorphic Encryption
+ePrint,2024/203,2024,Application-Aware Approximate Homomorphic Encryption: Configuring FHE for Practical Use
+ePrint,2024/369,2024,Garbled Circuit Lookup Tables with Logarithmic Number of Ciphertexts
+ePrint,2024/424,2024,Revisiting the Security of Approximate FHE with Noise-Flooding Countermeasures
+ePrint,2024/460,2024,Encrypted Image Classification with Low Memory Footprint using Fully Homomorphic Encryption
+ePrint,2024/506,2024,A Decentralized Federated Learning using Reputation
+ePrint,2024/529,2024,Fully Homomorphic Training and Inference on Binary Decision Tree and Random Forest
+ePrint,2024/535,2024,NodeGuard: A Highly Efficient Two-Party Computation Framework for Training Large-Scale Gradient Boosting Decision Tree
+ePrint,2024/537,2024,Confidential and Verifiable Machine Learning Delegations on the Cloud
+ePrint,2024/542,2024,Breaking Bicoptor from S$\&$P 2023 Based on Practical Secret Recovery Attack
+ePrint,2024/559,2024,Convolution-Friendly Image Compression with FHE
+ePrint,2024/560,2024,Two-Party Decision Tree Training from Updatable Order-Revealing Encryption
+ePrint,2024/612,2024,FHERMA: Building the Open-Source FHE Components Library for Practical Use
+ePrint,2024/744,2024,An NVMe-based Secure Computing Platform with FPGA-based TFHE Accelerator
+ePrint,2024/764,2024,Decentralized Multi-Client Functional Encryption with Strong Security
+ePrint,2024/849,2024,"Fast, Large Scale Dimensionality Reduction Schemes Based on CKKS"
+ePrint,2024/883,2024,Low-Latency Linear Transformations with Small Key Transmission for Private Neural Network on Homomorphic Encryption
+ePrint,2024/949,2024,Efficient 2PC for Constant Round Secure Equality Testing and Comparison
+ePrint,2024/980,2024,FaultyGarble: Fault Attack on Secure Multiparty Neural Network Inference
+ePrint,2024/991,2024,Leveled Homomorphic Encryption Schemes for Homomorphic Encryption Standard
+ePrint,2024/1001,2024,Guidance for Efficient Selection of Secure Parameters for Fully Homomorphic Encryption
+ePrint,2024/1010,2024,FSSiBNN: FSS-based Secure Binarized Neural Network Inference with Free Bitwidth Conversion
+ePrint,2024/1026,2024,MaSTer: Maliciously Secure Truncation for Replicated Secret Sharing without Pre-Processing
+ePrint,2024/1031,2024,SACfe: Secure Access Control in Functional Encryption with Unbounded Data
+ePrint,2024/1047,2024,Improved Multi-Party Fixed-Point Multiplication
+ePrint,2024/1059,2024,HEProfiler: An In-Depth Profiler of Approximate Homomorphic Encryption Libraries
+ePrint,2024/1062,2024,Compact Key Function Secret Sharing with Non-linear Decoder
+ePrint,2024/1087,2024,Tyche: Probabilistic Selection over Encrypted Data for Generative Language Models
+ePrint,2024/1093,2024,ROTL: Faster Lookup Table Evaluation
+ePrint,2024/1099,2024,FHE-MENNs: Opportunities and Pitfalls for Accelerating Fully Homomorphic Private Inference with Multi-Exit Neural Networks
+ePrint,2024/1127,2024,Curl: Private LLMs through Wavelet-Encoded Look-Up Tables
+ePrint,2024/1190,2024,Efficient Two-Party Secure Aggregation via Incremental Distributed Point Function
+ePrint,2024/1196,2024,Client-Aided Privacy-Preserving Machine Learning
+ePrint,2024/1231,2024,A Composable View of Homomorphic Encryption and Authenticator
+ePrint,2024/1284,2024,Plaintext-Ciphertext Matrix Multiplication and FHE Bootstrapping: Fast and Fused
+ePrint,2024/1370,2024,ML based Improved Differential Distinguisher with High Accuracy: Application to GIFT-128 and ASCON
+ePrint,2024/1371,2024,PIGEON: A High Throughput Framework for Private Inference of Neural Networks using Secure Multiparty Computation
+ePrint,2024/1429,2024,Powerformer: Efficient and High-Accuracy Privacy-Preserving Language Model with Homomorphic Encryption
+ePrint,2024/1471,2024,Communication Efficient Secure and Private Multi-Party Deep Learning
+ePrint,2024/1502,2024,MatriGear: Accelerating Authenticated Matrix Triple Generation with Scalable Prime Fields via Optimized HE Packing
+ePrint,2024/1523,2024,Functional Adaptor Signatures: Beyond All-or-Nothing Blockchain-based Payments
+ePrint,2024/1611,2024,Rhombus: Fast Homomorphic Matrix-Vector Multiplication for Secure Two-Party Inference
+ePrint,2024/1675,2024,Testing Robustness of Homomorphically Encrypted Split Model LLMs
+ePrint,2024/1730,2024,Secure and Efficient Outsourced Matrix Multiplication with Homomorphic Encryption
+ePrint,2024/1753,2024,HTCNN: High-Throughput Batch CNN Inference with Homomorphic Encryption
+ePrint,2024/1774,2024,PANTHER: Private Approximate Nearest Neighbor Search in the Single Server Setting
+ePrint,2024/1797,2024,FLock: Robust and Privacy-Preserving Federated Learning based on Practical Blockchain State Channels
+ePrint,2024/1833,2024,Private Neural Network Training with Packed Secret Sharing
+ePrint,2024/1851,2024,Secure Transformer-Based Neural Network Inference for Protein Sequence Classification
+ePrint,2024/1859,2024,Non-interactive Fully Encrypted Machine Learning Protocol for Inference
+ePrint,2024/1881,2024,THOR: Secure Transformer Inference with Homomorphic Encryption
+ePrint,2024/1895,2024,A Tool for Fast and Secure LWE Parameter Selection: the FHE case
+ePrint,2024/1919,2024,PASTA on Edge: Cryptoprocessor for Hybrid Homomorphic Encryption
+ePrint,2024/1948,2024,ARK: Adaptive Rotation Key Management for Fully Homomorphic Encryption Targeting Memory Efficient Deep Learning Inference
+ePrint,2024/1953,2024,Truncation Untangled: Scaling Fixed-Point Arithmetic for Privacy-Preserving Machine Learning to Large Models and Datasets
+ePrint,2024/2082,2024,ClusterGuard: Secure Clustered Aggregation for Federated Learning with Robustness
+ePrint,2025/029,2025,Highly Efficient Server-Aided Multiparty Subfield VOLE Distribution Protocol
+ePrint,2025/048,2025,ABLE: Optimizing Mixed Arithmetic and Boolean Garbled Circuit
+ePrint,2025/211,2025,Prior-Based Label Differential Privacy via Secure Two-Party Computation
+ePrint,2025/257,2025,TFHE Gets Real: an Efficient and Flexible Homomorphic Floating-Point Arithmetic
+ePrint,2025/331,2025,Private Multi-Party Neural Network Training over $\mathbb{Z}_{2^k}$ via Galois Rings
+ePrint,2025/347,2025,Helix: Scalable Multi-Party Machine Learning Inference against Malicious Adversaries
+ePrint,2025/371,2025,Functional Oblivious Transfer with Applications in Privacy-Preserving Machine Learning
+ePrint,2025/382,2025,On the Security and Privacy of CKKS-based Homomorphic Evaluation Protocols
+ePrint,2025/417,2025,Evaluation of Privacy-aware Support Vector Machine (SVM) Learning using Homomorphic Encryption
+ePrint,2025/460,2025,Achieving Data Reconstruction Hardness and Efficient Computation in Multiparty Minimax Training
+ePrint,2025/487,2025,webSPDZ: Versatile MPC on the Web
+ePrint,2025/653,2025,Fission: Distributed Privacy-Preserving Large Language Model Inference
+ePrint,2025/713,2025,LOHEN: Layer-wise Optimizations for Neural Network Inferences over Encrypted Data with High Performance or Accuracy
+ePrint,2025/716,2025,Shark: Actively Secure Inference using Function Secret Sharing
+ePrint,2025/768,2025,Incompleteness in Number-Theoretic Transforms: New Tradeoffs and Faster Lattice-Based Cryptographic Applications
+ePrint,2025/773,2025,Exploring Adversarial Attacks on the MaSTer Truncation Protocol
+ePrint,2025/786,2025,Robust and Verifiable MPC with Applications to Linear Machine Learning Inference
+ePrint,2025/791,2025,Analysis of One Privacy-Preserving Electricity Data Classification Scheme Based on CNN Model With Fully Homomorphism
+ePrint,2025/919,2025,Rep3 Reloaded: On the Cost of Function-Dependent Preprocessing in Semi-Honest 3PC with Honest Majority
+ePrint,2025/956,2025,LEAF: A Low-Latency Evaluation Architecture for Feedforward Block in Privacy-Preserving Transformer Inference
+ePrint,2025/972,2025,"Generalized BGV, BFV, and CKKS for Homomorphic Encryption over Matrix Rings"
+ePrint,2025/991,2025,MOAI: Module-Optimizing Architecture for Non-Interactive Secure Transformer Inference
+ePrint,2025/1002,2025,"Cool + Cruel = Dual, and New Benchmarks for Sparse LWE"
+ePrint,2025/1025,2025,Secure Noise Sampling for Differentially Private Collaborative Learning
+ePrint,2025/1063,2025,MIZAR: Boosting Secure Three-Party Deep Learning with Co-Designed Sign-Bit Extraction and GPU Acceleration
+ePrint,2025/1096,2025,CuFDFB: Fast and Private Computation on Non-Linear Functions Using FHE
+ePrint,2025/1111,2025,SEAF: Secure Evaluation on Activation Functions with Dynamic Precision for Secure Two-Party Inference
+ePrint,2025/1200,2025,Tricycle: Private Transformer Inference with Tricyclic Encodings
+ePrint,2025/1251,2025,Black Box to Blueprint: Visualizing Leakage Propagation in Deep Learning Models for SCA
+ePrint,2025/1272,2025,EinHops: Einsum Notation for Expressive Homomorphic Operations on RNS-CKKS Tensors
+ePrint,2025/1289,2025,AlphaFL: Secure Aggregation with Malicious$^2$ Security for Federated Learning against Dishonest Majority
+ePrint,2025/1298,2025,OverModRaise: Reducing Modulus Consumption of CKKS Bootstrapping
+ePrint,2025/1310,2025,A Comprehensive Survey of Privacy-Preserving Decision Trees Based on Homomorphic Encryption
+ePrint,2025/1315,2025,NetAdapt: Network-Adaptive Hybrid Protocol Assignment for PPML
+ePrint,2025/1317,2025,FunBic-CCA: Function Secret Sharing for Biclusterings Applied to Cheng and Church Algorithm (Extended Version)
+ePrint,2025/1367,2025,Encrypted Matrix Multiplication Using 3-Dimensional Rotations
+ePrint,2025/1409,2025,Oblivious Exact (Un)Learning of Extremely Randomized Trees
+ePrint,2025/1451,2025,MUSE-VFL: Multi-party Unified System for Private and Communication Efficient Backpropagation in Vertical Federated Learning
+ePrint,2025/1468,2025,Privacy-Preserving Machine Learning on Web Browsing for Public Opinion
+ePrint,2025/1510,2025,Mosformer: Maliciously Secure Three-Party Inference Framework for Large Transformers
+ePrint,2025/1515,2025,Privacy-Preserving Federated Inference for Genomic Analysis with Homomorphic Encryption
+ePrint,2025/1534,2025,RBOOT: Accelerating Homomorphic Neural Network Inference by Fusing ReLU within Bootstrapping
+ePrint,2025/1537,2025,Privacy-Preserving Two-Party RBF Kernel SVM Training Based on Neat and Accurate Secure Exponentiation
+ePrint,2025/1551,2025,M&M: Secure Two-Party Machine Learning through Efficient Modulus Conversion and Mixed-Mode Protocols (Full Version)
+ePrint,2025/1591,2025,HE-SecureNet: An Efficient and Usable Framework for Model Training via Homomorphic Encryption
+ePrint,2025/1679,2025,SoK: Connecting the Dots in Privacy-Preserving ML - Systematization of MPC Protocols and Conversions Between Secret Sharing Schemes
+ePrint,2025/1684,2025,FHEMaLe: Framework for Homomorphic Encrypted Machine Learning
+ePrint,2025/1704,2025,Data Anonymisation with the Density Matrix Classifier
+ePrint,2025/1729,2025,GuardianMPC: Backdoor-resilient Neural Network Computation
+ePrint,2025/1781,2025,High-Throughput Universally Composable Threshold FHE Decryption
+ePrint,2025/1805,2025,DDH-based schemes for multi-party Function Secret Sharing
+ePrint,2025/1899,2025,FeatureFence: A Regularization Approach for Energy-Efficient Secure Inference on Edge NPUs
+ePrint,2025/1937,2025,Noisy Function Secret Sharing and its applications to Differentially Private computations
+ePrint,2025/1957,2025,Fast Batch Matrix Multiplication in Ciphertexts
+ePrint,2025/2023,2025,Select-Then-Compute: Encrypted Label Selection and Analytics over Distributed Datasets using FHE
+ePrint,2025/2174,2025,LIME: High-Performance Private Inference with Lightweight Model and Batch Encryption
+ePrint,2025/2188,2025,ALIOTH: An Efficient and Secure Weight-of-Evidence Framework for Privacy-Preserving Data Processing
+ePrint,2025/2271,2025,ARION: Attention-Optimized Transformer Inference on Encrypted Data
+ePrint,2025/2287,2025,MIOPE: A Modular framework for Input and Output Privacy in Ensemble inference
+ePrint,2025/2298,2025,ALKAID: Accelerating Three-Party Boolean Circuits by Mixing Correlations and Redundancy (Full Version)
+ePrint,2025/2318,2025,Hyperion: Private Token Sampling with Homomorphic Encryption
+ePrint,2025/2324,2025,"SHAFT: Secure, Handy, Accurate, and Fast Transformer Inference"
+ePrint,2026/038,2026,Scalable Honest-majority MPC for Machine Learning from Mixed Secret Sharings
+ePrint,2026/046,2026,Euston: Efficient and User-Friendly Secure Transformer Inference with Non-Interactivity
+ePrint,2026/047,2026,SoK of Private Deep Neural Network Inference with Approximate Fully Homomorphic Encryption
+ePrint,2026/105,2026,"Privacy-Preserving LLM Inference in Practice: A Comparative Survey of Techniques, Trade-Offs, and Deployability"
+ePrint,2026/174,2026,STIP: Efficient and Secure Non-Interactive Transformer Inference via Compact Packing
+ePrint,2026/183,2026,Benchmarking Secure Multiparty Computation Frameworks for Real-World Workloads in Diverse Network Settings
+ePrint,2026/198,2026,ELLMo: Packing- and Depth-Aware Encrypted Transformer Inference
+ePrint,2026/213,2026,Orbit: Optimizing Rescale and Bootstrap Placement with Integer Linear Programming Techniques for Secure Inference
+ePrint,2026/216,2026,ECHO: Efficient Covertly-Secure Three-party Computation with Applications to Private Machine Learning
+ePrint,2026/231,2026,RAGtime-PIANO: Efficient Secure Remote RAG
+ePrint,2026/324,2026,FLiPD: Privacy-Preserving Federated Learning via Multi-Party Computation and Differential Privacy
+ePrint,2026/416,2026,An Ultra-Robust Privacy Preserving Scheme for Federated Learning using Distributed Homomorphic Encryption
+ePrint,2026/418,2026,A White-Box Bootstrapping Approach for High Precision Comparison Over Homomorphic Encryption
+ePrint,2026/450,2026,A unified toolkit for advanced arithmetic in FHE
+ePrint,2026/503,2026,SwiftSNNI: Optimized Scheduling for Secure Neural Network Inference (SNNI) on Multi-Core Systems
+ePrint,2026/510,2026,FHorgEt: A Cryptographic Solution for Secure Machine Unlearning
+ePrint,2026/515,2026,Privacy at your Fingertips: Enabling Rapid Client-Side Operations in Fully Homomorphic Encryption
+ePrint,2026/556,2026,TP-NTT: Batch NTT Hardware with Application to Relinearization
+ePrint,2026/750,2026,MCU: Algebraic and Transcendental Function Evaluation in MPC without Preprocessing
+ePrint,2026/765,2026,MBU: Scalable and Constant-Round Evaluation of Non-linear Functions in Standard MPC Setting
+ePrint,2026/808,2026,Efficient Two-Online-Round Secure Comparison in the Plain Model
+ePrint,2026/810,2026,Accelerating TFHE: Scalable Multiplication Algorithms and Efficient Carry Handling
+ePrint,2026/811,2026,Low-Depth Bootstrapping for Matrix-Native FHE
+ePrint,2026/853,2026,Faster Bootstrapping for Fully Homomorphic Encryption over Mixed-Radix Cyclotomic Ring
+ePrint,2026/932,2026,Zephyr: GPU-Efficient Homomorphic Encryption for Privacy-Preserving Transformer Inference
+ePrint,2026/935,2026,SoK: Private LLM Inference using Approximate Homomorphic Encryption
+ePrint,2026/936,2026,Efficient and Privacy-preserving Outsourced Training of Decision Tree Models Based on (Leveled) Fully Homomorphic Encryption
+ePrint,2026/944,2026,On MPC-friendly Softmax
+ePrint,2026/1033,2026,A New Construction Method for More Efficient Quadratic One-Time Noisy Multi-Client Functional Encryption Schemes
+ePrint,2026/1091,2026,Practical Homomorphic LSTM via Programmable Bootstrapping
+ePrint,2026/1105,2026,Dishonest Majority Multi-Party Arithmetic Garbling with Constant Rate
+ePrint,2026/1124,2026,New Constructions of Functional Adaptor Signatures: Broader Functions and Improved Efficiency
+ePrint,2026/1212,2026,SecLoRA: Secure Aggregation of Low-Rank Matrix Products via Functional Encryption
+ePrint,2026/1237,2026,SING: Improving the Efficiency of MPC Protocol Assignment using Graph Neural Networks
+ePrint,2026/1255,2026,Bootstrapping is All You Need: Secure Transformer Inference via Improved CKKS Functional Bootstrapping
+ePrint,2026/1263,2026,LCPDTE: Low-Complexity Private Decision Tree Evaluation over Homomorphic Encryption
+ePrint,2026/1279,2026,BootNet: Homomorphic CNN Inference with Convolution and ReLU Fused in Bootstrapping
+ePrint,2026/1302,2026,TRIP: Thresholding in Regression with Input Privacy
+ePrint,2026/1340,2026,Generalized Batched Decomposition Key-Switching for CKKS
+ePrint,2026/1381,2026,PriFT: Private Fine-Tuning using off-the-shelf MPC and HE libraries
+ePrint,2026/1390,2026,A Separation Principle for Lookup-Based zkML: Activation-Function Structure Cannot Reduce Per-Lookup Proving Cost
+ePrint,2026/1399,2026,CHIP: Efficient Homomorphic Encryption-Based CNN Batch Inference Using Channel-Interleaved Packing with Small Rotation Key Set
+ePrint,2026/1442,2026,CoSecRAG: Efficient Vector Similarity Search with Database and Query Privacy for RAG
+ePrint,2026/1443,2026,SENTRA:Privacy-Preserving Training in Outsourced Cloud Environments
+ePrint,2026/1472,2026,"Vordr: Verifiable, Scalable and Anonymous Remote Attestation for Confidential Virtual Machines"
+ePrint,2026/1487,2026,LightShark: Actively Secure Machine-Learning Inference Based on Lightweight Authenticated Distributed Comparison Function
+ePrint,2026/1502,2026,Efficient Privacy-Preserving LSTM Inference on Encrypted Sequential Data
+ePrint,2026/1517,2026,ConvertInput-Free Vector Homomorphic Secret Sharing and Its Applications
+ePrint,2026/1527,2026,Shuffling is Not Enough: Breaking Permutation-Based Model Confidentiality in Hybrid FHE Inference
+ePrint,2026/1544,2026,SoK: Confidential Transformer Inference and Retrieval-Augmented Generation
+ePrint,2026/1551,2026,Fine-Grained and Runtime-Configurable Precision for Exact FHE Inference
