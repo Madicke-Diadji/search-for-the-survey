@@ -1,34 +1,36 @@
 #!/usr/bin/env python3
 """
-Détection, sans IA, des améliorations annoncées dans le RÉSUMÉ et la CONCLUSION.
+Detect claimed improvements in abstracts and conclusions using fixed rules.
 
-Question posée à chaque article : annonce-t-il un gain par rapport à un framework
-du corpus, ou à un système classé dans le top N du classement par pertinence ?
-Règle : une même phrase contient (a) le nom d'un de ces systèmes, écrit comme dans
-son titre (respect de la casse), et (b) un marqueur de gain (outperform, speedup,
-« × », faster than, reduces latency/communication, improves accuracy, ...).
-L'article ne peut pas « s'améliorer » sur lui-même : son propre nom est ignoré.
+For each paper, look for a claimed gain over a framework in the corpus or a
+system in the top N of the relevance ranking. A single sentence must contain
+the name of one of these systems, matching its capitalization in the title,
+and a gain marker, such as "outperform", "speedup", "×", "faster than",
+"reduces latency/communication", or "improves accuracy".
+The paper's own system name is excluded.
 
-Étapes :
-  telecharger  arXiv et IACR ePrint (accès ouvert) : PDF des notices classées.
-               Débit limité (3 s par fichier, comme le demande arXiv) ; reprise possible.
-  extraire     pour chaque PDF du dossier pdf/ : texte de la section de conclusion
-               (« Conclusion(s) », « Concluding Remarks », « Discussion and Conclusion »,
-               jusqu'aux références ou aux remerciements).
-  detecter     cherche les phrases d'amélioration dans le résumé et la conclusion.
-  tout         les trois.
+Steps
+  telecharger  Download PDFs of ranked records from arXiv and IACR ePrint.
+               Downloads are resumable and spaced 3 seconds apart, as
+               requested by arXiv.
+  extraire     Extract each conclusion from the PDFs in pdf/. Recognized
+               headings include "Conclusion(s)", "Concluding Remarks", and
+               "Discussion and Conclusion". Extraction stops at the
+               references or acknowledgments.
+  detecter     Find improvement claims in the abstract and conclusion.
+  tout         Run all three steps.
 
-Articles payants (IEEE, ScienceDirect) : le script ne les télécharge PAS (les conditions
-d'utilisation des éditeurs l'interdisent en masse). Pour en inclure, enregistrez
-vous-même leur PDF dans pdf/ sous le nom <source>_<identifiant>.pdf, par exemple
-pdf/IEEE Xplore_10235511.pdf ; la liste des fichiers attendus pour le top N est écrite
-dans pdf_a_ajouter_a_la_main.txt.
+For paywalled papers from IEEE or ScienceDirect, the publishers' terms
+prohibit bulk downloading. To include a paper manually, save its PDF as
+pdf/<source>_<identifiant>.pdf, for example pdf/IEEE Xplore_10235511.pdf.
+The expected filenames for the top N are listed in pdf_a_ajouter_a_la_main.txt.
 
-Entrées : classement_fusion.csv (sortie de fusion.py), validation_corpus.csv
-Sorties : ameliorations.csv (une ligne par article : systèmes « battus » et phrases
-          citées, pour vérification), journal_ameliorations.txt
-Usage   : python3 ameliorations.py tout --top 200
-Dépendance : pypdf (pip install pypdf).
+Inputs    classement_fusion.csv (from fusion.py), validation_corpus.csv
+Outputs   ameliorations.csv (one row per paper with the systems claimed to
+          be outperformed and the exact sentences for review)
+          journal_ameliorations.txt
+Usage     python3 ameliorations.py tout --top 200
+Requires  pypdf (pip install pypdf)
 """
 import argparse, csv, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone
@@ -42,12 +44,12 @@ def log(m):
 def nom_fichier(source, ident):
     return os.path.join("pdf", f"{source}_{ident.replace('/', '-')}.pdf")
 
-# --------------------------------------------------------------------------- noms
+# --------------------------------------------------------------------------- names
 NOM_TITRE = re.compile(r"^\s*([A-Za-z][A-Za-z0-9\-\+\.]{1,24})\s*:")
 AMBIGUS = {"Force", "Hawk", "Primer", "Octopus", "Shark", "Comet", "Panther", "Iron", "Sigma",
            "Puma", "Falcon", "Cheetah", "Phoenix", "Sphinx", "Ditto", "Zephyr", "Glyph", "Muse"}
-# Les noms ambigus sont gardés, mais seulement écrits avec la casse exacte du titre
-# et dans une phrase qui contient un marqueur de gain : « Cheetah » seul ne suffit pas.
+# Keep ambiguous names only if they match the title's capitalization and
+# appear in a sentence with a gain marker, even for names such as Cheetah.
 
 def systemes(rows, top, corpus_noms):
     noms = {}
@@ -92,9 +94,9 @@ def url_pdf(source, ident):
     return None
 
 def telecharger(rows, top, contact, sources):
-    """Télécharge les PDF en accès ouvert. Si une source refuse l'accès (403) ou limite
-    le débit (429), le script cesse d'interroger CETTE source (sans contourner le blocage)
-    et continue avec les autres ; ses articles du top N passent dans la liste « à la main »."""
+    """Download open-access PDFs. If a source returns HTTP 403 or 429, stop
+    querying that source and continue with the others. Add its top-N papers
+    to the manual download list."""
     os.makedirs("pdf", exist_ok=True)
     bloquees, a_la_main = set(), []
     for r in rows:
@@ -144,7 +146,7 @@ def conclusion(pdf):
         return None
     m = None
     for m in TITRE_CONCL.finditer(txt):
-        pass                                   # dernière occurrence : la vraie conclusion
+        pass                                   # Use the last occurrence, which is the actual conclusion
     if not m:
         return ""
     reste = txt[m.end():]
@@ -157,7 +159,7 @@ def main():
     ap.add_argument("etape", choices=["telecharger", "extraire", "detecter", "tout"])
     ap.add_argument("--top", type=int, default=200)
     ap.add_argument("--contact", default="")
-    ap.add_argument("--sources", default="arXiv,ePrint", help="sources à télécharger, ex. arXiv")
+    ap.add_argument("--sources", default="arXiv,ePrint", help="comma-separated sources to download, e.g. arXiv")
     a = ap.parse_args()
     rows = list(csv.DictReader(open("classement_fusion.csv", encoding="utf-8")))
     resumes = {(r["source"], r["identifiant"]): r["resume"]

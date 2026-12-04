@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
 """
-Classement par pertinence (sans IA) des notices retenues par le filtre déterministe.
+Relevance ranking for records retained by deterministic screening.
 
-Signaux (aucun modèle de langage) :
-  1. ressemblance lexicale TF-IDF (titre + résumé) avec les frameworks du corpus :
-     moyenne des 5 plus fortes similarités cosinus ;
-  2. liens de citation avec le corpus (couplage Crossref / OpenCitations) ;
-  3. annonce d'amélioration : le résumé nomme un framework connu ET annonce un gain.
-Fusion : somme des rangs réciproques 1/(60 + rang) des signaux 1 et 2 (Reciprocal Rank
-Fusion, Cormack et al. 2009), + 1/61 si le signal 3 est présent.
-Règle de sauvegarde : retenu quel que soit son rang si liens >= 2 ET signal 3.
-Coupure : N premières notices, N fixé AVANT de regarder le résultat (défaut 200).
-Validation : chaque framework du corpus est classé sans se comparer à lui-même
-(TF-IDF) et avec ses liens calculés en le laissant de côté (validation_corpus.csv).
+Signals
+  1. TF-IDF similarity of titles and abstracts to corpus frameworks.
+     Use the mean of the five highest cosine similarities.
+  2. Citation links to the corpus, from Crossref and OpenCitations.
+  3. Claimed improvements over a known framework, using the abstract or the
+     abstract and conclusion when ameliorations.csv is available.
 
-Entrées : notices_qv.csv, couplage_candidats.csv, validation_corpus.csv, filtre_sans_ia.py
-Sorties : classement_fusion.csv, fusion_resume.txt
-Usage   : python3 fusion.py [N]
-Dépendances : numpy, scikit-learn.
+Reciprocal Rank Fusion (Cormack et al. 2009) sums 1/(60 + rank) for signals
+1 and 2. The current version keeps the top N records plus records that
+satisfy signal 3 at any rank. Set N before inspecting the ranking. The
+default is 200.
+For validation, exclude each corpus framework from its own TF-IDF comparison
+and calculate its citation links using leave-one-out data in validation_corpus.csv.
+
+Inputs    notices_qv.csv, couplage_candidats.csv, validation_corpus.csv, filtre_sans_ia.py
+Outputs   classement_fusion.csv, fusion_resume.txt
+Usage     python3 fusion.py [N]
+Requires  NumPy and scikit-learn
 """
 import csv, re, sys
 import numpy as np
@@ -29,7 +31,7 @@ K_TFIDF, RRF_C = 5, 60
 
 import os
 _src = list(csv.DictReader(open('notices_qv.csv', encoding='utf-8')))
-if os.path.exists('notices_dblp.csv'):      # notices DBLP dont Crossref fournit le résumé (resumes_dblp.py)
+if os.path.exists('notices_dblp.csv'):      # DBLP records with abstracts from Crossref (resumes_dblp.py)
     _dblp = [r for r in csv.DictReader(open('notices_dblp.csv', encoding='utf-8')) if r['resume']]
     print(f'Notices DBLP avec résumé ajoutées : {len(_dblp)}')
     _src += _dblp
@@ -42,12 +44,12 @@ X = vec.fit_transform([r['titre'] + '. ' + r['resume'] for r in rows])
 cidx = np.where(iscorp)[0]
 S = (X @ X[cidx].T).toarray()
 for j, i in enumerate(cidx):
-    S[i, j] = 0.0                                   # un framework ne se compare pas à lui-même
+    S[i, j] = 0.0                                   # Exclude each framework from comparison with itself
 tf = np.sort(S, axis=1)[:, -K_TFIDF:].mean(axis=1)
 noms = [rows[i]['cadre_du_corpus'] for i in cidx]
 proches = ['; '.join(noms[j] for j in np.argsort(-S[i])[:3]) for i in range(len(rows))]
 
-# 2. liens de citation
+# 2. Citation links
 cand = {(x['source'], x['identifiant']): x for x in csv.DictReader(open('couplage_candidats.csv', encoding='utf-8'))}
 val = {x['cadre']: x for x in csv.DictReader(open('validation_corpus.csv', encoding='utf-8'))}
 def liens(r):
@@ -58,7 +60,7 @@ def liens(r):
     return int(c.get('n_liens') or 0), '; '.join(x for x in (c.get('cite_corpus'), c.get('cite_par_corpus')) if x)
 L = np.array([liens(r)[0] for r in rows], dtype=float)
 
-# 3. annonce d'amélioration sur un framework connu nommé dans le résumé
+# 3. Claimed improvement over a known framework named in the abstract
 known = sorted({x['cadre'].replace(' (HE)', '') for x in val.values() if ' et al' not in x['cadre']} |
                {'Cheetah', 'CryptGPU', 'NEXUS', 'Orca', 'Piranha', 'SiRNN', 'LLAMA', 'XONN', 'DeepSecure',
                 'Trident', 'SWIFT', 'QUOTIENT', 'PUMA', 'BumbleBee', 'CrypTFlow2', 'Iron'})
@@ -70,20 +72,20 @@ for r in rows:
     m = sorted(set(pat.findall(r['resume'])))
     amel.append(', '.join(m) if m and imp.search(r['resume']) else '')
 import os
-if os.path.exists('ameliorations.csv'):      # signal 3 enrichi : résumé + conclusion (ameliorations.py)
+if os.path.exists('ameliorations.csv'):      # Signal 3 from the abstract and conclusion (ameliorations.py)
     am = {(x['source'], x['identifiant']): x for x in csv.DictReader(open('ameliorations.csv', encoding='utf-8'))}
     amel = [(am.get((r['source'], r['identifiant']), {}).get('battus_resume', '') + ' ' +
              am.get((r['source'], r['identifiant']), {}).get('battus_conclusion', '')).strip() for r in rows]
     print('Signal 3 lu dans ameliorations.csv (résumé + conclusion)')
 B = np.array([bool(a) for a in amel])
-BONUS = 0.0   # v3 : plus de bonus dans le score (il favorisait les travaux récents au détriment de la pertinence) ;
-              # les améliorations annoncées forment une liste séparée, réunie au top N
+BONUS = 0.0   # v3: The score omits the bonus, which favored recent work over relevance.
+              # The inclusion rule combines the claims list with the top N.
 
 def rangs(v):
     o = np.argsort(-v, kind='stable'); rk = np.empty(len(v)); rk[o] = np.arange(len(v)); return rk
 score = 1 / (RRF_C + rangs(tf)) + 1 / (RRF_C + rangs(L)) + BONUS * B / (RRF_C + 1)
 rk = rangs(score)
-sauvegarde = B   # v3 : toute notice qui annonce un gain sur un framework du corpus ou du top N est ajoutée
+sauvegarde = B   # v3: Include any record that claims a gain over a corpus or top-N framework
 retenu = (rk < N) | sauvegarde
 
 out = []

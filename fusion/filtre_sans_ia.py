@@ -1,28 +1,28 @@
 #!/usr/bin/env python3
 """
-Filtre déterministe (sans IA) des notices de la recherche de vérification QV.
+Deterministic screening of records from the QV verification search.
 
-Entrée  : notices_qv.csv (source, identifiant, annee, titre, resume, cadre_du_corpus)
-Sorties : filtre_decisions.csv  (une ligne par notice, avec le code et la règle appliquée)
-          filtre_resume.txt     (comptes par code, sensibilité sur les cadres du corpus)
+Input    notices_qv.csv (source, identifiant, annee, titre, resume, cadre_du_corpus)
+Outputs  filtre_decisions.csv (one row per record, with its decision code and rule)
+         filtre_resume.txt (counts by code and sensitivity on corpus frameworks)
 
-Les règles traduisent les critères d'éligibilité du §2.3. Elles s'appliquent dans
-l'ordre ; la première règle qui s'applique donne le code :
+The rules implement the eligibility criteria in Section 2.3. The first
+matching rule determines the code.
 
-  E0-survey      titre de synthèse (survey, review, SoK, overview, ...)
-  E0-FL          apprentissage fédéré (« federated » dans le titre, ou >= 2 fois dans le résumé)
-  E0-nocrypto    aucun terme du bloc cryptographique de QV (+ Paillier, FSS, MPC, SMPC, 4PC)
-  E0-nonneural   aucun terme neuronal, et soit un modèle non neuronal nommé, soit pas de
-                 « machine learning » (règle inclusive : le ML sans modèle nommé est gardé)
-  E1-noproposal  le résumé ne propose rien (pas de « we propose/present/design/... ») et
-                 le titre ne nomme pas de système (« Nom : ... »)
-  E2-noevaluation aucun marqueur d'évaluation dans le résumé
-  F              framework probable (retenu)
-  S              étude d'appui probable (retenu) : attaque, accélérateur, matériel, ...
+  E0-survey      Title indicates a review (survey, review, SoK, overview, etc.)
+  E0-FL          Federated learning ("federated" in the title or at least twice in the abstract)
+  E0-nocrypto    No term from the QV cryptography block, including Paillier, FSS, MPC, SMPC, and 4PC
+  E0-nonneural   No neural term and either a named non-neural model or no mention of
+                 "machine learning". The inclusive rule keeps ML with no named model.
+  E1-noproposal  The abstract lacks a proposal ("we propose/present/design/...") and
+                 the title names no system ("Name: ...").
+  E2-noevaluation  The abstract contains no evaluation marker.
+  F              Likely framework (retained)
+  S              Likely supporting study (retained), such as an attack,
+                 accelerator, or hardware study
 
-Les listes de termes sont fixées ci-dessous et publiées avec le script.
-La colonne cadre_du_corpus ne sert qu'au calcul de la sensibilité, jamais aux décisions.
-Bibliothèque standard de Python 3.8+ uniquement.
+The script defines the fixed term lists below. The cadre_du_corpus column is
+used only to calculate sensitivity. Requires Python 3.8+ and the standard library.
 """
 import csv, re, sys, unicodedata
 from collections import Counter

@@ -1,33 +1,34 @@
 #!/usr/bin/env python3
 """
-Snowballing automatisé par liens de citation avec le corpus (sans IA, déterministe).
+Automated snowballing using citation links to the corpus, with deterministic rules.
 
-Idée : un candidat appartient au cœur du domaine s'il cite plusieurs frameworks du
-corpus, ou s'il est cité par plusieurs d'entre eux. Le nombre total de citations
-et le prestige du lieu de publication n'interviennent pas.
+A candidate belongs to the core of the field if it cites several corpus
+frameworks or if several frameworks cite it. Total citation counts and
+publication venue prestige play no role.
 
-Entrées : corpus.csv (93 frameworks : cadre, titre, annee, doi éventuel)
-          candidats.csv (1 450 notices retenues par le filtre sans IA, hors corpus)
-Sources : Crossref (DOI par titre, références déposées) et OpenCitations Index v2
-          (références et citations ouvertes, licence CC0). Pas d'OpenAlex.
+Inputs   corpus.csv (93 frameworks with cadre, titre, annee, and an optional doi)
+         candidats.csv (screened records outside the corpus and new DBLP records)
+Sources  Crossref for title-based DOI lookup and deposited references, and
+         OpenCitations Index v2 for open references and citations under CC0.
 
-Étapes :
-  1. doi       : trouve le DOI des frameworks et des candidats qui n'en ont pas
-                 (recherche Crossref par titre, similarité de titre >= 0,90 ;
-                 pour un préprint, le DOI de sa version publiée s'il existe)
-  2. liens     : récupère références et citations de chaque DOI
-  3. analyse   : calcule les liens candidat <-> corpus et écrit les résultats
+Steps
+  doi       Look up missing DOIs for frameworks and candidates by title in
+            Crossref. The minimum similarity is 0.90. Use the DOI of the
+            published version of a preprint when available.
+  liens     Retrieve references and citations for each DOI.
+  analyse   Count links between candidates and the corpus and write the results.
 
-Usage :
-    python3 couplage.py doi     --contact ton.adresse@...
-    python3 couplage.py liens   --contact ton.adresse@...
+Usage
+    python3 couplage.py doi     --contact you@example.com
+    python3 couplage.py liens   --contact you@example.com
     python3 couplage.py analyse --k 3
-    python3 couplage.py tout    --contact ton.adresse@... --k 3
+    python3 couplage.py tout    --contact you@example.com --k 3
 
-Le seuil k est à fixer AVANT de lancer « analyse » et à déclarer ; l'analyse
-écrit aussi les résultats pour k = 1 à 5 (analyse de sensibilité).
-Cache dans ./cache_couplage/ (reprise automatique). Journal : journal_couplage.txt.
-Bibliothèque standard de Python 3.8+ uniquement.
+Set and report the threshold k before running analyse. The script also
+reports sensitivity results for k = 1 to 5.
+The cache in ./cache_couplage/ supports resuming interrupted runs.
+The log is written to journal_couplage.txt.
+Requires Python 3.8+ and the standard library.
 """
 import argparse, csv, difflib, hashlib, json, os, re, sys, time, unicodedata
 import urllib.parse, urllib.request, urllib.error
@@ -88,7 +89,7 @@ class Web:
                 self.log(f"Erreur réseau {e} ; pause 30 s"); time.sleep(30)
         raise RuntimeError("échec répété : " + url)
 
-    # Crossref : recherche par titre
+    # Look up DOIs in Crossref by title
     def doi_par_titre(self, titre):
         q = urllib.parse.urlencode({"query.bibliographic": titre, "rows": "5",
                                     "select": "DOI,title,type,container-title,issued",
@@ -104,10 +105,10 @@ class Web:
             return ndoi(best["DOI"]), bs, (best.get("container-title") or [""])[0]
         return "", bs, ""
 
-    # Références (Crossref + OpenCitations) et citations (OpenCitations)
+    # References from Crossref and OpenCitations, and citations from OpenCitations
     def references(self, doi):
-        """Renvoie (DOI cités, textes des références) : les textes servent à reconnaître
-        les travaux cités sans DOI (USENIX, NeurIPS, ICML, arXiv...)."""
+        """Return cited DOIs and reference texts. The texts identify cited works
+        without a DOI, such as USENIX, NeurIPS, ICML, and arXiv papers."""
         refs, txt = set(), []
         cr = self.get("https://api.crossref.org/works/" + urllib.parse.quote(doi) +
                       "?mailto=" + urllib.parse.quote(self.contact)) or {}
@@ -147,7 +148,7 @@ def etape_doi(web, log):
         for i, r in enumerate(rows, 1):
             r.setdefault("doi_publie", "")
             r.setdefault("sim_titre", "")
-            # préprints (arXiv, ePrint) et notices sans DOI : chercher la version publiée
+            # Look up published versions of preprints and records without a DOI
             if not r.get("doi_dblp") and (not r.get("doi") or r["doi"].lower().startswith("10.48550/")):
                 d, s, lieu = web.doi_par_titre(r["titre"])
                 r["doi_publie"], r["sim_titre"] = d, f"{s:.3f}"
@@ -193,7 +194,7 @@ def etape_analyse(k, log):
             "relancer l'étape « liens » (cache réutilisé) pour reconnaître les travaux sans DOI")
 
     def cites_par_titre(textes):
-        """Frameworks reconnus par leur titre (au moins 4 mots) dans les textes de références."""
+        """Match frameworks by title in reference texts, using at least four words."""
         out = set()
         for f, tf in fw_titre.items():
             if len(tf.split()) < 4:
@@ -223,7 +224,7 @@ def etape_analyse(k, log):
         cites.discard(exclure); cite_par.discard(exclure)
         return cites, cite_par
 
-    # citations entrantes par titre, pour les frameworks sans DOI : qui, dans le corpus, les cite ?
+    # Match incoming citations to frameworks without a DOI by title
     txt_fw = {f: [t for d in ds for t in g.get(d, {}).get("refs_txt", [])] for f, ds in fw_dois.items()}
 
     val = []

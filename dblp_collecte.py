@@ -1,42 +1,41 @@
 #!/usr/bin/env python3
 """
-Collecte DBLP pour la recherche de vérification QV (révision du survey PPNN).
+Collect DBLP records for the QV verification search in the revised PPNN survey.
 
-Deux tâches, sans IA, entièrement déterministes :
+Two deterministic tasks
+  statut  For each arXiv or ePrint preprint in preprints.csv, search DBLP for
+          a published journal or conference version. The normalized title
+          must have similarity of at least 0.90, calculated with difflib
+          as in QV deduplication. Writes statut_preprints.csv.
 
-  statut  : pour chaque préprint arXiv ou ePrint de preprints.csv, cherche dans
-            DBLP une version publiée (revue ou conférence) dont le titre
-            normalisé a une similarité >= 0,90 (difflib, comme pour le
-            dédoublonnage de QV). Sortie : statut_preprints.csv.
+  source  Use DBLP as a fifth source. Query its title index with pairs of
+          cryptographic and neural terms, then apply the exact QV check
+          offline to titles from 2015 to 2026. Writes dblp_notices.csv for
+          all collected records and dblp_qv_titres.csv for records whose
+          titles pass QV. The latter excludes CoRR and IACR ePrint, which
+          are already covered.
 
-  source  : utilise DBLP comme cinquième source. DBLP n'indexe que les titres :
-            on interroge DBLP avec des paires (terme cryptographique, terme
-            neuronal), puis on applique hors ligne le contrôle exact de QV au
-            TITRE seul, années 2015 à 2026. Sorties : dblp_notices.csv (tout ce
-            qui a été collecté) et dblp_qv_titres.csv (notices qui satisfont QV
-            sur le titre, hors CoRR et IACR ePrint, déjà couverts).
-
-Usage :
+Usage
     python3 dblp_collecte.py statut
     python3 dblp_collecte.py source
-    python3 dblp_collecte.py tout          (les deux, dans cet ordre)
+    python3 dblp_collecte.py tout          (both tasks in that order)
 
-Options :
-    --delai 1.5        secondes entre deux requêtes (défaut 1.5 ; DBLP limite le débit)
-    --miroir URL       autre serveur, par ex. https://dblp.uni-trier.de
-    --contact EMAIL    adresse mise dans l'en-tête User-Agent (recommandé par DBLP)
+Options
+    --delai 1.5        Seconds between requests (default 1.5, due to DBLP rate limits)
+    --miroir URL      Alternate server, e.g. https://dblp.uni-trier.de
+    --contact EMAIL   Email address in the User-Agent header, as recommended by DBLP
 
-Seule la bibliothèque standard de Python 3.8+ est utilisée.
-Les réponses sont mises en cache dans ./cache_dblp/ : si le script s'arrête,
-relancez la même commande, il reprend sans refaire les requêtes déjà faites.
-Un journal horodaté est écrit dans journal_dblp.txt (à joindre au supplément).
+Requires Python 3.8+ and the standard library.
+Responses are cached in ./cache_dblp/. Rerun the same command after an
+interruption to skip completed requests. The timestamped log
+journal_dblp.txt can accompany the supplement.
 """
 import argparse, csv, difflib, hashlib, json, os, re, sys, time, unicodedata
 import urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timezone
 
 # ---------------------------------------------------------------------------
-# Requête QV, forme de référence (identique au script de l'étape 2 de QV)
+# Reference QV query, identical to the script for QV step 2
 # ---------------------------------------------------------------------------
 NEURAL_REF = [
     "neural network*", "deep learning", "machine learning", "transformer*",
@@ -54,15 +53,14 @@ CRYPTO_REF = [
     "oblivious inference", "encrypted inference", "cryptographic inference",
     "secure prediction*", "private prediction*", "encrypted data",
 ]
-ANNEES = (2015, 2026)          # DBLP ne donne que l'année : 2026 gardée entière (règle inclusive)
-SEUIL = 0.90                   # similarité de titre, comme pour le dédoublonnage de QV
-SEUIL_DOUTE = 0.80             # entre 0,80 et 0,90 : « à vérifier »
-PREPRINT_KEYS = ("journals/corr/", "journals/iacr/")   # arXiv (CoRR) et IACR ePrint dans DBLP
+ANNEES = (2015, 2026)          # DBLP supplies only the year, so include all of 2026
+SEUIL = 0.90                   # Title similarity, as in QV deduplication
+SEUIL_DOUTE = 0.80             # Flag scores from 0.80 up to 0.90 for review
+PREPRINT_KEYS = ("journals/corr/", "journals/iacr/")   # arXiv (CoRR) and IACR ePrint in DBLP
 
-# Requêtes DBLP pour la tâche « source ». DBLP fait une recherche par préfixe
-# de mot ; un « $ » final impose le mot exact. Les traits d'union sont
-# remplacés par des espaces. Chaque requête = un terme cryptographique ET un
-# terme neuronal ; le contrôle exact de QV est appliqué ensuite au titre.
+# DBLP searches by word prefix. A trailing $ requires an exact word match.
+# Replace hyphens with spaces. Each query pairs one cryptographic term with
+# one neural term. Apply the exact QV check to the resulting titles.
 Q_CRYPTO = [
     "homomorphic", "fhe$", "ckks$", "bfv$", "bgv$", "tfhe$",
     "multi party computation", "multiparty computation", "secure computation",
@@ -79,8 +77,8 @@ Q_NEURAL = [
     "convolutional", "generative adversarial", "gan$", "gans$",
     "kolmogorov arnold", "kan$", "kans$",
 ]
-PAGE = 1000          # maximum accepté par l'API DBLP par page
-PLAFOND = 10000      # au-delà, DBLP ne pagine plus : la requête est signalée « plafonnée »
+PAGE = 1000          # Maximum page size allowed by the DBLP API
+PLAFOND = 10000      # DBLP stops paginating at this limit. Flag the query as capped.
 
 # ---------------------------------------------------------------------------
 def norm(s):

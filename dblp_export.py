@@ -1,42 +1,42 @@
 #!/usr/bin/env python3
 """
-Collecte DBLP hors ligne, à partir de l'export complet de DBLP (dblp.xml.gz),
-pour la recherche de vérification QV (révision du survey PPNN).
+Collect DBLP records offline from the full dblp.xml.gz export for the QV
+verification search in the revised PPNN survey.
 
-Remplace dblp_collecte.py : l'API de DBLP est désormais protégée par une page
-anti-robot et ne répond plus aux scripts. L'export mensuel donne le même
-contenu, en une version datée et citable.
+The DBLP API serves an anti-bot page to dblp_collecte.py. The monthly export
+provides the same content in a dated, citable release.
 
-Deux tâches, sans IA, entièrement déterministes, faites en UNE lecture de l'export :
+The script runs two deterministic tasks in one pass over the export.
 
-  statut  : pour chaque préprint arXiv ou ePrint de preprints.csv, cherche dans
-            DBLP une version publiée (revue, conférence ou chapitre, hors
-            publications « informal ») dont le titre normalisé a une similarité
-            >= 0,90 (difflib, comme pour le dédoublonnage de QV) ; entre 0,80 et
-            0,90 : « à vérifier ». Sortie : statut_preprints.csv.
+  statut  For each arXiv or ePrint preprint in preprints.csv, search DBLP for
+          a published journal article, conference paper, or chapter.
+          Informal publications are excluded. Compare normalized titles
+          with difflib, as in QV deduplication. Accept scores of 0.90 or
+          higher and flag scores from 0.80 up to 0.90 for review.
+          Writes statut_preprints.csv.
 
-  source  : DBLP comme cinquième source. DBLP n'indexe que les titres : le
-            contrôle exact de QV est appliqué au TITRE de chaque notice de DBLP,
-            années 2015 à 2026. Sorties : dblp_notices.csv (toutes les notices
-            dont le titre contient au moins un terme crypto ET un terme neuronal,
-            toutes années et tous types) et dblp_qv_titres.csv (celles qui
-            satisfont QV, 2015-2026, hors CoRR et IACR ePrint, déjà couverts).
+  source  Use DBLP as a fifth source and apply the exact QV check to titles
+          from 2015 to 2026. Writes dblp_notices.csv for records of any
+          year or type whose titles contain at least one cryptographic
+          term and one neural term. Writes dblp_qv_titres.csv for records
+          from 2015 to 2026 whose titles pass QV, excluding CoRR and IACR
+          ePrint, which are already covered.
 
-Usage :
-    python dblp_export.py CHEMIN/dblp.xml.gz [statut|source|tout]   (défaut : tout)
+Usage
+    python dblp_export.py PATH/dblp.xml.gz [statut|source|tout]   (default: tout)
 
-Téléchargement de l'export : https://dblp.org/xml/dblp.xml.gz (+ dblp.xml.gz.md5)
-Versions mensuelles archivées et citables : https://dblp.org/xml/release/
+Export and checksum  https://dblp.org/xml/dblp.xml.gz (+ dblp.xml.gz.md5)
+Citable releases    https://dblp.org/xml/release/
 
-Seule la bibliothèque standard de Python 3.8+ est utilisée.
-Un journal horodaté est écrit dans journal_dblp.txt (à joindre au supplément).
+Requires Python 3.8+ and the standard library.
+Include the timestamped log journal_dblp.txt in the supplement.
 """
 import csv, difflib, gzip, hashlib, html, os, re, sys, time, unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 
 # ---------------------------------------------------------------------------
-# Requête QV, forme de référence (identique au script de l'étape 2 de QV)
+# Reference QV query, identical to the script for QV step 2
 # ---------------------------------------------------------------------------
 NEURAL_REF = [
     "neural network*", "deep learning", "machine learning", "transformer*",
@@ -54,13 +54,13 @@ CRYPTO_REF = [
     "oblivious inference", "encrypted inference", "cryptographic inference",
     "secure prediction*", "private prediction*", "encrypted data",
 ]
-ANNEES = (2015, 2026)          # DBLP ne donne que l'année : 2026 gardée entière (règle inclusive)
-SEUIL = 0.90                   # similarité de titre, comme pour le dédoublonnage de QV
-SEUIL_DOUTE = 0.80             # entre 0,80 et 0,90 : « à vérifier »
-PREPRINT_KEYS = ("journals/corr/", "journals/iacr/")   # arXiv (CoRR) et IACR ePrint dans DBLP
-TYPES_PUBLIES = ("article", "inproceedings", "incollection")   # revue, conférence, chapitre
+ANNEES = (2015, 2026)          # DBLP supplies only the year, so include all of 2026
+SEUIL = 0.90                   # Title similarity, as in QV deduplication
+SEUIL_DOUTE = 0.80             # Flag scores from 0.80 up to 0.90 for review
+PREPRINT_KEYS = ("journals/corr/", "journals/iacr/")   # arXiv (CoRR) and IACR ePrint in DBLP
+TYPES_PUBLIES = ("article", "inproceedings", "incollection")   # Journal articles, conference papers, and chapters
 
-LIBELLE = {   # mêmes libellés que l'API de DBLP
+LIBELLE = {   # Labels used by the DBLP API
     "article": "Journal Articles", "inproceedings": "Conference and Workshop Papers",
     "incollection": "Parts in Books or Collections", "book": "Books and Theses",
     "phdthesis": "Books and Theses", "mastersthesis": "Books and Theses",
@@ -82,11 +82,11 @@ def compile_terms(terms):
     return out
 
 NEURAL, CRYPTO = compile_terms(NEURAL_REF), compile_terms(CRYPTO_REF)
-# Pré-filtre rapide (une seule expression) ; le détail terme par terme n'est calculé qu'ensuite.
+# Apply one fast prefilter before checking each term.
 CRYPTO_ANY = re.compile("|".join("(?:%s)" % rx.pattern for _, rx in CRYPTO))
 
 def qv_titre(tn):
-    """tn : titre déjà normalisé. Renvoie (termes neuronaux, termes crypto)."""
+    """Return the neural and cryptographic terms in the normalized title tn."""
     if not CRYPTO_ANY.search(tn):
         return [], []
     c = [t for t, rx in CRYPTO if rx.search(tn)]
@@ -97,9 +97,8 @@ STOP = set("a an the of for and or on in to with via by from using under over at
            "based new".split())
 
 # ---------------------------------------------------------------------------
-# Lecture de l'export : un enregistrement par élément de premier niveau.
-# Dans dblp.xml, chaque enregistrement commence sur une ligne « <type ... key="..."> »
-# et chaque champ tient sur une ligne. Les entités (&eacute; ...) sont celles de HTML.
+# Each top-level element in the export is a record. Records begin with a
+# <type ... key="..."> tag. Each field fits on one line and uses HTML entities.
 # ---------------------------------------------------------------------------
 TYPES = "article|inproceedings|proceedings|book|incollection|phdthesis|mastersthesis|www|data"
 RX_DEBUT = re.compile(r"<(%s)\s([^>]*key=[^>]*)>" % TYPES)
@@ -111,10 +110,9 @@ def texte(x):
     return re.sub(r"\s+", " ", html.unescape(RX_BALISE.sub("", x))).strip()
 
 def enregistrements(chemin):
-    # Un enregistrement peut commencer au milieu d'une ligne, juste après la fin du
-    # précédent (« </inproceedings><inproceedings ...> ») : on parcourt donc chaque ligne
-    # tant qu'elle contient une fin puis un début d'enregistrement.
-    with gzip.open(chemin, "rt", encoding="latin-1") as fh:   # tout le non-ASCII est en entités
+    # A record can start immediately after the previous one ends on the same line,
+    # as in </inproceedings><inproceedings ...>. Scan for both boundaries.
+    with gzip.open(chemin, "rt", encoding="latin-1") as fh:   # Non-ASCII characters are encoded as entities
         typ, attrs, buf, fin = None, None, [], None
         for ligne in fh:
             reste = ligne
@@ -157,8 +155,8 @@ def is_preprint(key):
     return key.startswith(PREPRINT_KEYS)
 
 # ---------------------------------------------------------------------------
-# Tâche « statut » : index de mots-signatures pour ne comparer avec difflib
-# que les titres DBLP qui partagent des mots rares avec un préprint.
+# Index signature words for statut so difflib compares DBLP titles only
+# when they share rare words with a preprint.
 # ---------------------------------------------------------------------------
 class Statut:
     def __init__(self, log):
@@ -168,8 +166,8 @@ class Statut:
         self.tn = [norm(r["titre"]) for r in self.rows]
         mots = [[w for w in t.split() if w not in STOP] for t in self.tn]
         df = Counter(w for m in mots for w in set(m))
-        self.index = defaultdict(list)      # mot-signature -> préprints
-        self.besoin = []                    # nombre de mots-signatures à partager
+        self.index = defaultdict(list)      # Signature word to preprints
+        self.besoin = []                    # Required number of shared signature words
         for i, m in enumerate(mots):
             sig = sorted(set(m), key=lambda w: (df[w], -len(w), w))[:4]
             self.besoin.append(min(2, len(sig)))

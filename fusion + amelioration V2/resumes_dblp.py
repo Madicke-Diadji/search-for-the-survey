@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """
-Résumés des notices DBLP (sans IA) : DBLP ne fournit que les titres. Pour chaque notice
-DBLP qui a un DOI, on lit le résumé déposé par l'éditeur chez Crossref.
+Retrieve DBLP abstracts from Crossref. DBLP provides titles for this search.
+For each record with a DOI, look up the abstract deposited by the publisher.
 
-Le script réutilise le cache du couplage (dossier cache_couplage/ : les fiches Crossref
-y sont déjà, sous la même adresse) ; il n'interroge Crossref que pour les fiches absentes.
+The script reuses the cache_couplage/ directory from the citation collection.
+It sends Crossref requests only for records missing from the cache.
 
-Entrée  : couplage_candidats.csv (lignes de source DBLP)
-Sortie  : notices_dblp.csv (source, identifiant, annee, titre, resume, cadre_du_corpus)
-          que fusion.py et ameliorations.py lisent ensuite automatiquement.
-Usage   : python3 resumes_dblp.py --contact ton.adresse@...
-          (copier d'abord le dossier cache_couplage/ du dossier du couplage ici)
+Input   couplage_candidats.csv (records from DBLP)
+Output  notices_dblp.csv (source, identifiant, annee, titre, resume, cadre_du_corpus)
+        fusion.py and ameliorations.py read this output automatically.
+Usage   python3 resumes_dblp.py --contact you@example.com
+
+To reuse earlier Crossref requests, copy cache_couplage/ from the citation
+collection directory into this directory first.
 """
 import argparse, csv, hashlib, html, json, os, re, time, urllib.parse, urllib.request, urllib.error
 from datetime import datetime, timezone
@@ -46,7 +48,7 @@ def fiche(doi, contact):
     return None, False
 
 def nettoie(jats):
-    t = re.sub(r"<jats:title>.*?</jats:title>", " ", jats or "", flags=re.S)   # retire « Abstract »
+    t = re.sub(r"<jats:title>.*?</jats:title>", " ", jats or "", flags=re.S)   # Remove the "Abstract" heading
     t = re.sub(r"<[^>]+>", " ", t)
     return re.sub(r"\s+", " ", html.unescape(t)).strip()
 
