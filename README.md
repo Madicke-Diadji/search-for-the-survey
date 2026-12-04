@@ -5,6 +5,13 @@ in the same directory as the scripts and run the commands from that directory.
 The full workflow also covers citation snowballing and relevance ranking.
 [Workflow commands](COMMANDES.md)
 
+## Survey run results
+
+- Screening. [Decisions by record](filtre_decisions.csv) and [screening summary](filtre_resume.txt).
+- DBLP collection. [Preprint publication status](statut_preprints.csv), [collected records](dblp_notices.csv), and [titles matching QV](dblp_qv_titres.csv).
+- Citation snowballing. [Candidate links](couplage%20V2/couplage_candidats.csv), [corpus validation](couplage%20V2/validation_corpus.csv), and [citation graph](couplage%20V2/graphe_citations.json).
+- Relevance ranking. [Final ranking](fusion%20%2B%20amelioration%20V2/classement_fusion.csv), [ranking summary](fusion%20%2B%20amelioration%20V2/fusion_resume.txt), and [claimed improvements](fusion%20%2B%20amelioration%20V2/ameliorations.csv).
+
 ## 1. Deterministic screening with `filtre_sans_ia.py`
 
 ```

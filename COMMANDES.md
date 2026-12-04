@@ -161,5 +161,5 @@ The repository contains the Python scripts, reference inputs, survey results,
 and provenance logs. The directories `couplage/`, `fusion/`, and
 `fusion + amelioration/` contain historical scripts.
 
-Git ignores local copies of the three shared inputs, the two screening outputs
-from step 1, the DBLP export, response caches, and downloaded PDFs.
+Git ignores local copies of the three shared inputs, the DBLP export,
+response caches, and downloaded PDFs.

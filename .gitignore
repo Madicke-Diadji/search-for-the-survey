@@ -15,9 +15,7 @@ cache_couplage/
 # Downloaded PDFs
 pdf/
 
-# Screening outputs and log from interrupted DBLP runs
-/filtre_decisions.csv
-/filtre_resume.txt
+# Log from interrupted DBLP runs
 /journal_dblp_essais_annules.txt
 
 # Local copies of shared ranking inputs
