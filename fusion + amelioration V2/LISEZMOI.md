@@ -1,6 +1,9 @@
 # Classement par pertinence et améliorations annoncées (sans IA)
 
-Contenu : `fusion.py` (le classement), `ameliorations.py` (la lecture du résumé et de la conclusion), `filtre_sans_ia.py`, et toutes les entrées.
+Le dossier contient les scripts de classement et d'analyse des améliorations.
+Avant de les lancer, copier `notices_qv.csv` depuis la racine, puis
+`couplage_candidats.csv` et `validation_corpus.csv` depuis `couplage V2`.
+[Étape 4 de COMMANDES.md](../COMMANDES.md)
 
 ## 1. Classement par pertinence
 ```

@@ -1,6 +1,6 @@
 # Recherche de vérification sans IA : commandes à exécuter
 
-Ce dépôt contient les scripts, les entrées et les sorties de la recherche de
+Ce dépôt contient les scripts, les entrées et les résultats de la recherche de
 vérification (révision du survey PPNN). Aucun modèle de langage n'est utilisé :
 chaque décision vient d'une règle écrite dans un script et produit le même résultat
 à chaque exécution.
@@ -50,9 +50,8 @@ py -3.14 filtre_sans_ia.py
 
 ## 2. DBLP hors ligne (dossier racine)
 
-L'API de DBLP bloque les scripts : la tentative est documentée dans
-`dblp_collecte.py` et `journal_dblp_essais_annules.txt`. On utilise donc l'export
-complet de DBLP.
+L'API de DBLP bloque les requêtes de `dblp_collecte.py`. La collecte utilise donc
+l'export complet de DBLP.
 
 1. Télécharger `https://dblp.org/xml/dblp.xml.gz` (environ 1,1 Go, **non versionné**)
    et le garder hors de OneDrive.
@@ -93,9 +92,20 @@ py -3.14 couplage.py analyse --k 3
 
 ## 4. Classement et améliorations annoncées (dossier `fusion + amelioration V2`)
 
-Copier d'abord depuis `couplage V2` les fichiers `couplage_candidats.csv`,
-`validation_corpus.csv` et le dossier `cache_couplage/`. Copier aussi
-`notices_qv.csv` et `filtre_sans_ia.py` depuis la racine.
+Depuis la racine du dépôt, copier les trois entrées communes dans le dossier du
+classement.
+
+```powershell
+$entreesClassement = @(
+    'notices_qv.csv'
+    'couplage V2/couplage_candidats.csv'
+    'couplage V2/validation_corpus.csv'
+)
+Copy-Item -LiteralPath $entreesClassement -Destination 'fusion + amelioration V2'
+```
+
+Si le cache de la collecte existe, copier aussi `couplage V2/cache_couplage/` dans
+le dossier du classement pour réutiliser les réponses Crossref déjà reçues.
 
 ```powershell
 cd "fusion + amelioration V2"
@@ -135,11 +145,11 @@ D'après `journal_ameliorations.txt` et `fusion_resume.txt` :
 
 ---
 
-## Ce qui est versionné et ce qui ne l'est pas
+## Fichiers du dépôt
 
-| Versionné | Non versionné (voir `.gitignore`) |
-|---|---|
-| Tous les scripts `.py` | `dblp.xml.gz`, `dblp.dtd` (à retélécharger depuis DBLP) |
-| Les entrées (`notices_qv.csv`, `preprints.csv`, `corpus.csv`, `candidats.csv`) | `cache_couplage/`, `cache_dblp/` (réponses brutes des API) |
-| Les sorties et les journaux (`*.csv`, `*.txt`, `graphe_citations.json`) | `pdf/` (articles téléchargés) |
-| Les `LISEZMOI.md` | `couplage/`, `fusion/`, `fusion + amelioration/` : anciennes versions, remplacées par les dossiers V2 |
+Le dépôt contient les scripts Python, les entrées de référence, les résultats
+du survey et leurs journaux de traçabilité. Les dossiers `couplage/`, `fusion/`
+et `fusion + amelioration/` contiennent les scripts historiques.
+
+Git ignore les copies locales des trois entrées communes, les deux sorties du
+filtre de l'étape 1, l'export DBLP, les caches et les PDF téléchargés.

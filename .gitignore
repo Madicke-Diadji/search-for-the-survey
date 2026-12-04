@@ -15,6 +15,16 @@ cache_couplage/
 # PDF téléchargés (volumineux, droits des éditeurs)
 pdf/
 
+# Sorties du filtre et journal des essais DBLP interrompus
+/filtre_decisions.csv
+/filtre_resume.txt
+/journal_dblp_essais_annules.txt
+
+# Copies des entrées communes utilisées pour le classement
+/fusion + amelioration V2/notices_qv.csv
+/fusion + amelioration V2/couplage_candidats.csv
+/fusion + amelioration V2/validation_corpus.csv
+
 # Python
 __pycache__/
 *.pyc
