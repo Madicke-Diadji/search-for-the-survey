@@ -26,3 +26,6 @@ pdf/
 # Python
 __pycache__/
 *.pyc
+
+# Earlier DBLP API collector: produced no data, not part of the archive
+/dblp_collecte.py

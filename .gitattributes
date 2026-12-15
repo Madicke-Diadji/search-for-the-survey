@@ -1,0 +1,6 @@
+# Data files and logs are stored byte for byte, without line-ending
+# conversion, so that the SHA-256 hashes in journal_dblp.txt and
+# journal_verification.txt match on every operating system.
+*.csv  -text
+*.txt  -text
+*.json -text
