@@ -3,8 +3,9 @@
 Collect DBLP records offline from the full dblp.xml.gz export for the QV
 verification search in the revised PPNN survey.
 
-The DBLP API serves an anti-bot page to dblp_collecte.py. The monthly export
-provides the same content in a dated, citable release.
+An earlier collector based on the DBLP API received an anti-bot page and
+produced no data; it is not included (see journal_dblp_essais_annules.txt).
+The monthly export provides the same content in a dated, citable release.
 
 The script runs two deterministic tasks in one pass over the export.
 

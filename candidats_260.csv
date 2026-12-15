@@ -1,0 +1,261 @@
+source,identifier,year,title,origin,rank,corpus_links
+ePrint,2025/716,2025,Shark: Actively Secure Inference using Function Secret Sharing,ranking: top 200,4,17
+ePrint,2023/100,2023,Meteor: Improved Secure 3-Party Neural Network Inference with Reducing Online Communication Costs,ranking: top 200,5,19
+arXiv,1908.04172,2019,nGraph-HE2: A High-Throughput Framework for Neural Network Inference on Encrypted Data,ranking: top 200,7,18
+IEEE Xplore,10224651,2023,"Private Inference for Deep Neural Networks: A Secure, Adaptive, and Efficient Realization",ranking: top 200,8,10
+IEEE Xplore,11150591,2026,PrivTF: Efficient and Privacy-Preserving Transformer Inference With Optimized Protocols for Secure NLP,ranking: top 200,9,18
+arXiv,2308.10134,2023,AutoReP: Automatic ReLU Replacement for Fast Private Network Inference,ranking: top 200,12,11
+IEEE Xplore,10824864,2025,Panther: Practical Secure Two-Party Neural Network Inference,ranking: top 200,14,20
+IEEE Xplore,10323702,2023,RNA-ViT: Reduced-Dimension Approximate Normalized Attention Vision Transformers for Latency Efficient Private Inference,ranking: top 200,15,7
+ScienceDirect,S0925231226020941,2026-12-01,Privacy-preserving and efficient two-party inference for transformer,ranking: top 200,16,14
+ScienceDirect,S0020025524003761,2024,StreamliNet: Cost-aware layer-wise neural network linearization for fast and accurate private inference,ranking: top 200,17,9
+ePrint,2021/459,2021,SIRNN: A Math Library for Secure RNN Inference,ranking: top 200,18,20
+arXiv,2304.13266,2023,C2PI: An Efficient Crypto-Clear Two-Party Neural Network Private Inference,ranking: top 200,20,10
+IEEE Xplore,9750222,2021,Towards Faster Functional Encryption for Privacy-preserving Machine Learning,ranking: top 200,21,11
+ePrint,2020/721,2020,MP2ML: A Mixed-Protocol Machine Learning Framework for Private Inference,ranking: top 200,22,12
+ePrint,2025/1510,2025,Mosformer: Maliciously Secure Three-Party Inference Framework for Large Transformers,ranking: top 200,24,15
+ScienceDirect,S0167404823000524,2023,SecureRC: A system for privacy-preserving relation classification using secure multi-party computation,ranking: top 200,25,9
+arXiv,2604.09975,2026,EncFormer: Secure and Efficient Transformer Inference over Encrypted Data,ranking: top 200,27,20
+arXiv,2105.10879,2021,Precise Approximation of Convolutional Neural Networks for Homomorphically Encrypted Data,ranking: top 200,28,10
+arXiv,2509.22857,2025,PAPER: Privacy-Preserving Convolutional Neural Networks using Low-Degree Polynomial Approximations and Structural Optimizations on Leveled FHE,ranking: top 200,30,9
+ePrint,2026/503,2026,SwiftSNNI: Optimized Scheduling for Secure Neural Network Inference (SNNI) on Multi-Core Systems,ranking: top 200,32,31
+arXiv,2104.10949,2021,CryptGPU: Fast Privacy-Preserving Machine Learning on the GPU,ranking: top 200,33,17
+arXiv,2012.05064,2020,Secure Medical Image Analysis with CrypTFlow,ranking: top 200,36,0
+IEEE Xplore,9169889,2020,Effective Activation Functions for Homomorphic Evaluation of Deep Neural Networks,ranking: top 200,38,2
+DBLP,journals/fi/NguyenDSCT23,2023,HeFUN: Homomorphic Encryption for Unconstrained Secure Neural Network Inference,ranking: top 200,39,19
+IEEE Xplore,11322760,2026,FSAT: A Faster Secure Convolutional Neural Network Inference Framework With Adversarial Training in Resource-Constrained Scenarios,ranking: top 200,40,13
+ScienceDirect,S0957417425033822,2026,Optimized homomorphic linear computation in privacy-preserving CNN inference,ranking: top 200,41,15
+IEEE Xplore,11202400,2026,CryptDNN: A Fast Privacy-Preserving Deep Neural Network Inference Architecture Based on Cloud-Edge-Client Collaboration,ranking: top 200,43,17
+ePrint,2024/1047,2024,Improved Multi-Party Fixed-Point Multiplication,ranking: top 200,44,0
+arXiv,2602.19918,2026,RobPI: Robust Private Inference against Malicious Client,ranking: top 200,46,8
+arXiv,2505.07239,2025,Comet: Accelerating Private Inference for Large Language Model by Predicting Activation Sparsity,ranking: top 200,48,19
+IEEE Xplore,11354949,2025,Hamster: Private Transformer Inference via Fully Homomorphic Encryption,ranking: top 200,49,11
+IEEE Xplore,10908996,2025,Swift: Fast Secure Neural Network Inference With Fully Homomorphic Encryption,ranking: top 200,51,18
+IEEE Xplore,10606091,2025,CrossNet: A Low-Latency MLaaS Framework for Privacy-Preserving Neural Network Inference on Resource-Limited Devices,ranking: top 200,52,17
+arXiv,2403.17296,2024,Hawk: Accurate and Fast Privacy-Preserving Machine Learning Using Secure Lookup Table Computation,ranking: top 200,53,2
+arXiv,2411.15707,2024,Nimbus: Secure and Efficient Two-Party Inference for Transformers,ranking: top 200,54,0
+IEEE Xplore,11119433,2025,$\mathtt {Antelope}$: Fast and Secure Neural Network Inference,ranking: top 200,56,13
+IEEE Xplore,11480171,2026,TFMD: General and Fast Secure Neural Network Inference Framework With Threshold FHE,ranking: top 200,57,17
+IEEE Xplore,11165207,2026,FLUTE: FSS-Based Secure Two-Party LLM Inference Using Partial Transformer Encryption,ranking: top 200,60,12
+arXiv,2412.16537,2024,Accelerating Private Large Transformers Inference through Fine-grained Collaborative Computation,ranking: top 200,61,15
+ScienceDirect,S0957417425019049,2025,Preventing collusion in secure computation with preprocessing via function secret sharing,ranking: top 200,65,9
+ePrint,2025/1729,2025,GuardianMPC: Backdoor-resilient Neural Network Computation,ranking: top 200,66,18
+IEEE Xplore,10945083,2024,THEF: A Privacy-Preserving Framework for Transformer Inference leveraging HE and TEE,ranking: top 200,67,7
+IEEE Xplore,10093909,2023,FlexBNN: Fast Private Binary Neural Network Inference With Flexible Bit-Width,ranking: top 200,68,17
+ePrint,2025/1063,2025,MIZAR: Boosting Secure Three-Party Deep Learning with Co-Designed Sign-Bit Extraction and GPU Acceleration,ranking: top 200,69,19
+IEEE Xplore,10645757,2024,Fregata: Fast Private Inference With Unified Secure Two-Party Protocols,ranking: top 200,70,9
+ePrint,2021/1538,2021,SIMC: ML Inference Secure Against Malicious Clients at Semi-Honest Cost,ranking: top 200,71,0
+ScienceDirect,S1568494625004612,2025,Efficient and performant Transformer private inference with heterogeneous attention mechanisms,ranking: top 200,72,12
+IEEE Xplore,11354732,2025,Zephyr: Secure and Non-interactive Two-Party Inference for Transformers,ranking: top 200,73,13
+arXiv,2304.13274,2023,Making Models Shallow Again: Jointly Learning to Reduce Non-Linearity and Depth for Latency-Efficient Private Inference,ranking: top 200,74,5
+arXiv,2403.08024,2024,xMLP: Revolutionizing Private Inference with Exclusive Square Activation,ranking: top 200,75,0
+IEEE Xplore,11192338,2025,PrivMLLM: Efficient Three-Party Multimodal Large Language Model Secure Inference Supported Prompt Privacy,ranking: top 200,78,15
+ePrint,2023/493,2023,Force: Highly Efficient Four-Party Privacy-Preserving Machine Learning on GPU,ranking: top 200,80,12
+ScienceDirect,S0167404822001778,2022,LEGO: A hybrid toolkit for efficient 2PC-based privacy-preserving machine learning,ranking: top 200,81,9
+IEEE Xplore,9674792,2023,Securely Outsourcing Neural Network Inference to the Cloud With Lightweight Techniques,ranking: top 200,82,14
+IEEE Xplore,11638131,2026,FASTI: Fast and Accurate Secure Transformer Inference,ranking: top 200,83,7
+ScienceDirect,S156849462501172X,2025,MPCMamba: Privacy-preserving inference for Mamba models via secure multi-party computation,ranking: top 200,84,14
+ePrint,2020/1392,2020,Function Secret Sharing for Mixed-Mode and Fixed-Point Secure Computation,ranking: top 200,85,12
+DBLP,journals/cj/LiYZSHX25,2025,F2PQNN: a fast and secure two-party inference on quantized convolutional neural networks,ranking: top 200,87,11
+ScienceDirect,S0925231226024367,2026-12-28,Malicious 3PC secure neural network inference system with efficient communication and low round complexity via dynamic ring and bit-injection,ranking: top 200,88,9
+ePrint,2024/1196,2024,Client-Aided Privacy-Preserving Machine Learning,ranking: top 200,89,7
+ePrint,2022/899,2022,"Deep Learning-Based Medical Diagnostic Services: A Secure, Lightweight, and Accurate Realization",ranking: top 200,90,14
+IEEE Xplore,10488366,2024,PPTIF: Privacy-Preserving Transformer Inference Framework for Language Translation,ranking: top 200,91,12
+IEEE Xplore,11391788,2025,Octopus: Fast Homomorphic Convolution for Secure Neural Network Inference,ranking: top 200,92,14
+arXiv,2410.09531,2024,PrivQuant: Communication-Efficient Private Inference with Quantized Network/Protocol Co-Optimization,ranking: top 200,93,13
+IEEE Xplore,10154059,2023,Efficient Privacy-Preserving Inference Outsourcing for Convolutional Neural Networks,ranking: top 200,94,12
+ScienceDirect,S2214212625000973,2025,"Vertin: Fast, Communication-friendly and Key-compact secure inference system for NNs and LLMs",ranking: top 200,95,5
+arXiv,2304.10593,2023,DeepReShape: Redesigning Neural Networks for Efficient Private Inference,ranking: top 200,96,0
+IEEE Xplore,10426774,2024,PPGloVe: Privacy-Preserving GloVe for Training Word Vectors in the Dark,ranking: top 200,97,10
+IEEE Xplore,10089847,2023,Optimized Privacy-Preserving CNN Inference With Fully Homomorphic Encryption,ranking: top 200,98,15
+ePrint,2024/1611,2024,Rhombus: Fast Homomorphic Matrix-Vector Multiplication for Secure Two-Party Inference,ranking: top 200,99,16
+arXiv,2107.12342,2021,Sisyphus: A Cautionary Tale of Using Low-Degree Polynomial Activations in Privacy-Preserving Deep Learning,ranking: top 200,101,0
+IEEE Xplore,8476948,2017,Information Leakage Analysis of Inner-Product Functional Encryption Based Data Classification,ranking: top 200,102,4
+IEEE Xplore,10829676,2025,EPBNN: Efficient and Private Inference for Binary Neural Network,ranking: top 200,103,7
+ePrint,2026/046,2026,Euston: Efficient and User-Friendly Secure Transformer Inference with Non-Interactivity,ranking: top 200,104,15
+arXiv,1912.11951,2019,EVA: An Encrypted Vector Arithmetic Language and Compiler for Efficient Homomorphic Computation,ranking: top 200,105,12
+arXiv,1907.03372,2019,QUOTIENT: Two-Party Secure Neural Network Training and Prediction,ranking: top 200,106,9
+arXiv,2405.05525,2024,Ditto: Quantization-aware Secure Inference of Transformers upon MPC,ranking: top 200,107,0
+arXiv,2403.20190,2024,Homomorphic WiSARDs: Efficient Weightless Neural Network training over encrypted data,ranking: top 200,108,6
+IEEE Xplore,10136177,2023,PolyKervNets: Activation-free Neural Networks For Efficient Private Inference,ranking: top 200,109,6
+ScienceDirect,S0893608024000510,2024,SecBERT: Privacy-preserving pre-training based neural network inference system,ranking: top 200,110,12
+IEEE Xplore,11314627,2026,Conan: Secure and Reliable Machine Learning Inference Against Malicious Service Providers,ranking: top 200,111,12
+arXiv,1905.10214,2019,Partially Encrypted Machine Learning using Functional Encryption,ranking: top 200,112,0
+IEEE Xplore,10261183,2023,Optimizations of Privacy-Preserving DNN for Low-Latency Inference on Encrypted Data,ranking: top 200,113,7
+arXiv,2302.08260,2023,HE-MAN -- Homomorphically Encrypted MAchine learning with oNnx models,ranking: top 200,115,11
+ScienceDirect,S0893608025001868,2025,PrivCore: Multiplication-activation co-reduction for efficient private inference,ranking: top 200,116,8
+arXiv,2401.16732,2024,Flash: A Hybrid Private Inference Protocol for Deep CNNs with High Accuracy and Low Latency on CPU,ranking: top 200,117,0
+arXiv,1705.08963,2017,DeepSecure: Scalable Provably-Secure Deep Learning,ranking: top 200,118,13
+ScienceDirect,S095741742401697X,2024,Privacy-preserving inference resistant to model extraction attacks,ranking: top 200,119,14
+arXiv,2110.08321,2021,Efficient privacy-preserving inference for convolutional neural networks,ranking: top 200,120,12
+ScienceDirect,S1383762126003504,2026-12-01,ESPRIT: Efficient sparse privacy-preserving transformer inference,ranking: top 200,121,9
+arXiv,2604.00169,2026,Beyond Latency: A System-Level Characterization of MPC and FHE for PPML,ranking: top 200,122,13
+ScienceDirect,S0957417426041229,2026-11-25,PINE: Efficient Privacy-Preserving Fine-Tuning and Inference for Pre-Trained Language Models,ranking: top 200,124,13
+ePrint,2019/1365,2019,FLASH: Fast and Robust Framework for Privacy-preserving Machine Learning,ranking: top 200,125,10
+ePrint,2022/793,2022,LLAMA: A Low Latency Math Library for Secure Inference,ranking: top 200,126,1
+arXiv,2006.00505,2020,Cheetah: Optimizing and Accelerating Homomorphic Encryption for Private Inference,ranking: top 200,127,13
+ePrint,2019/1315,2019,Trident: Efficient 4PC Framework for Privacy Preserving Machine Learning,ranking: top 200,128,6
+IEEE Xplore,11760196,2026,Development of transformer models for homomorphic encrypted data: privacy-preserving approach,ranking: top 200,129,2
+ScienceDirect,S0950705123009310,2024,FPCNN: A fast privacy-preserving outsourced convolutional neural network with low-bandwidth,ranking: top 200,130,9
+arXiv,2302.02407,2023,HyPHEN: A Hybrid Packing Method and Optimizations for Homomorphic Encryption-Based Neural Networks,ranking: top 200,131,9
+ScienceDirect,S0167739X24005247,2025,Privacy-preserving and verifiable convolution neural network inference and training in cloud computing,ranking: top 200,132,12
+ScienceDirect,S0020025521005260,2021,SieveNet: Decoupling activation function neural network for privacy-preserving deep learning,ranking: top 200,133,4
+arXiv,2201.12577,2022,Volley Revolver: A Novel Matrix-Encoding Method for Privacy-Preserving Neural Networks (Inference),ranking: top 200,139,0
+IEEE Xplore,10411350,2023,AQ2PNN: Enabling Two-party Privacy-Preserving Deep Neural Network Inference with Adaptive Quantization,ranking: top 200,141,11
+ePrint,2023/632,2023,Batch Inference on Deep Convolutional Neural Networks With Fully Homomorphic Encryption Using Channel-By-Channel Convolutions,ranking: top 200,142,12
+IEEE Xplore,11177552,2026,Privacy-Preserving Automated Deep Learning for Secure Inference Service,ranking: top 200,143,10
+arXiv,2404.03216,2024,Accurate Low-Degree Polynomial Approximation of Non-polynomial Operators for Fast Private Inference in Homomorphic Encryption,ranking: top 200,144,0
+arXiv,2305.15769,2023,MERGE: Fast Private Text Generation,ranking: top 200,145,0
+arXiv,2111.02583,2021,CryptoNite: Revealing the Pitfalls of End-to-End Private Inference at Scale,ranking: top 200,147,0
+IEEE Xplore,10924655,2025,MD-SONIC: Maliciously-Secure Outsourcing Neural Network Inference With Reduced Online Communication,ranking: top 200,148,11
+ScienceDirect,S1474034625009747,2026,Efficient privacy-preserving convolutional neural network inference with skip-perm,ranking: top 200,149,10
+ePrint,2020/463,2020,Leia: A Lightweight Cryptographic Neural Network Inference System at the Edge,ranking: top 200,150,10
+IEEE Xplore,10323851,2023,THE-V: Verifiable Privacy-Preserving Neural Network via Trusted Homomorphic Execution,ranking: top 200,151,5
+IEEE Xplore,10750887,2024,SecBNN: Efficient Secure Inference on Binary Neural Networks,ranking: top 200,152,12
+arXiv,2104.04709,2021,Practical Two-party Privacy-preserving Neural Network Based on Secret Sharing,ranking: top 200,153,0
+ScienceDirect,S1383762126000056,2026,An efficient privacy-preserving transformer inference scheme for cloud-based intelligent decision-making in AIoT,ranking: top 200,154,8
+ePrint,2021/045,2021,Banners: Binarized Neural Networks with Replicated Secret Sharing,ranking: top 200,155,8
+ePrint,2023/073,2023,FssNN: Communication-Efficient Secure Neural Network Training via Function Secret Sharing,ranking: top 200,156,0
+arXiv,2402.11303,2024,FViT: A Focal Vision Transformer with Gabor Filter,ranking: top 200,157,0
+IEEE Xplore,9523195,2021,On the Application of Binary Neural Networks in Oblivious Inference,ranking: top 200,158,12
+arXiv,2411.07468,2024,Privacy-Preserving Verifiable Neural Network Inference Service,ranking: top 200,159,9
+ePrint,2025/956,2025,LEAF: A Low-Latency Evaluation Architecture for Feedforward Block in Privacy-Preserving Transformer Inference,ranking: top 200,160,10
+arXiv,2103.16139,2021,Enabling Homomorphically Encrypted Inference for Large DNN Models,ranking: top 200,161,10
+IEEE Xplore,10630913,2024,PIPO: Privacy-Preserving Convolutional Neural Network Inference with Plaintext Operations,ranking: top 200,162,8
+ScienceDirect,S0893608026005940,2026-11-01,Mapp: A model-agnostic privacy-preserving framework for two-party graph neural network inference,ranking: top 200,163,11
+IEEE Xplore,11471057,2026,Privacy-Preserving Continuous Authentication of Smartphone Users via Secret Sharing,ranking: top 200,164,11
+arXiv,2604.15499,2026,SecureRouter: Encrypted Routing for Efficient Secure Inference,ranking: top 200,165,8
+ScienceDirect,S0169260725000161,2025,Towards practical and privacy-preserving CNN inference service for cloud-based medical imaging analysis: A homomorphic encryption-based approach,ranking: top 200,166,9
+ePrint,2026/1399,2026,CHIP: Efficient Homomorphic Encryption-Based CNN Batch Inference Using Channel-Interleaved Packing with Small Rotation Key Set,ranking: top 200,167,11
+ScienceDirect,S030645732500384X,2026,Ophiuchus: Privacy-preserving training service with user-controlled pseudo-noise information generation,ranking: top 200,168,11
+IEEE Xplore,10829796,2025,MedShield: A Fast Cryptographic Framework for Private Multi-Service Medical Diagnosis,ranking: top 200,170,10
+IEEE Xplore,11231191,2025,SecLMM: Towards Secure and Lightweight Inference Service for Large Multimodal Models,ranking: top 200,171,10
+ePrint,2020/1225,2020,ABY2.0: Improved Mixed-Protocol Secure Two-Party Computation,ranking: top 200,172,0
+ePrint,2022/322,2022,SecFloat: Accurate Floating-Point meets Secure 2-Party Computation,ranking: top 200,173,10
+arXiv,2305.00690,2023,slytHErin: An Agile Framework for Encrypted Deep Neural Network Inference,ranking: top 200,174,10
+arXiv,2508.19525,2025,Breaking the Layer Barrier: Remodeling Private Transformer Inference with Hybrid CKKS and MPC,ranking: top 200,175,0
+arXiv,2106.08475,2021,Circa: Stochastic ReLUs for Private Deep Learning,ranking: top 200,176,0
+arXiv,2603.13670,2026,SecDTD: Dynamic Token Drop for Secure Transformers Inference,ranking: top 200,177,9
+IEEE Xplore,11187352,2025,VSecNN: Verifiable and Privacy-Preserving Neural Network Inference in Cloud Service,ranking: top 200,178,11
+ScienceDirect,S0920548922000460,2023,PPNNP: A privacy-preserving neural network prediction with separated data providers using multi-client inner-product encryption,ranking: top 200,179,2
+arXiv,2405.14569,2024,PrivCirNet: Efficient Private Inference via Block Circulant Transformation,ranking: top 200,180,0
+IEEE Xplore,11297783,2026,M&M: Secure Two-Party Machine Learning Through Modulus Conversion and Mixed-Mode Protocols,ranking: top 200,181,12
+IEEE Xplore,11735051,2026,Maliciously Secure and Scalable Privacy-Preserving Machine Learning with an Honest Majority,ranking: top 200,182,0
+arXiv,2108.07463,2021,Towards Secure and Practical Machine Learning via Secret Sharing and Random Permutation,ranking: top 200,184,10
+IEEE Xplore,10271866,2023,NPNNL: A Non-interactive Privacy-preserving Neural Network Learning Scheme,ranking: top 200,185,3
+ScienceDirect,S0925231224005654,2024,Private-preserving language model inference based on secure multi-party computation,ranking: top 200,186,7
+IEEE Xplore,10780672,2024,SeP2CNN: A Simple and Efficient Privacy-Preserving CNN for AIoT Applications,ranking: top 200,187,2
+arXiv,1811.08257,2018,FALCON: A Fourier Transform Based Approach for Fast and Secure Convolutional Neural Network Predictions,ranking: top 200,188,7
+arXiv,2605.23641,2026,Kernel-Based ReLU Approximation for Homomorphic Encryption-Compatible Privacy-preserving Deep Learning Models,ranking: top 200,189,0
+ePrint,2025/2271,2025,ARION: Attention-Optimized Transformer Inference on Encrypted Data,ranking: top 200,190,6
+arXiv,2012.10547,2020,NN-EMD: Efficiently Training Neural Networks using Encrypted Multi-Sourced Datasets,ranking: top 200,191,6
+arXiv,2606.16359,2026,FEnc$^2$: Unifying Data Packing for Efficient Private Inference via Convolution and Architecture-Aware Fragment Encoding,ranking: top 200,192,9
+arXiv,2502.16782,2025,CipherPrune: Efficient and Scalable Private Transformer Inference,ranking: top 200,193,0
+IEEE Xplore,10901297,2024,Benchmark GELU in Secure Multi-Party Computation,ranking: top 200,194,4
+IEEE Xplore,11268832,2025,Piecewise Linear Activations for Efficient and Secure Neural Networks with GPU Acceleration,ranking: top 200,195,7
+arXiv,2210.01988,2022,Bicoptor: Two-round Secure Three-party Non-linear Computation without Preprocessing for Privacy-preserving Machine Learning,ranking: top 200,196,9
+IEEE Xplore,9391544,2020,Privacy Preserving Inference with Convolutional Neural Network Ensemble,ranking: top 200,197,6
+arXiv,2509.09424,2025,ENSI: Efficient Non-Interactive Secure Inference for Large Language Models,ranking: top 200,198,10
+IEEE Xplore,10945002,2024,A GPU-Based Privacy-Preserving Machine Learning Acceleration Scheme,ranking: top 200,199,10
+IEEE Xplore,10622609,2024,Roger: A Round Optimized GPU-Friendly Secure Inference Framework,ranking: top 200,200,9
+ePrint,2022/207,2022,Cheetah: Lean and Fast Secure Two-Party Deep Neural Network Inference,ranking: claimed improvement below the top 200,226,0
+ePrint,2024/1881,2024,THOR: Secure Transformer Inference with Homomorphic Encryption,ranking: claimed improvement below the top 200,234,9
+IEEE Xplore,10278842,2023,SecMath: An Efficient 2-Party Cryptographic Framework for Math Functions,ranking: claimed improvement below the top 200,245,8
+ePrint,2026/1487,2026,LightShark: Actively Secure Machine-Learning Inference Based on Lightweight Authenticated Distributed Comparison Function,ranking: claimed improvement below the top 200,253,9
+ePrint,2021/736,2021,Adam in Private: Secure and Fast Training of Deep Neural Networks with Adaptive Moment Estimation,ranking: claimed improvement below the top 200,254,0
+IEEE Xplore,10354193,2023,SepMM: A General Matrix Multiplication Optimization Approach for Privacy-Preserving Machine Learning,ranking: claimed improvement below the top 200,255,8
+arXiv,1811.12028,2018,MOBIUS: Model-Oblivious Binarized Neural Networks,ranking: claimed improvement below the top 200,263,7
+ePrint,2025/2298,2025,ALKAID: Accelerating Three-Party Boolean Circuits by Mixing Correlations and Redundancy (Full Version),ranking: claimed improvement below the top 200,267,7
+ePrint,2024/1093,2024,ROTL: Faster Lookup Table Evaluation,ranking: claimed improvement below the top 200,272,0
+arXiv,2606.09551,2026,FuseFSS: Efficient Secure LLM Inference with Function Secret Sharing,ranking: claimed improvement below the top 200,276,0
+arXiv,2411.03404,2024,"EVA-S3PC: Efficient, Verifiable, Accurate Secure Matrix Multiplication Protocol Assembly and Its Application in Regression",ranking: claimed improvement below the top 200,292,8
+arXiv,2508.13357,2025,Silentflow: Leveraging Trusted Execution for Resource-Limited MPC via Hardware-Algorithm Co-design,ranking: claimed improvement below the top 200,316,5
+IEEE Xplore,11517379,2026,BlockFormer: An Efficient Private Batch Transformer Inference With Homomorphic Encryption via Block Packing,ranking: claimed improvement below the top 200,319,6
+arXiv,2002.10944,2020,Optimizing Privacy-Preserving Outsourced Convolutional Neural Network Predictions,ranking: claimed improvement below the top 200,321,6
+arXiv,1911.05184,2019,"CHEETAH: An Ultra-Fast, Approximation-Free, and Privacy-Preserved Neural Network Framework based on Joint Obscure Linear and Nonlinear Computations",ranking: claimed improvement below the top 200,325,0
+IEEE Xplore,11126354,2024,Flexhe: a Flexible Kernel Generation Framework for Homomorphic Encryption-Based Private Inference,ranking: claimed improvement below the top 200,331,8
+IEEE Xplore,11737561,2026,CoPriNet: Communication-Efficient and Private Convolutional Neural Network Inference with Two-Party MPC,ranking: claimed improvement below the top 200,332,0
+IEEE Xplore,10167664,2023,VPiP: Values Packing in Paillier for Communication Efficient Oblivious Linear Computations,ranking: claimed improvement below the top 200,340,7
+arXiv,2208.08662,2022,"Private, Efficient, and Accurate: Protecting Models Trained by Multi-party Learning with Differential Privacy",ranking: claimed improvement below the top 200,341,6
+arXiv,2405.16241,2024,FastQuery: Communication-efficient Embedding Table Query for Private LLM Inference,ranking: claimed improvement below the top 200,350,6
+IEEE Xplore,10622421,2024,LSTN: A Lightweight Secure Three-Party Inference Framework for Deep Neural Networks,ranking: claimed improvement below the top 200,352,5
+IEEE Xplore,11664522,2026,PrivNN: Efficient Privacy-preserving Neural Network Inference Using Flexible Ciphertext Packing,ranking: claimed improvement below the top 200,354,0
+arXiv,2104.09164,2021,Secure Human Action Recognition by Encrypted Neural Network Inference,ranking: claimed improvement below the top 200,378,7
+IEEE Xplore,9746075,2022,SecMPNN: 3-Party Privacy-Preserving Molecular Structure Properties Inference,ranking: claimed improvement below the top 200,382,7
+arXiv,2306.15513,2023,PASNet: Polynomial Architecture Search Framework for Two-party Computation-based Secure Neural Network Deployment,ranking: claimed improvement below the top 200,386,6
+arXiv,2403.00239,2024,OPAF: Optimized Secure Two-Party Computation Protocols for Nonlinear Activation Functions in Recurrent Neural Network,ranking: claimed improvement below the top 200,388,0
+arXiv,2210.00486,2022,pMPL: A Robust Multi-Party Learning Framework with a Privileged Party,ranking: claimed improvement below the top 200,391,4
+ePrint,2025/919,2025,Rep3 Reloaded: On the Cost of Function-Dependent Preprocessing in Semi-Honest 3PC with Honest Majority,ranking: claimed improvement below the top 200,414,0
+ePrint,2025/2324,2025,"SHAFT: Secure, Handy, Accurate, and Fast Transformer Inference",ranking: claimed improvement below the top 200,418,0
+ePrint,2024/1127,2024,Curl: Private LLMs through Wavelet-Encoded Look-Up Tables,ranking: claimed improvement below the top 200,437,0
+arXiv,2311.01737,2023,CoPriv: Network/Protocol Co-Optimization for Communication-Efficient Private Inference,ranking: claimed improvement below the top 200,438,0
+arXiv,2102.03494,2021,FFConv: Fast Factorized Convolutional Neural Network Inference on Encrypted Data,ranking: claimed improvement below the top 200,444,0
+arXiv,1902.07342,2019,XONN: XNOR-based Oblivious Deep Neural Network Inference,ranking: claimed improvement below the top 200,452,0
+IEEE Xplore,11692652,2026,Efficient Secure Linear Computation in Privacy-Preserving DNN Inference,ranking: claimed improvement below the top 200,533,0
+ePrint,2025/1111,2025,SEAF: Secure Evaluation on Activation Functions with Dynamic Precision for Secure Two-Party Inference,ranking: claimed improvement below the top 200,553,0
+IEEE Xplore,11279707,2022,ABNN2: Secure Two-party Arbitrary-Bitwidth Quantized Neural Network Predictions,ranking: claimed improvement below the top 200,568,0
+arXiv,2309.04875,2023,Approximating ReLU on a Reduced Ring for Efficient MPC-based Private Inference,ranking: claimed improvement below the top 200,575,0
+arXiv,1811.09953,2018,Faster CryptoNets: Leveraging Sparsity for Real-World Encrypted Inference,ranking: claimed improvement below the top 200,594,0
+arXiv,2511.22434,2025,FastFHE: Packing-Scalable and Depthwise-Separable CNN Inference Over FHE,ranking: claimed improvement below the top 200,641,0
+ePrint,2023/1890,2023,Lightning Fast Secure Comparison for 3PC PPML,ranking: claimed improvement below the top 200,664,0
+ePrint,2019/338,2019,Garbled Neural Networks are Practical,ranking: claimed improvement below the top 200,691,0
+arXiv,2106.02850,2021,Tetrad: Actively Secure 4PC for Secure Training and Inference,ranking: claimed improvement below the top 200,704,1
+arXiv,2005.10296,2020,SWIFT: Super-fast and Robust Privacy-Preserving Machine Learning,ranking: claimed improvement below the top 200,731,0
+arXiv,2105.01827,2021,GALA: Greedy ComputAtion for Linear Algebra in Privacy-Preserved Neural Networks,ranking: claimed improvement below the top 200,766,2
+arXiv,2408.15231,2024,DCT-CryptoNets: Scaling Private Inference in the Frequency Domain,ranking: claimed improvement below the top 200,798,0
+IEEE Xplore,8350963,2018,An Efficient Convolution Core Architecture for Privacy-Preserving Deep Learning,ranking: claimed improvement below the top 200,837,0
+arXiv,2606.17421,2026,Bifrost: Hybrid TEE-FHE Inference for Privacy-Preserving Transformer and LLM Serving,ranking: claimed improvement below the top 200,859,0
+arXiv,2401.15970,2024,HEQuant: Marrying Homomorphic Encryption and Quantization for Communication-Efficient Private Inference,ranking: claimed improvement below the top 200,866,0
+arXiv,2606.11827,2026,Jaguar: Fast Private Neural Network Inference with Power-of-Two Homomorphic Arithmetic,ranking: claimed improvement below the top 200,883,0
+arXiv,2308.02648,2023,Privacy Preserving In-memory Computing Engine,ranking: claimed improvement below the top 200,897,0
+arXiv,2602.08798,2026,CryptoGen: Secure Transformer Generation with Encrypted KV-Cache Reuse,ranking: claimed improvement below the top 200,904,0
+arXiv,2506.15102,2025,EVA-S2PMLP: Secure and Scalable Two-Party MLP via Spatial Transformation,ranking: claimed improvement below the top 200,1008,0
+ePrint,2026/174,2026,STIP: Efficient and Secure Non-Interactive Transformer Inference via Compact Packing,ranking: claimed improvement below the top 200,1131,0
+DBLP,conf/dac/ShiWTLCCDM26,2026,FBS: Accelerating CNN Inference over RNS-CKKS with Fewer Bootstrapping Sparsity,"DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/esorics/IbarrondoO18,2018,FHE-Compatible Batch Normalization for Privacy Preserving Deep Learning,"DBLP record without an abstract, at least 3 corpus links",,4
+DBLP,conf/esorics/ZhuWLL22,2022,SecureBiNN: 3-Party Secure Computation for Binarized Neural Network Inference,"DBLP record without an abstract, at least 3 corpus links",,9
+DBLP,conf/esorics/WanLFJ24,2024,LPFHE: Low-Complexity Polynomial CNNs for Secure Inference over FHE,"DBLP record without an abstract, at least 3 corpus links",,7
+DBLP,conf/esorics/ShenCSDF20,2020,An Efficient 3-Party Framework for Privacy-Preserving Neural Network Inference,"DBLP record without an abstract, at least 3 corpus links",,8
+DBLP,conf/cosade/SchmidMPSSR24,2024,Towards Private Deep Learning-Based Side-Channel Analysis Using Homomorphic Encryption - Opportunities and Limitations,"DBLP record without an abstract, at least 3 corpus links",,7
+DBLP,conf/asiaccs/SeutiaFRKSAPT26,2026,Fully Homomorphic Encryption Inference of Neural Networks Using CKKS-TFHE Scheme Switching and Accelerated Linear Layers,"DBLP record without an abstract, at least 3 corpus links",,4
+DBLP,conf/ksem/JiaoLCXMS25,2025,Parallel FHE-Based Neural Network Inference with Knowledge Distillation for Efficient Privacy-Preserving Image Classification,"DBLP record without an abstract, at least 3 corpus links",,6
+DBLP,conf/ccs/HussainJSK21,2021,COINN: Crypto/ML Codesign for Oblivious Inference via Neural Networks,"DBLP record without an abstract, at least 3 corpus links",,12
+DBLP,conf/ccs/ShiWFDKLCDZM25,2025,WPC: Weight Plaintext Compression for CNN Inference based on RNS-CKKS,"DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/securecomm/Qiu00024,2024,"Noya: An Efficient, Flexible and Secure CNN Inference Model Based on Homomorphic Encryption","DBLP record without an abstract, at least 3 corpus links",,7
+DBLP,conf/securecomm/NguyenDSC23,2023,HeSUN: Homomorphic Encryption for Secure Unbounded Neural Network Inference,"DBLP record without an abstract, at least 3 corpus links",,12
+DBLP,conf/securecomm/Liu024,2024,Faster Three-Party Constant-Round Comparison with Application in Neural Network Inference,"DBLP record without an abstract, at least 3 corpus links",,9
+DBLP,conf/securecomm/TianYYHS19,2019,Edge-Assisted CNN Inference over Encrypted Data for Internet of Things,"DBLP record without an abstract, at least 3 corpus links",,8
+DBLP,conf/ml4cs/ZhangQDL24,2024,Efficient Homomorphic Approximation of Max Pooling for Privacy-Preserving Deep Learning,"DBLP record without an abstract, at least 3 corpus links",,4
+DBLP,conf/wahc/ColomboFR24,2024,Training Encrypted Neural Networks on Encrypted Data with Fully Homomorphic Encryption,"DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/codaspy/RovidaL24,2024,Transformer-based Language Models and Homomorphic Encryption: An Intersection with BERT-tiny,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,conf/codaspy/HesamifardTG19,2019,Deep Neural Networks Classification over Encrypted Data,"DBLP record without an abstract, at least 3 corpus links",,6
+DBLP,conf/racs/WangTKH22,2022,TensorHE: a homomorphic encryption transformer for privacy-preserving deep learning,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,conf/cscml/BaruchDEGKLSZ24,2024,Polynomial Adaptation of Large-Scale CNNs for Homomorphic Encryption-Based Secure Inference,"DBLP record without an abstract, at least 3 corpus links",,16
+DBLP,conf/gaiis/DongC25,2025,PPQformer: Privacy-Preserving Quantized Transformer for Efficient and Secure Inference,"DBLP record without an abstract, at least 3 corpus links",,4
+DBLP,conf/mm/ZhengCZH22,2022,Keyword Spotting in the Homomorphic Encrypted Domain Using Deep Complex-Valued CNN,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,conf/ispec/QinHFYL24,2024,Outsourced and Robust Multi-party Computation with Identifying Malicious Behavior and Application to Machine Learning,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,conf/saiv/KernMS25,2025,Certified Error Analysis of Homomorphically Encrypted Neural Networks,"DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/cgo/LiLYSLZZXCX25,2025,ANT-ACE: An FHE Compiler Framework for Automating Neural Network Inference,"DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/iciss/ShaikCRGBL21,2021,WiP: QoS Based Recommendation System for Efficient Private Inference of CNN Using FHE,"DBLP record without an abstract, at least 3 corpus links",,7
+DBLP,conf/carla/Pulido-GaytanTC20,2020,A Survey on Privacy-Preserving Machine Learning with Fully Homomorphic Encryption,"DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/iiwas/IshiyamaSY22,2022,Latency-Aware Inference on Convolutional Neural Network Over Homomorphic Encryption,"DBLP record without an abstract, at least 3 corpus links",,4
+DBLP,conf/iwspa/Schneider26,2026,Private Machine Learning via Multi-Party Computation,"DBLP record without an abstract, at least 3 corpus links",,4
+DBLP,conf/micro/0001X0L025,2025,Athena: Accelerating Quantized Convolutional Neural Networks under Fully Homomorphic Encryption,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,conf/www/PangFLLXZWZ26,2026,Privacy-Friendly Adaptation of Vision Transformers for Communication and Latency-Efficient Private Inference,"DBLP record without an abstract, at least 3 corpus links",,15
+DBLP,conf/aina/SuzukiY24,2024,PCPR: Plaintext Compression and Plaintext Reconstruction for Reducing Memory Consumption on Homomorphically Encrypted CNN,"DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/acns/ScheuHachtelZ26,2026,Fully Encrypted Machine Learning Training Using Function-Hiding Functional Encryption,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,conf/acns/CletSZ21,2021,"BFV, CKKS, TFHE: Which One is the Best for a Secure Neural Network Evaluation in the Cloud?","DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/acns/PodschwadtGGT24,2024,Memory Efficient Privacy-Preserving Machine Learning Based on Homomorphic Encryption,"DBLP record without an abstract, at least 3 corpus links",,14
+DBLP,conf/acns/MadiSS20,2020,Computing Neural Networks with Homomorphic Encryption and Verifiable Computing,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,conf/icic/HuangZZ25,2025,Privacy-Preserving Inference of Binary Neural Network Using Fully Homomorphic Encryption,"DBLP record without an abstract, at least 3 corpus links",,3
+DBLP,conf/cisc/WangZFLH26,2026,ZIPFormer: Truncation-Free Secure Transformer Inference via Function Secret Sharing,"DBLP record without an abstract, at least 3 corpus links",,9
+DBLP,conf/cisc/LiuWZLLSW26,2026,An Efficient Homomorphic Inference Framework for Privacy-Preserving 1D-CNNs,"DBLP record without an abstract, at least 3 corpus links",,7
+DBLP,conf/ndss/BostPTG15,2015,Machine Learning Classification over Encrypted Data,"DBLP record without an abstract, at least 3 corpus links",,7
+DBLP,conf/comad/JainNRPK22,2022,PPDL - Privacy Preserving Deep Learning Using Homomorphic Encryption,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,journals/tcsv/YangCLHHJDB25,2025,Efficient Single-Server Private Inference Outsourcing for Convolutional Neural Networks,"DBLP record without an abstract, at least 3 corpus links",,6
+DBLP,journals/ieiceta/Agamennone25,2025,Polynomial Approximations of ReLU for Secure CNN Inference in Homomorphic Encryption Environments,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,journals/tsc/DingGGLHGZ25,2025,East: Efficient and Accurate Secure Inference Framework for Transformer,"DBLP record without an abstract, at least 3 corpus links",,14
+DBLP,journals/sncs/HeydariMM25,2025,A Review on Secure Inference From Neural Networks,"DBLP record without an abstract, at least 3 corpus links",,18
+DBLP,journals/biodatamining/BadawiY24,2024,Private pathological assessment via machine learning and homomorphic encryption,"DBLP record without an abstract, at least 3 corpus links",,4
+DBLP,journals/ppna/WangCZZ20,2020,Functional encryption with application to machine learning: simple conversions from generic functions to quadratic functions,"DBLP record without an abstract, at least 3 corpus links",,5
+DBLP,journals/air/YuanLSL25,2025,Approximate homomorphic encryption based privacy-preserving machine learning: a survey,"DBLP record without an abstract, at least 3 corpus links",,10

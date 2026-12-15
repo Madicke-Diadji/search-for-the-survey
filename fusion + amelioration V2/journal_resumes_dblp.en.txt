@@ -1,0 +1,4 @@
+English translation of journal_resumes_dblp.txt. The original French file next to it is the authoritative record;
+timestamps, counts, hashes and URLs are copied unchanged. Terms: see GLOSSARY.md.
+2026-12-02 12:37:37 UTC  DBLP records: 180; with DOI: 162 (records already cached: 0); abstract found at Crossref: 39; without abstract: 141
+2026-12-02 12:42:18 UTC  DBLP records: 180; with DOI: 162 (records already cached: 162); abstract found at Crossref: 39; without abstract: 141

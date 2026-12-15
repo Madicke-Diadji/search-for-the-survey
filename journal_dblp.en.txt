@@ -1,0 +1,20 @@
+English translation of journal_dblp.txt. The original French file next to it is the authoritative record;
+timestamps, counts, hashes and URLs are copied unchanged. Terms: see GLOSSARY.md.
+2026-12-01 22:41:45 UTC  Start: task=tout, export=dblp.xml.gz (1126341512 bytes, modified on 2026-12-01 22:26 UTC), Python 3.10.10
+2026-12-01 22:41:46 UTC  SHA-256 dblp.xml.gz: 49ba8531b9308ccd230226e57eb1e8ac323bed2caab4c36d00f4cc1db5e8f7b5
+2026-12-01 22:41:46 UTC  [statut] 1335 preprints to check
+2026-12-01 22:43:47 UTC    1000000 records read (121 s)
+2026-12-01 22:45:49 UTC    2000000 records read (243 s)
+2026-12-01 22:47:42 UTC    3000000 records read (356 s)
+2026-12-01 22:49:34 UTC    4000000 records read (468 s)
+2026-12-01 22:51:43 UTC    5000000 records read (597 s)
+2026-12-01 22:53:36 UTC    6000000 records read (710 s)
+2026-12-01 22:55:32 UTC    7000000 records read (826 s)
+2026-12-01 22:57:08 UTC    8000000 records read (922 s)
+2026-12-01 22:58:12 UTC  Export read: 8908089 records (excluding author pages) in 985 s; by type: {'Parts in Books or Collections': 71264, 'Books and Theses': 180703, 'Editorship': 65991, 'Data and Artifacts': 32293, 'Informal and Other Publications': 1076088, 'Conference and Workshop Papers': 4005695, 'Journal Articles': 3476055}
+2026-12-01 22:58:12 UTC  [statut] 524746 difflib comparisons; result: {'no published version found': 533, 'published': 740, 'to be checked': 62}
+2026-12-01 22:58:12 UTC  [source] 722 DBLP records meet QV on the title (all years); 472 in 2015-2026 excluding CoRR/IACR; by type: {'Data and Artifacts': 1, 'Conference and Workshop Papers': 280, 'Journal Articles': 180, 'Parts in Books or Collections': 1, 'Books and Theses': 10}
+2026-12-01 22:58:12 UTC  SHA-256 statut_preprints.csv: 0062973800a6759b479f822ca9afa73cd39ce3075802e04e1bd8d28786a6a0b8
+2026-12-01 22:58:12 UTC  SHA-256 dblp_notices.csv: e01bb31f2e9257c5689acb7411c48ce75c8bf71095f662dc4f5cd2bd374a455a
+2026-12-01 22:58:12 UTC  SHA-256 dblp_qv_titres.csv: 071e4ad4506d91126e9d861d220fe2541ca65d455de801f903812f73f3371b89
+2026-12-01 22:58:12 UTC  End

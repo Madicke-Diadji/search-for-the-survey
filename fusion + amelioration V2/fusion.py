@@ -16,7 +16,7 @@ default is 200.
 For validation, exclude each corpus framework from its own TF-IDF comparison
 and calculate its citation links using leave-one-out data in validation_corpus.csv.
 
-Inputs    notices_qv.csv, couplage_candidats.csv, validation_corpus.csv, filtre_sans_ia.py
+Inputs    notices_qv.csv, couplage_candidats.csv, validation_corpus.csv, filtre.py
 Outputs   classement_fusion.csv, fusion_resume.txt
 Usage     python3 fusion.py [N]
 Requires  NumPy and scikit-learn
@@ -24,7 +24,7 @@ Requires  NumPy and scikit-learn
 import csv, re, sys
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
-import filtre_sans_ia as F
+import filtre as F
 
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 200
 K_TFIDF, RRF_C = 5, 60

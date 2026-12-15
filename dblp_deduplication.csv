@@ -1,0 +1,473 @@
+key,title,year,decision,qv_match
+data/10/ManinoMMC23,Certified Private Inference on Neural Networks via Lipschitz-Guided Abstraction Refinement,2023,new,
+conf/dac/YouXFWSJJ26,MACH: Memory-Aware Configuration Generation for Homomorphically Encrypted Neural Networks,2026,new,
+conf/dac/ZhangCKLPB23,C2PI: An Efficient Crypto-Clear Two-Party Neural Network Private Inference,2023,removed: same normalized title as a QV record,arXiv 2304.13266
+conf/dac/ShiWTLCCDM26,FBS: Accelerating CNN Inference over RNS-CKKS with Fewer Bootstrapping Sparsity,2026,new,
+conf/dac/ShenDFSW0S22,ABNN2: secure two-party arbitrary-bitwidth quantized neural network predictions,2022,removed: same normalized title as a QV record,IEEE Xplore 11279707
+conf/dac/WeiW0HZJ24,PPGNN: Fast and Accurate Privacy-Preserving Graph Neural Network Inference via Parallel and Pipelined Arithmetic-and-Logic FHE Accelerator,2024,removed: same normalized title as a QV record,IEEE Xplore 11294316
+conf/dac/PengZLXDRZWGWXD23,PASNet: Polynomial Architecture Search Framework for Two-party Computation-based Secure Neural Network Deployment,2023,removed: same normalized title as a QV record,arXiv 2306.15513
+conf/dac/ZhengLJ23,Primer: Fast Private Transformer Inference on Encrypted Data,2023,removed: same normalized title as a QV record,arXiv 2303.13679
+conf/iccnc/WangZYY19,Data Interpolation for Deep Learning based Encrypted Data Packet Classification,2019,removed: same normalized title as a QV record,IEEE Xplore 8685570
+conf/iccnc/AminHHU26,Privacy-Preserving Federated Vision Transformer Learning Leveraging Lightweight Homomorphic Encryption in Medical AI,2026,removed: same normalized title as a QV record,arXiv 2511.20983
+conf/ispass/WangSXLKAL22,Characterization of MPC-based Private Inference for Transformer-based Models,2022,removed: same normalized title as a QV record,IEEE Xplore 9804616
+conf/ics/GongRYW26,Scaling Long-Sequence Homomorphic Encrypted Transformer Inference via Hybrid Parallelism on Multi-GPU Systems,2026,removed: published version of a QV preprint,arXiv 2604.03425
+conf/esorics/AharoniBBBDPPSSSV23,Efficient Pruning for Machine Learning Under Homomorphic Encryption,2023,removed: same normalized title as a QV record,arXiv 2207.03384
+conf/esorics/IbarrondoO18,FHE-Compatible Batch Normalization for Privacy Preserving Deep Learning,2018,new,
+conf/esorics/MarcSHBM19,Privacy-Enhanced Machine Learning with Functional Encryption,2019,removed: same normalized title as a QV record,ePrint 2019/1129
+conf/esorics/ZhuWLL22,SecureBiNN: 3-Party Secure Computation for Binarized Neural Network Inference,2022,new,
+conf/esorics/WanLFJ24,LPFHE: Low-Complexity Polynomial CNNs for Secure Inference over FHE,2024,new,
+conf/esorics/ShenCSDF20,An Efficient 3-Party Framework for Privacy-Preserving Neural Network Inference,2020,new,
+conf/arith/Moriai19,Privacy-Preserving Deep Learning via Additively Homomorphic Encryption,2019,removed: same normalized title as a QV record,ePrint 2017/715
+conf/icccn/CaoZWLKY23,SecureGAN: Secure Three-Party GAN Training,2023,removed: same normalized title as a QV record,IEEE Xplore 10230199
+conf/meco/KlemsaN20,WTFHE: neural-netWork-ready Torus Fully Homomorphic Encryption,2020,removed: same normalized title as a QV record,IEEE Xplore 9134331
+conf/aaai/ChoiWK24,Blind-Touch: Homomorphic Encryption-Based Distributed Neural Network Inference for Privacy-Preserving Fingerprint Authentication,2024,removed: same normalized title as a QV record,arXiv 2312.11575
+conf/aaai/MishraLD24,SentinelLMs: Encrypted Input Adaptation and Fine-Tuning of Language Models for Private and Secure Inference,2024,removed: same normalized title as a QV record,arXiv 2312.17342
+conf/aaai/PirilloC26,ReBoot: Encrypted Training of Deep Neural Networks with CKKS Bootstrapping,2026,removed: same normalized title as a QV record,arXiv 2506.19693
+conf/nss/HongWMCGZZ22,A Privacy-Preserving Distributed Machine Learning Protocol Based on Homomorphic Hash Authentication,2022,new,
+conf/sigcomm/0005SVBMY25,HACK: Homomorphic Acceleration via Compression of the Key-Value Cache for Disaggregated LLM Inference,2025,removed: same normalized title as a QV record,arXiv 2502.03589
+conf/isqed/ZhengC0L23,PriML: An Electro-Optical Accelerator for Private Machine Learning on Encrypted Data,2023,removed: same normalized title as a QV record,IEEE Xplore 10129302
+conf/cosade/SchmidMPSSR24,Towards Private Deep Learning-Based Side-Channel Analysis Using Homomorphic Encryption - Opportunities and Limitations,2024,new,preprint match to check (0.80-0.90): ePrint 2023/1252
+conf/sac/Frimpong0BKM24,GuardML: Efficient Privacy-Preserving Machine Learning Services Through Hybrid Homomorphic Encryption,2024,removed: same normalized title as a QV record,arXiv 2401.14840
+conf/icml/Castro0APV25,EncryptedLLM: Privacy-Preserving Large Language Model Inference via GPU-Accelerated Fully Homomorphic Encryption,2025,new,
+conf/icml/KanHSHL0M025,FicGCN: Unveiling the Homomorphic Encryption Efficiency from Irregular Graph Convolutional Networks,2025,removed: same normalized title as a QV record,arXiv 2506.10399
+conf/icml/Gilad-BachrachD16,CryptoNets: Applying Neural Networks to Encrypted Data with High Throughput and Accuracy,2016,new,
+conf/icml/RanLW0QXDW23,SpENCNN: Orchestrating Encoding and Sparsity for Fast Homomorphically Encrypted Neural Network Inference,2023,new,
+conf/icml/ZimermanBDESW24,Converting Transformers to Polynomial Form for Secure Inference Over Homomorphic Encryption,2024,removed: same normalized title as a QV record,arXiv 2311.08610
+conf/icml/Lou021,HEMET: A Homomorphic-Encryption-Friendly Privacy-Preserving Mobile Neural Network Architecture,2021,removed: same normalized title as a QV record,arXiv 2106.00038
+conf/icml/LeeLLK0NC22,Low-Complexity Deep Convolutional Neural Networks on Fully Homomorphic Encryption Using Multiplexed Parallel Convolutions,2022,removed: same normalized title as a QV record,ePrint 2021/1688
+conf/icml/WuFZMTW24,Ditto: Quantization-aware Secure Inference of Transformers upon MPC,2024,removed: same normalized title as a QV record,arXiv 2405.05525
+conf/asiaccs/SeutiaFRKSAPT26,Fully Homomorphic Encryption Inference of Neural Networks Using CKKS-TFHE Scheme Switching and Accelerated Linear Layers,2026,new,
+conf/cf/BoemerLCW19,nGraph-HE: a graph compiler for deep learning on homomorphically encrypted data,2019,removed: same normalized title as a QV record,arXiv 1810.10121
+conf/csfw/WangW26,CHIP: Efficient Homomorphic Encryption-Based CNN Batch Inference Using Channel-Interleaved Packing with Small Rotation Key Set,2026,removed: same normalized title as a QV record,ePrint 2026/1399
+conf/cscwd/SunZXZL23,MK-FLFHNN: A Privacy-Preserving Vertical Federated Learning Framework For Heterogeneous Neural Network Via Multi-Key Homomorphic Encryption,2023,removed: same normalized title as a QV record,IEEE Xplore 10152691
+conf/cscwd/WangK24,CipherFormer: Efficient Transformer Private Inference with Low Round Complexity,2024,removed: same normalized title as a QV record,arXiv 2403.16860
+conf/crypto/BourseMMP18,Fast Homomorphic Evaluation of Deep Discretized Neural Networks,2018,removed: same normalized title as a QV record,ePrint 2017/1114
+conf/bwcca/YagyuTNO22,Improving Classification Accuracy by Optimizing Activation Function for Convolutional Neural Network on Homomorphic Encryption,2022,new,
+conf/csse/LiC21,Study on linear optimization of activation function of homomorphic encryption neural network,2021,new,
+conf/srds/HeWGLLF25,ENSI: Efficient Non-Interactive Secure Inference for Large Language Models,2025,removed: same normalized title as a QV record,arXiv 2509.09424
+conf/cybersecpods/ZandOP20,A Secure Framework for Anti-Money-Laundering using Machine Learning and Secret Sharing,2020,removed: same normalized title as a QV record,IEEE Xplore 9138889
+conf/csr2/BelliniBBAC23,Multi-party Computation for Privacy and Security in Machine Learning: a Practical Review,2023,removed: same normalized title as a QV record,IEEE Xplore 10224826
+conf/eicc/WibawaCKSC22,Homomorphic Encryption and Federated Learning based Privacy-Preserving CNN Training: COVID-19 Detection Use-Case,2022,removed: same normalized title as a QV record,arXiv 2204.07752
+conf/kse/HrzichBH22,Experimental Evaluation of Homomorphic Encryption in Cloud and Edge Machine Learning,2022,removed: same normalized title as a QV record,IEEE Xplore 9953624
+conf/ksem/MaDLZR25,A Robust Data Watermarking Method Based on Secret Sharing and GAN for Digital Elevation Model,2025,new,
+conf/ksem/XiongCLJSM25,StressSentry-FHE: A Transformer-Based Privacy-Preserving Framework for Stress Detection Using Quantized Attention,2025,new,
+conf/ksem/JiaoLCXMS25,Parallel FHE-Based Neural Network Inference with Knowledge Distillation for Efficient Privacy-Preserving Image Classification,2025,new,
+conf/icics/DongCSW19,Privacy-Preserving Distributed Machine Learning Based on Secret Sharing,2019,removed: same normalized title as a QV record,ePrint 2019/1334
+conf/ccs/HussainJSK21,COINN: Crypto/ML Codesign for Oblivious Inference via Neural Networks,2021,new,
+conf/ccs/Koushanfar21,Machine Learning on Encrypted Data: Hardware to the Rescue,2021,new,
+conf/ccs/MishraLSZP20,Delphi: A Cryptographic Inference System for Neural Networks,2020,"removed: manual check, same work and authors as ePrint 2020/050 (workshop version of Delphi)",ePrint 2020/050 (similarity 0.924)
+conf/ccs/BoemerCCW19,nGraph-HE2: A High-Throughput Framework for Neural Network Inference on Encrypted Data,2019,removed: same normalized title as a QV record,arXiv 1908.04172
+conf/ccs/MoonYJK25,THOR: Secure Transformer Inference with Homomorphic Encryption,2025,removed: same normalized title as a QV record,ePrint 2024/1881
+conf/ccs/SenMB25,CryptGNN: Enabling Secure Inference for Graph Neural Networks,2025,removed: same normalized title as a QV record,arXiv 2509.09107
+conf/ccs/0030DKS19,Efficient Multi-Key Homomorphic Encryption with Packed Ciphertexts with Application to Oblivious Neural Network Inference,2019,removed: same normalized title as a QV record,ePrint 2019/524
+conf/ccs/RiaziWTS0K18,Chameleon: A Hybrid Secure Computation Framework for Machine Learning Applications,2018,removed: same normalized title as a QV record,ePrint 2017/1164
+conf/ccs/Koc20,Formidable Challenges in Hardware Implementations of Fully Homomorphic Encryption Functions for Applications in Machine Learning,2020,new,
+conf/ccs/0001XSF0SZ25,Mosformer: Maliciously Secure Three-Party Inference Framework for Large Transformers,2025,removed: same normalized title as a QV record,ePrint 2025/1510
+conf/ccs/ShiWFDKLCDZM25,WPC: Weight Plaintext Compression for CNN Inference based on RNS-CKKS,2025,new,
+conf/ccs/BoemerCD0Y20,MP2ML: A Mixed-Protocol Machine Learning Framework for Private Inference,2020,removed: same normalized title as a QV record,ePrint 2020/721
+conf/ccs/JuP0KKCA24,NeuJeans: Private Neural Network Inference with Joint Optimization of Convolution and FHE Bootstrapping,2024,removed: same normalized title as a QV record,arXiv 2312.04356
+conf/ccs/0002SKG19,QUOTIENT: Two-Party Secure Neural Network Training and Prediction,2019,removed: same normalized title as a QV record,arXiv 1907.03372
+conf/securecomm/Qiu00024,"Noya: An Efficient, Flexible and Secure CNN Inference Model Based on Homomorphic Encryption",2024,new,
+conf/securecomm/NguyenDSC23,HeSUN: Homomorphic Encryption for Secure Unbounded Neural Network Inference,2023,new,
+conf/securecomm/Liu024,Faster Three-Party Constant-Round Comparison with Application in Neural Network Inference,2024,new,
+conf/securecomm/TianYYHS19,Edge-Assisted CNN Inference over Encrypted Data for Internet of Things,2019,new,
+conf/IEEEares/BoemerCD0Y20,MP2ML: a mixed-protocol machine learning framework for private inference,2020,removed: same normalized title as a QV record,ePrint 2020/721
+conf/ml4cs/ZhangQDL24,Efficient Homomorphic Approximation of Max Pooling for Privacy-Preserving Deep Learning,2024,new,
+conf/apsipa/Su17,Between homomorphic signal processing and deep neural networks: Constructing deep algorithms for polyphonic music transcription,2017,removed: same normalized title as a QV record,arXiv 1706.08231
+conf/wahc/ColomboFR24,Training Encrypted Neural Networks on Encrypted Data with Fully Homomorphic Encryption,2024,new,
+conf/wahc/HanKCSL23,Fully Homomorphic Privacy-Preserving Naive Bayes Machine Learning and Classification,2023,new,
+conf/isit/SultanaRC23,Secret Sharing Over a Gaussian Broadcast Channel: Optimal Coding Scheme Design and Deep Learning Approach at Short Blocklength,2023,removed: same normalized title as a QV record,IEEE Xplore 10206773
+conf/date/FolkertsT25,Testing Robustness of Homomorphically Encrypted Split Model LLMs,2025,removed: same normalized title as a QV record,ePrint 2024/1675
+conf/date/MertKOSBA20,A Flexible and Scalable NTT Hardware : Applications from Homomorphically Encrypted Deep Learning to Post-Quantum Cryptography,2020,removed: same normalized title as a QV record,IEEE Xplore 9116470
+conf/icce-tw/TsurutaAMUK22,A Study on a DDH-Based Keyed Homomorphic Encryption Suitable to Machine Learning in the Cloud,2022,removed: same normalized title as a QV record,IEEE Xplore 9869098
+conf/icce-tw/ZhangLCWC20,Machine Learning Method Based on Stream Homomorphic Encryption Computing,2020,removed: same normalized title as a QV record,IEEE Xplore 9258034
+conf/hpec/YeKP20,Accelerator Design and Performance Modeling for Homomorphic Encrypted CNN Inference,2020,removed: same normalized title as a QV record,IEEE Xplore 9286219
+conf/fpga/YeKP22,End-to-End Acceleration of Homomorphic Encrypted CNN Inference on FPGAs,2022,new,
+conf/fpga/0111KP25,OLA: An FPGA-based Overlay Accelerator for Privacy Preserving Machine Learning with Homomorphic Encryption,2025,new,
+conf/sai/Klemsa21,TFHE Parameter Setup for Effective and Error-Free Neural Network Prediction on Encrypted Data,2021,new,
+conf/ant/Ameur024,Enhancing privacy in VANETs through homomorphic encryption in machine learning applications,2024,removed: same normalized title as a QV record,ScienceDirect S1877050924012468
+conf/lcn/BautistaA22,Network-Efficient Pipelining-Based Secure Multiparty Computation for Machine Learning Applications,2022,removed: same normalized title as a QV record,IEEE Xplore 9843372
+conf/isncc/KjamiljiLSG21,Secure Matrix Operations for Machine Learning Classifications Over Encrypted Data in Post Quantum Industrial IoT,2021,new,
+conf/pldi/DathathriS0LLMM19,CHET: an optimizing compiler for fully-homomorphic neural-network inferencing,2019,new,
+conf/eisa/LiSWYGDW23,Deep Neural Network Model over Encrypted Data,2023,new,
+conf/iwbf/WingarzGBF22,Privacy-Preserving Convolutional Neural Networks Using Homomorphic Encryption,2022,removed: same normalized title as a QV record,IEEE Xplore 9794535
+conf/vtc/ShoaibZ25a,HE-GCN: A Homomorphic Encryption and Optics-Driven Graph Convolutional Network for Privacy-Preserving Fraud Detection,2025,removed: same normalized title as a QV record,IEEE Xplore 11309900
+conf/raid/IonitaI25,Functional Encryption in Secure Neural Network Training: Data Leakage and Practical Mitigations,2025,removed: same normalized title as a QV record,arXiv 2509.21497
+conf/codaspy/RovidaL24,Transformer-based Language Models and Homomorphic Encryption: An Intersection with BERT-tiny,2024,new,
+conf/codaspy/MonteroFKBS24,Machine Learning Training on Encrypted Data with TFHE,2024,new,
+conf/codaspy/HesamifardTG19,Deep Neural Networks Classification over Encrypted Data,2019,new,
+conf/codaspy/PanzadeT23,FENet: Privacy-preserving Neural Network Training with Functional Encryption,2023,new,
+conf/icphys/MiZZZWZ24,Conjugacy Search Problem Homomorphic Encryption Based Vertically Federated Graph Neural Network,2024,removed: same normalized title as a QV record,IEEE Xplore 10640045
+conf/mind/Pandey0W22,Homomorphic Encryption of Neural Networks,2022,new,
+conf/acsac/ScheuHachtelZ25,Enhancing Noisy Functional Encryption for Privacy-Preserving Machine Learning,2025,removed: same normalized title as a QV record,arXiv 2505.05843
+conf/acsac/DongCSYZD25,Mizar: Boosting Secure Three-Party Deep Learning with Co-Designed Sign-Bit Extraction and GPU Acceleration,2025,removed: same normalized title as a QV record,ePrint 2025/1063
+conf/acsac/Feng0CWX24,TILE: Input Structure Optimization for Neural Networks to Accelerate Secure Inference,2024,removed: same normalized title as a QV record,IEEE Xplore 10918159
+conf/acsac/TongFXHLWFL25,Octopus: Fast Homomorphic Convolution for Secure Neural Network Inference,2025,removed: same normalized title as a QV record,IEEE Xplore 11391788
+conf/icr2/AlsaediFFO22,Classification of Encrypted Data Using Deep Learning and Legendre Polynomials,2022,new,
+conf/IEEEcloud/PodschwadtT21,Non-interactive Privacy Preserving Recurrent Neural Network Prediction with Homomorphic Encryption,2021,removed: same normalized title as a QV record,IEEE Xplore 9582263
+conf/icassp/TosevskiG25,Large-Scale Recurrent Neural Networks with Fully Homomorphic Encryption for Privacy-Enhanced Speaker Identification,2025,removed: same normalized title as a QV record,IEEE Xplore 10888434
+conf/aiccsa/DziriTHGKL25,Privacy-Preserving Machine Learning for Heart Disease Detection Using Fully Homomorphic Encryption,2025,removed: same normalized title as a QV record,IEEE Xplore 11315308
+conf/aiccsa/BoulemtafesDBC21,PReDIHERO - Privacy-Preserving Remote Deep Learning Inference based on Homomorphic Encryption and Reversible Obfuscation for Enhanced Client-side Overhead in Pervasive Health Monitoring,2021,removed: same normalized title as a QV record,IEEE Xplore 9686893
+conf/dsmp/MolekH20,Training Neural Network Over Encrypted Data,2020,removed: same normalized title as a QV record,IEEE Xplore 9204073
+conf/cocoon/Zhou24,Private Neural Network Training with Packed Secret Sharing,2024,removed: same normalized title as a QV record,ePrint 2024/1833
+conf/acssc/WangL23,Homomorphic Evaluation Friendly Vision Transformer Design,2023,removed: same normalized title as a QV record,IEEE Xplore 10476853
+conf/racs/WangTKH22,TensorHE: a homomorphic encryption transformer for privacy-preserving deep learning,2022,new,
+conf/hpca/ZhuWJG23,FxHENN: FPGA-based acceleration framework for homomorphic encrypted CNN inference,2023,removed: same normalized title as a QV record,IEEE Xplore 10071133
+conf/hpca/YangXZSTL025,Hydra: Scale-out FHE Accelerator Architecture for Secure Deep Learning on FPGA,2025,removed: same normalized title as a QV record,IEEE Xplore 10946828
+conf/space/EffendiC24,Privacy-Preserving Graph-Based Machine Learning with Fully Homomorphic Encryption for Collaborative Anti-money Laundering,2024,removed: same normalized title as a QV record,arXiv 2411.02926
+conf/icc/Fan0DCJ24,Comet: Communication-Efficient Batch Secure Three-Party Neural Network Inference with Client-Aiding,2024,removed: same normalized title as a QV record,IEEE Xplore 10623025
+conf/icc/JieRWXZWL22,Multi-Party Secure Computation with Intel SGX for Graph Neural Networks,2022,removed: same normalized title as a QV record,IEEE Xplore 9839282
+conf/icc/HernandezBA24,Optimizing the Parameters of Pipelined Multi-Party Computation for Privacy-Preserving Machine Learning Applications,2024,removed: same normalized title as a QV record,IEEE Xplore 10623002
+conf/icc/GuoLZBX24,LSTN: A Lightweight Secure Three-Party Inference Framework for Deep Neural Networks,2024,removed: same normalized title as a QV record,IEEE Xplore 10622421
+conf/icpads/QinHFL23,Secure CNN Training and Inference based on Multi-key Fully Homomorphic Encryption,2023,removed: same normalized title as a QV record,IEEE Xplore 10476074
+conf/cscml/StoianFBMKC23,Deep Neural Networks for Encrypted Inference with TFHE,2023,removed: same normalized title as a QV record,arXiv 2302.10906
+conf/cscml/BaruchDEGKLSZ24,Polynomial Adaptation of Large-Scale CNNs for Homomorphic Encryption-Based Secure Inference,2024,new,
+conf/cscml/ChillottiJP21,Programmable Bootstrapping Enables Efficient Homomorphic Inference of Deep Neural Networks,2021,removed: same normalized title as a QV record,ePrint 2021/091
+conf/cscml/Trzmielewski26,Multi-party Computation in Machine Learning: Privacy-Preserving Ridge Regression (Short Paper),2026,new,
+conf/cscml/BakshiL20,CryptoRNN - Privacy-Preserving Recurrent Neural Networks Using Homomorphic Encryption,2020,new,
+conf/cscml/ShaikSNEB20,A Recommender System for Efficient Implementation of Privacy Preserving Machine Learning Primitives Based on FHE,2020,new,
+conf/cscml/BouraGGJ19,Simulating Homomorphic Evaluation of Deep Learning Predictions,2019,removed: same normalized title as a QV record,ePrint 2019/591
+conf/tpsisa/GhazvinianPPRT24,MOFHEI: Model Optimizing Framework for Fast and Efficient Homomorphically Encrypted Neural Network Inference,2024,removed: same normalized title as a QV record,arXiv 2412.07954
+conf/tpsisa/PanzadeT21,Towards Faster Functional Encryption for Privacy-preserving Machine Learning,2021,removed: same normalized title as a QV record,IEEE Xplore 9750222
+conf/ladc/MatiasIM23,Exploring the Impact of Homomorphic Encryption on the Performance of Machine Learning Algorithms,2023,new,
+conf/nsdi/LiBVLXMY24,THC: Accelerating Distributed Deep Learning Using Tensor Homomorphic Compression,2024,removed: same normalized title as a QV record,arXiv 2302.08545
+conf/gaiis/DongC25,PPQformer: Privacy-Preserving Quantized Transformer for Efficient and Secure Inference,2025,new,
+conf/globecom/MarcanoMHJ19,On Fully Homomorphic Encryption for Privacy-Preserving Deep Learning,2019,removed: same normalized title as a QV record,IEEE Xplore 9024625
+conf/globecom/DongWBPOA23,Privacy-Preserving EEG Signal Analysis with Electrode Attention for Depression Diagnosis: Joint FHE and CNN Approach,2023,removed: same normalized title as a QV record,IEEE Xplore 10436783
+conf/kes/LytvynN23,Efficiency and Security Trade-offs of Secure Multi-Party Computation for Machine Learning,2023,removed: same normalized title as a QV record,ScienceDirect S1877050923012097
+conf/icnp/XueLLSF25,PrivMLLM: Efficient Three-Party Multimodal Large Language Model Secure Inference Supported Prompt Privacy,2025,removed: same normalized title as a QV record,IEEE Xplore 11192338
+conf/iccd/ChenCVR19,PlaidML-HE: Acceleration of Deep Learning Kernels to Compute on Encrypted Data,2019,removed: same normalized title as a QV record,IEEE Xplore 8988676
+conf/acml/ChenJYLL18,SecureNets: Secure Inference of Deep Neural Networks on an Untrusted Cloud,2018,new,
+conf/icdcs/XiaoZPS21,Privacy-Preserving Neural Network Inference Framework via Homomorphic Encryption and SGX,2021,removed: same normalized title as a QV record,IEEE Xplore 9546527
+conf/icdcs/XuJL19,CryptoNN: Training Neural Networks over Encrypted Data,2019,removed: same normalized title as a QV record,arXiv 1904.07303
+conf/sp/ZhouWCSY23,Bicoptor: Two-round Secure Three-party Non-linear Computation without Preprocessing for Privacy-preserving Machine Learning,2023,removed: same normalized title as a QV record,arXiv 2210.01988
+conf/sp/YanZGZCW0M025,Comet: Accelerating Private Inference for Large Language Model by Predicting Activation Sparsity,2025,removed: same normalized title as a QV record,arXiv 2505.07239
+conf/apccas/HuTW20,Fast Permutation Architecture on Encrypted Data for Secure Neural Network Inference,2020,removed: same normalized title as a QV record,IEEE Xplore 9301698
+conf/bigdataconf/CirilloDBPST25,CADHE: Privacy-Preserving Medical Image Analysis Through Homomorphic Encrypted Convolutional Networks,2025,removed: same normalized title as a QV record,IEEE Xplore 11401707
+conf/bigdataconf/Lo0SD0C24,Practical Considerations of Fully Homomorphic Encryption in Privacy-Preserving Machine Learning,2024,removed: same normalized title as a QV record,IEEE Xplore 10825068
+conf/bigdataconf/IshiyamaSY20,Highly Accurate CNN Inference Using Approximate Activation Functions over Homomorphic Encryption,2020,removed: same normalized title as a QV record,arXiv 2009.03727
+conf/cans/IzabacheneSZ19,Practical Fully Homomorphic Encryption for Fully Masked Neural Networks,2019,new,
+conf/sma2/TrongYNLVK20,A study on applying homomorphic filter and Deep Neural Network for apple trees diseases classification,2020,new,
+conf/acl/LiWLYYGFLG26,On the (In-)Security of the Shuffling Defense in the Transformer Secure Inference,2026,removed: same normalized title as a QV record,arXiv 2605.04901
+conf/acl/ChenBHDJJZLW22,THE-X: Privacy-Preserving Transformer Inference with Homomorphic Encryption,2022,removed: same normalized title as a QV record,arXiv 2206.00216
+conf/acl/ParkLL25,Powerformer: Efficient and High-Accuracy Privacy-Preserving Language Model with Homomorphic Encryption,2025,removed: same normalized title as a QV record,ePrint 2024/1429
+conf/mm/ZhengCZH22,Keyword Spotting in the Homomorphic Encrypted Domain Using Deep Complex-Valued CNN,2022,new,
+conf/icpr/YalavarthiKSJR24,Secure Sleep Apnea Detection with FHE and Deep Learning on ECG Signals,2024,new,
+conf/ipccc/MonscheinW24,HEJet: A Framework for Efficient Machine Learning Inference with Homomorphic Encryption,2024,removed: same normalized title as a QV record,IEEE Xplore 10850007
+conf/ispec/QinHFYL24,Outsourced and Robust Multi-party Computation with Identifying Malicious Behavior and Application to Machine Learning,2024,new,
+conf/saiv/KernMS25,Certified Error Analysis of Homomorphically Encrypted Neural Networks,2025,new,
+conf/uss/AoB24,AutoFHE: Automated Adaption of CNNs for Efficient Evaluation over FHE,2024,removed: same normalized title as a QV record,ePrint 2023/162
+conf/uss/LiuX024,Scalable Multi-Party Computation Protocols for Machine Learning in the Honest-Majority Setting,2024,new,
+conf/uss/MishraLSZP20,Delphi: A Cryptographic Inference Service for Neural Networks,2020,removed: same normalized title as a QV record,ePrint 2020/050
+conf/uss/NamJLHOMP25,LOHEN: Layer-wise Optimizations for Neural Network Inferences over Encrypted Data with High Performance or Accuracy,2025,removed: same normalized title as a QV record,ePrint 2025/713
+conf/uss/HuangLHD22,Cheetah: Lean and Fast Secure Two-Party Deep Neural Network Inference,2022,removed: same normalized title as a QV record,ePrint 2022/207
+conf/uss/NamJHP25,SLOTHE : Lazy Approximation of Non-Arithmetic Neural Network Functions over Encrypted Data,2025,new,
+conf/uss/XuLYCLW025,Breaking the Layer Barrier: Remodeling Private Transformer Inference with Hybrid CKKS and MPC,2025,removed: same normalized title as a QV record,arXiv 2508.19525
+conf/uss/YangNWHHW26,RBOOT: Accelerating Homomorphic Neural Network Inference by Fusing ReLU within Bootstrapping,2026,removed: same normalized title as a QV record,ePrint 2025/1534
+conf/uss/XuL0AYY24,OblivGNN: Oblivious Inference on Transductive and Inductive Graph Neural Network,2024,new,
+conf/uss/LvZZWZXLC26,SMASH: Scalable Maliciously Secure Hybrid Multi-party Computation Framework for Privacy-Preserving Large Language Models,2026,new,
+conf/uss/DiaaFHDEK0LMOAK24,Fast and Private Inference of Deep Neural Networks by Co-designing Activation Functions,2024,removed: same normalized title as a QV record,arXiv 2306.08538
+conf/ijcai/XieW019,BAYHENN: Combining Bayesian Deep Learning and Homomorphic Encryption for Secure DNN Inference,2019,removed: same normalized title as a QV record,arXiv 1906.00639
+conf/mwscas/BanaHM25,Efficient and Secure Neural Network Inference with Homomorphic Encryption,2025,removed: same normalized title as a QV record,IEEE Xplore 11244511
+conf/cgo/MuLCX26,PriTran: Privacy-Preserving Inference for Transformer-Based Language Models under Fully Homomorphic Encryption,2026,removed: same normalized title as a QV record,IEEE Xplore 11395232
+conf/cgo/LiLYSLZZXCX25,ANT-ACE: An FHE Compiler Framework for Automating Neural Network Inference,2025,new,
+conf/fc/WangCFZPZ25,PrivGNN: High-Performance Secure Inference for Cryptographic Graph Neural Networks,2025,removed: same normalized title as a QV record,arXiv 2511.02185
+conf/iciss/ShaikCRGBL21,WiP: QoS Based Recommendation System for Efficient Private Inference of CNN Using FHE,2021,new,
+conf/bibm/LinLCDM25,Efficient and Privacy-Preserving Inference for Medical Images via FHE-Enhanced Split Neural Networks,2025,removed: same normalized title as a QV record,IEEE Xplore 11356843
+conf/fccm/YangKKP22,FPGA Accelerator for Homomorphic Encrypted Sparse Convolutional Neural Network Inference,2022,removed: same normalized title as a QV record,IEEE Xplore 9786115
+conf/cav/ManinoMMC23,Certified Private Inference on Neural Networks via Lipschitz-Guided Abstraction Refinement,2023,new,
+conf/aciids/Nguyen-VanNNBLP22,A Homomorphic Encryption Approach for Privacy-Preserving Deep Learning in Digital Health Care Service,2022,new,
+conf/bracis/KrugerBS25,Training and Test Machine Learning Models on Encrypted Data: Initial Results and Challenges,2025,new,
+conf/iscas/XinZ021,A Multi-Layer Parallel Hardware Architecture for Homomorphic Computation in Machine Learning,2021,removed: same normalized title as a QV record,IEEE Xplore 9401623
+conf/snpd/AbbasSNGL25,Privacy-Preserving Machine Learning for Mental Health Prediction Using Homomorphic Encryption,2025,removed: same normalized title as a QV record,IEEE Xplore 11252977
+conf/iconip/XieL18,Efficient Integer Vector Homomorphic Encryption Using Deep Learning for Neural Networks,2018,new,
+conf/trustcom/LiuXZCZY25,Zephyr: Secure and Non-interactive Two-Party Inference for Transformers,2025,removed: same normalized title as a QV record,IEEE Xplore 11354732
+conf/trustcom/WangZJ25,Hamster: Private Transformer Inference via Fully Homomorphic Encryption,2025,removed: same normalized title as a QV record,IEEE Xplore 11354949
+conf/africacrypt/NjungleK25,Activate Me!: Designing Efficient Activation Functions for Privacy-Preserving Machine Learning with Fully Homomorphic Encryption,2025,removed: same normalized title as a QV record,arXiv 2508.11575
+conf/secrypt/KhannaR23,Approximate Homomorphic Pre-Processing for CNNs,2023,new,
+conf/secrypt/UemuraF26,A Partitioned Neural Network Architecture for Efficient Inference with Fully Homomorphic Encryption,2026,new,
+conf/iccad/WeiWBZJ23,THE-V: Verifiable Privacy-Preserving Neural Network via Trusted Homomorphic Execution,2023,removed: same normalized title as a QV record,IEEE Xplore 10323851
+conf/iccad/ChenZKLB23,RNA-ViT: Reduced-Dimension Approximate Normalized Attention Vision Transformers for Latency Efficient Private Inference,2023,removed: same normalized title as a QV record,IEEE Xplore 10323702
+conf/iccad/RanGLW25,Invited Paper: Pushing SIMD Efficiency in Homomorphic Encryption for Machine Learning via Pattern-Aware Ciphertext Encoding,2025,removed: same normalized title as a QV record,IEEE Xplore 11240709
+conf/iccad/RohC24,Hyena: Optimizing Homomorphically Encrypted Convolution for Private CNN Inference,2024,removed: same normalized title as a QV record,arXiv 2311.12519
+conf/iccad/ChoJH024,APINT: A Full-Stack Framework for Acceleration of Privacy-Preserving Inference of Transformers based on Garbled Circuits,2024,removed: same normalized title as a QV record,arXiv 2502.16877
+conf/cscloud/ZhouLPL20,Deep Binarized Convolutional Neural Network Inferences over Encrypted Data,2020,removed: same normalized title as a QV record,IEEE Xplore 9170954
+conf/cscloud/TrifanNV23,Enhancing the Privacy of Machine Learning via faster arithmetic over Torus FHE,2023,removed: same normalized title as a QV record,ePrint 2023/568
+conf/carla/Pulido-GaytanTC20,A Survey on Privacy-Preserving Machine Learning with Fully Homomorphic Encryption,2020,new,
+conf/niss/IfzarneHI20,Compressive Sensing Based on Homomorphic Encryption and Attack Classification using Machine Learning Algorithm in WSN Security,2020,new,
+conf/islped/NamZGMCWMR23,Efficient Machine Learning on Encrypted Data Using Hyperdimensional Computing,2023,removed: same normalized title as a QV record,IEEE Xplore 10244262
+conf/iiwas/IshiyamaSY22,Latency-Aware Inference on Convolutional Neural Network Over Homomorphic Encryption,2022,new,
+conf/eurosp/ChandranGRST19,EzPC: Programmable and Efficient Secure Two-Party Computation for Machine Learning,2019,removed: published version of a QV preprint,ePrint 2017/1109
+conf/sacrypt/JaschkeA18,Unsupervised Machine Learning on Encrypted Data,2018,removed: same normalized title as a QV record,ePrint 2018/411
+conf/iwspa/Schneider26,Private Machine Learning via Multi-Party Computation,2026,new,
+conf/swarm/ChervyakovBKG15,The Effective Neural Network Implementation of the Secret Sharing Scheme with the Use of Matrix Projections on FPGA,2015,new,
+conf/cvpr/SamraghHZHK21,On the Application of Binary Neural Networks in Oblivious Inference,2021,removed: same normalized title as a QV record,IEEE Xplore 9523195
+conf/cvpr/NandakumarRPH19,Towards Deep Neural Network Training on Encrypted Data,2019,removed: same normalized title as a QV record,IEEE Xplore 9025601
+conf/ccgrid/Pulido-GaytanTB24,Enhancing Cloud Security through Efficient Polynomial Approximations for Homomorphic Evaluation of Neural Network Activation Functions,2024,removed: same normalized title as a QV record,IEEE Xplore 10707412
+conf/micro/LuoXPWDMWDX23,AQ2PNN: Enabling Two-party Privacy-Preserving Deep Neural Network Inference with Adaptive Quantization,2023,removed: same normalized title as a QV record,IEEE Xplore 10411350
+conf/micro/0001X0L025,Athena: Accelerating Quantized Convolutional Neural Networks under Fully Homomorphic Encryption,2025,new,
+conf/www/DongCJLW23,Meteor: Improved Secure 3-Party Neural Network Inference with Reducing Online Communication Costs,2023,removed: same normalized title as a QV record,ePrint 2023/100
+conf/www/PangFLLXZWZ26,Privacy-Friendly Adaptation of Vision Transformers for Communication and Latency-Efficient Private Inference,2026,new,
+conf/icmv/IssaouiEZ22,B-CNN: Betadeep Convolutional Neural Network over encrypted data,2022,new,
+conf/icde/LiHLHQHZ20,HomoPAI: A Secure Collaborative Machine Learning Platform based on Homomorphic Encryption,2020,removed: same normalized title as a QV record,IEEE Xplore 9101628
+conf/aina/SuzukiY24,PCPR: Plaintext Compression and Plaintext Reconstruction for Reducing Memory Consumption on Homomorphically Encrypted CNN,2024,new,
+conf/acns/ScheuHachtelZ26,Fully Encrypted Machine Learning Training Using Function-Hiding Functional Encryption,2026,new,
+conf/acns/CletSZ21,"BFV, CKKS, TFHE: Which One is the Best for a Secure Neural Network Evaluation in the Cloud?",2021,new,
+conf/acns/ZalonisSA25,A New Quadratic Noisy Functional Encryption Scheme and Its Application for Privacy Preserving Machine Learning,2025,new,
+conf/acns/PodschwadtGGT24,Memory Efficient Privacy-Preserving Machine Learning Based on Homomorphic Encryption,2024,new,
+conf/acns/NjungleJSK26,PrivSpike: A Privacy-Preserving Inference Framework for Deep Spiking Neural Networks Using Homomorphic Encryption,2026,new,
+conf/acns/MadiSS20,Computing Neural Networks with Homomorphic Encryption and Verifiable Computing,2020,new,
+conf/acns/BaruchDGM22,A Methodology for Training Homomorphic Encryption Friendly Neural Networks,2022,removed: published version of a QV preprint,arXiv 2111.03362
+conf/acns/NeumannGAB25,Homomorphic WiSARDs: Efficient Weightless Neural Network Training over Encrypted Data,2025,removed: same normalized title as a QV record,arXiv 2403.20190
+conf/nana/0001LWJZ20,Deep Learning as a Service Based on Encrypted Data,2020,removed: same normalized title as a QV record,IEEE Xplore 9353769
+conf/icic/HuangZZ25,Privacy-Preserving Inference of Binary Neural Network Using Fully Homomorphic Encryption,2025,new,preprint match to check (0.80-0.90): arXiv 2205.13265
+conf/caasafeproc/ZhouMHLLW21,Privacy-preserving Machine Learning Based on Homomorphic Conjugate Search Problem,2021,removed: same normalized title as a QV record,IEEE Xplore 9693640
+conf/wcsp/MahathoCZ24,Performance Analysis of Machine Learning on Homomorphically Encrypted Data,2024,removed: same normalized title as a QV record,IEEE Xplore 10826872
+conf/icmlc2/ZhangW20,Applying Deep Learning for Decoding of EEG and BFV about Ischemic Stroke Patients and Visualization,2020,new,
+conf/dsn/NockerHS25,FHE ML Tuxedo: A Tailored Wrapper Architecture for Homomorphic Encryption in Machine Learning,2025,removed: same normalized title as a QV record,IEEE Xplore 11071601
+conf/satml/CaiFZXW26,Towards Zero Rotation and Beyond: Architecting Neural Networks for Fast Secure Inference with Homomorphic Encryption,2026,removed: same normalized title as a QV record,arXiv 2601.21287
+conf/satml/AremuN23,PolyKervNets: Activation-free Neural Networks For Efficient Private Inference,2023,removed: same normalized title as a QV record,IEEE Xplore 10136177
+conf/mir/SunWWLZWDLZ26,LP-VFedNN: A Lightweight and Lossless Privacy-Preserving Vertical Federated Learning Framework For Heterogeneous Neural Network Via Homomorphic Encryption and Intel SGX,2026,new,
+conf/icaiic/KimKLS26,Homomorphic Inference of Quantized CNNs via FHE16,2026,removed: same normalized title as a QV record,IEEE Xplore 11454281
+conf/dependsys/LiZPWD20,A secret sharing scheme based on game theory and BP neural network,2020,removed: same normalized title as a QV record,IEEE Xplore 9356434
+conf/cisc/WangZFLH26,ZIPFormer: Truncation-Free Secure Transformer Inference via Function Secret Sharing,2026,new,
+conf/cisc/TengFLH25,Vertical Federated Convolutional Framework Based on Function Secret Sharing,2025,new,
+conf/cisc/LiuWZLLSW26,An Efficient Homomorphic Inference Framework for Privacy-Preserving 1D-CNNs,2026,new,
+conf/cisc/ZhangLD25,Homomorphic MaxPooling via Bootstrapping for Privacy-Preserving Neural Networks,2025,new,
+conf/nips/PengRLZHTGWXWD23,LinGCN: Structural Linearized Graph Convolutional Network for Homomorphically Encrypted Inference,2023,removed: same normalized title as a QV record,arXiv 2309.14331
+conf/nips/RanWGYXW22,CryptoGCN: Fast and Scalable Homomorphically Encrypted Graph Convolutional Network Inference,2022,removed: same normalized title as a QV record,arXiv 2209.11904
+conf/nips/KnottVHSIM21,CrypTen: Secure Multi-Party Computation Meets Machine Learning,2021,removed: same normalized title as a QV record,arXiv 2109.00984
+conf/nips/RyffelPBDG19,Partially Encrypted Deep Learning using Functional Encryption,2019,removed: published version of a QV preprint,arXiv 1905.10214
+conf/nips/HaoLCXXZ22,Iron: Private Inference on Transformers,2022,new,
+conf/nips/RanXLWQW23,Penguin: Parallel-Packed Homomorphic Encryption for Fast Graph Convolutional Network Inference,2023,new,
+conf/nips/LouFF020,Glyph: Fast and Accurately Training Deep Neural Networks on Encrypted Data,2020,removed: same normalized title as a QV record,arXiv 1911.07101
+conf/nips/LiYTLWWYZZGL24,Nimbus: Secure and Efficient Two-Party Inference for Transformers,2024,removed: same normalized title as a QV record,arXiv 2411.15707
+conf/nips/Lou019,SHE: A Fast and Accurate Deep Neural Network for Encrypted Data,2019,removed: same normalized title as a QV record,arXiv 1906.00148
+conf/nips/XiongSLCL25,LoRO: Real-Time on-Device Secure Inference for LLMs via TEE-Based Low Rank Obfuscation,2025,new,
+conf/nips/ZhangZSCL24,HEPrune: Fast Private Training of Deep Neural Networks With Encrypted Data Pruning,2024,new,
+conf/rivf/TranLHHT21,Secure Inference via Deep Learning as a Service without Privacy Leakage,2021,removed: same normalized title as a QV record,IEEE Xplore 9642089
+conf/icmlt/NockerDRMS23,HE-MAN - Homomorphically Encrypted MAchine learning with oNnx models,2023,removed: same normalized title as a QV record,arXiv 2302.08260
+conf/icecet/LeeOYJS25,An Efficient Homomorphic Encryption Technique for Privacy-Preserving Machine Learning Inference,2025,removed: same normalized title as a QV record,IEEE Xplore 11472586
+conf/smartcomp/AritaN17,Fully Homomorphic Encryption for Classification in Machine Learning,2017,new,
+conf/iclr/TharejaNVL26,DP-Fusion: Token-Level Differentially Private Inference for Large Language Models,2026,removed: same normalized title as a QV record,arXiv 2507.04531
+conf/iclr/0002LZLB23,Learning to Linearize Deep Neural Networks for Secure and Efficient Private Inference,2023,removed: same normalized title as a QV record,arXiv 2301.09254
+conf/iclr/OuyangLJ25,SelectFormer in Data Markets: Privacy-Preserving and Efficient Data Selection for Transformers with Multi-Party Computation,2025,new,
+conf/iccp2/AntalMR23,Privacy Preserving Neural Network Models based Homomorphic Encryption : A Case Study for Diabetes Prediction,2023,removed: same normalized title as a QV record,IEEE Xplore 10398723
+conf/asplos/EbelGR25,Orion: A Fully Homomorphic Encryption Framework for Deep Learning,2025,removed: same normalized title as a QV record,arXiv 2311.03470
+conf/ijcnlp/AvitanBDZG25,Efficient Decoding Methods for Language Models on Encrypted Data,2025,removed: same normalized title as a QV record,arXiv 2509.08383
+conf/hpcc/ChenYWMLH24,Efficient Secure Inference Scheme for Large Neural Networks,2024,removed: same normalized title as a QV record,IEEE Xplore 11083149
+conf/ndss/BostPTG15,Machine Learning Classification over Encrypted Data,2015,new,
+conf/ndss/YuanZCSXL26,STIP: Three-Party Privacy-Preserving and Lossless Inference for Large Transformers in Production,2026,new,
+conf/ndss/LuHGL000WC25,BumbleBee: Secure Two-party Inference Framework for Large Transformers,2025,removed: same normalized title as a QV record,ePrint 2023/1678
+conf/dcai/AmorimMBP23,Data Privacy with Homomorphic Encryption in Neural Networks Training and Inference,2023,removed: same normalized title as a QV record,arXiv 2305.02225
+conf/comad/JainNRPK22,PPDL - Privacy Preserving Deep Learning Using Homomorphic Encryption,2022,new,preprint match to check (0.80-0.90): arXiv 2112.12855
+conf/ecai2/GhimesVPI18,Applying Neural Network Approach to Homomorphic Encrypted Data,2018,removed: same normalized title as a QV record,IEEE Xplore 8679085
+conf/ciat/YuanS20,A Training Scheme of Deep Neural Networks on Encrypted Data,2020,new,
+conf/iolts/LegiestTBDV23,Neural Network Quantisation for Faster Homomorphic Encryption,2023,removed: same normalized title as a QV record,ePrint 2023/503
+conf/edbt/LimAA26,Private LLM Inference with Homomorphic Encryption,2026,new,preprint match to check (0.80-0.90): ePrint 2026/935
+conf/nbis/LiuPWCT18,Privacy-Preserving All Convolutional Net Based on Homomorphic Encryption,2018,new,
+conf/secdev/CheerlaOM25,Comparison of Fully Homomorphic Encryption and Garbled Circuit Techniques in Privacy-Preserving Machine Learning Inference,2025,removed: same normalized title as a QV record,arXiv 2510.07457
+conf/isbra/XiaoWLP22,MPCDDI: A Secure Multiparty Computation-Based Deep Learning Framework for Drug-Drug Interaction Predictions,2022,new,
+conf/ipps/TchernykhSPGMB25,Efficient Privacy-Preserving Convolutional Neural Networks with CKKS-RNS for Encrypted Image Classification,2025,removed: same normalized title as a QV record,IEEE Xplore 11105872
+conf/icecsys/0005YHS21,A Lightweight Full Homomorphic Encryption Scheme on Fully-connected Layer for CNN Hardware Accelerator achieving Security Inference,2021,removed: same normalized title as a QV record,IEEE Xplore 9665520
+conf/cit/SwanthanaA24,On the Synergy of Homomorphic Blockchain and Deep Neural Network for Enhanced Data Security: A Review,2024,removed: same normalized title as a QV record,IEEE Xplore 10973661
+conf/pst/RenJWZZW21,A Hybrid Secure Computation Framework for Graph Neural Networks,2021,removed: same normalized title as a QV record,IEEE Xplore 9647843
+conf/pst/LiuLQR23,Efficient Homomorphic Convolution for Secure Deep Learning Inference,2023,removed: same normalized title as a QV record,IEEE Xplore 10320171
+conf/icse/PengWLXJRW25,Testing and Understanding Deviation Behaviors in FHE-Hardened Machine Learning Models,2025,removed: same normalized title as a QV record,IEEE Xplore 11029814
+conf/iccv/ZhangC0LB23,SAL-ViT: Towards Latency Efficient Private Inference on ViT using Selective Attention Search with a Learnable Softmax Approximation,2023,removed: same normalized title as a QV record,IEEE Xplore 10377720
+conf/ih/IbarrondoCO21,Banners: Binarized Neural Networks with Replicated Secret Sharing,2021,removed: same normalized title as a QV record,ePrint 2021/045
+conf/iccta/GaidFS18,Secure Translation Using Fully Homomorphic Encryption and Sequence-to-Sequence Neural Networks,2018,removed: same normalized title as a QV record,IEEE Xplore 9499157
+conf/dasc/0005BFKM24,"A Pervasive, Efficient and Private Future: Realizing Privacy-Preserving Machine Learning Through Hybrid Homomorphic Encryption",2024,removed: same normalized title as a QV record,arXiv 2409.06422
+conf/eitce/LiuDMW24,A privacy protection strategy based on homomorphic encryption and neural networks,2024,new,
+conf/asiacrypt/LeeLKN23,Rotation Key Reduction for Client-Server Systems of Deep Neural Network on Fully Homomorphic Encryption,2023,removed: same normalized title as a QV record,ePrint 2022/532
+journals/tnn/ZhuWDDX25,Secure State Estimation for Artificial Neural Networks With Unknown-But-Bounded Noises: A Homomorphic Encryption Scheme,2025,removed: same normalized title as a QV record,IEEE Xplore 10507848
+journals/winet/KhalidMIAR26,Privacy-preserving federated learning with homomorphic encryption and LLM based semantic adaptation for smart home activity recognition,2026,new,
+journals/asc/GaoFL26,Secure information hiding: A scheme combining chaotic secret sharing and GAN-based encoding,2026,removed: same normalized title as a QV record,ScienceDirect S1568494625018277
+journals/asc/HuSHMGWY25,Efficient and performant Transformer private inference with heterogeneous attention mechanisms,2025,removed: same normalized title as a QV record,ScienceDirect S1568494625004612
+journals/kbs/ZhengCZZ22,Towards secure and practical machine learning via secret sharing and random permutation,2022,removed: same normalized title as a QV record,arXiv 2108.07463
+journals/ijisec/ArockiasamySBP25,pbins: private bins for top-k semantic search over encrypted data using transformers,2025,new,
+journals/ijisec/ArockiasamySBP25a,Correction: PBINS: private bins for top-k semantic search over encrypted data using transformers,2025,new,
+journals/csur/WoodNK20,Homomorphic Encryption for Machine Learning in Medicine and Bioinformatics,2021,new,
+journals/ijoe/AlJanabiAA23,Secure Data Computation Using Deep Learning and Homomorphic Encryption: A Survey,2023,new,
+journals/iet-ipr/LiaoPH23,Application of multi-party computation and error correction with image enhancement and convolution neural networks based on cloud computing,2023,new,
+journals/fgcs/ZengCZXZYG26,Distributed machine learning based on quantum cloud with quantum homomorphic encryption,2026,removed: same normalized title as a QV record,ScienceDirect S0167739X25003486
+journals/fgcs/FontenlaRomeroGHP23,FedHEONN: Federated and homomorphically encrypted learning method for one-layer neural networks,2023,removed: same normalized title as a QV record,ScienceDirect S0167739X23002686
+journals/fgcs/DengDTZH23,Non-interactive and privacy-preserving neural network learning using functional encryption,2023,removed: same normalized title as a QV record,ScienceDirect S0167739X23001218
+journals/information/NikfamCMM023,A Homomorphic Encryption Framework for Privacy-Preserving Spiking Neural Networks,2023,removed: same normalized title as a QV record,arXiv 2308.05636
+journals/tcss/LiTS25,CryptoGAN: Privacy-Preserving Federated Generative Adversarial Networks With Homomorphic Encryption in Healthcare Systems,2025,removed: same normalized title as a QV record,IEEE Xplore 11037658
+journals/informaticaSI/Liu24d,Secure Face Recognition Using Fully Homomorphic Encryption and Convolutional Neural Networks,2024,new,
+journals/toit/FolkertsT26,Tyche: Probabilistic Selection over Encrypted Data for Generative Language Models,2026,removed: same normalized title as a QV record,ePrint 2024/1087
+journals/tcc/SunLPC24,Efficient Secure CNN Inference: A Multi-Server Framework Based on Conditional Separable and Homomorphic Encryption,2024,removed: same normalized title as a QV record,IEEE Xplore 10636333
+journals/jois/AbdullahJ23,Deep learning for content-based image retrieval in FHE algorithms,2023,new,
+journals/tc/ChengXLZGZS23,"Private Inference for Deep Neural Networks: A Secure, Adaptive, and Efficient Realization",2023,removed: same normalized title as a QV record,IEEE Xplore 10224651
+journals/nn/ZengWQLTG26,Mapp: A model-agnostic privacy-preserving framework for two-party graph neural network inference,2026,removed: same normalized title as a QV record,ScienceDirect S0893608026005940
+journals/tcsv/YangCLHHJDB25,Efficient Single-Server Private Inference Outsourcing for Convolutional Neural Networks,2025,new,
+journals/wpc/BhowmikK22,An Approach of Secret Sharing Technique Based on Convolution Neural Network and DNA Sequence for Data Security in Wireless Communication,2022,new,
+journals/pvldb/LimAA26,Private LLM Inference with Homomorphic Encryption,2026,new,
+journals/tiot/BaiSHYFF26,Privacy-Preserving Driver Monitoring on the Edges: Transformer-Based Processing of Secret Shares from Video Streams,2026,new,
+journals/cj/LiYZSHX25,F2PQNN: a fast and secure two-party inference on quantized convolutional neural networks,2025,new,
+journals/mis/WangLHJZ21,Deep Learning Data Privacy Protection Based on Homomorphic Encryption in AIoT,2021,new,
+journals/vc/MhalaP21,A secure visual secret sharing (VSS) scheme with CNN-based image enhancement for underwater images,2021,new,
+journals/ieiceta/Agamennone25,Polynomial Approximations of ReLU for Secure CNN Inference in Homomorphic Encryption Environments,2025,new,
+journals/ijis/JiaAZJC22,Flexible privacy-preserving machine learning: When searchable encryption meets homomorphic encryption,2022,new,
+journals/entropy/WeiTC23,Round-Efficient Secure Inference Based on Masked Secret Sharing for Quantized Neural Network,2023,new,
+journals/anor/TranLP26,Privacy-preserving deep learning model with integer quantization and secure multi-party computation,2026,new,
+journals/sensors/OnoufriouHL22,EDLaaS: Fully Homomorphic Encryption over Neural Network Graphs for Vision and Private Strawberry Yield Forecasting,2022,removed: same normalized title as a QV record,arXiv 2110.13638
+journals/sensors/AliPAFMJA22,Deep Learning Based Homomorphic Secure Search-Able Encryption for Keyword Search in Blockchain Healthcare System: A Novel Approach to Cryptography,2022,new,
+journals/sensors/ShinCC21,Is Homomorphic Encryption-Based Deep Learning Secure Enough?,2021,new,
+journals/sensors/VelumaniSCBJD22,Secured Secret Sharing of QR Codes Based on Nonnegative Matrix Factorization and Regularized Super Resolution Convolutional Neural Network,2022,new,
+journals/tsc/DingGGLHGZ25,East: Efficient and Accurate Secure Inference Framework for Transformer,2025,new,
+journals/peerj-cs/NgWYTLKKL26,Privacy-preserving machine learning with homomorphic encryption for diabetes mellitus detection,2026,new,
+journals/peerj-cs/DuttaD26,WT-HE Net: a multimodal deep learning framework integrating whirling triangle-based geometric texture features and homomorphic encryption for brain tumor analysis,2026,new,
+journals/tches/WangYHWYH26,PipFHE: Resource-Efficient Privacy-Preserving Deep CNN Inference via Padded Batch Packing and Channel Merging over FHE,2026,new,
+journals/tches/SanderBBE25,Dash: Accelerating Distributed Private Convolutional Neural Network Inference with Arithmetic Garbled Circuits,2025,removed: same normalized title as a QV record,arXiv 2302.06361
+journals/csi/ZhangHSW23,PPNNP: A privacy-preserving neural network prediction with separated data providers using multi-client inner-product encryption,2023,removed: same normalized title as a QV record,ScienceDirect S0920548922000460
+journals/csi/ParkKKPL18,Efficient machine learning over encrypted data with non-interactive communication,2018,removed: same normalized title as a QV record,ScienceDirect S0920548917302714
+journals/tase/KongLW26,Privacy-Preserving Distributed Modeling and Predictive Control Using Homomorphically Encrypted Neural Network Models,2026,removed: same normalized title as a QV record,IEEE Xplore 11578095
+journals/make/OnoufriouML21,Fully Homomorphically Encrypted Deep Learning as a Service,2021,removed: same normalized title as a QV record,arXiv 2107.12997
+journals/cmmm/VizitiuNPSI20,Applying Deep Neural Networks over Homomorphic Encrypted Medical Data,2020,new,
+journals/sands/Hong25,Recent advances of privacy-preserving machine learning based on (Fully) Homomorphic Encryption,2025,new,
+journals/jksucis/XuW25,Optimization of CNN inference for multi-image with fully homomorphic encryption,2025,new,
+journals/tecs/LaiY0F0J00QLTSZ25,On Improving the Performance of Intra- and Inter-chiplet Interconnection Networks in Multi-chiplet Systems for Accelerating FHE Encrypted Neural Network Applications,2025,new,
+journals/tecs/ZhangSHHK24,Scalable Binary Neural Network Applications in Oblivious Inference,2024,new,
+journals/popets/RyffelTPB22,AriaNN: Low-Interaction Privacy-Preserving Deep Learning via Function Secret Sharing,2022,removed: same normalized title as a QV record,arXiv 2006.04593
+journals/popets/BaccariniBY23,Multi-Party Replicated Secret Sharing over a Ring with Applications to Privacy-Preserving Machine Learning,2023,removed: same normalized title as a QV record,ePrint 2020/1577
+journals/popets/HarthKitzerowWRCA25,PIGEON: A High Throughput Framework for Private Inference of Neural Networks using Secure Multiparty Computation,2025,removed: same normalized title as a QV record,ePrint 2024/1371
+journals/popets/NicolettiPFCR26,Training TFHE-Based Neural Networks with Approximated Floating-Point Arithmetic,2026,new,
+journals/popets/CapanoBW26,SPRINT: Scalable Secure & Differentially Private Inference for Transformers,2026,new,
+journals/popets/RenLLLLL24,PrivDNN: A Secure Multi-Party Computation Framework for Deep Learning using Partial DNN Encryption,2024,removed: same normalized title as a QV record,arXiv 2607.21895
+journals/popets/NjungleJPK26,SentinelTouch: A Lightweight Privacy-Preserving Biometric-Fingerprinting Authentication and Identification System Based on Neural Networks and Homomorphic Encryption,2026,new,
+journals/popets/AharoniABDEFGMMMSS23,HeLayers: A Tile Tensors Framework for Large Neural Networks on Encrypted Data,2023,removed: same normalized title as a QV record,arXiv 2011.01805
+journals/popets/WaghGC19,SecureNN: 3-Party Secure Computation for Neural Network Training,2019,new,
+journals/popets/KuLHCHTC25,"Optimizing Encrypted Neural Networks: Model Design, Quantization and Fine-Tuning Using FHEW/TFHE",2025,new,
+journals/jetc/FolkertsT26,FHE-MENNs: Opportunities and Pitfalls for Accelerating Fully Homomorphic Private Inference with Multi-Exit Neural Networks,2026,removed: same normalized title as a QV record,ePrint 2024/1099
+journals/sncs/HeydariMM25,A Review on Secure Inference From Neural Networks,2025,new,
+journals/access/KimPKKA24,HyPHEN: A Hybrid Packing Method and Its Optimizations for Homomorphic Encryption-Based Neural Networks,2024,removed: published version of a QV preprint,arXiv 2302.02407
+journals/access/ChenCE21,Steganographic Secret Sharing With GAN-Based Face Synthesis and Morphing for Trustworthy Authentication in IoT,2021,removed: same normalized title as a QV record,IEEE Xplore 9514916
+journals/access/PodschwadtTHRC22,A Survey of Deep Learning Architectures for Privacy-Preserving Machine Learning With Fully Homomorphic Encryption,2022,removed: same normalized title as a QV record,IEEE Xplore 9936637
+journals/access/SarkarCGMGM21,Fast and Scalable Private Genotype Imputation Using Machine Learning and Partially Homomorphic Encryption,2021,removed: same normalized title as a QV record,IEEE Xplore 9466098
+journals/access/OblaGAHT20,Effective Activation Functions for Homomorphic Evaluation of Deep Neural Networks,2020,removed: same normalized title as a QV record,IEEE Xplore 9169889
+journals/access/LeeKLCEDLLYKN22,Privacy-Preserving Machine Learning With Fully Homomorphic Encryption for Deep Neural Network,2022,removed: same normalized title as a QV record,ePrint 2021/783
+journals/access/WangW26b,BlockFormer: An Efficient Private Batch Transformer Inference With Homomorphic Encryption via Block Packing,2026,removed: same normalized title as a QV record,IEEE Xplore 11517379
+journals/access/Chen23c,Verifiable Homomorphic Secret Sharing for Machine Learning Classifiers,2023,removed: same normalized title as a QV record,IEEE Xplore 10110961
+journals/access/ZhouTPAFL24,Secure Multi-Party Computation for Machine Learning: A Survey,2024,removed: same normalized title as a QV record,IEEE Xplore 10498135
+journals/access/LeeLLKKN23,Precise Approximation of Convolutional Neural Networks for Homomorphically Encrypted Data,2023,removed: same normalized title as a QV record,arXiv 2105.10879
+journals/access/ChoiKKPPCK24,UniHENN: Designing Faster and More Versatile Homomorphic Encryption-Based CNNs Without im2col,2024,removed: same normalized title as a QV record,arXiv 2402.03060
+journals/access/AkramKTISB24,Privacy Preserving Inference for Deep Neural Networks: Optimizing Homomorphic Encryption for Efficient and Secure Classification,2024,removed: same normalized title as a QV record,IEEE Xplore 10411911
+journals/access/LiWWLCW18,New Secret Sharing Scheme Based on Faster R-CNNs Image Retrieval,2018,removed: same normalized title as a QV record,IEEE Xplore 8329411
+journals/access/XieYM22,CHE: Channel-Wise Homomorphic Encryption for Ciphertext Inference in Convolutional Neural Network,2022,removed: same normalized title as a QV record,IEEE Xplore 9903645
+journals/access/MaWGHY17,A Secure Face-Verification Scheme Based on Homomorphic Encryption and Deep Neural Networks,2017,new,
+journals/access/SumalathaPPN25,Touch of Privacy: A Homomorphic Encryption-Powered Deep Learning Framework for Fingerprint Authentication,2025,removed: same normalized title as a QV record,IEEE Xplore 10943137
+journals/ijon/DuanZLH22,Privacy-preserving and verifiable deep learning inference based on secret sharing,2022,removed: same normalized title as a QV record,ScienceDirect S0925231222000807
+journals/ijon/LiZGTKWSZ26,Efficient rotation-friendly framework for arbitrary-dimension homomorphic matrix multiplication in neural network,2026,removed: same normalized title as a QV record,ScienceDirect S0925231226011963
+journals/ijon/TranLKH21,An efficient approach for privacy preserving decentralized deep learning models based on secure multi-party computation,2021,removed: same normalized title as a QV record,ScienceDirect S0925231220315095
+journals/ijon/SongHH24,Private-preserving language model inference based on secure multi-party computation,2024,removed: same normalized title as a QV record,ScienceDirect S0925231224005654
+journals/ijon/HouXZZDL26,Privacy-preserving and efficient two-party inference for transformer,2026,removed: same normalized title as a QV record,ScienceDirect S0925231226020941
+journals/ijon/WangZLLW25,AdvOT: Oblivious transfer based on generative adversarial networks against multiple attackers,2025,removed: same normalized title as a QV record,ScienceDirect S0925231225021216
+journals/ijon/0029LD25,Homomorphic activation and argmax via bootstrapping and applications in privacy-preserving neural networks,2025,removed: same normalized title as a QV record,ScienceDirect S0925231225015346
+journals/ijon/BieL26,Malicious 3PC secure neural network inference system with efficient communication and low round complexity via dynamic ring and bit-injection,2026,removed: same normalized title as a QV record,ScienceDirect S0925231226024367
+journals/tetc/BadawiJLMJTNAC21,"Towards the AlexNet Moment for Homomorphic Encryption: HCNN, the First Homomorphic CNN on Encrypted Data With GPUs",2021,removed: published version of a QV preprint,arXiv 1811.00778
+journals/tetc/SunZLYX20,Private Machine Learning Classification Based on Fully Homomorphic Encryption,2020,removed: same normalized title as a QV record,IEEE Xplore 8260844
+journals/tnse/AliPGGSSHF23,A Novel Homomorphic Encryption and Consortium Blockchain-Based Hybrid Deep Learning Model for Industrial Internet of Medical Things,2023,removed: same normalized title as a QV record,IEEE Xplore 10152463
+journals/sj/ChenWZ22,PDLHR: Privacy-Preserving Deep Learning Model With Homomorphic Re-Encryption in Robot System,2022,removed: same normalized title as a QV record,IEEE Xplore 9453169
+journals/jcam/MorenoChamorroCAD26,Parallel and memory-efficient homomorphically encrypted CNNs using vector and tensor representations,2026,removed: same normalized title as a QV record,ScienceDirect S0377042726004395
+journals/braininf/UsmanMOMOK25,HoRNS-CNN model: an energy-efficient fully homomorphic residue number system convolutional neural network model for privacy-preserving classification of dyslexia neural-biomarkers,2025,new,
+journals/tcyb/ZhengWW21,GAN-Based Key Secret-Sharing Scheme in Blockchain,2021,removed: same normalized title as a QV record,IEEE Xplore 8966602
+journals/sap/Hayouni25,Enhancing VANET Security Using a Hybrid Model of Deep Learning and Homomorphic Encryption,2025,new,
+journals/sap/GandhiVKGJBTA25,Homomorphic Encryption and Collaborative Machine Learning for Secure Healthcare Analytics,2025,new,
+journals/compsec/ZhouFWL22,LEGO: A hybrid toolkit for efficient 2PC-based privacy-preserving machine learning,2022,removed: same normalized title as a QV record,ScienceDirect S0167404822001778
+journals/compsec/BerryK22,Efficient optimisation framework for convolutional neural networks with secure multiparty computation,2022,removed: same normalized title as a QV record,ScienceDirect S0167404822000773
+journals/biodatamining/BadawiY24,Private pathological assessment via machine learning and homomorphic encryption,2024,new,
+journals/jsa/ShenLyWCTG23,Privacy-preserving multi-party deep learning based on homomorphic proxy re-encryption,2023,removed: same normalized title as a QV record,ScienceDirect S1383762123001625
+journals/pacmcgit/JinDZD19,A Deep Learning-Based Model for Head and Eye Motion Generation in Three-party Conversations,2019,new,
+journals/jcloudc/JiaCYQWLY23,Efficient and privacy-preserving image classification using homomorphic encryption and chunk-based convolutional neural network,2023,new,
+journals/jcloudc/NK26,Homomorphic threshold detection for wireless sensor data using a privacy-preserving machine learning model,2026,new,
+journals/jcloudc/NareshD24,PPDNN-CRP: privacy-preserving deep neural network processing for credit risk prediction in cloud: a homomorphic encryption-based approach,2024,new,
+journals/tmlr/JhaR24,DeepReShape: Redesigning Neural Networks for Efficient Private Inference,2024,removed: same normalized title as a QV record,arXiv 2304.10593
+journals/tmlr/BenamiraGPS25,TT-TFHE: a Torus Fully Homomorphic Encryption-Friendly Neural Network Architecture,2025,removed: same normalized title as a QV record,arXiv 2302.01584
+journals/tmlr/DhyaniMYCJGRH24,PriViT: Vision Transformers for Private Inference,2024,removed: published version of a QV preprint,arXiv 2310.04604
+journals/network/LiYWDQW21,Secure Prediction of Neural Network in the Cloud,2021,removed: same normalized title as a QV record,IEEE Xplore 9246618
+journals/ieeesp/ChoGRGH22,Sphynx: A Deep Neural Network Design for Private Inference,2022,new,preprint match to check (0.80-0.90): arXiv 2106.11755
+journals/ecr/AllavarpuNM26,Privacy-preserving machine learning techniques based on homomorphic encryption for credit risk analysis,2026,new,
+journals/cmc/LiSWWZ25,MMH-FE: A Multi-Precision and Multi-Sourced Heterogeneous Privacy-Preserving Neural Network Training Based on Functional Encryption,2025,removed: same normalized title as a QV record,ScienceDirect S1546221825001985
+journals/cmc/WuWLSTLLTCZ25,Homomorphic Encryption for Machine Learning Applications with CKKS Algorithms: A Survey of Developments and Applications,2025,removed: same normalized title as a QV record,ScienceDirect S1546221825007702
+journals/fi/FangQ21,Privacy Preserving Machine Learning with Homomorphic Encryption and Federated Learning,2021,new,
+journals/fi/NguyenDSCT23,HeFUN: Homomorphic Encryption for Unconstrained Secure Neural Network Inference,2023,new,
+journals/titb/IslamAS26,Secure Tracking of Patient's Vital Signs Using CSI-Based Homomorphic Encryption-Enabled Deep Learning Framework,2026,removed: same normalized title as a QV record,IEEE Xplore 11134795
+journals/iotj/HeY26,Verifiable Privacy-Preserving Neural Network Inference via Multi-Key Homomorphic Encryption,2026,removed: same normalized title as a QV record,IEEE Xplore 11411812
+journals/iotj/WuWZ25,EPBNN: Efficient and Private Inference for Binary Neural Network,2025,removed: same normalized title as a QV record,IEEE Xplore 10829676
+journals/iotj/ChengFSGXZZ23,Manto: A Practical and Secure Inference Service of Convolutional Neural Networks for IoT,2023,removed: same normalized title as a QV record,IEEE Xplore 10058204
+journals/iotj/PanzadeT024,Privacy-Preserving Machine Learning Using Functional Encryption: Opportunities and Challenges,2024,removed: published version of a QV preprint,arXiv 2204.05136
+journals/iotj/PanzadeATC25,BlindTuner: On Enhancement of Privacy-Preserving Fine-Tuning of Transformers Based on Homomorphic Encryption,2025,removed: same normalized title as a QV record,IEEE Xplore 10930467
+journals/iotj/ZhangXW21,Privacy-Preserving Deep Learning Based on Multiparty Secure Computation: A Survey,2021,removed: same normalized title as a QV record,IEEE Xplore 9352960
+journals/iotj/WangWXZSM25,Single-Layer Trainable Neural Network for Secure Inference,2025,removed: same normalized title as a QV record,IEEE Xplore 10716543
+journals/iotj/HeXWZ26,Progressive Secret Sharing Through the Integration of Deep Learning and Reversible Data Hiding in Encrypted Images,2026,new,
+journals/iotj/HeY26a,"Erratum to ""Verifiable Privacy-Preserving Neural Network Inference via Multi-Key Homomorphic Encryption""",2026,"new: manual check, erratum, a separate document from IEEE Xplore 11411812",IEEE Xplore 11411812 (similarity 0.943)
+journals/micro/ChoiKPA26,"A Five-Year Journey to Accelerate Homomorphic Encryption With GPUs, Demonstrated by Sub-25-ms Convolutional Neural Network Inference",2026,removed: same normalized title as a QV record,IEEE Xplore 11407951
+journals/cim/FalcettaR22,Privacy-Preserving Deep Learning With Homomorphic Encryption: An Introduction,2022,removed: same normalized title as a QV record,IEEE Xplore 9833432
+journals/ppna/WangCZZ20,Functional encryption with application to machine learning: simple conversions from generic functions to quadratic functions,2020,new,
+journals/ppna/Pulido-GaytanTC21,Privacy-preserving neural networks with Homomorphic encryption: Challenges and opportunities,2021,new,
+journals/eswa/LiMWKTG26,Optimized homomorphic linear computation in privacy-preserving CNN inference,2026,removed: same normalized title as a QV record,ScienceDirect S0957417425033822
+journals/tdsc/AliJQAAAAQ25,Robust Encrypted Inference in Deep Learning: A Pathway to Secure Misinformation Detection,2025,removed: same normalized title as a QV record,IEEE Xplore 10643678
+journals/tdsc/XueLLSF26,FLUTE: FSS-Based Secure Two-Party LLM Inference Using Partial Transformer Encryption,2026,removed: same normalized title as a QV record,IEEE Xplore 11165207
+journals/tdsc/LamLZWWG24,Efficient FHE-Based Privacy-Enhanced Neural Network for Trustworthy AI-as-a-Service,2024,removed: published version of a QV preprint,ePrint 2023/647
+journals/tdsc/CheonKKJY25,Batch Inference on Deep Convolutional Neural Networks With Fully Homomorphic Encryption Using Channel-By-Channel Convolutions,2025,removed: same normalized title as a QV record,ePrint 2023/632
+journals/tdsc/YouDCMFMQS26,PriFFT: Privacy-Preserving Federated Fine-Tuning of Large Language Models via Hybrid Secret Sharing,2026,removed: same normalized title as a QV record,arXiv 2503.03146
+journals/tdsc/GongLLGZM26,LAHENet: A Lightweight Additive Homomorphic Edge Neural Network Framework for Industrial IoT,2026,removed: same normalized title as a QV record,IEEE Xplore 11314600
+journals/tdsc/DongLHYL26,M&M: Secure Two-Party Machine Learning Through Modulus Conversion and Mixed-Mode Protocols,2026,removed: same normalized title as a QV record,IEEE Xplore 11297783
+journals/tdsc/WangOZPHLD26,Privacy-Preserving Automated Deep Learning for Secure Inference Service,2026,removed: same normalized title as a QV record,IEEE Xplore 11177552
+journals/tdsc/YeWHLWCH26,HTCNN: High-Throughput Batch CNN Inference With Homomorphic Encryption,2026,removed: same normalized title as a QV record,ePrint 2024/1753
+journals/tdsc/ChenLLLLW26,An Unbounded Multi-Input Quadratic Functional Encryption Scheme for Secure Cloud-Based Machine Learning,2026,removed: same normalized title as a QV record,IEEE Xplore 11150513
+journals/tcad/SinhaSAACMKM22,Exploring Bitslicing Architectures for Enabling FHE-Assisted Machine Learning,2022,removed: same normalized title as a QV record,IEEE Xplore 9920696
+journals/tocs/EbelGR26,Orion: A Fully Homomorphic Encryption Framework for Deep Learning,2026,removed: same normalized title as a QV record,arXiv 2311.03470
+journals/mta/HollaDP24,Accelerating randomized image secret sharing with GPU: contrast enhancement and secure reconstruction using progressive and convolutional approaches,2024,new,
+journals/cmpb/BaiZSC25,Towards practical and privacy-preserving CNN inference service for cloud-based medical imaging analysis: A homomorphic encryption-based approach,2025,removed: same normalized title as a QV record,ScienceDirect S0169260725000161
+journals/cmpb/PhamHGBA24,Extension of physical activity recognition with 3D CNN using encrypted multiple sensory data to federated learning based on multi-key homomorphic encryption,2024,removed: same normalized title as a QV record,ScienceDirect S0169260723005205
+journals/es/AlzubiABBS22,Optimal multiple key-based homomorphic encryption with deep neural networks to secure medical data transmission and diagnosis,2022,new,
+journals/tifs/HuXZZNZ26,Garland: Graph Neural Network-Based Federated Recommendation With Malicious Security via Secret-Shared Shuffle,2026,removed: same normalized title as a QV record,IEEE Xplore 11523543
+journals/tifs/ZhangZB26,Practical Secure Inference Algorithm for a Fine-Tuned Large Language Model Based on Fully Homomorphic Encryption,2026,removed: published version of a QV preprint,arXiv 2501.01672
+journals/tifs/KimG23,Optimized Privacy-Preserving CNN Inference With Fully Homomorphic Encryption,2023,removed: same normalized title as a QV record,IEEE Xplore 10089847
+journals/tifs/BiXLNLTZ24,Communication-Efficient Privacy-Preserving Neural Network Inference via Arithmetic Secret Sharing,2024,removed: same normalized title as a QV record,IEEE Xplore 10574892
+journals/tifs/PhongAHWM18,Privacy-Preserving Deep Learning via Additively Homomorphic Encryption,2018,removed: same normalized title as a QV record,ePrint 2017/715
+journals/tifs/ChenLHHXZZ24,SecBNN: Efficient Secure Inference on Binary Neural Networks,2024,removed: same normalized title as a QV record,IEEE Xplore 10750887
+journals/tifs/FuTNLF26,TFMD: General and Fast Secure Neural Network Inference Framework With Threshold FHE,2026,removed: same normalized title as a QV record,IEEE Xplore 11480171
+journals/tifs/MeftahTMAVC21,DOReN: Toward Efficient Deep Convolutional Neural Networks with Fully Homomorphic Encryption,2021,removed: same normalized title as a QV record,IEEE Xplore 9460962
+journals/tifs/FuTNXLLF25,Swift: Fast Secure Neural Network Inference With Fully Homomorphic Encryption,2025,removed: same normalized title as a QV record,IEEE Xplore 10908996
+journals/tifs/FengWSZL25,Panther: Practical Secure Two-Party Neural Network Inference,2025,removed: same normalized title as a QV record,IEEE Xplore 10824864
+journals/jcb/PanXLP23,An Integration Framework of Secure Multiparty Computation and Deep Neural Network for Improving Drug-Drug Interaction Predictions,2023,new,
+journals/softx/CabreroHolguerasP23,HEFactory: A symbolic execution compiler for privacy-preserving Deep Learning with Homomorphic Encryption,2023,removed: same normalized title as a QV record,ScienceDirect S2352711023000924
+journals/jaihc/SongHMK21,Secure prediction and assessment of sports injuries using deep learning based convolutional neural network,2021,new,
+journals/jaihc/SongHMK24,Retraction Note: Secure prediction and assessment of sports injuries using deep learning based convolutional neural network,2024,new,
+journals/cybersec/ZhangQZHJY25,Efficient and secure multi-party computation protocol supporting deep learning,2025,new,
+journals/tits/TangHD24,FEDL: Confidential Deep Learning for Autonomous Driving in VANETs Based on Functional Encryption,2024,removed: same normalized title as a QV record,IEEE Xplore 10689332
+journals/tits/AdomHMAMX26,Leveraging Functional Encryption and Deep Learning for Privacy-Preserving Traffic Forecasting,2026,removed: same normalized title as a QV record,arXiv 2504.13267
+journals/tits/ChenLY22,Privacy-Preserving Deep Learning Model for Decentralized VANETs Using Fully Homomorphic Encryption and Blockchain,2022,removed: same normalized title as a QV record,IEEE Xplore 9523794
+journals/air/YuanLSL25,Approximate homomorphic encryption based privacy-preserving machine learning: a survey,2025,new,
+journals/isci/LiKLMT20,Privacy preservation for machine learning training and classification based on homomorphic encryption schemes,2020,removed: same normalized title as a QV record,ScienceDirect S0020025520302218
+journals/isci/ChenMSNL24,SecureTLM: Private inference for transformer-based large model with MPC,2024,removed: same normalized title as a QV record,ScienceDirect S0020025524003426
+journals/isci/DuanZL20,Privacy-Preserving distributed deep learning based on secret sharing,2020,removed: same normalized title as a QV record,ScienceDirect S0020025520302553
+journals/isci/MaZCS18,Privacy preserving multi-party computation delegation for deep learning in cloud computing,2018,removed: same normalized title as a QV record,ScienceDirect S0020025518303608
+journals/isci/PangWYZZ24,StreamliNet: Cost-aware layer-wise neural network linearization for fast and accurate private inference,2024,removed: same normalized title as a QV record,ScienceDirect S0020025524003761
+journals/ijics/VinkoMUDRL26,Security overview and performance assessment of fully homomorphic encryption in machine learning,2026,new,
+journals/istr/YanWQZ25,IDPriU: A two-party ID-private data union protocol for privacy-preserving machine learning,2025,removed: same normalized title as a QV record,ScienceDirect S2214212624002151
+journals/istr/AntwiBoasiakoZLD23,Privacy-preserving distributed deep learning via LWE-based Certificateless Additively Homomorphic Encryption (CAHE),2023,removed: same normalized title as a QV record,ScienceDirect S2214212623000467
+journals/istr/XiongCLJL24,Enhancing privacy-preserving machine learning with self-learnable activation functions in fully homomorphic encryption,2024,removed: same normalized title as a QV record,ScienceDirect S2214212624001893
+journals/istr/ZhangLL26,Enhanced privacy-preserving neural networks with fully homomorphic encryption: Optimized search and training,2026,removed: same normalized title as a QV record,ScienceDirect S2214212626001730
+journals/istr/BieLL25,"Vertin: Fast, Communication-friendly and Key-compact secure inference system for NNs and LLMs",2025,removed: same normalized title as a QV record,ScienceDirect S2214212625000973
+journals/jsjkx/CuiLMYY18,同态加密在加密机器学习中的应用研究综述 (Survey on Application of Homomorphic Encryption in Encrypted Machine Learning),2018,new,
+journals/bspc/BalajiSSS26,Secure Federated Multimodal Learning with Attention-Weighted Transformers and Homomorphic Encryption for Privacy-Preserving Neuroimaging Analysis,2026,removed: same normalized title as a QV record,ScienceDirect S1746809426011043
+journals/cryptography/ZhangDL24,An Efficient Homomorphic Argmax Approximation for Privacy-Preserving Neural Networks,2024,new,
+journals/cryptography/WibawaCSK22,BFV-Based Homomorphic Encryption for Privacy-Preserving CNN Models,2022,new,
+journals/cluster/HendaouiFTMAK24,Advances in deep learning intrusion detection over encrypted data with privacy preservation: a systematic review,2024,new,
+journals/cluster/HendaouiTFMA25,EPAD: empowering privacy-preserving anomaly detection through homomorphic encryption and machine learning,2025,new,
+books/sp/23/Ameur0A23,Application of Homomorphic Encryption in Machine Learning,2023,removed: same normalized title as a QV record,IEEE Xplore 9315305
+phd/hal/Minelli18,Fully Homomorphic Encryption for Machine Learning. (Chiffrement Totalement Homomorphe pour l'Apprentissage Automatique),2018,new,
+phd/hal/Ameur23a,Exploring the Scope of Machine Learning using Homomorphic Encryption in IoT/Cloud. (Exploration de l'apprentissage automatique avec le chiffrement homomorphe dans l'internet des objets/Cloud),2023,new,
+phd/hal/Madi22,Secure Machine Learning by means of Homomorphic Encryption and Verifiable Computing. (Apprentissage machine sécurisé à l'aide de chiffrement homomorphe et de calcul vérifiable),2022,new,
+phd/hal/Saadeh23,Applications of secure multi-party computation in Machine Learning. (Les applications du calcul multipartite sécurisé en apprentissage automatique),2023,new,
+phd/hal/Sebert23,Combining differential privacy and homomorphic encryption for privacy-preserving collaborative machine learning. (Approches combinant confidentialité différentielle et chiffrement homomorphe pour la protection des données en apprentissage automatique collaboratif),2023,new,
+phd/hal/Zuber20,Contributions to data confidentiality in machine learning by means of homomorphic encryption. (Confidentialité des données de l'apprentissage machine par chiffrement homomorphe),2020,new,
+phd/dnb/Jiang26,Leveraging Multi-Party Computation for Privacy-Preserving Machine Learning,2026,"new: manual check, 2026 PhD thesis, a different work from the 2022 ScienceDirect paper",ScienceDirect S1877050922017914 (similarity 0.910)
+phd/dnb/Schoppmann21,Secure Computation Protocols for Privacy-Preserving Machine Learning,2021,new,
+phd/dnb/Wiesberg18,Machine learning on encrypted data,2018,new,
+phd/basesearch/Zarei25,Differential Privacy in Secure Multiparty Computation and Deep Neural Networks,2025,new,

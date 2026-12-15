@@ -1,0 +1,14 @@
+English translation of journal_ameliorations.txt. The original French file next to it is the authoritative record;
+timestamps, counts, hashes and URLs are copied unchanged. Terms: see GLOSSARY.md.
+2026-12-02 12:44:05 UTC  Start: step=tout, top=200, ranked records=1538
+2026-12-02 12:44:06 UTC  HTTP 403: https://eprint.iacr.org/2017/396.pdf
+2026-12-02 12:44:06 UTC  [telecharger] ePrint refuses access: this source is no longer queried (no circumvention); its top-ranked articles go to the manual list
+2026-12-02 12:57:53 UTC  HTTP 404: https://export.arxiv.org/pdf/2209.09424
+2026-12-02 13:06:25 UTC  HTTP 404: https://export.arxiv.org/pdf/2501.01187
+2026-12-02 13:11:27 UTC  HTTP 404: https://export.arxiv.org/pdf/2403.10827
+2026-12-02 13:13:29 UTC  HTTP 404: https://export.arxiv.org/pdf/2606.23370
+2026-12-02 13:13:39 UTC  [telecharger] PDFs present: 521; blocked sources: ['ePrint']; top-200 articles to add manually: 129 (see pdf_a_ajouter_a_la_main.txt)
+2026-12-02 13:25:20 UTC  [extraire] conclusions extracted: 448; PDFs without a recognised conclusion section: 73
+2026-12-02 13:25:21 UTC  [detecter] reference systems: 192 (83 from the corpus, the rest from the top 200)
+2026-12-02 13:25:23 UTC  [detecter] claimed improvements: abstract 88; conclusion 24 (of which 11 found only in the conclusion); total 99
+2026-12-02 13:25:23 UTC  End

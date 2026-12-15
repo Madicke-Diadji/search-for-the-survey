@@ -1,0 +1,10 @@
+English translation of filtre_resume.txt. The original French file next to it is the authoritative record;
+timestamps, counts, hashes and URLs are copied unchanged. Terms: see GLOSSARY.md.
+Records: 3495
+Counts by code: E0-FL 740, E0-nocrypto 17, E0-nonneural 263, E0-survey 104, E1-noproposal 649, E2-noevaluation 205, F 1167, S 350
+Retained (F + S): 1517
+Corpus frameworks present: 71; retained: 67 (94.4%)
+  lost: HCNN (E1-noproposal; no proposal in the abstract and no system name in the title)
+  lost: Dufour-Sans et al. (E1-noproposal; no proposal in the abstract and no system name in the title)
+  lost: Carpov et al. (E1-noproposal; no proposal in the abstract and no system name in the title)
+  lost: Brüggemann et al. (E2-noevaluation; no evaluation marker)

@@ -1,0 +1,104 @@
+year,source,identifier,title (first 85 chars),known frameworks named in the abstract,corpus_framework
+2026-12-01,ScienceDirect,S0925231226020941,Privacy-preserving and efficient two-party inference for transformer,Iron,
+2026-12-01,ScienceDirect,S1383762126003504,ESPRIT: Efficient sparse privacy-preserving transformer inference,CrypTen,
+2026,arXiv,2602.18758,UFO: Unlocking Ultra-Efficient Quantized Private Inference with Protocol and Algorith,SiRNN,
+2026,arXiv,2603.13670,SecDTD: Dynamic Token Drop for Secure Transformers Inference,"BOLT, BumbleBee",
+2026,arXiv,2606.11827,Jaguar: Fast Private Neural Network Inference with Power-of-Two Homomorphic Arithmeti,Cheetah,
+2026,ePrint,2026/046,Euston: Efficient and User-Friendly Secure Transformer Inference with Non-Interactivi,NEXUS,
+2026,IEEE Xplore,11267136,Accelerating Secure Machine Learning Training on GPUs With Pipeline Parallelism,"CryptGPU, Piranha",
+2026,IEEE Xplore,11480171,TFMD: General and Fast Secure Neural Network Inference Framework With Threshold FHE,CrypTFlow,
+2026,IEEE Xplore,11517379,BlockFormer: An Efficient Private Batch Transformer Inference With Homomorphic Encryp,BOLT,
+2026,IEEE Xplore,11664522,PrivNN: Efficient Privacy-preserving Neural Network Inference Using Flexible Cipherte,Cheetah,
+2026,IEEE Xplore,11692652,Efficient Secure Linear Computation in Privacy-Preserving DNN Inference,"BumbleBee, Cheetah",
+2026,IEEE Xplore,11737561,CoPriNet: Communication-Efficient and Private Convolutional Neural Network Inference ,Cheetah,
+2025,arXiv,2508.13357,Silentflow: Leveraging Trusted Execution for Resource-Limited MPC via Hardware-Algori,Cheetah,
+2025,arXiv,2508.19115,SecureV2X: An Efficient and Privacy-Preserving System for Vehicle-to-Everything (V2X),SecureV2X,SecureV2X
+2025,arXiv,2511.18653,FHE-Agent: Automating CKKS Configuration for Practical Encrypted Inference via an LLM,LoLa,
+2025,ePrint,2025/956,LEAF: A Low-Latency Evaluation Architecture for Feedforward Block in Privacy-Preservi,NEXUS,
+2025,ePrint,2025/1063,MIZAR: Boosting Secure Three-Party Deep Learning with Co-Designed Sign-Bit Extraction,Piranha,
+2025,ePrint,2025/1111,SEAF: Secure Evaluation on Activation Functions with Dynamic Precision for Secure Two,Iron,
+2025,ePrint,2025/1510,Mosformer: Maliciously Secure Three-Party Inference Framework for Large Transformers,"BOLT, BumbleBee",
+2025,ePrint,2025/1591,HE-SecureNet: An Efficient and Usable Framework for Model Training via Homomorphic En,"Glyph, HE-SecureNet",HE-SecureNet
+2025,ePrint,2025/2324,"SHAFT: Secure, Handy, Accurate, and Fast Transformer Inference",BumbleBee,
+2025,ScienceDirect,S156849462501172X,MPCMamba: Privacy-preserving inference for Mamba models via secure multi-party comput,MPCViT,
+2025,IEEE Xplore,11192338,PrivMLLM: Efficient Three-Party Multimodal Large Language Model Secure Inference Supp,CrypTen,
+2025,IEEE Xplore,11354732,Zephyr: Secure and Non-interactive Two-Party Inference for Transformers,"BOLT, Iron, NEXUS",
+2025,IEEE Xplore,11354949,Hamster: Private Transformer Inference via Fully Homomorphic Encryption,"BumbleBee, NEXUS",
+2025,IEEE Xplore,11391788,Octopus: Fast Homomorphic Convolution for Secure Neural Network Inference,"Cheetah, CrypTFlow2",
+2024,arXiv,2403.17296,Hawk: Accurate and Fast Privacy-Preserving Machine Learning Using Secure Lookup Table,SecureML,
+2024,arXiv,2403.20190,Homomorphic WiSARDs: Efficient Weightless Neural Network training over encrypted data,Glyph,
+2024,arXiv,2404.09404,EQO: Exploring Ultra-Efficient Private Inference with Winograd-Based Protocol and Qua,SiRNN,
+2024,arXiv,2405.05525,Ditto: Quantization-aware Secure Inference of Transformers upon MPC,"MPCFormer, PUMA",
+2024,arXiv,2410.09531,PrivQuant: Communication-Efficient Private Inference with Quantized Network/Protocol ,SiRNN,
+2024,ePrint,2024/1010,FSSiBNN: FSS-based Secure Binarized Neural Network Inference with Free Bitwidth Conve,XONN,
+2024,ePrint,2024/1611,Rhombus: Fast Homomorphic Matrix-Vector Multiplication for Secure Two-Party Inference,HELiKs,
+2024,ePrint,2024/1881,THOR: Secure Transformer Inference with Homomorphic Encryption,BOLT,
+2024,ScienceDirect,S2214212624001893,Enhancing privacy-preserving machine learning with self-learnable activation function,CryptoNets,
+2024,IEEE Xplore,10243573,"GPU Accelerated Full Homomorphic Encryption Cryptosystem, Library, and Applications f",HCNN,
+2024,IEEE Xplore,10622421,LSTN: A Lightweight Secure Three-Party Inference Framework for Deep Neural Networks,CrypTen,
+2024,IEEE Xplore,10945002,A GPU-Based Privacy-Preserving Machine Learning Acceleration Scheme,"ABY3, CryptGPU, Falcon",
+2023,arXiv,2304.13266,C2PI: An Efficient Crypto-Clear Two-Party Neural Network Private Inference,Cheetah,
+2023,arXiv,2306.15513,PASNet: Polynomial Architecture Search Framework for Two-party Computation-based Secu,CryptGPU,
+2023,arXiv,2307.12533,PUMA: Secure Inference of LLaMA-7B in Five Minutes,PUMA,Puma
+2023,arXiv,2311.01737,CoPriv: Network/Protocol Co-Optimization for Communication-Efficient Private Inferenc,CrypTFlow2,
+2023,arXiv,2311.12519,Hyena: Optimizing Homomorphically Encrypted Convolution for Private CNN Inference,Hyena,
+2023,arXiv,2312.04356,NeuJeans: Private Neural Network Inference with Joint Optimization of Convolution and,NeuJeans,NeuJeans
+2023,ePrint,2023/162,AutoFHE: Automated Adaption of CNNs for Efficient Evaluation over FHE,AutoFHE,AutoFHE
+2023,ePrint,2023/493,Force: Highly Efficient Four-Party Privacy-Preserving Machine Learning on GPU,"CrypTen, CryptGPU, Falcon, Piranha, SecureML",
+2023,ePrint,2023/1678,BumbleBee: Secure Two-party Inference Framework for Large Transformers,"BOLT, BumbleBee, Iron",BumbleBee
+2023,ePrint,2023/1893,"BOLT: Privacy-Preserving, Accurate and Efficient Inference for Transformers",BOLT,BOLT
+2023,ScienceDirect,S0167404823004194,HT2ML: An efficient hybrid framework for privacy-preserving Machine Learning using HE,HT2ML,HT2ML
+2023,IEEE Xplore,10058204,Manto: A Practical and Secure Inference Service of Convolutional Neural Networks for ,Manto,Manto
+2023,IEEE Xplore,10093909,FlexBNN: Fast Private Binary Neural Network Inference With Flexible Bit-Width,"FALCON, QUOTIENT, XONN",
+2023,IEEE Xplore,10167664,VPiP: Values Packing in Paillier for Communication Efficient Oblivious Linear Computa,CrypTFlow2,
+2023,IEEE Xplore,10177451,TurboHE: Accelerating Fully Homomorphic Encryption Using FPGA Clusters,TurboHE,TurboHE
+2022,arXiv,2208.08662,"Private, Efficient, and Accurate: Protecting Models Trained by Multi-party Learning w",CryptGPU,
+2022,arXiv,2209.13643,MPC-Pipe: an Efficient Pipeline Scheme for Secure Multi-party Machine Learning Infere,CrypTen,
+2022,arXiv,2210.00486,pMPL: A Robust Multi-Party Learning Framework with a Privileged Party,ABY3,
+2022,arXiv,2210.01988,Bicoptor: Two-round Secure Three-party Non-linear Computation without Preprocessing f,"Falcon, SecureML",
+2022,arXiv,2211.01452,"MPCFormer: fast, performant and private Transformer inference with MPC",MPCFormer,MPCFormer
+2022,arXiv,2211.13955,MPCViT: Searching for Accurate and Efficient MPC-Friendly Vision Transformer with Het,"MPCFormer, MPCViT, THE-X",MPCViT
+2022,ePrint,2022/207,Cheetah: Lean and Fast Secure Two-Party Deep Neural Network Inference,"Cheetah, CrypTFlow2",
+2022,ePrint,2022/793,LLAMA: A Low Latency Math Library for Secure Inference,LLAMA,
+2022,IEEE Xplore,9729111,Lightweight Privacy-Preserving GAN Framework for Model Training and Image Synthesis,LP-GAN,LP-GAN
+2022,IEEE Xplore,9746075,SecMPNN: 3-Party Privacy-Preserving Molecular Structure Properties Inference,SecureNN,
+2022,IEEE Xplore,11279707,ABNN2: Secure Two-party Arbitrary-Bitwidth Quantized Neural Network Predictions,"MiniONN, QUOTIENT, SecureML",
+2021,arXiv,2102.03494,FFConv: Fast Factorized Convolutional Neural Network Inference on Encrypted Data,"Falcon, LoLa",
+2021,arXiv,2104.04709,Practical Two-party Privacy-preserving Neural Network Based on Secret Sharing,"FALCON, SecureML, SecureNN",
+2021,arXiv,2104.09164,Secure Human Action Recognition by Encrypted Neural Network Inference,LoLa,
+2021,arXiv,2104.10949,CryptGPU: Fast Privacy-Preserving Machine Learning on the GPU,CryptGPU,
+2021,arXiv,2105.01827,GALA: Greedy ComputAtion for Linear Algebra in Privacy-Preserved Neural Networks,"CrypTFlow2, DELPHI, GAZELLE",
+2021,arXiv,2106.02850,Tetrad: Actively Secure 4PC for Secure Training and Inference,Trident,
+2021,arXiv,2109.00984,CrypTen: Secure Multi-Party Computation Meets Machine Learning,CrypTen,CrypTen
+2021,ePrint,2021/736,Adam in Private: Secure and Fast Training of Deep Neural Networks with Adaptive Momen,FALCON,
+2021,ePrint,2021/1284,APAS: Application-Specific Accelerators for RLWE-based Homomorphic Linear Transformat,APAS,APAS
+2021,IEEE Xplore,9354058,An Efficient Parallel Secure Machine Learning Framework on GPUs,SecureML,
+2020,arXiv,2001.11854,NASS: Optimizing Secure Inference via Neural Architecture Search,NASS,NASS
+2020,arXiv,2002.10944,Optimizing Privacy-Preserving Outsourced Convolutional Neural Network Predictions,"MiniONN, SecureML",
+2020,arXiv,2004.02229,FALCON: Honest-Majority Maliciously Secure Framework for Private Deep Learning,"ABY3, Falcon, SecureNN",FALCON
+2020,arXiv,2005.10296,SWIFT: Super-fast and Robust Privacy-Preserving Machine Learning,"SWIFT, Trident",
+2020,arXiv,2006.00505,Cheetah: Optimizing and Accelerating Homomorphic Encryption for Private Inference,Cheetah,
+2020,arXiv,2006.08733,CryptoNAS: Private Inference on a ReLU Budget,CryptoNAS,CryptoNAS
+2020,ePrint,2020/1002,CrypTFlow2: Practical 2-Party Secure Inference,CrypTFlow2,CrypTFlow2
+2020,ePrint,2020/1137,MOTION - A Framework for Mixed-Protocol Multi-Party Computation,MOTION,MOTION
+2020,ePrint,2020/1225,ABY2.0: Improved Mixed-Protocol Secure Two-Party Computation,SecureML,
+2019,arXiv,1901.04100,LEP-CNN: A Lightweight Edge Device Assisted Privacy-preserving CNN Inference Solution,CryptoNets,
+2019,arXiv,1902.07342,XONN: XNOR-based Oblivious Deep Neural Network Inference,"MiniONN, SecureML, XONN",
+2019,arXiv,1906.00639,BAYHENN: Combining Bayesian Deep Learning and Homomorphic Encryption for Secure DNN I,"BAYHENN, GAZELLE",BAYHENN
+2019,arXiv,1907.03372,QUOTIENT: Two-Party Secure Neural Network Training and Prediction,QUOTIENT,
+2019,arXiv,1908.04172,nGraph-HE2: A High-Throughput Framework for Neural Network Inference on Encrypted Dat,"CryptoNets, nGraph-HE",
+2019,arXiv,1909.07814,CrypTFlow: Secure TensorFlow Inference,CrypTFlow,CrypTFlow
+2019,arXiv,1911.05184,"CHEETAH: An Ultra-Fast, Approximation-Free, and Privacy-Preserved Neural Network Fram","CryptoNets, GAZELLE, MiniONN",
+2019,arXiv,1912.11951,EVA: An Encrypted Vector Arithmetic Language and Compiler for Efficient Homomorphic C,CHET,
+2019,ePrint,2019/338,Garbled Neural Networks are Practical,DeepSecure,
+2019,ePrint,2019/524,Efficient Multi-Key Homomorphic Encryption with Packed Ciphertexts with Application t,MKHE,MKHE
+2019,ePrint,2019/1315,Trident: Efficient 4PC Framework for Privacy Preserving Machine Learning,"ABY3, Trident",
+2018,arXiv,1801.05507,Gazelle: A Low Latency Framework for Secure Neural Network Inference,"Chameleon, CryptoNets, MiniONN",GAZELLE
+2018,arXiv,1811.08257,FALCON: A Fourier Transform Based Approach for Fast and Secure Convolutional Neural N,FALCON,
+2018,arXiv,1811.09953,Faster CryptoNets: Leveraging Sparsity for Real-World Encrypted Inference,CryptoNets,
+2018,arXiv,1811.12028,MOBIUS: Model-Oblivious Binarized Neural Networks,SecureML,
+2018,ePrint,2018/403,ABY3: A Mixed Protocol Framework for Machine Learning,ABY3,ABY3
+2018,ePrint,2018/442,SecureNN: Efficient and Private Neural Network Training,"Chameleon, MiniONN, SecureML",SecureNN
+2018,IEEE Xplore,8540816,PPolyNets: Achieving High Prediction Accuracy and Efficiency With Parametric Polynomi,CryptoNets,
+2017,arXiv,1711.05189,CryptoDL: Deep Neural Networks over Encrypted Data,CryptoDL,CryptoDL
+2017,ePrint,2017/1164,Chameleon: A Hybrid Secure Computation Framework for Machine Learning Applications,"Chameleon, CryptoNets, MiniONN",Chameleon

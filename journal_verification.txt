@@ -1,0 +1,45 @@
+2026-12-15 14:01:14 UTC  [1] DBLP records whose title passes QV (dblp_qv_titres.csv): 472
+2026-12-15 14:01:14 UTC  [1]   a. removed, same normalized title as a QV record: 281
+2026-12-15 14:01:14 UTC  [1]   b. removed, published version of a QV preprint (statut_preprints.csv): 10
+2026-12-15 14:01:14 UTC  [1]   c. title similarity >= 0.90 with a QV record, checked by hand: 3 (removed: 1; kept: 2)
+2026-12-15 14:01:14 UTC  [1]      conf/ccs/MishraLSZP20 -> removed (same work and authors as ePrint 2020/050 (workshop version of Delphi))
+2026-12-15 14:01:14 UTC  [1]      journals/iotj/HeY26a -> kept (erratum, a separate document from IEEE Xplore 11411812)
+2026-12-15 14:01:14 UTC  [1]      phd/dnb/Jiang26 -> kept (2026 PhD thesis, a different work from the 2022 ScienceDirect paper)
+2026-12-15 14:01:14 UTC  [1]   d. new records: 180 (of which matched to a preprint with status 'à vérifier', kept: 5)
+2026-12-15 14:01:14 UTC  [1]   472 - 281 - 10 - 1 = 180
+2026-12-15 14:01:14 UTC  [1] Identical to the 180 DBLP records of couplage V2/candidats.csv. Details: dblp_deduplication.csv
+2026-12-15 14:01:14 UTC  [1] The other 1450 records of candidats.csv are the records of filtre_decisions.csv with code F or S and an empty cadre_du_corpus (1450). candidats.csv: 1450 + 180 = 1630
+2026-12-15 14:01:14 UTC  [2] DBLP records: 180; with an abstract from Crossref: 39; without: 141
+2026-12-15 14:01:14 UTC  [2] Ranked records: 1538; DBLP records with an abstract retained by the filter: 21 (excluded: 18)
+2026-12-15 14:01:14 UTC  [2] Retained by the ranking: 257 (top 200: 200; claimed improvements: 99, of which 57 below the top 200)
+2026-12-15 14:01:14 UTC  [2]   corpus frameworks among them: 43 flagged in cadre_du_corpus + 1 DBLP record(s) of a corpus framework (SecureNN = journals/popets/WaghGC19) = 44
+2026-12-15 14:01:14 UTC  [2]   retained records outside the corpus: 213
+2026-12-15 14:01:14 UTC  [2] DBLP records without an abstract: 141; linked to at least 3 corpus frameworks: 52; corpus frameworks among them: 3 (CHET; FENet; SPHYNX); outside the corpus: 49
+2026-12-15 14:01:14 UTC  [2] Candidates with the working list of 93: 213 + 49 = 262 (superseded by the count on the 89 original frameworks, part 3)
+2026-12-15 14:01:14 UTC  [3] corpus_89.csv: 89 original frameworks = 93 entries of corpus.csv - 6 (Cheetah (Huang et al.); CryptGPU; Lee et al.; Nappa; Ryffel et al.; TurboHE) + 2 (CHEX-MIX; OLA)
+2026-12-15 14:01:14 UTC  [3]   Records are matched to a framework by the cadre_du_corpus flag or by an identical normalized title. The ranking and the citation links were computed with the working list of 93 (corpus.csv).
+2026-12-15 14:01:14 UTC  [3] Table 2 (89 original frameworks):
+2026-12-15 14:01:14 UTC  [3]   retrieved in the four sources, retained by the filter: 66 (74.2%)
+2026-12-15 14:01:14 UTC  [3]   retrieved in the four sources, excluded by the filter: 4 (4.5%) (Brüggemann et al.; Carpov et al.; Dufour-Sans et al.; HCNN)
+2026-12-15 14:01:14 UTC  [3]   retrieved through DBLP titles only (not screened): 5 (5.6%) (CryptoNets; FENet; Iron; Liu et al.; OLA)
+2026-12-15 14:01:14 UTC  [3]   not retrieved: 14 (15.7%) (CipherGPT; CryptoKAN; CryptoKAN+; EPAuto; Falcon (HE); GForce; HELiKs; MD-ML; MLFormer; MiniONN; PrivFT; SEPPDL; SecFormer; SecureDL)
+2026-12-15 14:01:14 UTC  [3]   retrieved: 75; retained frameworks ranked in the top 200: 40 of 66. Details: corpus_89_recovery.csv
+2026-12-15 14:01:14 UTC  [3] Retained by the ranking: 257; records of the 89 frameworks among them: 45 (43 flagged + SecureNN = DBLP journals/popets/WaghGC19; CHEX-MIX = ePrint 2021/1603); outside the corpus: 212
+2026-12-15 14:01:14 UTC  [3] DBLP records without an abstract linked to at least 3 frameworks: 52; of the 89 frameworks: 4 (OLA; CHET; FENet; SPHYNX); outside the corpus: 48
+2026-12-15 14:01:14 UTC  [3]   of these, records that reach 3 links only through an entry of the working list that is not an original framework: 2 (conf/saiv/KernMS25 (via Lee et al.); conf/aina/SuzukiY24 (via Lee et al.))
+2026-12-15 14:01:14 UTC  [3] Candidates: 212 + 48 = 260
+2026-12-15 14:01:14 UTC  [3] List of the 260 candidates: candidats_260.csv (48 DBLP record without an abstract, at least 3 corpus links, 53 ranking: claimed improvement below the top 200, 159 ranking: top 200)
+2026-12-15 14:01:14 UTC  [input]  notices_qv.csv  SHA-256 8bce7b6668314b13e11823222bebfe58184ba6309cf6b8d143cd922726134c02
+2026-12-15 14:01:14 UTC  [input]  statut_preprints.csv  SHA-256 0062973800a6759b479f822ca9afa73cd39ce3075802e04e1bd8d28786a6a0b8
+2026-12-15 14:01:14 UTC  [input]  dblp_qv_titres.csv  SHA-256 071e4ad4506d91126e9d861d220fe2541ca65d455de801f903812f73f3371b89
+2026-12-15 14:01:14 UTC  [input]  filtre_decisions.csv  SHA-256 1a52251a94f76bd35e8fd38958852d7c3330aa3869a2d437e0f60b44f2e9501e
+2026-12-15 14:01:14 UTC  [input]  corpus_89.csv  SHA-256 01f7bb77795fa0bbea04356362c2aebcfb08986a74b902643dd1b35047a5fe6c
+2026-12-15 14:01:14 UTC  [input]  couplage V2/candidats.csv  SHA-256 0d71785da15d6e69abf7d5e0cf9752d74f127414a1545add23a3aeecedbe50f5
+2026-12-15 14:01:14 UTC  [input]  couplage V2/corpus.csv  SHA-256 0bc723fc8255dcadfb639ff321012c4be07b184a20fcd579fefa489de5d5cf57
+2026-12-15 14:01:14 UTC  [input]  couplage V2/couplage_candidats.csv  SHA-256 b91ee7498b0c4cb9357a8639ab367f231c8e98b8a31e2f4cd3990f1059ca3480
+2026-12-15 14:01:14 UTC  [input]  fusion + amelioration V2/notices_dblp.csv  SHA-256 f8e8a2afdc9e2413a2cfdbf96da5fae21b691cb50f4e1aaf8122e28aa9715d25
+2026-12-15 14:01:14 UTC  [input]  fusion + amelioration V2/classement_fusion.csv  SHA-256 92414f19cbb8f2f1dde71354e3d45029ccafe799114c7ca71d4a7f5d59c12c8b
+2026-12-15 14:01:14 UTC  [output] dblp_deduplication.csv  SHA-256 5827dedc141b31f9fa496eb23fc59da8cef56584dfd5ee30e96d0d1dcd17e419
+2026-12-15 14:01:14 UTC  [output] corpus_89_recovery.csv  SHA-256 6510b2c7e2d68d305e094dfde78cf658f5a40292d616245ca0d44accfb7f776b
+2026-12-15 14:01:14 UTC  [output] candidats_260.csv  SHA-256 b849d4787cf79132c7ce1daae881530eb17498ca2759b9d4a435b5b7194caa52
+2026-12-15 14:01:14 UTC  End

@@ -1,0 +1,90 @@
+framework,status,best_rank,in_top_200
+CryptoNets,retrieved through DBLP titles only (not screened),,no
+MiniONN,not retrieved,,no
+CryptoDL,"retrieved in the four sources, retained by the filter",26,yes
+E2DM,"retrieved in the four sources, retained by the filter",135,yes
+HCNN,"retrieved in the four sources, excluded by the filter",,no
+PrivFT,not retrieved,,no
+GAZELLE,"retrieved in the four sources, retained by the filter",19,yes
+DELPHI,"retrieved in the four sources, retained by the filter",59,yes
+Muse,"retrieved in the four sources, retained by the filter",328,no
+nGraph-HE,"retrieved in the four sources, retained by the filter",302,no
+SHE,"retrieved in the four sources, retained by the filter",100,yes
+TAPAS,"retrieved in the four sources, retained by the filter",586,no
+CHET,"retrieved in the four sources, retained by the filter",138,yes
+Glyph,"retrieved in the four sources, retained by the filter",281,no
+SecureDL,not retrieved,,no
+BAYHENN,"retrieved in the four sources, retained by the filter",646,no
+LoLa,"retrieved in the four sources, retained by the filter",398,no
+Falcon (HE),not retrieved,,no
+NASS,"retrieved in the four sources, retained by the filter",738,no
+MKHE,"retrieved in the four sources, retained by the filter",330,no
+Phoenix,"retrieved in the four sources, retained by the filter",146,yes
+EPCNN,"retrieved in the four sources, retained by the filter",140,yes
+THE-X,"retrieved in the four sources, retained by the filter",137,yes
+REDsec,"retrieved in the four sources, retained by the filter",753,no
+Manto,"retrieved in the four sources, retained by the filter",64,yes
+CipherGPT,not retrieved,,no
+HELiKs,not retrieved,,no
+BOLT,"retrieved in the four sources, retained by the filter",76,yes
+Hyena,"retrieved in the four sources, retained by the filter",134,yes
+Sphinx,"retrieved in the four sources, retained by the filter",221,no
+NeuJeans,"retrieved in the four sources, retained by the filter",236,no
+CryptoNAS,"retrieved in the four sources, retained by the filter",58,yes
+SPHYNX,"retrieved in the four sources, retained by the filter",55,yes
+AutoFHE,"retrieved in the four sources, retained by the filter",280,no
+DReP,"retrieved in the four sources, retained by the filter",86,yes
+APAS,"retrieved in the four sources, retained by the filter",374,no
+HT2ML,"retrieved in the four sources, retained by the filter",413,no
+GForce,not retrieved,,no
+BumbleBee,"retrieved in the four sources, retained by the filter",114,yes
+Power-Softmax,"retrieved in the four sources, retained by the filter",246,no
+HE-SecureNet,"retrieved in the four sources, retained by the filter",342,no
+CryptoKAN,not retrieved,,no
+CryptoKAN+,not retrieved,,no
+SecureML,"retrieved in the four sources, retained by the filter",1,yes
+CrypTen,"retrieved in the four sources, retained by the filter",183,yes
+Keller and Sun,"retrieved in the four sources, retained by the filter",308,no
+Berry and Komninos,"retrieved in the four sources, retained by the filter",223,no
+FastSecNet,"retrieved in the four sources, retained by the filter",35,yes
+ABY3,"retrieved in the four sources, retained by the filter",3,yes
+SecureNN,"retrieved in the four sources, retained by the filter",2,yes
+FALCON,"retrieved in the four sources, retained by the filter",31,yes
+EPAuto,not retrieved,,no
+SEPPDL,not retrieved,,no
+Diaa et al.,"retrieved in the four sources, retained by the filter",169,yes
+Brüggemann et al.,"retrieved in the four sources, excluded by the filter",,no
+MD-ML,not retrieved,,no
+SecureNLP,"retrieved in the four sources, retained by the filter",225,no
+CrypTFlow,"retrieved in the four sources, retained by the filter",6,yes
+CrypTFlow2,"retrieved in the four sources, retained by the filter",23,yes
+MPCViT,"retrieved in the four sources, retained by the filter",10,yes
+Iron,retrieved through DBLP titles only (not screened),,no
+SecFormer,not retrieved,,no
+SecureTLM,"retrieved in the four sources, retained by the filter",34,yes
+Sigma,"retrieved in the four sources, retained by the filter",206,no
+PrivFormer,"retrieved in the four sources, retained by the filter",42,yes
+MPCFormer,"retrieved in the four sources, retained by the filter",45,yes
+Puma,"retrieved in the four sources, retained by the filter",13,yes
+Primer,"retrieved in the four sources, retained by the filter",62,yes
+PriViT,"retrieved in the four sources, retained by the filter",47,yes
+SAL-ViT,"retrieved in the four sources, retained by the filter",29,yes
+MLFormer,not retrieved,,no
+SecureV2X,"retrieved in the four sources, retained by the filter",608,no
+SecGAN,"retrieved in the four sources, retained by the filter",77,yes
+SecureGAN,"retrieved in the four sources, retained by the filter",123,yes
+LP-GAN,"retrieved in the four sources, retained by the filter",50,yes
+ARIANN,"retrieved in the four sources, retained by the filter",79,yes
+Chameleon,"retrieved in the four sources, retained by the filter",11,yes
+MOTION,"retrieved in the four sources, retained by the filter",357,no
+Liu et al.,retrieved through DBLP titles only (not screened),,no
+Dufour-Sans et al.,"retrieved in the four sources, excluded by the filter",,no
+CryptoNN,"retrieved in the four sources, retained by the filter",136,yes
+Carpov et al.,"retrieved in the four sources, excluded by the filter",,no
+FENet,retrieved through DBLP titles only (not screened),,no
+QuripfeNet,"retrieved in the four sources, retained by the filter",383,no
+Zhang et al.,"retrieved in the four sources, retained by the filter",876,no
+Chen et al.,"retrieved in the four sources, retained by the filter",495,no
+Hong et al.,"retrieved in the four sources, retained by the filter",662,no
+CHEX-MIX,"retrieved in the four sources, retained by the filter",63,yes
+OLA,retrieved through DBLP titles only (not screened),,no

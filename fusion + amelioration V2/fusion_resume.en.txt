@@ -1,0 +1,10 @@
+English translation of fusion_resume.txt. The original French file next to it is the authoritative record;
+timestamps, counts, hashes and URLs are copied unchanged. Terms: see GLOSSARY.md.
+Ranked records: 1538 (including 67 corpus frameworks); N = 200
+Top 100: 28/67 corpus frameworks; 72 new
+Top 150: 37/67 corpus frameworks; 113 new
+Top 200: 39/67 corpus frameworks; 161 new
+Top 250: 45/67 corpus frameworks; 205 new
+Top 300: 47/67 corpus frameworks; 253 new
+"Claimed improvement" list (abstract or conclusion): 99 records, of which 57 outside the top 200
+Retained (top 200 + safeguard rule): 257; corpus frameworks 43/67; new candidates 214

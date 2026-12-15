@@ -12,10 +12,10 @@ The full workflow also covers citation snowballing and relevance ranking.
 - Citation snowballing. [Candidate links](couplage%20V2/couplage_candidats.csv), [corpus validation](couplage%20V2/validation_corpus.csv), and [citation graph](couplage%20V2/graphe_citations.json).
 - Relevance ranking. [Final ranking](fusion%20%2B%20amelioration%20V2/classement_fusion.csv), [ranking summary](fusion%20%2B%20amelioration%20V2/fusion_resume.txt), and [claimed improvements](fusion%20%2B%20amelioration%20V2/ameliorations.csv).
 
-## 1. Deterministic screening with `filtre_sans_ia.py`
+## 1. Deterministic screening with `filtre.py`
 
 ```
-python filtre_sans_ia.py
+python filtre.py
 ```
 
 - `notices_qv.csv` contains the 3,495 QV records, with titles and abstracts.
@@ -27,8 +27,10 @@ python filtre_sans_ia.py
 
 ## 2. Offline DBLP collection with `dblp_export.py`
 
-Requests from `dblp_collecte.py` receive an anti-bot page from the DBLP API and
-raise `JSONDecodeError`. The offline collector reads the full DBLP export.
+An earlier collector queried the DBLP API. The API returned an anti-bot page
+and the requests raised `JSONDecodeError`, so that collector produced no data
+and is not included (see `journal_dblp_essais_annules.txt`). The offline
+collector reads the full DBLP export instead.
 
 1. Download the [DBLP export](https://dblp.org/xml/dblp.xml.gz) (about 1.1 GB)
    and the [checksum file](https://dblp.org/xml/dblp.xml.gz.md5). Keep the export
@@ -59,12 +61,45 @@ raise `JSONDecodeError`. The offline collector reads the full DBLP export.
 - DBLP supplies titles alone for this search. The title-only QV check has lower
   recall than a check using both titles and abstracts.
 
-## 3. Follow-up analysis
+## 3. Count verification with `verification_chiffres.py`
 
-Use `statut_preprints.csv`, `dblp_qv_titres.csv`, and `journal_dblp.txt` for the
-following steps.
+```
+python verification_chiffres.py
+```
 
-1. Deduplicate the DBLP records against the 3,495 QV records.
-2. Count how many of the 14 missing frameworks DBLP recovered.
-3. Group preprints by publication status and record their publication venues.
-4. Apply the deterministic filter to the titles of the new DBLP records.
+Two steps were carried out without a dedicated script: the DBLP deduplication
+that prepared `couplage V2/candidats.csv`, and the count of candidates. This
+script, written after the runs, recomputes both from the archived files and
+stops with an error if its result differs from `candidats.csv`. It changes no
+input file.
+
+- DBLP deduplication: of the 472 DBLP records whose titles pass QV, 281 have
+  the same normalized title as a QV record, 10 are the published version of a
+  QV preprint, and 1 (the workshop version of Delphi) was removed after a
+  manual check. 180 new records remain. Two other near-identical titles were
+  kept after the same check: an erratum and a PhD thesis. The script lists the
+  three decisions with their reason.
+- The other 1,450 records of `candidats.csv` are the records of
+  `filtre_decisions.csv` with code F or S that are not corpus frameworks. The
+  script checks this too.
+- Corpus lists: the ranking and the citation links used a working list of 93
+  publications (`couplage V2/corpus.csv`). It includes six works that are not
+  original frameworks (Nappa, TurboHE, Cheetah, CryptGPU, Lee et al., Ryffel
+  et al.) and omits two original frameworks (CHEX-MIX, OLA). The survey counts
+  the 89 original frameworks listed in `corpus_89.csv`. The script reports the
+  counts on both lists.
+- Table 2 (89 frameworks): 66 retrieved in the four sources and retained by the
+  filter, 4 excluded, 5 retrieved through DBLP titles only, 14 not retrieved.
+  40 of the 66 are in the top 200.
+- Candidates: the ranking retained 257 records. 45 are records of the 89
+  frameworks: 43 flagged in `cadre_du_corpus`, the DBLP record of SecureNN,
+  and CHEX-MIX. 212 remain. Of the 141 DBLP records without an abstract, 52
+  have at least 3 citation links to the corpus. 4 of them are original
+  frameworks (CHET, FENet, SPHYNX, OLA), leaving 48. Candidates: 212 + 48 = 260.
+  With the working list of 93, the same steps give 213 + 49 = 262.
+- Outputs: `dblp_deduplication.csv` (decision and QV match for each of the 472
+  records), `corpus_89_recovery.csv` (status and best rank of each of the 89
+  frameworks), `candidats_260.csv` (the 260 candidates with their origin: 159
+  from the top 200, 53 claimed improvements below the top 200, and 48 DBLP
+  records without an abstract), and `journal_verification.txt` (counts and
+  SHA-256 hashes of the inputs and outputs).

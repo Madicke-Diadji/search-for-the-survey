@@ -25,7 +25,7 @@ guide gives the order of the commands and the files each step produces.
 ## Workflow overview
 
 ```
-notices_qv.csv ──► 1. filtre_sans_ia.py ──► filtre_decisions.csv
+notices_qv.csv ──► 1. filtre.py ──► filtre_decisions.csv
 preprints.csv  ──► 2. dblp_export.py    ──► statut_preprints.csv, dblp_qv_titres.csv
                                 │
              corpus.csv, candidats.csv (prepared from steps 1 and 2)
@@ -41,7 +41,7 @@ preprints.csv  ──► 2. dblp_export.py    ──► statut_preprints.csv, db
 
 ```powershell
 cd "search for the survey"
-py -3.14 filtre_sans_ia.py
+py -3.14 filtre.py
 ```
 
 | | |
@@ -52,8 +52,9 @@ py -3.14 filtre_sans_ia.py
 
 ## 2. Offline DBLP collection (repository root)
 
-The DBLP API blocks requests from `dblp_collecte.py`. This step reads the full
-DBLP export.
+An earlier collector based on the DBLP API received an anti-bot page and
+produced no data. It is not included (see `journal_dblp_essais_annules.txt`).
+This step reads the full DBLP export instead.
 
 1. Download `https://dblp.org/xml/dblp.xml.gz` (about 1.1 GB) and store it outside
    OneDrive. Git ignores this export.
@@ -74,7 +75,8 @@ DBLP export.
 
 The outputs of steps 1 and 2 were used to prepare `corpus.csv` (93 frameworks)
 and `candidats.csv` (1,630 records, including 1,450 screened records and 180
-new DBLP records).
+new DBLP records). Run `py -3.14 verification_chiffres.py` from the repository
+root to recompute the 180 DBLP records from `dblp_qv_titres.csv` (see step 5).
 
 ```powershell
 cd "couplage V2"
@@ -151,7 +153,41 @@ following counts.
 - The ranking contains 1,538 records. The top 200 contains 39 of the 67
   frameworks in the corpus considered at this stage.
 - The top 200 and the inclusion rule together retained 257 records, including
-  43 corpus frameworks and 214 new candidates.
+  43 records flagged as corpus frameworks and 214 others. One of the 214 is
+  the DBLP record of SecureNN, a corpus framework, so 213 are new candidates.
+- These counts use the working list of 93 publications. The survey reports
+  them on the 89 original frameworks: 40 of 66 in the top 200 and 260
+  candidates (step 5).
+
+## 5. Count verification (repository root)
+
+```powershell
+cd "search for the survey"
+py -3.14 verification_chiffres.py
+```
+
+| | |
+|---|---|
+| Inputs | `notices_qv.csv`, `statut_preprints.csv`, `dblp_qv_titres.csv`, `filtre_decisions.csv`, `corpus_89.csv`, `couplage V2/candidats.csv`, `couplage V2/corpus.csv`, `couplage V2/couplage_candidats.csv`, `fusion + amelioration V2/notices_dblp.csv`, `fusion + amelioration V2/classement_fusion.csv` |
+| Outputs | `dblp_deduplication.csv`, `corpus_89_recovery.csv`, `candidats_260.csv`, and `journal_verification.txt` (with SHA-256 hashes of inputs and outputs) |
+| Runtime | About one minute |
+
+- DBLP deduplication: 472 − 281 (same normalized title as a QV record) − 10
+  (published version of a QV preprint) − 1 (Delphi workshop version, manual
+  check) = 180 new records, identical to the DBLP records of `candidats.csv`.
+  The other 1,450 records of `candidats.csv` are the F and S records of
+  `filtre_decisions.csv` outside the corpus.
+- The ranking and the citation links used the working list of 93 publications
+  in `corpus.csv`. The survey counts the 89 original frameworks of
+  `corpus_89.csv` (93 − Nappa, TurboHE, Cheetah, CryptGPU, Lee et al., Ryffel
+  et al. + CHEX-MIX, OLA).
+- Table 2 on the 89: 66 retained, 4 excluded, 5 through DBLP only, 14 not
+  retrieved; 40 of the 66 in the top 200 (`corpus_89_recovery.csv`).
+- Candidates: 257 retained − 45 records of the 89 frameworks (43 flagged,
+  SecureNN via DBLP, CHEX-MIX) = 212, plus 48 DBLP records without an abstract
+  linked to at least 3 corpus frameworks (52 minus CHET, FENet, SPHYNX, and
+  OLA) = 260. The list is in `candidats_260.csv`. With the working list of 93,
+  the count is 213 + 49 = 262.
 
 ---
 
