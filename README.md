@@ -142,3 +142,29 @@ other file.
 - Some keyword matches are unrelated to the survey topic (for example
   "homomorphic filtering", an image processing technique). The filter then
   handles these records like any other record.
+
+## 5. Screening status of the 260 candidates and control lists
+
+```
+python make_statut.py candidats_260.csv "fusion + amelioration V2/classement_fusion.csv" candidats_260_statut.csv
+python verification_controles.py
+```
+
+- `candidats_260_statut.csv` adds to each of the 260 candidates its ranking
+  scores and its screening status (Section 2.6.2): the outcome of the rapid
+  reading of titles and abstracts, whether the full text was assessed, the
+  decision and its rationale. 6 publications were assessed and included
+  (Hamster, THEF, Kim and Guyot, Ryffel et al., PAPER, HeFUN), nGraph-HE2 is
+  grouped with nGraph-HE, and 253 were not examined in detail. The rapid
+  reading was not logged, so no preliminary decision is recorded for them;
+  this is not an eligibility exclusion. `make_statut.py` writes the file and
+  checks these counts.
+- `controle_qv_titre_resume.csv` lists the 53 records of `notices_qv.csv` whose
+  title and abstract do not satisfy QV: the 52 ScienceDirect records of
+  Section 4 and one IEEE Xplore record exported without an abstract.
+- `dates_sciencedirect_apres_cutoff.csv` lists the 35 ScienceDirect records
+  whose exported date is the issue date and falls after 31 August 2026. They
+  were kept by the inclusive rule; their online date was not checked one by one.
+- `verification_controles.py` recomputes both lists from the archived files
+  and checks their columns against `filtre_decisions.csv`, the final ranking
+  and `candidats_260.csv`. It changes no file.
