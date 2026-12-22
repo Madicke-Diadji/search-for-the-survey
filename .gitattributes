@@ -5,8 +5,13 @@
 *.txt  -text
 *.json -text
 *.tsv  -text
-# RIS exports must keep the bytes hashed in empreintes_exports_sd.txt.
+# RIS exports and raw API responses must keep the bytes hashed in
+# empreintes_exports_sd.txt and recherche_vn/arxiv_eprint/journal.json.
 *.ris  -text
+*.xml  -text
+# Scripts of the 27-29/11/2026 Vn search, kept as they were run.
+recherche_vn/*.py              -text
+recherche_vn/arxiv_eprint/*.py -text
 # Scripts of the 29/11/2026 ScienceDirect run, kept as they were run.
 sciencedirect/sd_traite.py    -text
 sciencedirect/build_tri_sd.py -text

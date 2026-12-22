@@ -1,0 +1,20 @@
+1. arXiv and ePrint (collection of 28/11/2026, 23:16-23:18 UTC)
+   raw responses: 47, SHA-256 different from journal.json: 0 
+   vn_etape2_traitement.py re-run: registre.csv identical to the archived file: yes
+   records to sort: 1336 (arXiv 961, ePrint 375)
+2. IEEE Xplore (ieee_qv_20261129.json)
+   collection 2026-11-29T17:57:15.202Z -> 2026-11-29T20:09:51.942Z; results per query {'IE-1': 1584, 'IE-2': 370, 'IE-3': 621}; distinct records 1991
+   records failing Vn on title and abstract: 1 ['EDPPACKT178'] (no abstract exported)
+   records not in notices_qv.csv: 305
+      exact duplicate: 242
+      issue date after 31 August 2026: 44
+      near duplicate: 18
+      not explained by this check: 1
+      unexplained: 11494442 PPSplitFed: Privacy-Preserving Splitfed Learning via Functional Encryp (July-Sept. 2026)
+   records of notices_qv.csv whose issue date starts after August 2026: 6 ['11514511', '11571796', '11589253', '11626118', '11657262', '11703571']
+3. notices_qv.csv
+   records: 3495 = Counter({'IEEE Xplore': 1686, 'arXiv': 961, 'ScienceDirect': 474, 'ePrint': 374})
+   arXiv/ePrint: register 'à trier' minus notices_qv.csv: [('ePrint', '2018/1056')]; notices_qv.csv minus register: []
+      ePrint 2018/1056: pair flagged for decision in the register (arXiv 1811.00778 (0.996)); kept once
+   ScienceDirect: same set as registre_sd.csv: yes
+   IEEE Xplore: 1686 records, all present in ieee_qv_20261129.json

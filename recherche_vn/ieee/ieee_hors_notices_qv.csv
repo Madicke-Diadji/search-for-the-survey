@@ -1,0 +1,306 @@
+identifier,title,year,pubdate,reason,duplicate_of
+7927716,An IoT Endpoint System-on-Chip for Secure and Energy-Efficient Near-Sensor Analytics,2017,Sept. 2017,exact duplicate (title or DOI),arXiv 1612.05974
+7958569,SecureML: A System for Scalable Privacy-Preserving Machine Learning,2017,22-26 May 2017,exact duplicate (title or DOI),ePrint 2017/396
+7981368,Inference-Based Similarity Search in Randomized Montgomery Domains for Privacy-Preserving Biometric Identification,2018,1 July 2018,exact duplicate (title or DOI),arXiv 1711.01587
+8007060,Minimizing latency for secure distributed computing,2017,25-30 June 2017,exact duplicate (title or DOI),arXiv 1703.01504
+8241854,Privacy-Preserving Deep Learning via Additively Homomorphic Encryption,2018,May 2018,exact duplicate (title or DOI),ePrint 2017/715
+8282170,Between homomorphic signal processing and deep neural networks: Constructing deep algorithms for polyphonic music transcription,2017,12-15 Dec. 2017,exact duplicate (title or DOI),arXiv 1706.08231
+8465894,DeepSecure: Scalable Provably-Secure Deep Learning,2018,24-28 June 2018,exact duplicate (title or DOI),arXiv 1705.08963
+8468998,Secure Phrase Search for Intelligent Processing of Encrypted Data in Cloud-Based IoT,2019,April 2019,exact duplicate (title or DOI),arXiv 1809.07914
+8476945,Evidence-Based Trust Mechanism Using Clustering Algorithms for Distributed Storage Systems (Short Paper),2017,28-30 Aug. 2017,near duplicate (similarity 0.938),ePrint 2017/728
+8657794,Implementation and Performance Evaluation of RNS Variants of the BFV Homomorphic Encryption Scheme,2021,1 April-June 2021,exact duplicate (title or DOI),ePrint 2018/589
+8755872,Protecting Privacy of Users in Brain-Computer Interface Applications,2019,Aug. 2019,exact duplicate (title or DOI),arXiv 1907.01586
+8824120,MOBIUS: Model-Oblivious Binarized Neural Networks,2019,2019,exact duplicate (title or DOI),arXiv 1811.12028
+8827928,Blindfolded Evaluation of Random Forests with Multi-Key Homomorphic Encryption,2021,1 July-Aug. 2021,exact duplicate (title or DOI),ePrint 2019/819
+8835215,Helen: Maliciously Secure Coopetitive Learning for Linear Models,2019,19-23 May 2019,exact duplicate (title or DOI),arXiv 1907.07212
+8835310,New Primitives for Actively-Secure MPC over Rings with Applications to Private Machine Learning,2019,19-23 May 2019,exact duplicate (title or DOI),ePrint 2019/599
+8849245,Harmonic Coding: An Optimal Linear Code for Privacy-Preserving Gradient-Type Computation,2019,7-12 July 2019,exact duplicate (title or DOI),arXiv 1904.13206
+8885038,CryptoNN: Training Neural Networks over Encrypted Data,2019,7-10 July 2019,exact duplicate (title or DOI),arXiv 1904.07303
+9006000,SecureGBM: Secure Multi-Party Gradient Boosting,2019,9-12 Dec. 2019,exact duplicate (title or DOI),arXiv 1911.11997
+9006280,Secure and Efficient Federated Transfer Learning,2019,9-12 Dec. 2019,exact duplicate (title or DOI),arXiv 1910.13271
+9019831,"Drynx: Decentralized, Secure, Verifiable System for Statistical Queries and Machine Learning on Distributed Datasets",2020,2020,exact duplicate (title or DOI),arXiv 1902.03785
+9050459,A Blockchain-Powered Decentralized and Secure Computing Paradigm,2021,1 Oct.-Dec. 2021,exact duplicate (title or DOI),arXiv 1807.02515
+9069213,PrivEdge: From Local to Distributed Private Training and Prediction,2020,2020,exact duplicate (title or DOI),arXiv 2004.05574
+9069916,Minimizing Latency for Secure Coded Computing Using Secret Sharing via Staircase Codes,2020,Aug. 2020,exact duplicate (title or DOI),arXiv 1802.02640
+9112210,Homomorphic Computation in Reed-Muller Codes,2020,2020,exact duplicate (title or DOI),ePrint 2020/565
+9120239,Low-Latency Privacy-Preserving Outsourcing of Deep Neural Network Inference,2021,"1 March1, 2021",exact duplicate (title or DOI),ePrint 2020/155
+9139658,Two-Phase Multi-Party Computation Enabled Privacy-Preserving Federated Learning,2020,11-14 May 2020,exact duplicate (title or DOI),arXiv 2005.11901
+9152660,CrypTFlow: Secure TensorFlow Inference,2020,18-21 May 2020,exact duplicate (title or DOI),arXiv 1909.07814
+9156980,FALCON: A Fourier Transform Based Approach for Fast and Secure Convolutional Neural Network Predictions,2020,13-19 June 2020,exact duplicate (title or DOI),arXiv 1811.08257
+9157085,ENSEI: Efficient Secure Inference via Frequency-Domain Homomorphic Convolution for Privacy-Preserving Visual Recognition,2020,13-19 June 2020,exact duplicate (title or DOI),arXiv 2003.05328
+9159551,Near-Optimal Polynomial for Modulus Reduction Using L2-Norm for Approximate Homomorphic Encryption,2020,2020,exact duplicate (title or DOI),ePrint 2020/488
+9160866,"Towards the AlexNet Moment for Homomorphic Encryption: HCNN, the First Homomorphic CNN on Encrypted Data With GPUs",2021,1 July-Sept. 2021,exact duplicate (title or DOI),ePrint 2018/1056
+9162094,"Confused-Modulo-Projection-Based Somewhat Homomorphic Encryption—Cryptosystem, Library, and Applications on Secure Smart Cities",2021,"15 April15, 2021",exact duplicate (title or DOI),arXiv 2012.10692
+9162459,Secure Federated Matrix Factorization,2021,1 Sept.-Oct. 2021,exact duplicate (title or DOI),arXiv 1906.05108
+9194566,Knowledge Federation: A Unified and Hierarchical Privacy-Preserving AI Framework,2020,9-11 Aug. 2020,exact duplicate (title or DOI),arXiv 2002.01647
+9205903,Efficient Privacy-Preserving Electricity Theft Detection With Dynamic Billing and Load Monitoring for AMI Networks,2021,"15 Jan.15, 2021",exact duplicate (title or DOI),arXiv 2005.13793
+9207619,A Privacy-Preserving Distributed Architecture for Deep-Learning-as-a-Service,2020,19-24 July 2020,exact duplicate (title or DOI),arXiv 2003.13541
+9219246,Optimizing Privacy-Preserving Outsourced Convolutional Neural Network Predictions,2022,1 May-June 2022,exact duplicate (title or DOI),arXiv 2002.10944
+9256785,BoMaNet: Boolean Masking of an Entire Neural Network,2020,2-5 Nov. 2020,exact duplicate (title or DOI),arXiv 2006.09532
+9283102,Towards Distributed Privacy-Preserving Prediction,2020,11-14 Oct. 2020,exact duplicate (title or DOI),arXiv 1910.11478
+9284287,"MYSTIKO: Cloud-Mediated, Private, Federated Gradient Descent",2020,19-23 Oct. 2020,exact duplicate (title or DOI),arXiv 2012.00740
+9322479,Secure Federated Learning in 5G Mobile Networks,2020,7-11 Dec. 2020,exact duplicate (title or DOI),arXiv 2004.06700
+9325411,Revisiting Secure Computation Using Functional Encryption: Opportunities and Research Directions,2020,28-31 Oct. 2020,exact duplicate (title or DOI),arXiv 2011.06191
+9336021,Turbo-Aggregate: Breaking the Quadratic Aggregation Barrier in Secure Federated Learning,2021,March 2021,exact duplicate (title or DOI),arXiv 2002.04156
+9359659,Privacy-Preserving Machine Learning Training in IoT Aggregation Scenarios,2021,"1 Aug.1, 2021",near duplicate (similarity 0.972),arXiv 2009.09691
+9378372,Highly Accurate CNN Inference Using Approximate Activation Functions over Homomorphic Encryption,2020,10-13 Dec. 2020,exact duplicate (title or DOI),arXiv 2009.03727
+9404811,STR: Secure Computation on Additive Shares Using the Share-Transform-Reveal Strategy,2024,Feb. 2024,exact duplicate (title or DOI),arXiv 2009.13153
+9407118,Cheetah: Optimizing and Accelerating Homomorphic Encryption for Private Inference,2021,27 Feb.-3 March 2021,exact duplicate (title or DOI),arXiv 2006.00505
+9409653,NN-EMD: Efficiently Training Neural Networks Using Encrypted Multi-Sourced Datasets,2022,1 July-Aug. 2022,exact duplicate (title or DOI),arXiv 2012.10547
+9413592,Crypto-Oriented Neural Architecture Design,2021,6-11 June 2021,exact duplicate (title or DOI),arXiv 1911.12322
+9417740,Enabling Homomorphically Encrypted Inference for Large DNN Models,2022,1 May 2022,exact duplicate (title or DOI),arXiv 2103.16139
+9474309,SAFELearn: Secure Aggregation for private FEderated Learning,2021,27-27 May 2021,exact duplicate (title or DOI),ePrint 2021/386
+9517029,Minimax Approximation of Sign Function by Composite Polynomial for Homomorphic Comparison,2022,1 Nov.-Dec. 2022,exact duplicate (title or DOI),ePrint 2020/834
+9519386,CryptGPU: Fast Privacy-Preserving Machine Learning on the GPU,2021,24-27 May 2021,exact duplicate (title or DOI),arXiv 2104.10949
+9519413,SiRnn: A Math Library for Secure RNN Inference,2021,24-27 May 2021,exact duplicate (title or DOI),ePrint 2021/459
+9541198,APAS: Application-Specific Accelerators for RLWE-Based Homomorphic Linear Transformations,2021,2021,exact duplicate (title or DOI),ePrint 2021/1284
+9546406,Bankrupting Sybil Despite Churn,2021,7-10 July 2021,exact duplicate (title or DOI),arXiv 2010.06834
+9561565,MS-RANAS: Multi-Scale Resource-Aware Neural Architecture Search,2021,30 May-5 June 2021,exact duplicate (title or DOI),arXiv 2009.13940
+9581236,Poster: FLATEE: Federated Learning Across Trusted Execution Environments,2021,6-10 Sept. 2021,near duplicate (similarity 0.947),arXiv 2111.06867
+9631509,Blind Faith: Privacy-Preserving Machine Learning using Function Approximation,2021,5-8 Sept. 2021,exact duplicate (title or DOI),arXiv 2107.14338
+9663203,Leia: A Lightweight Cryptographic Neural Network Inference System at the Edge,2022,2022,exact duplicate (title or DOI),ePrint 2020/463
+9664283,PIVODL: Privacy-Preserving Vertical Federated Learning Over Distributed Labels,2023,Oct. 2023,exact duplicate (title or DOI),arXiv 2108.11444
+9671749,Fed-EINI: An Efficient and Interpretable Inference Framework for Decision Tree Ensembles in Vertical Federated Learning,2021,15-18 Dec. 2021,near duplicate (similarity 0.960),arXiv 2105.09540
+9683540,Secure learning-based MPC via garbled circuit,2021,14-17 Dec. 2021,exact duplicate (title or DOI),arXiv 2112.03654
+9734024,Privacy-Preserving Machine Learning With Fully Homomorphic Encryption for Deep Neural Network,2022,2022,exact duplicate (title or DOI),ePrint 2021/783
+9751538,DeSMP: Differential Privacy-exploited Stealthy Model Poisoning Attacks in Federated Learning,2021,13-15 Dec. 2021,exact duplicate (title or DOI),arXiv 2109.09955
+9757847,Efficient Dropout-Resilient Aggregation for Privacy-Preserving Machine Learning,2023,2023,exact duplicate (title or DOI),arXiv 2203.17044
+9773244,SecNDP: Secure Near-Data Processing with Untrusted Memory,2022,2-6 April 2022,exact duplicate (title or DOI),ePrint 2021/1642
+9786822,Sphynx: A Deep Neural Network Design for Private Inference,2022,Sept.-Oct. 2022,exact duplicate (title or DOI),arXiv 2106.11755
+9820676,Accelerating Encrypted Computing on Intel GPUs,2022,30 May-3 June 2022,exact duplicate (title or DOI),arXiv 2109.14704
+9833697,SecFloat: Accurate Floating-Point meets Secure 2-Party Computation,2022,22-26 May 2022,exact duplicate (title or DOI),ePrint 2022/322
+9834594,Adaptive Gap Entangled Polynomial Coding for Multi-Party Computation at the Edge,2022,26 June-1 July 2022,exact duplicate (title or DOI),arXiv 2203.06759
+9842444,Securing the Classification of COVID-19 in Chest X-ray Images: A Privacy-Preserving Deep Learning Approach,2022,9-11 May 2022,exact duplicate (title or DOI),arXiv 2203.07728
+9860595,DeTrust-FL: Privacy-Preserving Federated Learning in Decentralized Trust Setting,2022,10-16 July 2022,exact duplicate (title or DOI),arXiv 2207.07779
+9860838,Towards Practical Privacy-Preserving Solution for Outsourced Neural Network Inference,2022,10-16 July 2022,exact duplicate (title or DOI),arXiv 2206.02384
+9860936,GenoPPML – a framework for genomic privacy-preserving machine learning,2022,10-16 July 2022,exact duplicate (title or DOI),ePrint 2021/733
+9870545,UC Secure Private Branching Program and Decision Tree Evaluation,2023,1 July-Aug. 2023,exact duplicate (title or DOI),ePrint 2021/1390
+9910347,"Survey on Fully Homomorphic Encryption, Theory, and Applications",2022,Oct. 2022,exact duplicate (title or DOI),ePrint 2022/1602
+9913012,Towards Privacy-Preserving Neural Architecture Search,2022,30 June-3 July 2022,exact duplicate (title or DOI),arXiv 2204.10958
+9919758,SMPC-Based Federated Learning for 6G-Enabled Internet of Medical Things,2022,July/August 2022,exact duplicate (title or DOI),arXiv 2304.13352
+9935302,Hercules: Boosting the Performance of Privacy-Preserving Federated Learning,2023,1 Sept.-Oct. 2023,exact duplicate (title or DOI),arXiv 2207.04620
+10000239,MILD: Multimodal Interactive Latent Dynamics for Learning Human-Robot Interaction,2022,28-30 Nov. 2022,exact duplicate (title or DOI),arXiv 2210.12418
+10012502,Membership Mappings for Practical Secure Distributed Deep Learning,2023,Aug. 2023,exact duplicate (title or DOI),arXiv 2204.05765
+10020250,IEEE Big Data Cup 2022: Privacy Preserving Matching of Encrypted Images with Deep Learning,2022,17-20 Dec. 2022,exact duplicate (title or DOI),arXiv 2211.11565
+10024342,Privacy Preserving $n$n-Party Scalar Product Protocol,2023,1 April 2023,exact duplicate (title or DOI),arXiv 2112.09436
+10086653,pvCNN: Privacy-Preserving and Verifiable Convolutional Neural Network Testing,2023,2023,exact duplicate (title or DOI),arXiv 2201.09186
+10089390,cuFE: High Performance Privacy Preserving Support Vector Machine With Inner-Product Functional Encryption,2024,Jan.-March 2024,exact duplicate (title or DOI),ePrint 2022/482
+10096178,Speech Enhancement with Intelligent Neural Homomorphic Synthesis,2023,4-10 June 2023,exact duplicate (title or DOI),arXiv 2210.15853
+10106772,Blockchain-Based Federated Learning With SMPC Model Verification Against Poisoning Attack for Healthcare Systems,2024,Jan.-March 2024,exact duplicate (title or DOI),arXiv 2304.13360
+10136155,SafeNet: The Unreasonable Effectiveness of Ensembles in Private Collaborative Learning,2023,8-10 Feb. 2023,exact duplicate (title or DOI),arXiv 2205.09986
+10155408,Precise Approximation of Convolutional Neural Networks for Homomorphically Encrypted Data,2023,2023,exact duplicate (title or DOI),arXiv 2105.10879
+10168299,VerifyML: Obliviously Checking Model Fairness Resilient to Malicious Model Holder,2024,July-Aug. 2024,exact duplicate (title or DOI),arXiv 2210.08418
+10178193,Secure PAC Bayesian Regression via Real Shamir Secret Sharing,2023,13-16 June 2023,exact duplicate (title or DOI),arXiv 2109.11200
+10179397,Silph: A Framework for Scalable and Accurate Generation of Hybrid MPC Protocols,2023,21-25 May 2023,exact duplicate (title or DOI),ePrint 2023/060
+10179422,"Private, Efficient, and Accurate: Protecting Models Trained by Multi-party Learning with Differential Privacy",2023,21-25 May 2023,exact duplicate (title or DOI),arXiv 2208.08662
+10179449,Bicoptor: Two-round Secure Three-party Non-linear Computation without Preprocessing for Privacy-preserving Machine Learning,2023,21-25 May 2023,exact duplicate (title or DOI),arXiv 2210.01988
+10179481,MPCAuth: Multi-factor Authentication for Distributed-trust Systems,2023,21-25 May 2023,exact duplicate (title or DOI),ePrint 2021/342
+10190486,SIM: Secure Interval Membership Testing and Applications to Secure Comparison,2023,3-7 July 2023,exact duplicate (title or DOI),ePrint 2022/1023
+10190539,Chex-Mix: Combining Homomorphic Encryption with Trusted Execution Environments for Oblivious Inference in the Cloud,2023,3-7 July 2023,near duplicate (similarity 0.958),ePrint 2021/1603
+10195487,Enhancing the Privacy of Machine Learning via faster arithmetic over Torus FHE,2023,1-3 July 2023,exact duplicate (title or DOI),ePrint 2023/568
+10206955,Quadratic Functional Encryption for Secure Training in Vertical Federated Learning,2023,25-30 June 2023,exact duplicate (title or DOI),arXiv 2305.08358
+10208315,Making Models Shallow Again: Jointly Learning to Reduce Non-Linearity and Depth for Latency-Efficient Private Inference,2023,17-24 June 2023,exact duplicate (title or DOI),arXiv 2304.13274
+10220149,Erase and Repair: An Efficient Box-Free Removal Attack on High-Capacity Deep Hiding,2023,2023,exact duplicate (title or DOI),arXiv 2308.01512
+10224890,Neural Network Quantisation for Faster Homomorphic Encryption,2023,3-5 July 2023,exact duplicate (title or DOI),ePrint 2023/503
+10247663,PASNet: Polynomial Architecture Search Framework for Two-party Computation-based Secure Neural Network Deployment,2023,9-13 July 2023,exact duplicate (title or DOI),arXiv 2306.15513
+10247682,C2PI: An Efficient Crypto-Clear Two-Party Neural Network Private Inference,2023,9-13 July 2023,exact duplicate (title or DOI),arXiv 2304.13266
+10247719,Primer: Fast Private Transformer Inference on Encrypted Data,2023,9-13 July 2023,exact duplicate (title or DOI),arXiv 2303.13679
+10268639,B2SFL: A Bi-Level Blockchained Architecture for Secure Federated Learning-Based Traffic Prediction,2023,Nov.-Dec. 2023,exact duplicate (title or DOI),arXiv 2310.14669
+10289898,A Privacy-Preserving Method Using Secret Key for Convolutional Neural Network-Based Speech Classification,2023,4-8 Sept. 2023,exact duplicate (title or DOI),arXiv 2310.04035
+10292690,Efficient Coded Multi-Party Computation at Edge Networks,2024,2024,exact duplicate (title or DOI),arXiv 2305.07142
+10313628,CryptoQFL: Quantum Federated Learning on Encrypted Data,2023,17-22 Sept. 2023,exact duplicate (title or DOI),arXiv 2307.07012
+10313718,QuMoS: A Framework for Preserving Security of Quantum Machine Learning Model,2023,17-22 Sept. 2023,exact duplicate (title or DOI),arXiv 2304.11511
+10320153,Love or Hate? Share or Split? Privacy-Preserving Training Using Split Learning and Homomorphic Encryption,2023,21-23 Aug. 2023,exact duplicate (title or DOI),arXiv 2309.10517
+10323815,Hyperdimensional Computing as a Rescue for Efficient Privacy-Preserving Machine Learning-as-a-Service,2023,28 Oct.-2 Nov. 2023,exact duplicate (title or DOI),arXiv 2310.06840
+10336903,Privacy-Preserving Machine Learning Using Functional Encryption: Opportunities and Challenges,2024,"1 March1, 2024",exact duplicate (title or DOI),arXiv 2204.05136
+10376063,HyPHEN: A Hybrid Packing Method and Its Optimizations for Homomorphic Encryption-Based Neural Networks,2024,2024,exact duplicate (title or DOI),arXiv 2302.02407
+10376754,MPCViT: Searching for Accurate and Efficient MPC-Friendly Vision Transformer with Heterogeneous Attention,2023,1-6 Oct. 2023,exact duplicate (title or DOI),arXiv 2211.13955
+10378484,AutoReP: Automatic ReLU Replacement for Fast Private Network Inference,2023,1-6 Oct. 2023,exact duplicate (title or DOI),arXiv 2308.10134
+10381802,TAPFed: Threshold Secure Aggregation for Privacy-Preserving Federated Learning,2024,Sept.-Oct. 2024,exact duplicate (title or DOI),arXiv 2501.05053
+10384184,Privacy-Engineered Value Decomposition Networks for Cooperative Multi-Agent Reinforcement Learning,2023,13-15 Dec. 2023,exact duplicate (title or DOI),arXiv 2311.06255
+10385215,Overflow-Detectable Floating-Point Fully Homomorphic Encryption,2024,2024,exact duplicate (title or DOI),ePrint 2022/186
+10398424,Efficient FHE-Based Privacy-Enhanced Neural Network for Trustworthy AI-as-a-Service,2024,Sept.-Oct. 2024,near duplicate (similarity 0.922),ePrint 2023/647
+10409241,HashVFL: Defending Against Data Reconstruction Attacks in Vertical Federated Learning,2024,2024,exact duplicate (title or DOI),arXiv 2212.00325
+10427509,"Empowering SMPC: Bridging the Gap Between Scalability, Memory Efficiency and Privacy in Neural Network Inference",2024,3-7 Jan. 2024,exact duplicate (title or DOI),arXiv 2310.10133
+10436772,Advancing Federated Learning in 6G: A Trusted Architecture with Graph-Based Analysis,2023,4-8 Dec. 2023,exact duplicate (title or DOI),arXiv 2309.05525
+10462898,Privacy Preserving Discretized Spiking Neural Network with TFHE,2023,15-17 Dec. 2023,near duplicate (similarity 0.906),arXiv 2308.12529
+10495507,Secure Multiparty Computation,2022,,near duplicate (similarity 0.935),ePrint 2020/300
+10535197,Privacy-Preserving Push-Pull Method for Decentralized Optimization via State Decomposition,2024,2024,exact duplicate (title or DOI),arXiv 2308.08164
+10538562,Learning in the Dark: Privacy-Preserving Machine Learning using Function Approximation,2023,1-3 Nov. 2023,exact duplicate (title or DOI),arXiv 2309.08190
+10557780,From Algorithm to Hardware: A Survey on Efficient and Safe Deployment of Deep Neural Networks,2025,April 2025,exact duplicate (title or DOI),arXiv 2405.06038
+10579512,NodeGuard: A Highly Efficient Two-Party Computation Framework for Training Large-Scale Gradient Boosting Decision Tree,2024,23-23 May 2024,exact duplicate (title or DOI),ePrint 2024/535
+10580655,CipherFormer: Efficient Transformer Private Inference with Low Round Complexity,2024,8-10 May 2024,exact duplicate (title or DOI),arXiv 2403.16860
+10581983,Enhancing Privacy in Face Analytics Using Fully Homomorphic Encryption,2024,27-31 May 2024,exact duplicate (title or DOI),arXiv 2404.16255
+10605311,Enhancing Privacy and Security of Autonomous UAV Navigation,2024,25-27 June 2024,exact duplicate (title or DOI),arXiv 2404.17225
+10605346,Confidential and Protected Disease Classifier using Fully Homomorphic Encryption,2024,25-27 June 2024,exact duplicate (title or DOI),arXiv 2405.02790
+10605543,Privacy preserving layer partitioning for Deep Neural Network models,2024,25-27 June 2024,exact duplicate (title or DOI),arXiv 2404.07437
+10619282,Secure Inference for Vertically Partitioned Data Using Multiparty Homomorphic Encryption,2024,7-12 July 2024,exact duplicate (title or DOI),arXiv 2405.03775
+10623483,UniHENN: Designing Faster and More Versatile Homomorphic Encryption-Based CNNs Without im2col,2024,2024,exact duplicate (title or DOI),arXiv 2402.03060
+10628520,Efficient Two-Party Secure Aggregation via Incremental Distributed Point Function,2024,8-12 July 2024,exact duplicate (title or DOI),ePrint 2024/1190
+10628998,FHEDA: Efficient Circuit Synthesis with Reduced Bootstrapping for Torus FHE,2024,8-12 July 2024,exact duplicate (title or DOI),ePrint 2023/1310
+10629019,SACfe: Secure Access Control in Functional Encryption with Unbounded Data,2024,8-12 July 2024,exact duplicate (title or DOI),ePrint 2024/1031
+10629638,Privacy Preserving Machine Learning Model Personalization through Federated Personalized Learning,2023,25-26 Oct. 2023,exact duplicate (title or DOI),arXiv 2505.01788
+10632857,Preserving Data Privacy for ML-driven Applications in Open Radio Access Networks,2024,13-16 May 2024,exact duplicate (title or DOI),arXiv 2402.09710
+10646684,Don’t Eject the Impostor: Fast Three-Party Computation With a Known Cheater,2024,19-23 May 2024,near duplicate (similarity 0.919),ePrint 2023/1744
+10646705,"BOLT: Privacy-Preserving, Accurate and Efficient Inference for Transformers",2024,19-23 May 2024,exact duplicate (title or DOI),ePrint 2023/1893
+10647630,Robust Skin Color Driven Privacy-Preserving Face Recognition Via Function Secret Sharing,2024,27-30 Oct. 2024,exact duplicate (title or DOI),arXiv 2407.05045
+10654756,Batch Inference on Deep Convolutional Neural Networks With Fully Homomorphic Encryption Using Channel-By-Channel Convolutions,2025,March-April 2025,exact duplicate (title or DOI),ePrint 2023/632
+10655220,All Rivers Run to the Sea: Private Learning with Asymmetric Flows,2024,16-22 June 2024,exact duplicate (title or DOI),arXiv 2312.05264
+10708141,Privacy-preserving gradient-based fair federated learning,2024,1-4 July 2024,exact duplicate (title or DOI),arXiv 2407.13881
+10715358,Privacy-Preserving Distributed Nonnegative Matrix Factorization,2024,26-30 Aug. 2024,exact duplicate (title or DOI),arXiv 2403.18326
+10731741,Privacy Threats and Countermeasures in Federated Learning for Internet of Things: A Systematic Review,2024,19-22 Aug. 2024,exact duplicate (title or DOI),arXiv 2407.18096
+10735523,Privacy-Preserving Hierarchical Model-Distributed Inference,2024,30 Sept.-3 Oct. 2024,exact duplicate (title or DOI),arXiv 2407.18353
+10737877,FaultyGarble: Fault Attack on Secure Multiparty Neural Network Inference,2024,4-4 Sept. 2024,exact duplicate (title or DOI),ePrint 2024/980
+10769131,SaFL: Sybil-aware Federated Learning with Application to Face Recognition,2024,27-30 Oct. 2024,exact duplicate (title or DOI),arXiv 2311.04346
+10798718,"A Pervasive, Efficient and Private Future: Realizing Privacy-Preserving Machine Learning Through Hybrid Homomorphic Encryption",2024,5-8 Nov. 2024,exact duplicate (title or DOI),arXiv 2409.06422
+10807034,Byzantine-Resilient Secure Aggregation for Federated Learning Without Privacy Compromises,2024,24-28 Nov. 2024,exact duplicate (title or DOI),arXiv 2405.08698
+10835462,MOFHEI: Model Optimizing Framework for Fast and Efficient Homomorphically Encrypted Neural Network Inference,2024,28-31 Oct. 2024,exact duplicate (title or DOI),arXiv 2412.07954
+10836681,GuardianMPC: Backdoor-Resilient Neural Network Computation,2025,2025,exact duplicate (title or DOI),ePrint 2025/1729
+10856250,Privacy-Preserving Cyberattack Detection in Blockchain-Based IoT Systems Using AI and Homomorphic Encryption,2025,"1 June1, 2025",exact duplicate (title or DOI),arXiv 2412.13522
+10863032,Encryption-Aware Anomaly Detection in Power Grid Communication Networks,2024,14-17 Oct. 2024,exact duplicate (title or DOI),arXiv 2412.04901
+10878290,Enhancing Security and Privacy in Federated Learning Using Low-Dimensional Update Representation and Proximity-Based Defense,2025,June 2025,exact duplicate (title or DOI),arXiv 2405.18802
+10880795,Privacy Preserving Data Imputation via Multi-Party Computation for Medical Applications,2024,18-20 Nov. 2024,exact duplicate (title or DOI),arXiv 2405.18878
+10884795,ESAFL: Efficient Secure Additively Homomorphic Encryption for Cross-Silo Federated Learning,2025,July-Aug. 2025,exact duplicate (title or DOI),arXiv 2305.08599
+10886076,Encrypted system identification as-a-service via reliable encrypted matrix inversion,2024,16-19 Dec. 2024,exact duplicate (title or DOI),arXiv 2410.20575
+10891444,New Secure Sparse Inner Product With Applications to Machine Learning,2025,July-Aug. 2025,exact duplicate (title or DOI),arXiv 2210.08421
+10896693,Private Inference in Quantized Models,2025,May 2025,exact duplicate (title or DOI),arXiv 2311.13686
+10896766,HELM: Navigating Homomorphic Encryption Through Gates and Lookup Tables,2025,2025,exact duplicate (title or DOI),ePrint 2023/1382
+10917302,Privacy-Preserving Verifiable Neural Network Inference Service,2024,9-13 Dec. 2024,exact duplicate (title or DOI),arXiv 2411.07468
+10918127,Efficient Secure Aggregation for Privacy-Preserving Federated Machine Learning,2024,9-13 Dec. 2024,exact duplicate (title or DOI),arXiv 2304.03841
+10918128,Privacy-Preserving Financial Anomaly Detection via Federated Learning & Multi-Party Computation,2024,9-10 Dec. 2024,exact duplicate (title or DOI),arXiv 2310.04546
+10944854,GTree: GPU-friendly Privacy-preserving Decision Tree Training and Inference,2024,17-21 Dec. 2024,exact duplicate (title or DOI),arXiv 2305.00645
+10946743,EFFACT: A Highly Efficient Full-Stack FHE Acceleration Platform,2025,1-5 March 2025,exact duplicate (title or DOI),arXiv 2504.15817
+10966900,An NVMe-Based Secure Computing Platform With FPGA-Based TFHE Accelerator,2025,2025,exact duplicate (title or DOI),ePrint 2024/744
+10976081,ZT-RIC: A Zero Trust RIC Framework for Ensuring Data Privacy and Confidentiality in Open RAN,2025,10-13 Jan. 2025,exact duplicate (title or DOI),arXiv 2411.07128
+10992470,Locking Machine Learning Models into Hardware,2025,9-11 April 2025,exact duplicate (title or DOI),arXiv 2405.20990
+10992820,Pasta on Edge: Cryptoprocessor for Hybrid Homomorphic Encryption,2025,31 March-2 April 2025,exact duplicate (title or DOI),ePrint 2024/1919
+10992988,Testing Robustness of Homomorphically Encrypted Split Model LLMs,2025,31 March-2 April 2025,exact duplicate (title or DOI),ePrint 2024/1675
+10993885,AI-Driven Secure Data Sharing: A Trustworthy and Privacy-Preserving Approach,2025,17-20 Feb. 2025,exact duplicate (title or DOI),arXiv 2501.15363
+11023349,SHARK: Actively Secure Inference Using Function Secret Sharing,2025,12-15 May 2025,exact duplicate (title or DOI),ePrint 2025/716
+11023428,MatriGear: Accelerating Authenticated Matrix Triple Generation with Scalable Prime Fields via Optimized HE Packing,2025,12-15 May 2025,exact duplicate (title or DOI),ePrint 2024/1502
+11023441,Comet: Accelerating Private Inference for Large Language Model by Predicting Activation Sparsity,2025,12-15 May 2025,exact duplicate (title or DOI),arXiv 2505.07239
+11043334,Three-Input Ciphertext Multiplication for Homomorphic Encryption,2025,25-28 May 2025,exact duplicate (title or DOI),arXiv 2410.13545
+11059953,Accelerating Private Large Transformers Inference Through Fine-Grained Collaborative Computation,2025,2025,exact duplicate (title or DOI),arXiv 2412.16537
+11065696,Federated Learning-Based Data Collaboration Method for Enhancing Edge Cloud AI System Security Using Large Language Models,2025,16-18 May 2025,exact duplicate (title or DOI),arXiv 2506.18087
+11092861,CryptoFace: End-To-End Encrypted Face Recognition,2025,10-17 June 2025,exact duplicate (title or DOI),arXiv 2509.00332
+11096404,FIDESlib: A Fully-Fledged Open-Source FHE Library for Efficient CKKS on GPUs,2025,11-13 May 2025,exact duplicate (title or DOI),arXiv 2507.04775
+11099327,Shielding Latent Face Representations From Privacy Attacks,2025,26-30 May 2025,exact duplicate (title or DOI),arXiv 2505.12688
+11112934,Privacy-Preserving Screening for Record Linkage,2025,19-23 May 2025,exact duplicate (title or DOI),arXiv 2605.26882
+11113462,AMB-FHE: Adaptive Multi-Biometric Fusion with Fully Homomorphic Encryption,2025,24-25 April 2025,exact duplicate (title or DOI),arXiv 2503.23949
+11126196,APINT: A Full-Stack Framework for Acceleration of Privacy-Preserving Inference of Transformers Based on Garbled Circuits,2024,27-31 Oct. 2024,exact duplicate (title or DOI),arXiv 2502.16877
+11126290,PrivQuant: Communication-Efficient Private Inference with Quantized Network/Protocol Co-Optimization,2024,27-31 Oct. 2024,exact duplicate (title or DOI),arXiv 2410.09531
+11126379,Hyena: Optimizing Homomorphically Encrypted Convolution for Private CNN Inference,2024,27-31 Oct. 2024,exact duplicate (title or DOI),arXiv 2311.12519
+11129329,Incompleteness in Number-Theoretic Transforms: New Tradeoffs and Faster Lattice-Based Cryptographic Applications,2025,30 June-4 July 2025,exact duplicate (title or DOI),ePrint 2025/768
+11133992,Secure Computation for G-Module and its Applications,2025,4-7 Aug. 2025,exact duplicate (title or DOI),ePrint 2021/857
+11142865,Robust Representation Learning for Privacy-Preserving Machine Learning: A Multi-Objective Autoencoder Approach,2025,2025,exact duplicate (title or DOI),arXiv 2309.04427
+11154574,Integrating Homomorphic Encryption and Synthetic Data in FL for Privacy and Learning Quality,2025,7-8 July 2025,exact duplicate (title or DOI),arXiv 2603.02969
+11175591,Entrada to Secure Graph Convolutional Networks1,2026,Jan.-Feb. 2026,near duplicate (similarity 0.989),ePrint 2023/1807
+11186257,An Algorithm for Persistent Homology Computation Using Homomorphic Encryption,2026,Jan.-Feb. 2026,exact duplicate (title or DOI),arXiv 2307.01923
+11194945,Split Happens: Combating Advanced Threats with Split Learning and Function Secret Sharing,2025,8-11 Sept. 2025,exact duplicate (title or DOI),arXiv 2507.10494
+11194960,Fission: Distributed Privacy-Preserving Large Language Model Inference,2025,8-11 Sept. 2025,exact duplicate (title or DOI),ePrint 2025/653
+11196960,QuanCrypt-FL: Quantized Homomorphic Encryption with Pruning for Secure Federated Learning,2025,,exact duplicate (title or DOI),arXiv 2411.05260
+11219180,The Communication-Friendly Privacy-Preserving Machine Learning Against Malicious Adversaries,2026,March-April 2026,exact duplicate (title or DOI),arXiv 2411.09287
+11223652,HTCNN: High-Throughput Batch CNN Inference With Homomorphic Encryption,2026,March-April 2026,exact duplicate (title or DOI),ePrint 2024/1753
+11226461,Comparison of Fully Homomorphic Encryption and Garbled Circuit Techniques in Privacy-Preserving Machine Learning Inference,2025,14-16 Oct. 2025,exact duplicate (title or DOI),arXiv 2510.07457
+11228310,Multi-Party Supervised Fine-tuning of Language Models for Multi-Party Dialogue Generation,2025,30 June-5 July 2025,exact duplicate (title or DOI),arXiv 2412.05342
+11240633,COBRA: Algorithm-Architecture Co-optimized Binary Transformer Accelerator for Edge Inference,2025,26-30 Oct. 2025,exact duplicate (title or DOI),arXiv 2504.16269
+11240733,Network and Compiler Optimizations for Efficient Linear Algebra Kernels in Private Transformer Inference (Invited Paper),2025,26-30 Oct. 2025,near duplicate (similarity 0.937),arXiv 2512.11135
+11240746,Invited Paper: Optimizing Privacy-Preserving Primitives to Support LLM-Scale Applications,2025,26-30 Oct. 2025,near duplicate (similarity 0.914),arXiv 2509.25072
+11268861,A Machine Learning-Based Framework for Assessing Cryptographic Indistinguishability of Lightweight Block Ciphers,2025,26-28 Aug. 2025,exact duplicate (title or DOI),arXiv 2405.19683
+11275535,The Role of Federated Learning in Improving Financial Security: A Survey,2025,23-25 Nov. 2025,exact duplicate (title or DOI),arXiv 2510.14991
+11275869,Practical Secure Inference Algorithm for a Fine-Tuned Large Language Model Based on Fully Homomorphic Encryption,2026,2026,near duplicate (similarity 0.991),arXiv 2501.01672
+11293988,FastQuery: Communication-efficient Embedding Table Query for Private LLMs inference,2024,23-27 June 2024,near duplicate (similarity 0.994),arXiv 2405.16241
+11314596,Alkaid: Accelerating Three-Party Boolean Circuits by Mixing Correlations and Redundancy,2026,2026,near duplicate (similarity 0.930),ePrint 2025/2298
+11336784,Trans-XFed: An Explainable Federated Learning for Supply Chain Credit Assessment,2025,14-17 Oct. 2025,exact duplicate (title or DOI),arXiv 2508.13715
+11342046,Cyber Threat Detection and Vulnerability Assessment System Using Generative AI and Large Language Model,2025,17-18 Oct. 2025,exact duplicate (title or DOI),arXiv 2601.06213
+11352497,Functional Encryption in Secure Neural Network Training: Data Leakage and Practical Mitigations,2025,19-22 Oct. 2025,exact duplicate (title or DOI),arXiv 2509.21497
+11359129,"Automated TEE Adaptation With LLMs: Identifying, Transforming, and Porting Sensitive Functions in Programs",2026,March 2026,exact duplicate (title or DOI),arXiv 2502.13379
+11360433,ENSI: Efficient Non-Interactive Secure Inference for Large Language Models,2025,29 Sept.-2 Oct. 2025,exact duplicate (title or DOI),arXiv 2509.09424
+11360623,EVA-S2PLoR: Decentralized Secure 2-Party Logistic Regression with a Subtly Hadamard Product Protocol,2025,29 Sept.-2 Oct. 2025,near duplicate (similarity 0.938),arXiv 2501.05223
+11363886,HHEML: Hybrid Homomorphic Encryption for Privacy-Preserving Machine Learning on Edge,2025,2-5 Dec. 2025,exact duplicate (title or DOI),arXiv 2510.20243
+11366271,PRISM: Privacy-preserving Inference System with Homomorphic Encryption and Modular Activation,2026,9-12 Jan. 2026,exact duplicate (title or DOI),arXiv 2511.07807
+11373208,PriFFT: Privacy-Preserving Federated Fine-Tuning of Large Language Models via Hybrid Secret Sharing,2026,May-June 2026,exact duplicate (title or DOI),arXiv 2503.03146
+11374456,AdeptHEQ-FL: Adaptive Homomorphic Encryption for Federated Learning of Hybrid Classical-Quantum Models with Dynamic Layer Sparing,2025,19-20 Oct. 2025,exact duplicate (title or DOI),arXiv 2507.07316
+11391120,Efficient Privacy-Preserving Retrieval Augmented Generation with Distance-Preserving Encryption,2025,25-28 Nov. 2025,exact duplicate (title or DOI),arXiv 2601.12331
+11391241,Adaptive Federated Learning with Functional Encryption: A Comparison of Classical and Quantum-safe Options,2025,25-28 Nov. 2025,exact duplicate (title or DOI),arXiv 2504.00563
+11391971,Mizar: Boosting Secure Three-Party Deep Learning with Co-Designed Sign-Bit Extraction and GPU Acceleration,2025,8-12 Dec. 2025,exact duplicate (title or DOI),ePrint 2025/1063
+11392052,Enhancing Noisy Functional Encryption for Privacy-Preserving Machine Learning,2025,8-12 Dec. 2025,exact duplicate (title or DOI),arXiv 2505.05843
+11402420,Secure and Privacy-Preserving Federated Learning for Next-Generation Underground Mine Safety,2025,8-11 Dec. 2025,exact duplicate (title or DOI),arXiv 2512.08862
+11409691,Efficient and Encrypted Inference using Binarized Neural Networks within In-Memory Computing Architectures,2025,13-16 Dec. 2025,exact duplicate (title or DOI),arXiv 2510.23034
+11410332,One-Shot Secure Aggregation: A Hybrid Cryptographic Protocol for Private Federated Learning in IoT,2025,12-14 Nov. 2025,exact duplicate (title or DOI),arXiv 2511.23252
+11410387,HERL: Tiered Federated Learning with Adaptive Homomorphic Encryption using Reinforcement Learning,2025,12-14 Nov. 2025,exact duplicate (title or DOI),arXiv 2409.07631
+11410735,Training-free Dimensionality Reduction via Feature Truncation: Enhancing Efficiency in Privacy-preserving Multi-Biometric Systems,2025,8-11 Sept. 2025,exact duplicate (title or DOI),arXiv 2508.11419
+11416875,Privacy-Preserving Federated Vision Transformer Learning Leveraging Lightweight Homomorphic Encryption in Medical AI,2026,16-19 Feb. 2026,exact duplicate (title or DOI),arXiv 2511.20983
+11420386,Silentflow: Leveraging Trusted Execution for Resource-Limited MPC via Hardware-Algorithm Co-design,2026,19-22 Jan. 2026,exact duplicate (title or DOI),arXiv 2508.13357
+11420798,EP-HDC: Hyperdimensional Computing with Encrypted Parameters for High-Throughput Privacy-Preserving Inference,2026,19-22 Jan. 2026,exact duplicate (title or DOI),arXiv 2511.00737
+11424017,ClusterGuard: Secure Clustered Aggregation for Federated Learning With Robustness,2026,May-June 2026,exact duplicate (title or DOI),ePrint 2024/2082
+11447441,Silent Guardians: Independent and Secure Decision Tree Evaluation Without Chatter,2026,July-Aug. 2026,exact duplicate (title or DOI),arXiv 2603.28143
+11449120,FAME: FPGA Acceleration of Secure Matrix Multiplication with Homomorphic Encryption,2025,1-5 Sept. 2025,exact duplicate (title or DOI),arXiv 2512.15515
+11454483,Leveraging Functional Encryption and Deep Learning for Privacy-Preserving Traffic Forecasting,2026,May 2026,exact duplicate (title or DOI),arXiv 2504.13267
+11455545,Multi-Input Ciphertext Multiplication for Homomorphic Encryption,2026,June 2026,exact duplicate (title or DOI),arXiv 2601.15401
+11456616,PUF-Based Lightweight Decentralized Authentication for UAV Networks,2026,Sept. 2026,issue date after 31 August 2026,
+11458715,"Adaptive Model Partitioning, Encryption Configuration, and Resource Allocation for Device-and-Edge Collaborative Homomorphic Encrypted Split Federated Learning",2026,Oct. 2026,issue date after 31 August 2026,
+11459170,Practical Multi-Key Secure Aggregation With Homomorphic Hash Verification for Cross-Silo Federated Learning,2026,Oct. 2026,issue date after 31 August 2026,
+11473038,Privacy-Preserving Credit Card Approval Using Homomorphic SVM: Toward Secure Inference in FinTech Applications,2025,17-18 Dec. 2025,exact duplicate (title or DOI),arXiv 2505.05920
+11482887,PrivTI: Efficient End-to-End Privacy-Preserving Inference for Transformer-Based Models in MLaaS,2026,Sept.-Oct. 2026,issue date after 31 August 2026,
+11489518,LUTless: Local Initial Approximation for Secure Power Function in Private Machine Learning,2026,Sept.-Oct. 2026,issue date after 31 August 2026,
+11489527,ObliviGate: Toward Architecture-Oblivious Privacy-Preserving Inference for Malicious Security,2026,Sept.-Oct. 2026,issue date after 31 August 2026,
+11494442,PPSplitFed: Privacy-Preserving Splitfed Learning via Functional Encryption,2026,July-Sept. 2026,not explained by this check,
+11527282,Beyond Latency: A System-Level Characterization of MPC and FHE for PPML,2026,26-28 April 2026,exact duplicate (title or DOI),arXiv 2604.00169
+11533606,FSS-DT: Secure Division-Free Decision Tree Training and Inference via Function Secret Sharing,2026,Sept.-Oct. 2026,issue date after 31 August 2026,
+11534850,Blockchain-Based Secure and Efficient Federated Learning Scheme for IoMT Consumer Electronics Devices,2026,Nov. 2026,issue date after 31 August 2026,
+11535181,CipherBD: A Backdoor Defense Toward Privacy Preserving Neural Network Training,2026,Sept.-Oct. 2026,issue date after 31 August 2026,
+11538242,Physics-Guided Self-Supervised Statistical Residual Learning for Sonar Despeckling With Improved Generalization,2026,2026,exact duplicate (title or DOI),arXiv 2605.24716
+11573363,New Constructions of Functional Adaptor Signatures: Broader Functions and Improved Efficiency,2026,18-21 May 2026,exact duplicate (title or DOI),ePrint 2026/1124
+11573477,Euston: Efficient and User-Friendly Secure Transformer Inference with Non-Interactivity,2026,18-21 May 2026,exact duplicate (title or DOI),ePrint 2026/046
+11573607,Practical Anonymous Two-Party Gradient Boosting Decision Tree,2026,18-21 May 2026,exact duplicate (title or DOI),arXiv 2605.26903
+11587775,PrivMark: Private Large Language Models Watermarking with MPC,2026,24-28 May 2026,exact duplicate (title or DOI),arXiv 2509.24624
+11612925,Secure and Efficient Lp-Norm Computation for Two-Party Learning Applications,2026,2026,near duplicate (similarity 0.993),arXiv 2509.05552
+11613199,EncFormer: Secure and Efficient Transformer Inference Over Encrypted Data,2026,Sept.-Oct. 2026,exact duplicate (title or DOI),arXiv 2604.09975
+11617697,Fenc2: Unifying Data Packing for Efficient Private Inference via Convolution and Architecture-Aware Fragment Encoding,2026,27 June-1 July 2026,near duplicate (similarity 0.996),arXiv 2606.16359
+11624185,Privacy at your Fingertips: Enabling Rapid Client-Side Operations in Fully Homomorphic Encryption,2026,6-10 July 2026,exact duplicate (title or DOI),ePrint 2026/515
+11624351,SecDTD: Dynamic Token Drop for Secure Transformers Inference,2026,6-10 July 2026,exact duplicate (title or DOI),arXiv 2603.13670
+11624359,Covert Attacks on Machine Learning Training in Passively Secure MPC,2026,6-10 July 2026,exact duplicate (title or DOI),arXiv 2505.17092
+11629577,LEAF: A Low-Latency Evaluation Architecture for Feedforward Block in Privacy-Preserving Transformer Inference,2026,Nov.-Dec. 2026,exact duplicate (title or DOI),ePrint 2025/956
+11630483,Efficient and Secure Convolutions on Encrypted Data,2026,13-17 Sept. 2026,issue date after 31 August 2026,
+11640924,HEDWIG: Homomorphic Encryption Accelerator Design Using BFV-HPS With High-Speed Fixed-Point Approximation,2026,Oct. 2026,issue date after 31 August 2026,
+11647738,Ripple: Private Collaborative Learning Against Model Poisoning via Zero-Knowledge Proofs for Non-Linear Functions,2026,Nov.-Dec. 2026,issue date after 31 August 2026,
+11657461,WestLake: Accelerating Fully Homomorphic Encryption With Less On-Chip Memory,2026,Oct. 2026,issue date after 31 August 2026,
+11657967,A Secure Anonymous Authentication and Key Agreement Protocol for V2I Communication in VANETs,2026,Nov. 2026,issue date after 31 August 2026,
+11658470,Secure and Efficient UAV-Based Face Detection via Homomorphic Encryption and Edge Computing,2026,29-31 July 2026,exact duplicate (title or DOI),arXiv 2507.09860
+11660350,TFHEShield: Criticality-Aware Memory Reliability for TFHE,2026,Nov. 2026,issue date after 31 August 2026,
+11662300,CHIP: Efficient Homomorphic Encryption-Based CNN Batch Inference Using Channel-Interleaved Packing with Small Rotation Key Set,2026,26-29 July 2026,exact duplicate (title or DOI),ePrint 2026/1399
+11682774,SETTLER: A Hardware-Assisted Secure and Efficient Transformer Inference Service,2026,Nov.-Dec. 2026,issue date after 31 August 2026,
+11683696,PrivSentry: Workload-Calibrated Private Transformer Inference for IoT Intrusion Detection,2026,Dec. 2026,issue date after 31 August 2026,
+11691702,Towards Zero Rotation and Beyond: Architecting Neural Networks for Fast Secure Inference with Homomorphic Encryption,2026,23-25 March 2026,exact duplicate (title or DOI),arXiv 2601.21287
+11691756,Oblivious Exact (Un)Learning of Extremely Randomized Trees,2026,23-25 March 2026,exact duplicate (title or DOI),ePrint 2025/1409
+11691787,SoK: Enhancing Cryptographic Collaborative Learning with Differential Privacy,2026,23-25 March 2026,exact duplicate (title or DOI),arXiv 2601.09460
+11691935,RobPI: Robust Private Inference against Malicious Client,2026,23-25 March 2026,exact duplicate (title or DOI),arXiv 2602.19918
+11724137,A Theoretical and Experimental Analysis of Model Inversion Attack in Federated Learning using Gradient Reconstruction,2026,1-3 Sept. 2026,issue date after 31 August 2026,
+11727047,FedShield-LLM: A Secure and Scalable Federated Fine-Tuned Large Language Model,2026,,exact duplicate (title or DOI),arXiv 2506.05640
+11732347,Importance-Aware Encryption for Secure Distributed CNN Inference at the Edge,2026,2-4 Sept. 2026,issue date after 31 August 2026,
+11744942,Explainable and Privacy-Preserving AI in Healthcare using Federated Learning and Homomorphic Encryption,2026,5-7 Oct. 2026,issue date after 31 August 2026,
+11745035,Homomorphic Encryption-Assisted Learning with Decentralized Recognition (HEAL2DR) for Enhanced Classification of Diabetic Retinopathy,2026,5-7 Oct. 2026,issue date after 31 August 2026,
+11746573,An AI-Enabled Intelligent Privacy-Preserving Error Control Coding Scheme for Future Software-Defined Networks,2026,23-25 Sept. 2026,issue date after 31 August 2026,
+11746858,IoT-Enabled Smart Grid System for Real-Time Energy Consumption Monitoring,2026,23-25 Sept. 2026,issue date after 31 August 2026,
+11747874,Framework for Designing and Evaluating Chronic Kidney Disease Prediction Model using Homomorphic Encryption and Machine Learning Techniques,2026,16-18 Sept. 2026,issue date after 31 August 2026,
+11748539,Federated Learning for Secure Data Sharing in Electric Vehicle Charging Networks,2026,1-2 Sept. 2026,issue date after 31 August 2026,
+11748542,Federated Transformer Networks for Privacy-Preserving Clinical Analytics in Distributed Cloud Environments,2026,1-2 Sept. 2026,issue date after 31 August 2026,
+11748647,Operationally Adaptive CKKS Inference for Privacy-Preserving Intrusion Detection in 6G-Oriented SDN Edge Networks: Boundary Validation and Workload Replay,2026,1-2 Sept. 2026,issue date after 31 August 2026,
+11754212,A Reconfigurable and High-Efficiency NTT Accelerator for Zero-Knowledge Proof,2026,7-11 Sept. 2026,issue date after 31 August 2026,
+11761120,Efficient Secure Multiparty Computation for Privacy-Preserving Inference in Edge Intelligence Applications,2026,28 Sept.-2 Oct. 2026,issue date after 31 August 2026,
+11761445,"Federated Learning with Homomorphic Encryption and Median-of-Means Aggregation: Balancing Privacy, Robustness, and Efficiency",2026,3-5 Sept. 2026,issue date after 31 August 2026,
+11762248,Privacy-Preserving Automatic Speech Recognition using CKKS Homomorphic Encryption,2026,17-19 Sept. 2026,issue date after 31 August 2026,
+11766229,C2ME: Characterizing Ciphertext Matrix Multiplication Encodings for FHE Inference,2026,27-29 Sept. 2026,issue date after 31 August 2026,
+11766280,"A Study on Improving Cloud Efficiency through Explainable AI: Predictive Cost, Workload, and Performance Optimization",2026,4-5 Sept. 2026,issue date after 31 August 2026,
+11766894,Privacy-Preserving Homomorphic Learning for Shared Biomedical Datasets,2026,4-5 Sept. 2026,issue date after 31 August 2026,
+11767080,LegalRAG: A Systematic Ablation of Fully Local Retrieval-Augmented Generation for Women- and Children-Related Indian Statutory Law,2026,4-5 Sept. 2026,issue date after 31 August 2026,
+11769253,VP-Net: A Verifiable Privacy-Preserving Neural Network Inference Framework,2026,19-21 Sept. 2026,issue date after 31 August 2026,
+11779590,"Secure LLMOps: A Systematic Survey of Large Language Model Lifecycle Management, Production Architectures, Governance, and Best Practices",2026,28-30 Oct. 2026,issue date after 31 August 2026,
+11781794,"SONIC: A Security-Oriented Marketplace for Intelligent Cyber Threat Intelligence, Monitoring, and Response",2026,27-29 Oct. 2026,issue date after 31 August 2026,
+11783036,Towards Quantum-Network-Assisted Private Inference at the Edge,2026,5-8 Oct. 2026,issue date after 31 August 2026,
+11789232,VeriLite: Lightweight Assurance for Secure CNN Inference in Adversarial Cloud Environments,2026,4-7 Oct. 2026,issue date after 31 August 2026,
+11791299,Privacy-Preserving Techniques in Federated Learning: A Comprehensive Survey and Critical Review,2026,28-30 Oct. 2026,issue date after 31 August 2026,
+11792570,Evaluating S-Box-Based Image Encryption Against CNN-Based Image Classification,2026,9-11 Sept. 2026,issue date after 31 August 2026,
+11795448,Edge Artificial Intelligence for Secure and Low-Latency Financial Transaction Processing,2026,24-26 Sept. 2026,issue date after 31 August 2026,
+11796909,Hodor: Non-Interactive Private Transformer Inference with Depth-Aware Bootstrapping,2026,23-25 Oct. 2026,issue date after 31 August 2026,

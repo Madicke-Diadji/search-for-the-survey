@@ -1,0 +1,251 @@
+REQUÊTES MANUELLES -- recherche de vérification Vn, protocole v2 (§2b, §2c)
+Générées par vn_requetes_manuelles.py v1.0 (2026-11-27). Copier chaque requête telle quelle, sur une seule ligne.
+Les quatre sources doivent être interrogées le même jour (§1). Pour chaque requête, remplir une ligne de journal_manuel.csv.
+
+====================================================================================================
+IEEE XPLORE
+====================================================================================================
+Interface : Advanced Search > Command Search. Compte connecté. Affichage « Title, Citation & Abstract », 100 résultats par page.
+Pour CHAQUE requête, tests compris : lancer la recherche, puis appliquer la facette Year 2015–2026, puis noter le nombre affiché.
+
+--- Tests ---
+I1
+"Abstract":"deep learning" AND "Abstract":"secret sharing"
+
+I2
+"Abstract":"deep learning" AND "Abstract":"garbled"
+
+I3
+"Abstract":"deep learning" AND ( "Abstract":"secret sharing" OR "Abstract":"garbled" )
+
+   I3 valide si max(I1, I2) <= I3 <= I1 + I2, et si chacun des 25 premiers résultats de I3 contient
+   « deep learning » et au moins un des termes « secret sharing » ou « garbled » dans le résumé.
+
+I4
+"Abstract":"language model*"
+
+I4r (référence)
+"Abstract":"language models"
+
+   I4 valide si elle est acceptée sans message d'erreur et si I4 >= I4r.
+
+I5 = IE-1 (ci-dessous)
+   I5 valide si IE-1 est acceptée sans message d'erreur (en particulier aucun refus pour nombre de termes).
+
+--- Requêtes définitives (si I3, I4 et I5 sont valides) ---
+IE-1 : 18 termes neuronaux ET les termes cryptographiques 1 à 16 ; IE-2 : 18 termes neuronaux ET les termes 17 à 31.
+
+IE-1
+( "Abstract":"neural network*" OR "Abstract":"deep learning" OR "Abstract":"machine learning" OR "Abstract":"transformer*" OR "Abstract":"ViT" OR "Abstract":"ViTs" OR "Abstract":"language model*" OR "Abstract":"LLM" OR "Abstract":"LLMs" OR "Abstract":"CNN" OR "Abstract":"CNNs" OR "Abstract":"convolutional" OR "Abstract":"generative adversarial" OR "Abstract":"GAN" OR "Abstract":"GANs" OR "Abstract":"Kolmogorov-Arnold" OR "Abstract":"KAN" OR "Abstract":"KANs" ) AND ( "Abstract":"homomorphic*" OR "Abstract":"FHE" OR "Abstract":"CKKS" OR "Abstract":"BFV" OR "Abstract":"BGV" OR "Abstract":"TFHE" OR "Abstract":"multi-party computation" OR "Abstract":"multiparty computation" OR "Abstract":"secure computation" OR "Abstract":"two-party" OR "Abstract":"three-party" OR "Abstract":"2-party" OR "Abstract":"3-party" OR "Abstract":"2PC" OR "Abstract":"3PC" OR "Abstract":"secret sharing" )
+
+IE-2
+( "Abstract":"neural network*" OR "Abstract":"deep learning" OR "Abstract":"machine learning" OR "Abstract":"transformer*" OR "Abstract":"ViT" OR "Abstract":"ViTs" OR "Abstract":"language model*" OR "Abstract":"LLM" OR "Abstract":"LLMs" OR "Abstract":"CNN" OR "Abstract":"CNNs" OR "Abstract":"convolutional" OR "Abstract":"generative adversarial" OR "Abstract":"GAN" OR "Abstract":"GANs" OR "Abstract":"Kolmogorov-Arnold" OR "Abstract":"KAN" OR "Abstract":"KANs" ) AND ( "Abstract":"secret-shared" OR "Abstract":"secret shares" OR "Abstract":"garbled" OR "Abstract":"garbling" OR "Abstract":"oblivious transfer" OR "Abstract":"functional encryption" OR "Abstract":"inner product encryption" OR "Abstract":"secure inference" OR "Abstract":"private inference" OR "Abstract":"oblivious inference" OR "Abstract":"encrypted inference" OR "Abstract":"cryptographic inference" OR "Abstract":"secure prediction*" OR "Abstract":"private prediction*" OR "Abstract":"encrypted data" )
+
+--- Si la longueur est refusée (I5 non valide) : IE-S1 à IE-S6 au lieu de IE-1 et IE-2 ---
+Neuronaux 1-9 ou 10-18 ET cryptographiques 1-11, 12-21 ou 22-31 (au plus 20 termes par requête).
+
+IE-S1
+( "Abstract":"neural network*" OR "Abstract":"deep learning" OR "Abstract":"machine learning" OR "Abstract":"transformer*" OR "Abstract":"ViT" OR "Abstract":"ViTs" OR "Abstract":"language model*" OR "Abstract":"LLM" OR "Abstract":"LLMs" ) AND ( "Abstract":"homomorphic*" OR "Abstract":"FHE" OR "Abstract":"CKKS" OR "Abstract":"BFV" OR "Abstract":"BGV" OR "Abstract":"TFHE" OR "Abstract":"multi-party computation" OR "Abstract":"multiparty computation" OR "Abstract":"secure computation" OR "Abstract":"two-party" OR "Abstract":"three-party" )
+
+IE-S2
+( "Abstract":"neural network*" OR "Abstract":"deep learning" OR "Abstract":"machine learning" OR "Abstract":"transformer*" OR "Abstract":"ViT" OR "Abstract":"ViTs" OR "Abstract":"language model*" OR "Abstract":"LLM" OR "Abstract":"LLMs" ) AND ( "Abstract":"2-party" OR "Abstract":"3-party" OR "Abstract":"2PC" OR "Abstract":"3PC" OR "Abstract":"secret sharing" OR "Abstract":"secret-shared" OR "Abstract":"secret shares" OR "Abstract":"garbled" OR "Abstract":"garbling" OR "Abstract":"oblivious transfer" )
+
+IE-S3
+( "Abstract":"neural network*" OR "Abstract":"deep learning" OR "Abstract":"machine learning" OR "Abstract":"transformer*" OR "Abstract":"ViT" OR "Abstract":"ViTs" OR "Abstract":"language model*" OR "Abstract":"LLM" OR "Abstract":"LLMs" ) AND ( "Abstract":"functional encryption" OR "Abstract":"inner product encryption" OR "Abstract":"secure inference" OR "Abstract":"private inference" OR "Abstract":"oblivious inference" OR "Abstract":"encrypted inference" OR "Abstract":"cryptographic inference" OR "Abstract":"secure prediction*" OR "Abstract":"private prediction*" OR "Abstract":"encrypted data" )
+
+IE-S4
+( "Abstract":"CNN" OR "Abstract":"CNNs" OR "Abstract":"convolutional" OR "Abstract":"generative adversarial" OR "Abstract":"GAN" OR "Abstract":"GANs" OR "Abstract":"Kolmogorov-Arnold" OR "Abstract":"KAN" OR "Abstract":"KANs" ) AND ( "Abstract":"homomorphic*" OR "Abstract":"FHE" OR "Abstract":"CKKS" OR "Abstract":"BFV" OR "Abstract":"BGV" OR "Abstract":"TFHE" OR "Abstract":"multi-party computation" OR "Abstract":"multiparty computation" OR "Abstract":"secure computation" OR "Abstract":"two-party" OR "Abstract":"three-party" )
+
+IE-S5
+( "Abstract":"CNN" OR "Abstract":"CNNs" OR "Abstract":"convolutional" OR "Abstract":"generative adversarial" OR "Abstract":"GAN" OR "Abstract":"GANs" OR "Abstract":"Kolmogorov-Arnold" OR "Abstract":"KAN" OR "Abstract":"KANs" ) AND ( "Abstract":"2-party" OR "Abstract":"3-party" OR "Abstract":"2PC" OR "Abstract":"3PC" OR "Abstract":"secret sharing" OR "Abstract":"secret-shared" OR "Abstract":"secret shares" OR "Abstract":"garbled" OR "Abstract":"garbling" OR "Abstract":"oblivious transfer" )
+
+IE-S6
+( "Abstract":"CNN" OR "Abstract":"CNNs" OR "Abstract":"convolutional" OR "Abstract":"generative adversarial" OR "Abstract":"GAN" OR "Abstract":"GANs" OR "Abstract":"Kolmogorov-Arnold" OR "Abstract":"KAN" OR "Abstract":"KANs" ) AND ( "Abstract":"functional encryption" OR "Abstract":"inner product encryption" OR "Abstract":"secure inference" OR "Abstract":"private inference" OR "Abstract":"oblivious inference" OR "Abstract":"encrypted inference" OR "Abstract":"cryptographic inference" OR "Abstract":"secure prediction*" OR "Abstract":"private prediction*" OR "Abstract":"encrypted data" )
+
+--- Repli si I3 n'est pas valide (écart à déclarer) : IE-R1 à IE-R9 au lieu de tout ce qui précède ---
+Une requête par terme cryptographique du jeu réduit, 5 conjonctions chacune.
+
+IE-R1
+( "Abstract":"neural network*" AND "Abstract":"homomorphic*" ) OR ( "Abstract":"deep learning" AND "Abstract":"homomorphic*" ) OR ( "Abstract":"machine learning" AND "Abstract":"homomorphic*" ) OR ( "Abstract":"transformer*" AND "Abstract":"homomorphic*" ) OR ( "Abstract":"language model*" AND "Abstract":"homomorphic*" )
+
+IE-R2
+( "Abstract":"neural network*" AND "Abstract":"multi-party computation" ) OR ( "Abstract":"deep learning" AND "Abstract":"multi-party computation" ) OR ( "Abstract":"machine learning" AND "Abstract":"multi-party computation" ) OR ( "Abstract":"transformer*" AND "Abstract":"multi-party computation" ) OR ( "Abstract":"language model*" AND "Abstract":"multi-party computation" )
+
+IE-R3
+( "Abstract":"neural network*" AND "Abstract":"multiparty computation" ) OR ( "Abstract":"deep learning" AND "Abstract":"multiparty computation" ) OR ( "Abstract":"machine learning" AND "Abstract":"multiparty computation" ) OR ( "Abstract":"transformer*" AND "Abstract":"multiparty computation" ) OR ( "Abstract":"language model*" AND "Abstract":"multiparty computation" )
+
+IE-R4
+( "Abstract":"neural network*" AND "Abstract":"secret sharing" ) OR ( "Abstract":"deep learning" AND "Abstract":"secret sharing" ) OR ( "Abstract":"machine learning" AND "Abstract":"secret sharing" ) OR ( "Abstract":"transformer*" AND "Abstract":"secret sharing" ) OR ( "Abstract":"language model*" AND "Abstract":"secret sharing" )
+
+IE-R5
+( "Abstract":"neural network*" AND "Abstract":"garbled" ) OR ( "Abstract":"deep learning" AND "Abstract":"garbled" ) OR ( "Abstract":"machine learning" AND "Abstract":"garbled" ) OR ( "Abstract":"transformer*" AND "Abstract":"garbled" ) OR ( "Abstract":"language model*" AND "Abstract":"garbled" )
+
+IE-R6
+( "Abstract":"neural network*" AND "Abstract":"oblivious transfer" ) OR ( "Abstract":"deep learning" AND "Abstract":"oblivious transfer" ) OR ( "Abstract":"machine learning" AND "Abstract":"oblivious transfer" ) OR ( "Abstract":"transformer*" AND "Abstract":"oblivious transfer" ) OR ( "Abstract":"language model*" AND "Abstract":"oblivious transfer" )
+
+IE-R7
+( "Abstract":"neural network*" AND "Abstract":"functional encryption" ) OR ( "Abstract":"deep learning" AND "Abstract":"functional encryption" ) OR ( "Abstract":"machine learning" AND "Abstract":"functional encryption" ) OR ( "Abstract":"transformer*" AND "Abstract":"functional encryption" ) OR ( "Abstract":"language model*" AND "Abstract":"functional encryption" )
+
+IE-R8
+( "Abstract":"neural network*" AND "Abstract":"secure inference" ) OR ( "Abstract":"deep learning" AND "Abstract":"secure inference" ) OR ( "Abstract":"machine learning" AND "Abstract":"secure inference" ) OR ( "Abstract":"transformer*" AND "Abstract":"secure inference" ) OR ( "Abstract":"language model*" AND "Abstract":"secure inference" )
+
+IE-R9
+( "Abstract":"neural network*" AND "Abstract":"private inference" ) OR ( "Abstract":"deep learning" AND "Abstract":"private inference" ) OR ( "Abstract":"machine learning" AND "Abstract":"private inference" ) OR ( "Abstract":"transformer*" AND "Abstract":"private inference" ) OR ( "Abstract":"language model*" AND "Abstract":"private inference" )
+
+--- Récupération ---
+Export > Search Results > CSV. Si la base plafonne l'export, découper par la facette Year : IE_Q1_2015.csv, IE_Q1_2016.csv, ...
+Nom sans découpage : IE_Q1.csv pour IE-1, IE_Q2.csv, IE_QS1.csv, IE_QR1.csv, ...
+Si l'export est impossible : enregistrer chaque page en « Page Web, un seul fichier (.mhtml) » : IE_Q1_p01.mhtml, IE_Q1_p02.mhtml, ...
+Si I4 est refusée (joker non accepté dans une phrase) : s'arrêter et me prévenir, ce cas n'est pas prévu par le protocole.
+
+====================================================================================================
+SCIENCEDIRECT
+====================================================================================================
+Interface : Advanced search, champ « Title, abstract or author-specified keywords », années 2015–2026.
+Pas de parenthèses autour de toute la requête. Au plus 8 opérateurs booléens (vérifié par le script pour chaque requête).
+
+--- Tests ---
+S1
+"deep learning" AND "secret sharing"
+
+S2
+"deep learning" AND "garbled"
+
+S3
+"deep learning" AND ("secret sharing" OR "garbled")
+
+   S3 valide si max(S1, S2) <= S3 <= S1 + S2, et si chacun des 25 premiers résultats de S3 contient
+   « deep learning » et au moins un des termes « secret sharing » ou « garbled » (titre, résumé ou mots-clés).
+
+S4 = SD-1 (ci-dessous, 8 opérateurs)
+   S4 valide si SD-1 est acceptée sans message d'erreur.
+
+S5
+"language model" AND "homomorphic"
+
+S5r (référence)
+"language models" AND "homomorphic"
+
+   S5 valide (pluriel automatique) si S5 >= S5r et si, parmi les 25 premiers résultats de S5, au moins un
+   ne contient que la forme « language models ». Sinon, me prévenir : les termes au singulier ne suffiraient pas.
+
+--- Requêtes définitives (si S3, S4 et S5 sont valides) : SD-1 à SD-24 ---
+13 termes neuronaux en 3 groupes (5, 5, 3) x 32 termes cryptographiques en 8 groupes de 4.
+
+SD-1
+("neural network" OR "deep learning" OR "machine learning" OR "transformer" OR "ViT") AND ("homomorphic" OR "homomorphically" OR "FHE" OR "CKKS")
+
+SD-2
+("neural network" OR "deep learning" OR "machine learning" OR "transformer" OR "ViT") AND ("BFV" OR "BGV" OR "TFHE" OR "multi-party computation")
+
+SD-3
+("neural network" OR "deep learning" OR "machine learning" OR "transformer" OR "ViT") AND ("multiparty computation" OR "secure computation" OR "two-party" OR "three-party")
+
+SD-4
+("neural network" OR "deep learning" OR "machine learning" OR "transformer" OR "ViT") AND ("2-party" OR "3-party" OR "2PC" OR "3PC")
+
+SD-5
+("neural network" OR "deep learning" OR "machine learning" OR "transformer" OR "ViT") AND ("secret sharing" OR "secret-shared" OR "secret share" OR "garbled")
+
+SD-6
+("neural network" OR "deep learning" OR "machine learning" OR "transformer" OR "ViT") AND ("garbling" OR "oblivious transfer" OR "functional encryption" OR "inner product encryption")
+
+SD-7
+("neural network" OR "deep learning" OR "machine learning" OR "transformer" OR "ViT") AND ("secure inference" OR "private inference" OR "oblivious inference" OR "encrypted inference")
+
+SD-8
+("neural network" OR "deep learning" OR "machine learning" OR "transformer" OR "ViT") AND ("cryptographic inference" OR "secure prediction" OR "private prediction" OR "encrypted data")
+
+SD-9
+("language model" OR "LLM" OR "CNN" OR "convolutional" OR "generative adversarial") AND ("homomorphic" OR "homomorphically" OR "FHE" OR "CKKS")
+
+SD-10
+("language model" OR "LLM" OR "CNN" OR "convolutional" OR "generative adversarial") AND ("BFV" OR "BGV" OR "TFHE" OR "multi-party computation")
+
+SD-11
+("language model" OR "LLM" OR "CNN" OR "convolutional" OR "generative adversarial") AND ("multiparty computation" OR "secure computation" OR "two-party" OR "three-party")
+
+SD-12
+("language model" OR "LLM" OR "CNN" OR "convolutional" OR "generative adversarial") AND ("2-party" OR "3-party" OR "2PC" OR "3PC")
+
+SD-13
+("language model" OR "LLM" OR "CNN" OR "convolutional" OR "generative adversarial") AND ("secret sharing" OR "secret-shared" OR "secret share" OR "garbled")
+
+SD-14
+("language model" OR "LLM" OR "CNN" OR "convolutional" OR "generative adversarial") AND ("garbling" OR "oblivious transfer" OR "functional encryption" OR "inner product encryption")
+
+SD-15
+("language model" OR "LLM" OR "CNN" OR "convolutional" OR "generative adversarial") AND ("secure inference" OR "private inference" OR "oblivious inference" OR "encrypted inference")
+
+SD-16
+("language model" OR "LLM" OR "CNN" OR "convolutional" OR "generative adversarial") AND ("cryptographic inference" OR "secure prediction" OR "private prediction" OR "encrypted data")
+
+SD-17
+("GAN" OR "Kolmogorov-Arnold" OR "KAN") AND ("homomorphic" OR "homomorphically" OR "FHE" OR "CKKS")
+
+SD-18
+("GAN" OR "Kolmogorov-Arnold" OR "KAN") AND ("BFV" OR "BGV" OR "TFHE" OR "multi-party computation")
+
+SD-19
+("GAN" OR "Kolmogorov-Arnold" OR "KAN") AND ("multiparty computation" OR "secure computation" OR "two-party" OR "three-party")
+
+SD-20
+("GAN" OR "Kolmogorov-Arnold" OR "KAN") AND ("2-party" OR "3-party" OR "2PC" OR "3PC")
+
+SD-21
+("GAN" OR "Kolmogorov-Arnold" OR "KAN") AND ("secret sharing" OR "secret-shared" OR "secret share" OR "garbled")
+
+SD-22
+("GAN" OR "Kolmogorov-Arnold" OR "KAN") AND ("garbling" OR "oblivious transfer" OR "functional encryption" OR "inner product encryption")
+
+SD-23
+("GAN" OR "Kolmogorov-Arnold" OR "KAN") AND ("secure inference" OR "private inference" OR "oblivious inference" OR "encrypted inference")
+
+SD-24
+("GAN" OR "Kolmogorov-Arnold" OR "KAN") AND ("cryptographic inference" OR "secure prediction" OR "private prediction" OR "encrypted data")
+
+--- Repli si S3 n'est pas valide (écart à déclarer) : SD-R1 à SD-R12 au lieu de SD-1 à SD-24 ---
+Les 45 conjonctions du jeu réduit (5 x 9), par 4 (7 opérateurs), sans parenthèses.
+
+SD-R1
+"neural network" AND "homomorphic" OR "deep learning" AND "homomorphic" OR "machine learning" AND "homomorphic" OR "transformer" AND "homomorphic"
+
+SD-R2
+"language model" AND "homomorphic" OR "neural network" AND "multi-party computation" OR "deep learning" AND "multi-party computation" OR "machine learning" AND "multi-party computation"
+
+SD-R3
+"transformer" AND "multi-party computation" OR "language model" AND "multi-party computation" OR "neural network" AND "multiparty computation" OR "deep learning" AND "multiparty computation"
+
+SD-R4
+"machine learning" AND "multiparty computation" OR "transformer" AND "multiparty computation" OR "language model" AND "multiparty computation" OR "neural network" AND "secret sharing"
+
+SD-R5
+"deep learning" AND "secret sharing" OR "machine learning" AND "secret sharing" OR "transformer" AND "secret sharing" OR "language model" AND "secret sharing"
+
+SD-R6
+"neural network" AND "garbled" OR "deep learning" AND "garbled" OR "machine learning" AND "garbled" OR "transformer" AND "garbled"
+
+SD-R7
+"language model" AND "garbled" OR "neural network" AND "oblivious transfer" OR "deep learning" AND "oblivious transfer" OR "machine learning" AND "oblivious transfer"
+
+SD-R8
+"transformer" AND "oblivious transfer" OR "language model" AND "oblivious transfer" OR "neural network" AND "functional encryption" OR "deep learning" AND "functional encryption"
+
+SD-R9
+"machine learning" AND "functional encryption" OR "transformer" AND "functional encryption" OR "language model" AND "functional encryption" OR "neural network" AND "secure inference"
+
+SD-R10
+"deep learning" AND "secure inference" OR "machine learning" AND "secure inference" OR "transformer" AND "secure inference" OR "language model" AND "secure inference"
+
+SD-R11
+"neural network" AND "private inference" OR "deep learning" AND "private inference" OR "machine learning" AND "private inference" OR "transformer" AND "private inference"
+
+SD-R12
+"language model" AND "private inference"
+
+--- Récupération ---
+À chaque page de 100 : tout sélectionner, puis Export > Export citation and abstract to RIS.
+Noms : SD_Q01_p01.ris pour SD-1 page 1, SD_Q01_p02.ris, ..., SD_Q24_p01.ris ; repli : SD_QR01_p01.ris, ...
+
+====================================================================================================
+Ranger les fichiers dans manuel/IEEE/ et manuel/ScienceDirect/ à côté de ce fichier, puis me prévenir.

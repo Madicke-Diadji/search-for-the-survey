@@ -1,0 +1,167 @@
+Étape 2 -- script vn_etape2_traitement.py v1.0 (2026-11-27)
+SHA-256 du script : cf59f6f748b6ae7aa53a30aca4a07989d92c7669820057b1754578ec0d1285bf
+Exécuté le 2026-11-28T23:20:53+00:00 (UTC), Python 3.14.3
+Dossier de l'étape 1 : C:\Users\madicke-diadji.mbodj\bits_precisions\testes\vn_20261129_0016
+Collecte : 2026-11-28T23:16:16+00:00 -> 2026-11-28T23:18:51+00:00, statut « terminé »
+
+1. LECTURE
+   Fichiers bruts contrôlés : 47 ; empreintes différentes du journal : 0 
+   arXiv : notices lues 1524 ; journal 1524 ; totalResults 1524
+   ePrint : notices lues 21565 ; journal 21565 ; completeListSize 21565
+   Écarts de comptage par fichier : aucun
+   arXiv : identifiants répétés dans le moissonnage : 0 
+   ePrint : identifiants répétés dans le moissonnage : 0 
+
+2. CASCADE (chaque notice n'est comptée qu'à son premier filtre)
+   arXiv
+      notices lues ........................... 1524
+      identifiant répété ..................... 0
+      en attente de l'étape 1b ............... 0
+      hors fenêtre ........................... 0
+      requête Vn non satisfaite .............. 545   (= retirées par le contrôle exact)
+      satisfont Vn dans la fenêtre ........... 979
+      doublons retirés ....................... 18
+      à trier ................................ 961
+   ePrint
+      notices lues ........................... 21565
+      supprimées (sans métadonnées) .......... 487
+      identifiant répété ..................... 0
+      en attente de l'étape 1b ............... 0
+      hors fenêtre ........................... 1697
+      requête Vn non satisfaite .............. 18964   (le contrôle exact définit le résultat ePrint)
+      satisfont Vn dans la fenêtre ........... 417
+      doublons retirés ....................... 42
+      à trier ................................ 375
+   TOTAL à trier : 1336
+
+3. DÉTAILS
+   arXiv, Vn non satisfaite : sans terme neuronal seulement 216 ; sans terme crypto seulement 147 ; aucun des deux 182
+   ePrint, Vn non satisfaite : sans terme neuronal seulement 4133 ; sans terme crypto seulement 551 ; aucun des deux 14280
+   ePrint, notices actives : 21078 ; sans dc:date : 0 ; première dc:date différente de la plus ancienne : 0
+   ePrint, année de dépôt différente de l'année de l'identifiant : 43 -> 2019/1499 (2020-01-02), 2018/1251 (2019-01-03), 2018/1250 (2019-01-03), 2018/1249 (2019-01-03), 2018/1248 (2019-01-03), 2018/1247 (2019-01-03), 2018/1246 (2019-01-03), 2018/1245 (2019-01-03), 2016/1196 (2017-01-01), 2016/1195 (2017-01-01), 2016/1194 (2017-01-01), 2016/1193 (2017-01-01), 2016/1192 (2017-01-01), 2016/1191 (2017-01-01), 2016/1190 (2017-01-01)
+      dont satisfaisant Vn : 1 -> 2018/1245 (2019-01-03)
+   DOI disponibles parmi les candidates : arXiv 119/979 ; ePrint 0/417
+   Doublons exacts arXiv/ePrint : 60
+      arXiv 1601.02298 = ePrint 2015/178 (titre normalisé identique)
+      arXiv 1705.08963 = ePrint 2017/502 (titre normalisé identique)
+      arXiv 1801.03239 = ePrint 2017/1164 (titre normalisé identique)
+      arXiv 1801.05507 = ePrint 2018/073 (titre normalisé identique)
+      arXiv 1810.10121 = ePrint 2019/350 (titre normalisé identique)
+      arXiv 1810.12380 = ePrint 2018/1032 (titre normalisé identique)
+      arXiv 1902.07342 = ePrint 2019/171 (titre normalisé identique)
+      arXiv 1908.04172 = ePrint 2019/947 (titre normalisé identique)
+      arXiv 1909.07814 = ePrint 2019/1049 (titre normalisé identique)
+      arXiv 1909.07445 = ePrint 2019/1054 (titre normalisé identique)
+      arXiv 1910.11680 = ePrint 2019/1246 (titre normalisé identique)
+      arXiv 1912.02592 = ePrint 2019/429 (titre normalisé identique)
+      arXiv 1912.02631 = ePrint 2019/1315 (titre normalisé identique)
+      arXiv 2002.04344 = ePrint 2020/159 (titre normalisé identique)
+      arXiv 2004.02264 = ePrint 2019/979 (titre normalisé identique)
+      arXiv 2005.10296 = ePrint 2020/592 (titre normalisé identique)
+      arXiv 2010.06457 = ePrint 2020/1002 (titre normalisé identique)
+      arXiv 2102.03513 = ePrint 2021/131 (titre normalisé identique)
+      arXiv 2102.03517 = ePrint 2021/132 (titre normalisé identique)
+      arXiv 2104.10949 = ePrint 2021/533 (titre normalisé identique)
+      arXiv 2105.04236 = ePrint 2021/459 (titre normalisé identique)
+      arXiv 2106.02203 = ePrint 2021/736 (titre normalisé identique)
+      arXiv 2106.02769 = ePrint 2021/754 (titre normalisé identique)
+      arXiv 2106.02850 = ePrint 2021/755 (titre normalisé identique)
+      arXiv 2106.07229 = ePrint 2021/783 (titre normalisé identique)
+      arXiv 2107.00501 = ePrint 2022/933 (titre normalisé identique)
+      arXiv 2109.02731 = ePrint 2021/1135 (titre normalisé identique)
+      arXiv 2112.06396 = ePrint 2021/1636 (titre normalisé identique)
+      arXiv 2202.02625 = ePrint 2022/146 (titre normalisé identique)
+      arXiv 2205.09986 = ePrint 2022/663 (titre normalisé identique)
+      arXiv 2206.12224 = ePrint 2022/675 (titre normalisé identique)
+      arXiv 2209.06373 = ePrint 2022/1200 (titre normalisé identique)
+      arXiv 2302.10906 = ePrint 2023/257 (titre normalisé identique)
+      arXiv 2303.04178 = ePrint 2023/340 (titre normalisé identique)
+      arXiv 2304.09490 = ePrint 2023/503 (titre normalisé identique)
+      arXiv 2306.04564 = ePrint 2023/894 (titre normalisé identique)
+      arXiv 2306.11641 = ePrint 2023/968 (titre normalisé identique)
+      arXiv 2307.01923 = ePrint 2023/1048 (titre normalisé identique)
+      arXiv 2308.02885 = ePrint 2023/1190 (titre normalisé identique)
+      arXiv 2310.08012 = ePrint 2023/162 (titre normalisé identique)
+      arXiv 2311.04406 = ePrint 2023/1729 (titre normalisé identique)
+      arXiv 2312.15229 = ePrint 2023/1917 (titre normalisé identique)
+      arXiv 2402.01082 = ePrint 2024/150 (titre normalisé identique)
+      arXiv 2405.14569 = ePrint 2024/2008 (titre normalisé identique)
+      arXiv 2405.19683 = ePrint 2024/852 (titre normalisé identique)
+      arXiv 2410.09531 = ePrint 2024/2021 (titre normalisé identique)
+      arXiv 2411.15707 = ePrint 2025/2250 (titre normalisé identique)
+      arXiv 2503.04652 = ePrint 2025/417 (titre normalisé identique)
+      arXiv 2504.14497 = ePrint 2025/711 (titre normalisé identique)
+      arXiv 2505.11058 = ePrint 2025/867 (titre normalisé identique)
+      arXiv 2505.17092 = ePrint 2025/906 (titre normalisé identique)
+      arXiv 2505.15252 = ePrint 2025/2251 (titre normalisé identique)
+      arXiv 2506.00518 = ePrint 2025/786 (titre normalisé identique)
+      arXiv 2508.19525 = ePrint 2025/1532 (titre normalisé identique)
+      arXiv 2509.00332 = ePrint 2025/1556 (titre normalisé identique)
+      arXiv 2512.08104 = ePrint 2025/2216 (titre normalisé identique)
+      arXiv 2601.21287 = ePrint 2026/730 (titre normalisé identique)
+      arXiv 2603.13670 = ePrint 2026/731 (titre normalisé identique)
+      arXiv 2603.17453 = ePrint 2025/1805 (titre normalisé identique)
+      arXiv 2607.23478 = ePrint 2026/1817 (titre normalisé identique)
+   Paires douteuses (similarité >= 0.9) à décider : 1
+      0.996  arXiv 1811.00778 / ePrint 2018/1056
+
+4. TERMES (notices qui satisfont Vn dans la fenêtre, avant doublons)
+   Bloc neuronal : 18 termes ; bloc cryptographique : 32 termes
+   Bloc neuronal : 18 formes normalisées distinctes
+      terme                          arXiv  ePrint   seul terme du bloc (arXiv / ePrint)
+      neural network*                  351     144   117 / 41
+      deep learning                    132      39   38 / 12
+      machine learning                 548     300   349 / 212
+      transformer*                      87      35   30 / 7
+      ViT                                7       3   0 / 0
+      ViTs                               2       0   0 / 0
+      language model*                  130      19   19 / 2
+      LLM                               82       9   6 / 1
+      LLMs                              91      12   3 / 0
+      CNN                               58      16   6 / 1
+      CNNs                              40      12   1 / 0
+      convolutional                    101      33   4 / 2
+      generative adversarial            13       1   1 / 0
+      GAN                               10       1   1 / 0
+      GANs                               3       0   0 / 0
+      Kolmogorov-Arnold                  1       0   0 / 0
+      KAN                                1       0   0 / 0
+      KANs                               1       0   0 / 0
+   Bloc cryptographique : 31 formes normalisées distinctes ; termes confondus après normalisation : inner-product encryption = inner product encryption
+      terme                          arXiv  ePrint   seul terme du bloc (arXiv / ePrint)
+      homomorphic*                     534     210   181 / 23
+      FHE                              135      94   2 / 2
+      CKKS                              64      54   0 / 0
+      BFV                                9      13   1 / 0
+      BGV                                2       5   0 / 0
+      TFHE                              16      26   0 / 1
+      multi-party computation          182      75   76 / 25
+      multiparty computation            65      53   29 / 23
+      secure computation                49      36   10 / 3
+      two-party                         66      41   25 / 2
+      three-party                       18      18   9 / 1
+      2-party                           10      10   1 / 0
+      3-party                            9       6   0 / 1
+      2PC                               20      20   1 / 0
+      3PC                                5      10   1 / 1
+      secret sharing                    90      56   28 / 7
+      secret-shared                      8      12   1 / 2
+      secret shares                      9       6   2 / 3
+      garbled                           48      24   16 / 4
+      garbling                           5       4   3 / 0
+      oblivious transfer                13       8   0 / 0
+      functional encryption             21      12   11 / 5
+      inner-product encryption           0       0   0 / 0
+      inner product encryption           0       0   0 / 0
+      secure inference                  71      26   16 / 3
+      private inference                 89      19   30 / 2
+      oblivious inference                5       3   1 / 0
+      encrypted inference               33       3   2 / 0
+      cryptographic inference            0       1   0 / 0
+      secure prediction*                 8       3   0 / 0
+      private prediction*               17       1   14 / 0
+      encrypted data                   185      89   38 / 7
+
+5. FICHIERS PRODUITS
+   registre.csv  SHA-256 8f6218769262ac85585538f833e472108550b6f54d3e629c6d08234c833e1880
+   tri_vn.xlsx  SHA-256 3a53d56761f3232c172133215e31b77016f1639fa9b36c0f4aeec291a0e6b6cc

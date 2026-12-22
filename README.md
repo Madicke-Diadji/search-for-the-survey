@@ -168,3 +168,57 @@ python verification_controles.py
 - `verification_controles.py` recomputes both lists from the archived files
   and checks their columns against `filtre_decisions.csv`, the final ranking
   and `candidats_260.csv`. It changes no file.
+
+## 6. Collection of the four sources (`recherche_vn/`)
+
+```
+python recherche_vn/verification_sources.py
+```
+
+`notices_qv.csv` (3,495 records) is the union of the four sources of the Vn
+search, after removal of duplicates. `recherche_vn/` holds the files of the
+collection and `verification_sources.py` checks the union. The check needs
+`openpyxl`.
+
+- `ecarts.csv`: log of the deviations from the search protocol (27–29/11/2026).
+- `requetes_ieee_sciencedirect.txt` and `vn_requetes_manuelles.py`, which
+  wrote it: queries of the manual sources. According to `ecarts.csv`, its IEEE
+  queries (first version, with wildcards) were replaced; the IEEE queries
+  actually run are stored in `ieee/ieee_qv_20261129.json`. Its ScienceDirect
+  queries SD-1 to SD-24 are those of Section 4.
+- `arxiv_eprint/`: collection of 28/11/2026, 23:16–23:18 UTC.
+  - `Méthodologie de recherche systématique.py` queried the arXiv API and the
+    ePrint OAI-PMH interface. Its file was saved again after the run (29/11,
+    01:01, Paris time), and `journal.json` does not record its hash.
+  - `raw/` holds the 47 raw responses (1,524 arXiv and 21,565 ePrint
+    records). `journal.json` and `journal.txt` give their SHA-256 hashes and
+    the request URLs.
+  - `vn_etape2_traitement.py` (SHA-256 recorded in `etape2/comptes_etape2.txt`)
+    applies the window, the exact Vn check and the arXiv/ePrint deduplication.
+    It writes `etape2/registre.csv`, `etape2/tri_vn.xlsx` and
+    `etape2/comptes_etape2.txt`: 961 arXiv and 375 ePrint records to sort.
+  - The check re-runs this script on the raw responses: the new
+    `registre.csv` is identical, byte for byte, to the archived one.
+    `notices_qv.csv` holds these records except ePrint 2018/1056 (HCNN). The
+    register flags it as a near duplicate (similarity 0.996) of arXiv
+    1811.00778, and only the arXiv record was kept.
+- `ieee/ieee_qv_20261129.json`: IEEE Xplore records collected on 29/11/2026,
+  17:57–20:09 UTC. It holds the three queries IE-1 to IE-3 (1,584, 370 and 621
+  results) and 1,991 distinct records with abstract and keywords.
+  - `ecarts.csv` was last updated before this collection. Its entry "IEEE not
+    exported, not screened" therefore does not describe the IEEE records of
+    the archive.
+  - The script that turned these 1,991 records into the 1,686 IEEE records of
+    `notices_qv.csv` was not kept. The check accounts for the 305 other records
+    (`ieee/ieee_hors_notices_qv.csv`): 242 exact duplicates of an arXiv or
+    ePrint record (same normalized title or DOI), 18 near duplicates (title
+    similarity of at least 0.90) and 44 issues dated after 31 August 2026.
+  - The rule applied to dates is not known. One record excluded (11494442, an
+    issue of July–September 2026) and 6 records kept with an issue starting
+    after August 2026 are not explained by the issue date alone. The check
+    lists them.
+  - All 1,991 records satisfy Vn on title and abstract, except EDPPACKT178,
+    exported without an abstract.
+- ScienceDirect: see Section 4. The 474 records of `notices_qv.csv` are those
+  of `sciencedirect/registre_sd.csv`.
+- Output: `journal_verification_sources.txt`.

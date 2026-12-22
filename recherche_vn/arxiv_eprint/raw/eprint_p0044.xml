@@ -1,0 +1,2054 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<?xml-stylesheet type="text/xsl" href="/css/oai2.xsl" ?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/
+         http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-11-28T23:18:50Z</responseDate>
+  
+<request verb="ListRecords" from="2015-01-01"
+  metadataPrefix="oai_dc">https://eprint.iacr.org/oai</request>
+<ListRecords>
+
+
+<record> 
+ <header status="deleted">
+   <identifier>oai:eprint.iacr.org:2012/068</identifier> 
+   <datestamp>2016-11-11T15:43:20Z</datestamp>
+ </header>
+ 
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2012/045</identifier> 
+   <datestamp>2015-01-28T11:14:00Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2012/045</dc:identifier>
+      <dc:title>Signature Schemes Secure against Hard-to-Invert Leakage</dc:title> 
+      <dc:creator>Sebastian Faust</dc:creator>
+      <dc:creator>Carmit Hazay</dc:creator>
+      <dc:creator>Jesper Buus Nielsen</dc:creator>
+      <dc:creator>Peter Sebastian Nordholt</dc:creator>
+      <dc:creator>Angela Zottarel</dc:creator>
+      
+      <dc:subject>Public-key cryptography</dc:subject>
+      <dc:description>Side-channel attacks allow the adversary to gain partial knowledge of the secret key when cryptographic protocols are implemented in real-world hardware. The goal of leakage resilient cryptography is to design crytosystems that withstand such attacks. In the auxiliary input model an adversary is allowed to see a computationally hard-to-invert function of the secret key. The auxiliary input model weakens the bounded leakage assumption commonly made in leakage resilient cryptography as the hard-to-invert function may information-theoretically reveal the entire secret key.
+
+In this work, we propose the first constructions of digital signature schemes that are secure in the auxiliary input model. Our main contribution is a digital signature scheme that is secure against chosen message attacks when given any exponentially hard-to-invert function of the secret key. As a second contribution, we construct a signature scheme that achieves security for random messages assuming that the adversary is given a polynomial-time hard-to-invert function (where both the challenge as well as the signatures seen prior to that are computed on random messages). Here, polynomial-hardness is required even when given the entire public-key. We further show that such signature schemes readily give us auxiliary input secure identification schemes.</dc:description> 
+      <dc:date>2012-02-01T04:07:35Z</dc:date>
+      <dc:date>2015-01-28T11:14:00Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/652</identifier> 
+   <datestamp>2021-02-16T19:22:29Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/652</dc:identifier>
+      <dc:title>Security Enhancement of the Vortex Family of Hash Functions</dc:title> 
+      <dc:creator>Shay Gueron</dc:creator>
+      <dc:creator>Michael Kounavis</dc:creator>
+      
+      
+      <dc:description>Vortex is a new family of one-way hash functions which has been submitted to the NIST SHA-3 competition. Its design is based on using the Rijndael block cipher round as a building block, and using a multiplication-based merging function to support fast
+mixing in a small number of steps. Vortex is designed to be a fast hash function, when running on a processor that has AES acceleration and has a proven collision resistance [2]. Several attacks on Vortex have been recently published [3, 4, 5, 6] exploiting some structural
+properties of its design, as presented in the version submitted to the SHA-3 competition. These are mainly ¯rst and second preimage attacks with time complexity below the ideal, as well as attempts to distinguish the Vortex output from random. In this paper we study
+the root-cause of the attacks and propose few amendments to the Vortex structure, which eliminate the attacks without a®ecting its collision resistance and performance.</dc:description> 
+      <dc:date>2011-12-09T20:49:02Z</dc:date>
+      <dc:date>2021-02-16T19:22:29Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/626</identifier> 
+   <datestamp>2015-11-06T20:54:10Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/626</dc:identifier>
+      <dc:title>Algebraic Complexity Reduction and Cryptanalysis of GOST</dc:title> 
+      <dc:creator>Nicolas T.  Courtois</dc:creator>
+      
+      
+      <dc:description>GOST 28147-89 is a well-known Russian government encryption standard. Its large key size of 256 bits at a particularly low implementation cost make that it is widely implemented and used, in OpenSSL and elsewhere. In 2010 GOST was submitted to ISO to become an international standard. GOST was analysed by Schneier, Biham, Biryukov, Dunkelman, Wagner, various Australian, Japanese, and Russian scientists, and all researchers seemed to agree that it looks quite secure. Though the internal structure of GOST seems quite weak compared to DES, and in particular the diffusion is not quite as good, it is always stipulated that this should be compensated by a large number of 32 rounds and by the additional non-linearity and diffusion provided by modular additions. At Crypto 2008 the hash function based on this cipher was broken. Yet as far as traditional encryption applications with keys generated at random are concerned, until 2011 no cryptographically significant attack on GOST was found. In this paper we present several new attacks on full 32-rounds GOST. Our methodology is derived from the idea of conditional algebraic attacks on block ciphers which can be defined as attacks in which the problem of key recovery is written as a problem of solving a large system of algebraic equations, and where the attacker makes some &#34;clever&#34; assumptions on the cipher which lead to an important simplification in the algebraic description of the problem, which makes it solvable in practice if the assumptions hold. Our methods work by black box reduction and allow to literally break the cipher apart into smaller pieces and reduce breaking GOST to a low data complexity software/algebraic/MITM attack on 8 or less rounds. Overall we obtain some 60 distinct attacks faster than brute force on the full 32-round GOST and we provide five nearly practical attacks on two major 128-bit variants of GOST (cf. Table 6). Our single key attacks are summarized in Table 3 p.53 and Table 7 p.153 and attacks with multiple keys in Table 4 page 128.</dc:description> 
+      <dc:date>2011-11-21T18:33:58Z</dc:date>
+      <dc:date>2015-11-06T20:54:10Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/609</identifier> 
+   <datestamp>2015-10-29T15:39:10Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/609</dc:identifier>
+      <dc:title>The PHOTON Family of Lightweight Hash Functions</dc:title> 
+      <dc:creator>Jian Guo</dc:creator>
+      <dc:creator>Thomas Peyrin</dc:creator>
+      <dc:creator>Axel Poschmann</dc:creator>
+      
+      <dc:subject>Secret-key cryptography</dc:subject>
+      <dc:description>RFID security is currently one of the major challenges cryptography has to face, often solved by protocols assuming that an on-tag hash function is available. In this article we present the PHOTON lightweight hash-function family, available in many different flavors and suitable for extremely constrained devices such as passive RFID tags. Our proposal uses a sponge-like construction as domain extension algorithm and an AES-like primitive as internal unkeyed permutation. This allows us to obtain the most compact hash function known so far (about 1120 GE for 64-bit collision resistance security), reaching areas very close to the theoretical optimum (derived from the minimal internal state memory size). Moreover, the speed achieved by PHOTON also compares quite favorably to its competitors. This is mostly due to the fact that unlike for previously proposed schemes, our proposal is very simple to analyze and one can derive tight AES-like bounds on the number of active Sboxes. This kind of AES-like primitive is usually not well suited for ultra constrained environments, but we describe in this paper a new method for generating the column mixing layer in a serial way, lowering drastically the area required. Finally, we slightly extend the sponge framework in order to offer interesting trade-offs between speed and preimage security for small messages, the classical use-case in hardware.</dc:description> 
+      <dc:date>2011-11-15T17:41:04Z</dc:date>
+      <dc:date>2015-10-29T15:39:10Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/559</identifier> 
+   <datestamp>2016-07-04T15:42:07Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/559</dc:identifier>
+      <dc:title>Instantiability of RSA-OAEP under Chosen-Plaintext Attack</dc:title> 
+      <dc:creator>Eike Kiltz</dc:creator>
+      <dc:creator>Adam O&#39;Neill</dc:creator>
+      <dc:creator>Adam Smith</dc:creator>
+      
+      <dc:subject>Public-key cryptography</dc:subject>
+      <dc:description>We show that the widely deployed RSA-OAEP encryption scheme of Bellare and Rogaway (Eurocrypt 1994), which combines RSA with two rounds of an underlying Feistel network whose hash ({\em i.e.}, round) functions are modeled as random oracles, meets indistinguishability under chosen-plaintext attack (IND-CPA) in the {\em standard model} based on simple, non-interactive, and non-interdependent assumptions on RSA and the hash functions. To prove this, we first give a result on a more general notion called ``padding-based&#39;&#39; encryption, saying that such a scheme is IND-CPA if (1) its underlying padding transform satisfies a ``fooling&#34; condition against small-range distinguishers on a class of high-entropy input distributions, and (2) its trapdoor permutation is sufficiently {\em lossy} as defined by Peikert and Waters (STOC 2008). We then show that the first round of OAEP satisfies  condition (1) if its hash function is $t$-wise independent for  $t$ roughly proportional to the allowed message length. We clarify that this result requires the hash function to be keyed, and for its key to be included in the public-key of RSA-OAEP. We also show that RSA satisfies condition (2) under the $\Phi$-Hiding Assumption of Cachin \emph{et al.}~(Eurocrypt 1999).
+
+This is the first {\em positive} result about the instantiability of RSA-OAEP.
+In particular, it increases  confidence that chosen-plaintext attacks are unlikely to be found against the scheme. In contrast, RSA-OAEP&#39;s predecessor in PKCS \#1 v1.5 was shown to be vulnerable to such attacks by Coron {\em et
+al}.~(Eurocrypt 2000).</dc:description> 
+      <dc:date>2011-10-17T19:41:14Z</dc:date>
+      <dc:date>2016-07-04T15:42:07Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/553</identifier> 
+   <datestamp>2019-03-31T03:20:51Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/553</dc:identifier>
+      <dc:title>Publicly Verifiable Proofs of Sequential Work</dc:title> 
+      <dc:creator>Mohammad Mahmoody</dc:creator>
+      <dc:creator>Tal Moran</dc:creator>
+      <dc:creator>Salil Vadhan</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>We construct a publicly verifiable protocol for proving computational work based on collision-resistant hash functions and a new plausible complexity assumption regarding the existence of &#34;inherently sequential&#34; hash functions. Our protocol is based on a novel construction of time-lock puzzles. Given a sampled &#34;puzzle&#34; $P \gets D_n$, where $n$ is the security parameter and $D_n$ is the distribution of the puzzles, a corresponding &#34;solution&#34; can be generated using $N$ evaluations of the sequential hash function, where $N&gt;n$ is another parameter, while any feasible adversarial strategy for generating valid solutions must take at least as much time as $\Omega(N)$ *sequential* evaluations of the hash function after receiving $P$. Thus, valid solutions constitute a &#34;proof&#34; that $\Omega(N)$ parallel time elapsed since $P$ was received.  Solutions can be publicly and efficiently verified in time $\poly(n) \cdot \polylog(N)$. Applications of these &#34;time-lock puzzles&#34; include noninteractive timestamping of documents (when the distribution over the possible documents corresponds to the puzzle distribution $D_n$)  and universally verifiable CPU benchmarks.
+
+Our construction is secure in the standard model under complexity assumptions (collision-resistant hash functions and inherently sequential hash functions), and makes black-box use of the underlying primitives. Consequently, the corresponding construction in the random oracle model is  secure unconditionally. Moreover, as it is a public-coin protocol, it can be made non-interactive in the random oracle model using the Fiat-Shamir Heuristic.
+
+Our construction makes a novel use of ``depth-robust&#39;&#39; directed acyclic graphs---ones whose depth remains large even after removing a constant fraction of vertices---which were previously studied for the purpose of complexity lower bounds.  The construction bypasses a recent negative result of Mahmoody, Moran, and Vadhan (CRYPTO `11) for time-lock puzzles in the random oracle model, which showed that it is impossible to have time-lock puzzles like ours in the random oracle model if the puzzle generator also computes a solution together with the puzzle.</dc:description> 
+      <dc:date>2011-10-11T18:23:16Z</dc:date>
+      <dc:date>2019-03-31T03:20:51Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/537</identifier> 
+   <datestamp>2017-10-18T15:08:49Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/537</dc:identifier>
+      <dc:title>Lattice Signatures Without Trapdoors</dc:title> 
+      <dc:creator>Vadim Lyubashevsky</dc:creator>
+      
+      <dc:subject>Public-key cryptography</dc:subject>
+      <dc:description>We provide an alternative method for constructing lattice-based digital signatures which does not use the  ``hash-and-sign&#39;&#39; methodology of Gentry, Peikert, and Vaikuntanathan (STOC 2008).  Our resulting signature scheme is secure, in the random oracle model, based on the worst-case hardness of the $\tilde{O}(n^{1.5})-SIVP$ problem in general lattices.  The secret key, public key, and the signature size of our scheme are smaller than in all previous instantiations of the hash-and-sign signature, and our signing algorithm is also much simpler, requiring just a few matrix-vector multiplications and rejection samplings. We then also show that by slightly changing the parameters, one can get even more efficient signatures that are based on the hardness of the Learning With Errors problem.  Our construction naturally transfers to the ring setting,  where the size of the public and secret keys can be significantly shrunk, which results in the most practical to-date provably secure signature scheme based on lattices.</dc:description> 
+      <dc:date>2011-10-03T17:37:37Z</dc:date>
+      <dc:date>2017-10-18T15:08:49Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/517</identifier> 
+   <datestamp>2015-02-02T16:52:29Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/517</dc:identifier>
+      <dc:title>Verifiability, Privacy, and Coercion-Resistance: New Insights from a Case Study</dc:title> 
+      <dc:creator>Ralf Kuesters</dc:creator>
+      <dc:creator>Tomasz Truderung</dc:creator>
+      <dc:creator>Andreas Vogt</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>In this paper, we present new insights into central properties of voting systems, namely verifiability, privacy, and coercion-resistance. We demonstrate that the combination of the two forms of verifiability considered in the literature---individual and universal verifiability---are, unlike commonly believed, insufficient to guarantee overall verifiability. We also demonstrate that the relationship between coercion-resistance and privacy is more subtle than suggested in the literature.
+
+Our findings are partly based on a case study of prominent voting systems, ThreeBallot and VAV, for which, among others, we show that, unlike commonly believed, they do not provide any reasonable level of verifiability, even though they satisfy individual and universal verifiability. Also, we show that the original variants of ThreeBallot and VAV provide a better level of coercion-resistance than of privacy.</dc:description> 
+      <dc:date>2011-09-22T02:48:28Z</dc:date>
+      <dc:date>2015-02-02T16:52:29Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/494</identifier> 
+   <datestamp>2017-12-22T11:38:13Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/494</dc:identifier>
+      <dc:title>Efficient RSA Key Generation and Threshold Paillier in the Two-Party Setting</dc:title> 
+      <dc:creator>Carmit Hazay</dc:creator>
+      <dc:creator>Gert Læssøe Mikkelsen</dc:creator>
+      <dc:creator>Tal Rabin</dc:creator>
+      <dc:creator>Tomas Toft</dc:creator>
+      <dc:creator>Angelo Agatino Nicolosi</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>The problem of generating an RSA composite in a distributed manner without leaking its factorization is particularly challenging and useful in many cryptographic protocols. Our first contribution is the first non-generic fully simulatable protocol for distributively generating an RSA composite with security against malicious behavior. Our second contribution is complete Paillier [Pai99] threshold encryption scheme in the two-party setting with security against malicious behavior. Furthermore, we describe how to extend our protocols to the multiparty setting with dishonest majority.
+
+Our RSA key generation is comprised of the following: (i) a distributed protocol for generation of an RSA composite, and (ii) a biprimality test for verifying the validity of the generated composite. Our Paillier threshold encryption scheme uses the RSA composite as public key and is comprised of: (i) a distributed generation of the corresponding secret-key shares and, (ii) a distributed decryption protocol for decrypting according to Paillier.</dc:description> 
+      <dc:date>2011-09-13T03:48:55Z</dc:date>
+      <dc:date>2017-12-22T11:38:13Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header status="deleted">
+   <identifier>oai:eprint.iacr.org:2011/446</identifier> 
+   <datestamp>2015-08-06T05:02:33Z</datestamp>
+ </header>
+ 
+</record>
+<record> 
+ <header status="deleted">
+   <identifier>oai:eprint.iacr.org:2011/445</identifier> 
+   <datestamp>2015-08-06T05:03:30Z</datestamp>
+ </header>
+ 
+</record>
+<record> 
+ <header status="deleted">
+   <identifier>oai:eprint.iacr.org:2011/409</identifier> 
+   <datestamp>2016-04-13T08:50:04Z</datestamp>
+ </header>
+ 
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/396</identifier> 
+   <datestamp>2015-04-14T16:51:32Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/396</dc:identifier>
+      <dc:title>Fair Computation with Rational Players</dc:title> 
+      <dc:creator>Amos Beimel</dc:creator>
+      <dc:creator>Adam Groce</dc:creator>
+      <dc:creator>Jonathan Katz</dc:creator>
+      <dc:creator>Ilan Orlov</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>We consider the problem of fair multiparty computation, where fairness means (informally) that all parties should learn the correct output. A seminal result of Cleve (STOC 1986) shows that fairness is, in general, impossible to achieve if a majority of the parties is malicious. Here, we treat all parties as rational and seek to understand what can be done.
+
+Asharov et al. (Eurocrypt 2011) showed impossibility of rational fair computation in the two-party setting, for a particular function and a particular choice of utilities. We observe, however, that in their setting the parties have no strict incentive to compute the function even in an ideal world where fairness is guaranteed. Revisiting the problem, we show that rational fair computation is possible, for arbitrary functions, as long as the parties have a strict incentive to compute the function in an ideal world where fairness is guaranteed. Our results extend to more general utility functions that do not directly correspond to fairness, as well as to the multi-party setting. Our work thus shows a new setting in which game-theoretic considerations can be used to circumvent a cryptographic impossibility result.</dc:description> 
+      <dc:date>2011-07-28T02:57:42Z</dc:date>
+      <dc:date>2015-04-14T16:51:32Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header status="deleted">
+   <identifier>oai:eprint.iacr.org:2011/379</identifier> 
+   <datestamp>2015-01-22T11:24:09Z</datestamp>
+ </header>
+ 
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/238</identifier> 
+   <datestamp>2016-08-19T11:28:04Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/238</dc:identifier>
+      <dc:title>Attacks On a Double Length Blockcipher-based Hash Proposal</dc:title> 
+      <dc:creator>Yiyuan Luo</dc:creator>
+      <dc:creator>Xuejia Lai</dc:creator>
+      
+      <dc:subject>Secret-key cryptography</dc:subject>
+      <dc:description>In this paper we attack a $2n$-bit double length hash function
+proposed by Lee et al. This proposal is a
+blockcipher-based hash function with hash rate $2/3$. The designers
+claimed that it could achieve ideal collision resistance and gave a
+security proof. However, we find a collision attack with complexity of
+$\Omega(2^{3n/4})$ and a preimage attack with complexity of
+$\Omega(2^{n})$. Our result shows this construction is much worse
+than an ideal $2n$-bit hash function.</dc:description> 
+      <dc:date>2011-05-18T02:14:28Z</dc:date>
+      <dc:date>2016-08-19T11:28:04Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/230</identifier> 
+   <datestamp>2017-04-04T13:00:42Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/230</dc:identifier>
+      <dc:title>All-But-Many Lossy Trapdoor Functions</dc:title> 
+      <dc:creator>Dennis Hofheinz</dc:creator>
+      
+      <dc:subject>Public-key cryptography</dc:subject>
+      <dc:description>We put forward a generalization of lossy trapdoor functions (LTFs). Namely, all-but-many lossy trapdoor functions (ABM-LTFs) are LTFs that are parametrized with tags. Each tag can either be injective or lossy, which leads to an invertible or a lossy function. The interesting property of ABM-LTFs is that it is possible to generate an arbitrary number of lossy tags by means of a special trapdoor, while it is not feasible to produce lossy tags without this trapdoor.
+
+Our definition and construction can be seen as generalizations of all-but-one LTFs (due to Peikert and Waters) and all-but-N LTFs (due to Hemenway et al.). However, to achieve ABM-LTFs (and thus a number of lossy tags which is not bounded by any polynomial), we have to employ some new tricks.  Concretely, we give two constructions that employ ``disguised&#39;&#39; variants of the Waters, resp. Boneh-Boyen signature schemes to make the generation of lossy tags hard without trapdoor. In a nutshell, lossy tags simply correspond to valid signatures. At the same time, tags are disguised (i.e., suitably blinded) to keep lossy tags indistinguishable from injective tags.
+
+ABM-LTFs are useful in settings in which there are a polynomial number of adversarial challenges (e.g., challenge ciphertexts). Specifically, building on work by Hemenway et al., we show that ABM-LTFs can be used to achieve selective opening security against chosen-ciphertext attacks. One of our ABM-LTF constructions thus yields the first SO-CCA secure encryption scheme with compact ciphertexts (O(1) group elements) whose efficiency does not depend on the number of challenges. Our second ABM-LTF construction yields an IND-CCA (and in fact SO-CCA) secure encryption scheme whose security reduction is independent of the number of challenges and decryption queries.</dc:description> 
+      <dc:date>2011-05-17T06:16:13Z</dc:date>
+      <dc:date>2017-04-04T13:00:42Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/191</identifier> 
+   <datestamp>2017-09-28T14:33:40Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/191</dc:identifier>
+      <dc:title>On the Security of the Winternitz One-Time Signature Scheme</dc:title> 
+      <dc:creator>Johannes Buchmann</dc:creator>
+      <dc:creator>Erik Dahmen</dc:creator>
+      <dc:creator>Sarah Ereth</dc:creator>
+      <dc:creator>Andreas Hülsing</dc:creator>
+      <dc:creator>Markus Rückert</dc:creator>
+      
+      <dc:subject>Public-key cryptography</dc:subject>
+      <dc:description>We show that the Winternitz one-time signature scheme is existentially unforgeable under adaptive chosen message attacks when instantiated with a family of pseudo random functions. Compared to previous results, which require a collision resistant hash function, our result provides significantly smaller signatures at the same security level. We also consider security in the strong sense and show that the Winternitz one-time signature scheme is strongly unforgeable assuming additional properties of the pseudo random function. In this context we formally define several key-based security notions for function families and investigate their relation to pseudorandomness. All our reductions are exact and in the standard model and can  directly be used to estimate the  output length of the hash function required to meet a certain security level.</dc:description> 
+      <dc:date>2011-04-16T05:26:48Z</dc:date>
+      <dc:date>2017-09-28T14:33:40Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/170</identifier> 
+   <datestamp>2019-03-10T16:41:04Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/170</dc:identifier>
+      <dc:title>Software implementation of binary elliptic curves: impact of the carry-less multiplier on scalar multiplication</dc:title> 
+      <dc:creator>Jonathan Taverne</dc:creator>
+      <dc:creator>Armando Faz-Hernández</dc:creator>
+      <dc:creator>Diego F.  Aranha</dc:creator>
+      <dc:creator>Francisco Rodríguez-Henríquez</dc:creator>
+      <dc:creator>Darrel Hankerson</dc:creator>
+      <dc:creator>Julio López</dc:creator>
+      
+      
+      <dc:description>The availability of a new carry-less multiplication instruction in the
+latest Intel desktop processors significantly accelerates multiplication in binary fields and hence presents the opportunity for reevaluating algorithms for binary field arithmetic and scalar multiplication over elliptic curves. We describe how
+to best employ this instruction in field multiplication and the effect on performance of doubling and halving operations. Alternate strategies for implementing inversion and half-trace are examined to restore most of their competitiveness relative to the new multiplier. These improvements in field arithmetic are complemented by a study on serial and parallel approaches for Koblitz and random curves, where parallelization strategies are implemented and compared. The contributions are illustrated with experimental results improving the state-of-the-art performance of halving and doubling-based scalar multiplication on NIST curves at the 112- and 192-bit security levels, and a new speed record for side-channel resistant scalar multiplication in a random curve at the 128-bit security level.</dc:description> 
+      <dc:date>2011-04-04T09:41:33Z</dc:date>
+      <dc:date>2019-03-10T16:41:04Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/141</identifier> 
+   <datestamp>2022-11-08T20:11:36Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/141</dc:identifier>
+      <dc:title>Fast and Private Computation of Cardinality of Set Intersection and Union</dc:title> 
+      <dc:creator>Emiliano De Cristofaro</dc:creator>
+      <dc:creator>Paolo Gasti</dc:creator>
+      <dc:creator>Gene Tsudik</dc:creator>
+      
+      
+      <dc:description>In many everyday scenarios, sensitive information must be shared between parties without complete mutual trust. Private set operations are particularly useful to enable sharing information with privacy, as they allow two or more parties to jointly compute operations on their sets (e.g., intersection, union, etc.), such that only the minimum required amount of information is disclosed. In the last few years, the research community has proposed a number of secure and efficient techniques for Private Set Intersection (PSI), however, somewhat less explored is the problem of computing the magnitude, rather than the contents, of the intersection - we denote this problem as Private Set Intersection Cardinality (PSI-CA).
+This paper explores a few PSI-CA variations and constructs several protocols that are more efficient than the state-of-the-art.</dc:description> 
+      <dc:date>2011-03-22T11:51:16Z</dc:date>
+      <dc:date>2022-11-08T20:11:36Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/136</identifier> 
+   <datestamp>2022-06-12T18:04:49Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/136</dc:identifier>
+      <dc:title>A Full Proof of the BGW Protocol for Perfectly-Secure Multiparty Computation</dc:title> 
+      <dc:creator>Gilad Asharov</dc:creator>
+      <dc:creator>Yehuda Lindell</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>In the setting of secure multiparty computation, a set of $n$ parties with private inputs wish to jointly compute some functionality of their inputs. One of the most fundamental results of secure computation was presented by Ben-Or, Goldwasser and Wigderson (BGW) in 1988. They demonstrated that any $n$-party functionality can be computed with \emph{perfect security}, in the private channels model. When the adversary is semi-honest this holds as long as $t&lt;n/2$ parties are corrupted, and when the adversary is malicious this holds as long as $t&lt;n/3$ parties are corrupted. Unfortunately, a full proof of these results was never published. In this paper, we remedy this situation and provide a full proof of security of the BGW protocol. This includes a full description of the protocol for the malicious setting, including the construction of a new subprotocol for the perfect multiplication protocol that seems necessary for the case of $n/4\leq t&lt;n/3$.</dc:description> 
+      <dc:date>2011-03-21T02:42:27Z</dc:date>
+      <dc:date>2022-06-12T18:04:49Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/057</identifier> 
+   <datestamp>2016-04-25T11:49:24Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/057</dc:identifier>
+      <dc:title>Another Look at RSA Signatures With Affine Padding</dc:title> 
+      <dc:creator>Jean-Sébastien Coron</dc:creator>
+      <dc:creator>David Naccache</dc:creator>
+      <dc:creator>Mehdi Tibouchi</dc:creator>
+      
+      
+      <dc:description>Affine-padding {\sc rsa} signatures consist in signing $\omega\cdot m+\alpha$ instead of the message $m$ for some fixed constants $\omega,\alpha$. A thread of publications progressively reduced the size of $m$ for which affine signatures can be forged in polynomial time. The current bound is $\log m \sim \frac{N}{3}$ where $N$ is the {\sc rsa} modulus&#39; bit-size. Improving this bound to $\frac{N}{4}$ has been an elusive open problem for the past decade.\smallskip
+
+In this invited talk we consider a slightly different problem: instead of minimizing $m$&#39;s size we try to minimize its {\sl entropy}. We show that affine-padding signatures on $\frac{N}{4}$ entropy-bit messages can be forged in polynomial time. This problem has no direct cryptographic impact but allows to better understand how malleable the {\sc rsa} function is. In addition, the techniques presented in this talk might constitute some progress towards a solution to the longstanding $\frac{N}{4}$ forgery open problem.\smallskip\smallskip
+
+We also exhibit a sub-exponential time technique (faster than factoring) for creating affine modular relations between strings containing three messages of size $\frac{N}{4}$ and a fourth message of size $\frac{3N}{8}$.\smallskip
+
+Finally, we show than $\frac{N}{4}$-relations can be obtained in specific scenarios, {\sl e.g.} when one can pad messages with two independent  patterns or when the modulus&#39; most significant bits can be chosen by the opponent.\smallskip</dc:description> 
+      <dc:date>2011-01-31T21:10:20Z</dc:date>
+      <dc:date>2016-04-25T11:49:24Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/039</identifier> 
+   <datestamp>2020-12-30T16:33:30Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/039</dc:identifier>
+      <dc:title>Fast point quadrupling on elliptic curves</dc:title> 
+      <dc:creator>Duc-Phong Le</dc:creator>
+      <dc:creator>Binh P Nguyen</dc:creator>
+      
+      <dc:subject>Public-key cryptography</dc:subject>
+      <dc:description>Ciet et al.(2006) proposed an elegant method for trading inversions for multiplications when computing [2] P+Q from two given points P and Q on elliptic curves of Weierstrass form. Motivated by their work, this paper proposes a fast algorithm for computing [4] P with only one inversion in affine coordinates. Our algorithm that requires 1I+ 8S+ 8M, is faster than two repeated doublings whenever the cost of one field inversion is more expensive than the cost of four field multiplications plus four field squarings (ie I&gt; 4M+ 4S). It saves one field multiplication and one field squaring in comparison with the Sakai-Sakurai method (2001). Even better, for special curves that allow&#34; a= 0&#34;(or&#34; b= 0&#34;) speedup, we obtain [4] P in affine coordinates using just 1I+ 5S+ 9M (or 1I+ 5S+ 6M, respectively).</dc:description> 
+      <dc:date>2011-01-21T04:32:53Z</dc:date>
+      <dc:date>2020-12-30T16:33:30Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2011/001</identifier> 
+   <datestamp>2016-03-20T07:13:14Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2011/001</dc:identifier>
+      <dc:title>Practical Frameworks For $h$-Out-Of-$n$  Oblivious Transfer With Security Against  Covert and Malicious  Adversaries</dc:title> 
+      <dc:creator>Zeng Bing</dc:creator>
+      <dc:creator>Tang Xueming</dc:creator>
+      <dc:creator>Xu Peng</dc:creator>
+      <dc:creator>Jing Jiandu</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>We present two practical frameworks for  $h$-out-of-$n$  oblivious transfer ($OT^{n}_{h}$).
+The first one is secure against covert adversaries who are not always willing to cheat at any price. The security is proven under the ideal/real simulation paradigm (call such security fully simulatable security). The second one is secure against malicious adversaries who are always willing to cheat. It
+provides fully simulatable security and privacy respectively for  the sender and the receiver (call such security one-sided simulatable security). The two frameworks can be implemented from  the decisional Diffie-Hellman (DDH) assumption, the decisional $N$-th residuosity assumption, the decisional quadratic residuosity assumption and so on.
+
+The DDH-based instantiation of our first framework  costs the minimum communication rounds and the minimum computational overhead, compared with existing practical  protocols for oblivious transfer with fully simulatable security against covert adversaries or malicious adversaries.
+
+Though our second framework is not efficient, compared with existing practical  protocols with one-sided simulatable security against  malicious adversaries. However, it first  provides a  way to deal with general $OT^{n}_{h}$ on this security level. What is more, its DDH-based instantiation  is more efficient than the existing practical protocols for  oblivious transfer with fully simulatable security against  malicious adversaries.</dc:description> 
+      <dc:date>2011-01-05T02:25:12Z</dc:date>
+      <dc:date>2016-03-20T07:13:14Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/617</identifier> 
+   <datestamp>2018-11-23T19:01:56Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/617</dc:identifier>
+      <dc:title>Computing Discrete Logarithms in an Interval</dc:title> 
+      <dc:creator>Steven D.  Galbraith</dc:creator>
+      <dc:creator>John M.  Pollard</dc:creator>
+      <dc:creator>Raminder S.  Ruprai</dc:creator>
+      
+      <dc:subject>Public-key cryptography</dc:subject>
+      <dc:description>The discrete logarithm problem in an interval of size $N$ in a group $G$ is: Given $g, h \in G$ and an integer $ N$ to find an integer $0 \le n \le N$, if it exists, such that $h = g^n$. Previously the best low-storage algorithm to solve this problem was the van Oorschot and Wiener version of the Pollard kangaroo method. The heuristic average case running time of this method is $(2 + o(1)) \sqrt{N}$ group operations.
+
+We present two new low-storage algorithms for the discrete logarithm problem in an interval of size $N$. The first algorithm is based on the Pollard kangaroo method, but uses 4  kangaroos instead of the usual two. We explain why this algorithm has heuristic average case expected running time of $(1.715 + o(1)) \sqrt{N}$ group operations. The second algorithm is based on the Gaudry-Schost algorithm and the ideas of our first algorithm. We explain why this algorithm has heuristic average case expected running time of $(1.661 + o(1)) \sqrt{N}$ group operations. We give experimental results that show that the methods do work close to that predicted by the theoretical analysis.
+
+This is a revised version since the published paper that contains a corrected proof of Theorem 6 (the statement of Theorem 6 is unchanged). We thank Ravi Montenegro for pointing out the errors.</dc:description> 
+      <dc:date>2010-12-08T17:32:41Z</dc:date>
+      <dc:date>2018-11-23T19:01:56Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/487</identifier> 
+   <datestamp>2015-08-05T09:57:49Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/487</dc:identifier>
+      <dc:title>Constant Round Non-Malleable Protocols using One Way Functions</dc:title> 
+      <dc:creator>Vipul Goyal</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>We provide the first constant round constructions of non-malleable commitment and zero-knowledge protocols based only on one-way functions. This improves upon several previous (incomparable) works which required either: (a) super-constant number of rounds, or, (b) non-standard or sub-exponential hardness assumptions, or, (c) non-black-box simulation and collision resistant hash functions. These constructions also allow us to obtain the first constant round multi-party computation protocol relying only on the existence of constant round oblivious transfer protocols. Our primary technique can be seen as a means of implementing the previous ``two-slot simulation&#34; idea in the area of non-malleability with only black-box simulation.
+
+A simple modification of our commitment scheme gives a construction which makes use of the underlying one-way function in a black-box way. The modified construction satisfies the notion of what we call \emph{non-malleability w.r.t. replacement}. Non-malleability w.r.t. replacement is a slightly weaker yet natural notion of non-malleability which we believe suffices for many application of non-malleable commitments. We show that a commitment scheme which is non-malleable only w.r.t. replacement is sufficient to obtain a (fully) black-box multi-party computation protocol. This allows us to obtain a constant round multi-party computation protocol making only a black-box use of the standard cryptographic primitives with polynomial-time hardness thus directly improving upon the recent work of Wee (FOCS&#39;10).</dc:description> 
+      <dc:date>2010-09-15T02:21:53Z</dc:date>
+      <dc:date>2015-08-05T09:57:49Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/442</identifier> 
+   <datestamp>2021-07-26T01:00:28Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/442</dc:identifier>
+      <dc:title>Algebraic Pseudorandom Functions with Improved Efficiency from the Augmented Cascade</dc:title> 
+      <dc:creator>Dan Boneh</dc:creator>
+      <dc:creator>Hart Montgomery</dc:creator>
+      <dc:creator>Ananth Raghunathan</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>We construct an algebraic pseudorandom function (PRF) that is more efficient than the classic Naor- Reingold algebraic PRF. Our PRF is the result of adapting the cascade construction, which is the basis of HMAC, to the algebraic settings. To do so we define an augmented cascade and prove it secure when the underlying PRF satisfies a property called parallel security. We then use the augmented cascade to build new algebraic PRFs. The algebraic structure of our PRF leads to an efficient large-domain Verifiable Random Function (VRF) and a large-domain simulatable VRF.</dc:description> 
+      <dc:date>2010-08-17T10:07:37Z</dc:date>
+      <dc:date>2021-07-26T01:00:28Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/397</identifier> 
+   <datestamp>2015-07-29T23:32:10Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/397</dc:identifier>
+      <dc:title>Pseudorandom Functions and Permutations Provably Secure Against Related-Key Attacks</dc:title> 
+      <dc:creator>Mihir Bellare</dc:creator>
+      <dc:creator>David Cash</dc:creator>
+      
+      <dc:subject>Secret-key cryptography</dc:subject>
+      <dc:description>This paper fills an important foundational gap with the first proofs, under standard assumptions and in the standard model, of the existence of pseudorandom functions (PRFs) and pseudorandom permutations (PRPs) resisting rich and relevant forms of related-key attacks (RKA). An RKA allows the adversary to query the function not only under the target key but under other keys derived from it in adversary-specified ways. Based on the Naor-Reingold PRF we obtain an RKA-PRF whose keyspace is a group and that is proven, under DDH, to resist attacks in which the key may be operated on by arbitrary adversary-specified group elements. Previous work was able only to provide schemes in idealized models (ideal cipher, random oracle), under new, non-standard assumptions, or for limited classes of attacks. The reason was technical difficulties that we resolve via a new approach and framework that, in addition to the above, yields other RKA-PRFs including a DLIN-based one derived from the Lewko-Waters PRF.  Over the last 15 years cryptanalysts and blockcipher designers have routinely and consistently targeted RKA-security; it is visibly important for abuse-resistant cryptography; and it helps protect against fault-injection sidechannel attacks.  Yet ours are the first significant proofs of existence of secure constructs. We warn that our constructs are proofs-of-concept in the foundational style and not practical.</dc:description> 
+      <dc:date>2010-07-15T02:20:21Z</dc:date>
+      <dc:date>2015-07-29T23:32:10Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/374</identifier> 
+   <datestamp>2016-05-04T09:41:35Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/374</dc:identifier>
+      <dc:title>Efficient Generation of Linear Secret Sharing Scheme Matrices from Threshold Access Trees</dc:title> 
+      <dc:creator>Zhen Liu</dc:creator>
+      <dc:creator>Zhenfu Cao</dc:creator>
+      <dc:creator>Duncan S.  Wong</dc:creator>
+      
+      
+      <dc:description>Linear Secret Sharing Scheme (LSSS) matrices are commonly used for implementing monotone access structures in highly expressive Ciphertext-Policy Attribute-Based Encryption (CP-ABE) schemes. However, LSSS matrices are much less intuitive to use when compared with other approaches such as boolean formulas or access trees. To bridge the gap between the usability of an access structure representation method and the implementation technique required in a concrete CP-ABE construction, Lewko and Waters proposed an algorithm which can convert any monotone boolean formulas to LSSS matrices. This algorithm is very useful in practice as a ciphertext policy can now be intuitively expressed using a monotone boolean formula, which has good usability, and the corresponding LSSS for an actual CP-ABE construction can then be generated accordingly using this algorithm. However, in this algorithm, the non-leaf nodes of a monotone boolean formula, when viewed as an access tree, can only be \textsf{AND} or \textsf{OR} gates. For general monotone access structures, for example, in a $(t, n)$-threshold access tree, the threshold gates of the tree have to be converted to \textsf{AND} and \textsf{OR} gates before we can apply the algorithm on this access tree. This results in generating a large LSSS matrix, and entailing a large CP-ABE ciphertext. To address this problem, in this paper, we propose a new algorithm which, in addition to \textsf{AND} and \textsf{OR} gates, can directly support threshold gates, and obtain much smaller LSSS matrices (or the same in the worst case when only \textsf{AND} and \textsf{OR} gates exist). This will particularly be useful for reducing the size of all ciphertexts with policies in the typical $(t, n)$-threshold type. Furthermore, as \textsf{AND} and \textsf{OR} gates are the special cases of the general $(t, n)$-threshold gates, not only an optimization, but also is this new algorithm a generalization of the Lewko-Waters algorithm.</dc:description> 
+      <dc:date>2010-07-02T08:54:23Z</dc:date>
+      <dc:date>2016-05-04T09:41:35Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/301</identifier> 
+   <datestamp>2018-11-29T15:27:49Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/301</dc:identifier>
+      <dc:title>On generalized Feistel networks</dc:title> 
+      <dc:creator>Viet Tung Hoang</dc:creator>
+      <dc:creator>Phillip Rogaway</dc:creator>
+      
+      <dc:subject>Secret-key cryptography</dc:subject>
+      <dc:description>We prove beyond-birthday-bound security for the well-known types of
+generalized Feistel networks, including: (1) unbalanced Feistel networks, where the $n$-bit to $m$-bit round functions may have $n\ne m$;  (2) alternating Feistel networks, where the round functions alternate between contracting  and expanding; (3) type-1, type-2, and type-3 Feistel networks, where $n$-bit to $n$-bit round functions are used to encipher $kn$-bit strings for some $k\ge2$; and (4) numeric variants of any of the above, where one enciphers numbers in some given range rather than strings of some given size. Using a unified analytic framework we show that, in any of these settings, for
+any $\varepsilon&gt;0$, with enough rounds, the subject scheme can tolerate CCA attacks of up to $q\sim N^{1-\varepsilon}$ adversarial queries, where $N$ is the size of the round functions&#39; domain (the size of the larger domain for alternating Feistel). This is asymptotically optimal. Prior analyses for generalized Feistel networks established security to only $q\sim N^{0.5}$ adversarial queries.</dc:description> 
+      <dc:date>2010-05-25T21:04:01Z</dc:date>
+      <dc:date>2018-11-29T15:27:49Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/287</identifier> 
+   <datestamp>2017-02-19T11:38:51Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/287</dc:identifier>
+      <dc:title>Introduction to Mirror Theory: Analysis of Systems of Linear Equalities and Linear Non Equalities for Cryptography</dc:title> 
+      <dc:creator>Jacques Patarin</dc:creator>
+      
+      <dc:subject>Secret-key cryptography</dc:subject>
+      <dc:description>\begin{abstract}
+In this paper we will first study two closely related problems:\\
+1. The problem of distinguishing $f(x\Vert 0)\oplus f(x \Vert 1)$ where $f$ is a random permutation on $n$ bits. This problem was first studied by Bellare and Implagliazzo in~\cite{BI}.\\
+2. The so-called ``Theorem $P_i \oplus P_j$&#39;&#39; of Patarin (cf~\cite{P05}).
+Then, we will see many variants and generalizations of this ``Theorem $P_i \oplus P_j$&#39;&#39;  useful in Cryptography. In fact all these results can be seen as part of the theory that analyzes  the number of solutions of systems of linear equalities and linear non equalities in finite groups. We have nicknamed these analysis ``Mirror Theory&#39;&#39; due to the multiples induction properties that we have in it.
+\end{abstract}</dc:description> 
+      <dc:date>2010-05-17T09:39:14Z</dc:date>
+      <dc:date>2017-02-19T11:38:51Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/266</identifier> 
+   <datestamp>2015-09-23T19:30:37Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/266</dc:identifier>
+      <dc:title>Multiparty Computation for Modulo Reduction without Bit-Decomposition and A Generalization to Bit-Decomposition</dc:title> 
+      <dc:creator>Chao Ning</dc:creator>
+      <dc:creator>Qiuliang Xu</dc:creator>
+      
+      
+      <dc:description>Bit-decomposition, which is proposed by Damgård \emph{et al.}, is a powerful tool for multi-party computation (MPC). Given a sharing of secret $x$, it allows the parties to compute the sharings of the bits of $x$ in constant rounds. With the help of bit-decomposition, constant-rounds protocols for various MPC problems can be constructed. However, bit-decomposition is relatively expensive, so constructing protocols for MPC problems without relying on bit-decomposition is a meaningful work. In multi-party computation, it remains an open problem whether the \emph{modulo reduction problem} can be solved in constant rounds without bit-decomposition.
+
+In this paper, we propose a protocol for (public) modulo reduction without relying on bit-decomposition. This protocol achieves constant round complexity and linear communication complexity. Moreover, we show a generalized bit-decomposition protocol which can, in constant rounds, convert the sharing of secret $x$ into the sharings of the digits of $x$, along with the sharings of the bits of every digit. The digits can be base-\emph{m} for any $m\geq2$. Obviously, when \emph{m} is a power of 2, this generalized protocol is just the original bit-decomposition protocol.</dc:description> 
+      <dc:date>2010-05-11T20:18:50Z</dc:date>
+      <dc:date>2015-09-23T19:30:37Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/264</identifier> 
+   <datestamp>2020-05-10T23:49:23Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/264</dc:identifier>
+      <dc:title>Cryptographic Extraction and Key Derivation: The HKDF Scheme</dc:title> 
+      <dc:creator>Hugo Krawczyk</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>In spite of the central role of key derivation functions (KDF) in applied cryptography, there has been little formal work addressing the design and analysis of general multi-purpose KDFs. In practice, most KDFs (including those widely standardized) follow ad-hoc approaches that treat cryptographic hash functions as perfectly random functions. In this paper we close some gaps between theory and practice by contributing to the study and engineering of KDFs in several ways.  We provide detailed rationale for the design of KDFs based on the extract-then-expand approach; we present the first general and rigorous definition of KDFs and their security which we base on the notion of computational extractors; we specify a concrete fully practical KDF based on the HMAC construction; and we provide an analysis of this construction based on the extraction and pseudorandom properties of HMAC.  The resultant KDF design can support a large variety of KDF applications under suitable assumptions on the underlying hash function; particular attention and effort is devoted to minimizing these assumptions as much as possible for each usage scenario.
+
+Beyond the theoretical interest in modeling KDFs, this work is intended to address two important and timely needs of cryptographic applications: (i) providing a single hash-based KDF design that can be standardized for use in multiple and diverse applications, and (ii) providing a conservative, yet efficient, design that exercises much care in the way it utilizes a cryptographic hash function.
+
+(The HMAC-based scheme presented here, named HKDF, is being standardized by the IETF.)</dc:description> 
+      <dc:date>2010-05-11T06:38:58Z</dc:date>
+      <dc:date>2020-05-10T23:49:23Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/236</identifier> 
+   <datestamp>2015-02-02T16:32:11Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/236</dc:identifier>
+      <dc:title>Accountability: Definition and Relationship to Verifiability</dc:title> 
+      <dc:creator>Ralf Kuesters</dc:creator>
+      <dc:creator>Tomasz Truderung</dc:creator>
+      <dc:creator>Andreas Vogt</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>Many cryptographic tasks and protocols, such as non-repudiation, contract-signing, voting, auction, identity-based encryption, and certain forms of secure multi-party computation, involve the use of (semi-)trusted parties, such as notaries and authorities.
+It is crucial that such parties can be held accountable in case they misbehave as this is a strong incentive for such parties to follow the protocol. Unfortunately, there does not exist a general and convincing definition of accountability that would allow to assess the level of accountability a protocol provides.
+
+In this paper, we therefore propose a new, widely applicable definition of accountability, with interpretations both in symbolic and computational models. Our definition reveals that accountability is closely related to verifiability, for which we also propose a new definition. We prove that verifiability can be interpreted as a restricted form of accountability. Our findings on verifiability are of independent interest.
+
+As a proof of concept, we apply our definitions to the analysis of protocols for three different tasks: contract-signing, voting, and auctions. Our analysis unveils some subtleties and unexpected weaknesses, showing in one case that the protocol is unusable in practice. However, for this protocol we propose a fix to establish a reasonable level of accountability.</dc:description> 
+      <dc:date>2010-04-28T14:00:53Z</dc:date>
+      <dc:date>2015-02-02T16:32:11Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/212</identifier> 
+   <datestamp>2015-02-11T17:42:34Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/212</dc:identifier>
+      <dc:title>Quantum Proofs of Knowledge</dc:title> 
+      <dc:creator>Dominique Unruh</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>We motivate, define and construct quantum proofs of knowledge, that
+is, proofs of knowledge secure against quantum adversaries. Our
+constructions are based on a new quantum rewinding technique that
+allows us to extract witnesses in many classical proofs of
+knowledge. We give criteria under which a classical proof of knowledge
+is a quantum proof of knowledge. Combining our results with Watrous&#39;
+results on quantum zero-knowledge, we show that there are
+zero-knowledge quantum proofs of knowledge for all languages in NP
+(assuming quantum 1-1 one-way functions).</dc:description> 
+      <dc:date>2010-04-19T17:52:44Z</dc:date>
+      <dc:date>2015-02-11T17:42:34Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/199</identifier> 
+   <datestamp>2016-03-20T07:43:31Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/199</dc:identifier>
+      <dc:title>A Framework for Fully-Simulatable $t$-out-of-$n$ Oblivious Transfer</dc:title> 
+      <dc:creator>Bing Zeng</dc:creator>
+      <dc:creator>Christophe Tartary</dc:creator>
+      <dc:creator>Chingfang Hsu</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>Oblivious transfer is a fundamental building block for multiparty computation protocols. In this paper, we present a generally realizable  framework for fully-simulatable $t$-out-of-$n$ oblivious transfer ($\mbox{OT}^{n}_{t}$)  with security against non-adaptive malicious adversaries in the plain mode. Our construction relies on a single cryptographic primitive which is a variant of smooth projective hashing (SPH). A direct consequence of our work is that the existence of protocols for $\mbox{OT}^{n}_{t}$ is reduced to the existence of this SPH variant. Before this paper, the only known reductions provided half-simulatable security and  every known efficient protocol involved at least two distinct cryptographic primitives. We show how to instantiate this new SPH variant under not only the decisional Diffie-Hellman  assumption, the decisional $N$-th residuosity assumption and the decisional quadratic residuosity  assumption as currently existing SPH constructions, but also  the learning with errors problem.   Our framework only needs $4$ communication rounds, which implies that  it is more round-efficient than known protocols holding identical features.</dc:description> 
+      <dc:date>2010-04-16T22:16:06Z</dc:date>
+      <dc:date>2016-03-20T07:43:31Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/145</identifier> 
+   <datestamp>2022-06-15T22:15:40Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/145</dc:identifier>
+      <dc:title>i-Hop Homomorphic Encryption and Rerandomizable Yao Circuits</dc:title> 
+      <dc:creator>Craig Gentry</dc:creator>
+      <dc:creator>Shai Halevi</dc:creator>
+      <dc:creator>Vinod Vaikuntanathan</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>Homomorphic encryption (HE) schemes enable computing functions on encrypted data, by means of a public $\Eval$ procedure that can be applied to ciphertexts. But the evaluated ciphertexts so generated may differ from freshly encrypted ones. This brings up the question of whether one can keep computing on evaluated ciphertexts. An \emph{$i$-hop} homomorphic encryption scheme is one where $\Eval$ can be called on its own output up to $i$~times, while still being able to decrypt the result. A \emph{multi-hop} homomorphic encryption is a scheme which is $i$-hop for all~$i$.  In this work we study $i$-hop and multi-hop schemes in conjunction  with the properties of function-privacy (i.e., $\Eval$&#39;s output hides the function) and compactness (i.e., the output of $\Eval$ is short).  We provide formal definitions and describe several constructions.
+
+First, we observe that &#34;bootstrapping&#34; techniques can be used to convert any (1-hop) homomorphic encryption scheme into an $i$-hop scheme for any~$i$, and the result inherits the function-privacy and/or compactness of the underlying scheme. However, if the underlying scheme is not compact (such as schemes derived from Yao circuits) then the complexity of the resulting $i$-hop scheme can be as high as $k^{O(i)}$.
+
+We then describe a specific DDH-based multi-hop homomorphic encryption scheme that does not suffer from this exponential blowup. Although not compact, this scheme has complexity linear in the size of the composed function, independently of the number of hops. The main technical ingredient in this solution is a \emph{re-randomizable} variant of the Yao circuits.  Namely, given a garbled circuit, anyone can re-garble it in such a way that even the party that generated the original garbled circuit cannot recognize it. This construction may be of independent interest.</dc:description> 
+      <dc:date>2010-03-18T20:51:42Z</dc:date>
+      <dc:date>2022-06-15T22:15:40Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2010/111</identifier> 
+   <datestamp>2015-10-07T20:10:25Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2010/111</dc:identifier>
+      <dc:title>On zero practical significance of “&#34;Key recovery attack on  full GOST block cipher with zero time and memory”&#34;</dc:title> 
+      <dc:creator>Vladimir Rudskoy</dc:creator>
+      
+      
+      <dc:description>In this paper we show that the related key boomerang attack by E. Fleischmann et al. from the paper mentioned in the title does not allow to recover the master key of the GOST block cipher with complexity less than the complexity of the exhaustive search. Next we present modified attacks. Finally we argue that these attacks and the related key approach itself are of extremely limited practical applications and do not represent a fundamental obstacle to practical usage of the block ciphers such as GOST, AES and Kasumi.</dc:description> 
+      <dc:date>2010-03-04T14:09:30Z</dc:date>
+      <dc:date>2015-10-07T20:10:25Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2009/612</identifier> 
+   <datestamp>2020-05-11T01:08:22Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2009/612</dc:identifier>
+      <dc:title>On the Impossibility of Batch Update for Cryptographic Accumulators</dc:title> 
+      <dc:creator>Philippe Camacho</dc:creator>
+      <dc:creator>Alejandro Hevia</dc:creator>
+      
+      
+      <dc:description>A cryptographic accumulator is a scheme where a set of elements is represented by a single short value. This value, along with another value called witness allows to prove membership into the set. In their survey on accumulators [FN02], Fazzio and Nicolisi noted that the Camenisch and Lysyanskaya&#39;s construction[CL02] was such that the time to update a witness after m changes to the accumulated value was proportional to m. They posed the question whether batch update was possible, namely if it was possible to build a cryptographic
+accumulator where the time to update witnesses is independent from the number of changes in the accumulated set.
+Recently, Wang et al. answered positively by giving a construction for an accumulator with batch update in [WWP07, WWP08]. In this work we show that the construction is not secure by exhibiting an attack. Moreover, we prove it cannot be fixed. If the accumulated value has been updated m times, then the time to update a witness must be at least
+(m) in the worst case.</dc:description> 
+      <dc:date>2009-12-14T10:03:15Z</dc:date>
+      <dc:date>2020-05-11T01:08:22Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2009/411</identifier> 
+   <datestamp>2017-12-08T09:56:36Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2009/411</dc:identifier>
+      <dc:title>Improved Garbled Circuit Building Blocks and Applications to Auctions and Computing Minima</dc:title> 
+      <dc:creator>Vladimir Kolesnikov</dc:creator>
+      <dc:creator>Ahmad-Reza Sadeghi</dc:creator>
+      <dc:creator>Thomas Schneider</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>We consider generic Garbled Circuit (GC)-based techniques for Secure Function Evaluation (SFE) in the semi-honest model.
+
+We describe efficient GC constructions for addition, subtraction, multiplication, and comparison functions. Our circuits for subtraction and comparison are approximately two times smaller (in terms of garbled tables) than previous constructions. This implies corresponding computation and communication improvements in SFE of functions using our efficient building blocks.  The techniques rely on recently proposed ``free XOR&#39;&#39; GC technique.
+
+Further, we present concrete and detailed improved GC protocols
+for the problem of secure integer comparison, and related
+problems of auctions, minimum selection, and minimal distance.
+Performance improvement comes both from building on
+our efficient basic blocks and several problem-specific GC optimizations.
+We provide precise cost evaluation of our constructions, which serves as a
+baseline for future protocols.</dc:description> 
+      <dc:date>2009-09-01T06:53:52Z</dc:date>
+      <dc:date>2017-12-08T09:56:36Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2009/390</identifier> 
+   <datestamp>2026-04-19T12:54:16Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2009/390</dc:identifier>
+      <dc:title>Short Pairing-based Non-interactive Zero-Knowledge Arguments</dc:title> 
+      <dc:creator>Jens Groth</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>We construct non-interactive zero-knowledge arguments for circuit satisfiability with perfect completeness, perfect zero knowledge and computational soundness. The non-interactive zero-knowledge arguments have sublinear size and very efficient public verification. Their size can even be reduced to a constant number of group elements if we allow the common reference string to be large. Our constructions rely on groups with pairings, and security is based on two new cryptographic assumptions; we do not use the Fiat-Shamir heuristic or random oracles.</dc:description> 
+      <dc:date>2009-08-15T02:30:48Z</dc:date>
+      <dc:date>2026-04-19T12:54:16Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header status="deleted">
+   <identifier>oai:eprint.iacr.org:2009/381</identifier> 
+   <datestamp>2021-02-07T14:34:54Z</datestamp>
+ </header>
+ 
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2009/358</identifier> 
+   <datestamp>2015-09-08T01:21:55Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2009/358</dc:identifier>
+      <dc:title>MAC Precomputation with Applications to Secure Memory</dc:title> 
+      <dc:creator>Juan A.  Garay</dc:creator>
+      <dc:creator>Vladimir Kolesnikov</dc:creator>
+      <dc:creator>Rae McLellan</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>We present ShMAC (Shallow MAC), a fixed input length message authentication code that performs most of the computation prior to the availability of the message. Specifically, ShMAC&#39;s message-dependent computation is much faster and smaller in hardware than the evaluation of a pseudorandom permutation (PRP), and can be implemented by a small shallow circuit, while its precomputation consists of one PRP evaluation. A main building block for ShMAC is the notion of strong differential uniformity (SDU), which we introduce, and which may be of independent interest. We present an efficient SDU construction built from previously considered differentially uniform functions.
+
+Our motivating application is a system architecture where a hardware-secured processor uses memory controlled by an adversary. We present in technical detail a novel, more efficient approach to encrypting and authenticating memory and discuss the associated trade-offs, while paying special attention to minimizing hardware costs and the reduction of DRAM latency.</dc:description> 
+      <dc:date>2009-07-21T20:40:39Z</dc:date>
+      <dc:date>2015-09-08T01:21:55Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2009/314</identifier> 
+   <datestamp>2023-04-11T06:33:00Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2009/314</dc:identifier>
+      <dc:title>Secure Two-Party Computation is Practical</dc:title> 
+      <dc:creator>B.  Pinkas</dc:creator>
+      <dc:creator>T.  Schneider</dc:creator>
+      <dc:creator>N. P.  Smart</dc:creator>
+      <dc:creator>S.  Williams</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>Secure multi-party computation has been considered by the cryptographic community for a number of years. Until recently it has been a purely theoretical area, with few implementations with which to test various ideas. This has led to a number of optimisations being proposed which are quite restricted in their application. In this paper we describe an implementation of the two-party case, using Yao’s garbled circuits, and present various algorithmic protocol improvements. These optimisations are analysed both theoretically and empirically, using experiments of various adversarial situations. Our experimental data is provided for reasonably large circuits, including one which performs an AES encryption, a problem which we discuss in the context of various possible applications.</dc:description> 
+      <dc:date>2009-07-01T10:01:37Z</dc:date>
+      <dc:date>2023-04-11T06:33:00Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2009/249</identifier> 
+   <datestamp>2018-02-23T16:08:20Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2009/249</dc:identifier>
+      <dc:title>Symbolic Encryption with Pseudorandom Keys</dc:title> 
+      <dc:creator>Daniele Micciancio</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>We give an efficient decision procedure that, on input two (acyclic)
+cryptographic expressions making arbitrary use of an encryption scheme
+and a (length doubling) pseudorandom generator, determines (in polynomial time) if the two expressions produce computationally indistinguishable distributions for any pseudorandom generator and encryption scheme satisfying the standard security notions of pseudorandomness and indistinguishability under chosen plaintext attack.
+The procedure works by mapping each expression to a symbolic pattern that captures, in a fully abstract way, the information revealed by the expression to a computationally bounded observer. We then prove that if any two (possibly cyclic) expressions are mapped to the same
+pattern, then the associated distributions are indistinguishable.
+At the same time, if the expressions are mapped to different symbolic
+patterns and do not contain encryption cycles, there are secure
+pseudorandom generators and encryption schemes for which the two
+distributions can be distinguished with overwhelming advantage.</dc:description> 
+      <dc:date>2009-05-30T16:07:22Z</dc:date>
+      <dc:date>2018-02-23T16:08:20Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2009/214</identifier> 
+   <datestamp>2015-01-04T08:08:19Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2009/214</dc:identifier>
+      <dc:title>An Optimally Fair Coin Toss</dc:title> 
+      <dc:creator>Tal Moran</dc:creator>
+      <dc:creator>Moni Naor</dc:creator>
+      <dc:creator>Gil Segev</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>We address one of the foundational problems in cryptography: the bias of coin-flipping protocols. Coin-flipping protocols allow mutually distrustful parties to generate a common unbiased random bit, guaranteeing that even if one of the parties is malicious, it cannot significantly bias the output of the honest party. A classical result by Cleve [STOC &#39;86] showed that for any two-party $r$-round coin-flipping protocol there exists an efficient adversary that can bias the output of the honest party by $\Omega(1/r)$. However, the best previously known protocol only guarantees $O(1/\sqrt{r})$ bias, and the question of whether Cleve&#39;s bound is tight has remained open for more than twenty years.
+
+In this paper we establish the optimal trade-off between the round complexity and the bias of two-party coin-flipping protocols. Under standard assumptions (the existence of oblivious transfer), we show that Cleve&#39;s lower bound is tight: we construct an $r$-round protocol with bias $O(1/r)$.</dc:description> 
+      <dc:date>2009-05-26T03:56:26Z</dc:date>
+      <dc:date>2015-01-04T08:08:19Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2009/209</identifier> 
+   <datestamp>2015-12-04T02:41:25Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2009/209</dc:identifier>
+      <dc:title>On Directed Transitive Signature</dc:title> 
+      <dc:creator>Jia Xu</dc:creator>
+      <dc:creator>Ee-Chien Chang</dc:creator>
+      <dc:creator>Jianying Zhou</dc:creator>
+      
+      <dc:subject>Public-key cryptography</dc:subject>
+      <dc:description>In early 2000&#39;s,  Rivest~\cite{CambridgeTalk-Rivest,TSS-Micali} and Micali~\cite{TSS-Micali}  introduced the notion of \emph{transitive signature}, which allows a third party to generate a valid signature for a composed edge $(v_i, v_k)$, from the signatures for two edges $(v_i, v_j)$ and $(v_j, v_k)$, and using the public key only. Since then, a number of works, including \cite{TSS-Micali,transig-fac-rsa-Bellare,hohenberger-masters,TSS-BilinearGroup-Shahandashti,transig-Bellare}, have been devoted on transitive signatures. Most of them address the undirected transitive signature problem, and the directed transitive signature  is still an open problem. S.~Hohenberger~\cite{hohenberger-masters} even showed that a directed transitive signature  implies a complex mathmatical  group, whose existence is still unkown. Recently, a few directed transitive signature schemes~\cite{DirectedTSS-Yi,dtts-Neven} on directed trees are proposed. The drawbacks of these schemes include: the size of composed signature  increases linearly with the number of recursive applications of composition and the creating history of composed edge is not hidden properly.
+This paper presents {\DTTS}---a \emph{Directed}-Tree-Transitive Signature scheme, to address these issues.
+Like previous works~\cite{DirectedTSS-Yi,dtts-Neven}, {\DTTS} is designed only for directed trees, however, it
+features with constant (composed) signature size and privacy  preserving property.
+%oblivious composition history
+G.~Neven~\cite{dtts-Neven} pointed out constant signature size is an essential requirement of the original directed transitive signature problem raised by Rivest and Micali. In this sense, our scheme {\DTTS} is the \emph{first} transitive signature scheme on a directed tree. We also prove that {\DTTS} is transitively unforgeable under adaptive chosen message attack in the standard model.</dc:description> 
+      <dc:date>2009-05-26T03:48:58Z</dc:date>
+      <dc:date>2015-12-04T02:41:25Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2008/464</identifier> 
+   <datestamp>2021-02-16T20:45:38Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2008/464</dc:identifier>
+      <dc:title>Vortex: A New Family of One Way Hash Functions based on Rijndael Rounds and Carry-less Multiplication</dc:title> 
+      <dc:creator>Michael Kounavis</dc:creator>
+      <dc:creator>Shay Gueron</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>We present Vortex a new family of one way hash functions that can produce message digests of 224, 256, 384 and 512 bits. The main idea behind the design of these hash functions is that we use well known algorithms that can support very fast diffusion in a small number of steps. We also balance the cryptographic strength that comes from iterating block cipher rounds with SBox substitution and diffusion (like Whirlpool) against the need to have a lightweight implementation with as small number of rounds as possible. We use a variable number of Rijndael rounds with a stronger key schedule. Our goal is not to protect a secret symmetric key but to support perfect mixing of the bits of the input into the hash value. Rijndael rounds are followed by our variant of Galois Field multiplication. This achieves cross-mixing between 128-bit or 256-bit sets. Our hash function uses the Enveloped Merkle-Damgard construction to support properties such as collision resistance, first and second pre-image resistance, pseudorandom oracle preservation and pseudorandom function preservation. We provide analytical results that demonstrate that the number of queries required for finding a collision with probability greater or equal to 0.5 in an ideal block cipher approximation of Vortex 256 is at least 1.18x2^122.55 if the attacker uses randomly selected message words. We also provide experimental results that indicate that the compression function of Vortex is not inferior to that of the SHA family regarding its capability to preserve the pseudorandom oracle property. We list a number of well known attacks and discuss how the Vortex design addresses them. The main strength of the Vortex design is that this hash function can demonstrate an expected performance of 2.2-2.5 cycles per byte in future processors with instruction set support for Rijndael rounds and carry-less multiplication. We provide arguments why we believe this is a trend in the industry. We also discuss how optimized assembly code can be written that demonstrates such performance.</dc:description> 
+      <dc:date>2008-11-10T13:55:30Z</dc:date>
+      <dc:date>2021-02-16T20:45:38Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2008/440</identifier> 
+   <datestamp>2016-12-24T01:15:18Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2008/440</dc:identifier>
+      <dc:title>Robust Encryption</dc:title> 
+      <dc:creator>Michel Abdalla</dc:creator>
+      <dc:creator>Mihir Bellare</dc:creator>
+      <dc:creator>Gregory Neven</dc:creator>
+      
+      
+      <dc:description>We provide a provable-security treatment of ``robust&#39;&#39;
+encryption. Robustness means it is hard to produce a ciphertext that
+is valid for two different users.  Robustness makes explicit a
+property that has been implicitly assumed in the past. We argue that
+it is an essential conjunct of anonymous encryption. We show that
+natural anonymity-preserving ways to achieve it, such as adding
+recipient identification information before encrypting, fail.  We
+provide transforms that do achieve it, efficiently and provably. We
+assess the robustness of specific encryption schemes in the
+literature, providing simple patches for some that lack the property.
+We discuss applications including
+PEKS (Public-key Encryption with Keyword Search) and auctions.
+Overall our work enables safer and simpler
+use of encryption.</dc:description> 
+      <dc:date>2008-10-20T19:17:19Z</dc:date>
+      <dc:date>2016-12-24T01:15:18Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header status="deleted">
+   <identifier>oai:eprint.iacr.org:2008/144</identifier> 
+   <datestamp>2018-07-18T16:12:27Z</datestamp>
+ </header>
+ 
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2008/033</identifier> 
+   <datestamp>2019-03-31T00:10:45Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2008/033</dc:identifier>
+      <dc:title>Lower Bounds on Signatures From Symmetric Primitives</dc:title> 
+      <dc:creator>Boaz Barak</dc:creator>
+      <dc:creator>Mohammad Mahmoody</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>We show that every construction of one-time signature schemes from a random oracle achieves black-box security at most
+$2^{(1+o(1))q}$, where $q$ is the total number of oracle queries asked by the key generation, signing, and verification
+algorithms.  That is, any such scheme can be broken with probability close to $1$ by a (computationally unbounded)
+adversary making $2^{(1+o(1))q}$ queries to the oracle. This is tight up to a constant factor in the number of queries, since a
+simple modification of Lamport&#39;s one-time signatures (Lamport&#39;79) achieves $2^{(0.812-o(1))q}$ black-box security using $q$ queries to the oracle.
+
+Our result extends (with a loss of a constant factor in the number of queries) also to the random permutation and ideal-cipher oracles. Since the symmetric primitives (e.g. block ciphers, hash functions, and message authentication codes) can be constructed by a constant number of queries to the mentioned oracles, as corollary we get lower bounds on the efficiency of
+signature schemes from symmetric primitives when the construction is black-box. This can be taken as evidence of an inherent efficiency gap between signature schemes and symmetric primitives.</dc:description> 
+      <dc:date>2008-01-28T15:24:33Z</dc:date>
+      <dc:date>2019-03-31T00:10:45Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2008/032</identifier> 
+   <datestamp>2016-06-15T18:49:49Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2008/032</dc:identifier>
+      <dc:title>Merkle&#39;s Key Agreement Protocol is Optimal: An $O(n^2)$ Attack on any Key Agreement from Random Oracles</dc:title> 
+      <dc:creator>Boaz Barak</dc:creator>
+      <dc:creator>Mohammad Mahmoody</dc:creator>
+      
+      
+      <dc:description>We prove that every key agreement protocol in the random oracle model in which the honest users make at most $n$ queries to the oracle can be broken by an adversary who makes $O(n^2)$ queries to the oracle. This improves on the previous $\Omega(n^6)$ query attack given by Impagliazzo and Rudich (STOC &#39;89) and resolves an open question posed by
+them.
+
+Our bound is optimal up to a constant factor since Merkle  proposed a key agreement protocol in 1974 that can be easily implemented with $n$ queries to a random oracle and cannot be broken by any adversary who asks $o(n^2)$ queries.</dc:description> 
+      <dc:date>2008-01-28T15:22:04Z</dc:date>
+      <dc:date>2016-06-15T18:49:49Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2008/010</identifier> 
+   <datestamp>2016-02-22T20:42:51Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2008/010</dc:identifier>
+      <dc:title>A Proof of Security in $O(2^n)$ for the Xor of Two Random Permutations\\ -- Proof with the ``$H_{\sigma}$ technique&#39;&#39;--</dc:title> 
+      <dc:creator>Jacques Patarin</dc:creator>
+      
+      
+      <dc:description>Xoring two permutations is a very simple way to construct pseudorandom functions from pseudorandom permutations. The aim of this paper is to get precise security results for this construction. Since such construction has many applications in cryptography (see \cite{BI,BKrR,HWKS,SL} for example), this problem is interesting both from a theoretical and from a practical point of view. In \cite{SL}, it was proved that Xoring two random permutations gives a secure pseudorandom function if $m \ll 2^{\frac {2n}{3}}$. By ``secure&#39;&#39; we mean here that the scheme will resist all adaptive chosen plaintext attacks limited to $m$ queries (even with unlimited computing power). More generally in \cite{SL} it is also proved that with $k$ Xor, instead of 2, we have security when $m \ll 2^{\frac {kn}{k+1}}$. In this paper we will prove that for $k=2$, we have in fact already security when $m \ll O(2^n)$. Therefore we will obtain a proof of a similar result claimed in \cite{BI} (security when $m\ll O(2^n /n^{2/3})$). Moreover our proof is very different from the proof strategy suggested in \cite{BI} (we do not use Azuma inequality and Chernoff bounds for example, but we will use the ``$H_{\sigma}$ technique&#39;&#39; as we will explain), and we will get precise and explicit $O$ functions. Another interesting point of our proof is that we will show that this (cryptographic) problem of security is directly related to a very simple to describe and purely combinatorial problem.</dc:description> 
+      <dc:date>2008-01-07T16:50:09Z</dc:date>
+      <dc:date>2016-02-22T20:42:51Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2007/348</identifier> 
+   <datestamp>2019-01-23T16:30:37Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2007/348</dc:identifier>
+      <dc:title>A Framework for Efficient and Composable Oblivious Transfer</dc:title> 
+      <dc:creator>Chris Peikert</dc:creator>
+      <dc:creator>Vinod Vaikuntanathan</dc:creator>
+      <dc:creator>Brent Waters</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>We propose a simple and general framework for constructing oblivious
+transfer (OT) protocols that are \emph{efficient}, \emph{universally
+composable}, and \emph{generally realizable} from a variety of
+standard number-theoretic assumptions, including the decisional
+Diffie-Hellman assumption, the quadratic residuosity assumption, and
+\emph{worst-case} lattice assumptions.
+
+Our OT protocols are round-optimal (one message each way), quite
+efficient in computation and communication, and can use a single
+common string for an unbounded number of executions.  Furthermore, the
+protocols can provide \emph{statistical} security to either the sender
+or receiver, simply by changing the distribution of the common string.
+For certain instantiations of the protocol, even a common
+\emph{random} string suffices.
+
+Our key technical contribution is a simple abstraction that we call a
+\emph{dual-mode} cryptosystem.  We implement dual-mode cryptosystems
+by taking a unified view of several cryptosystems that have what we
+call ``messy&#39;&#39; public keys, whose defining property is that a
+ciphertext encrypted under such a key carries \emph{no information}
+(statistically) about the encrypted message.
+
+As a contribution of independent interest, we also provide a multi-bit
+version of Regev&#39;s lattice-based cryptosystem (STOC 2005) whose time
+and space efficiency are improved by a linear factor in the security
+parameter $n$.  The amortized encryption and decryption time is only
+$\tilde{O}(n)$ bit operations per message bit, and the ciphertext
+expansion can be made as small as a constant; the public key size and
+underlying lattice assumption remain essentially the same.</dc:description> 
+      <dc:date>2007-09-06T21:20:45Z</dc:date>
+      <dc:date>2019-01-23T16:30:37Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2007/178</identifier> 
+   <datestamp>2024-11-05T17:12:19Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2007/178</dc:identifier>
+      <dc:title>Utility Sampling for Trust Metrics in PKI</dc:title> 
+      <dc:creator>Dakshi Agrawal</dc:creator>
+      <dc:creator>Charanjit Jutla</dc:creator>
+      
+      
+      <dc:description>We propose a new trust metric for a network of public key certificates, e.g. as in PKI, which allows a user to buy insurance at a fair price on the possibility of failure of the certifications provided while transacting with an arbitrary party in the network.
+Our metric builds on a metric and model of insurance provided by Reiter and Stubblebine~\cite{RS}, while addressing various limitations and drawbacks of the latter. It conserves all the beneficial properties of the latter over other schemes, including protecting the user from unintentional or malicious dependencies in the network of certifications. Our metric is built on top of a simple
+and intuitive model of trust and risk based on ``utility sampling&#39;&#39;, which maybe of interest for non-monetary applications as well.</dc:description> 
+      <dc:date>2007-05-20T12:59:10Z</dc:date>
+      <dc:date>2024-11-05T17:12:19Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2007/155</identifier> 
+   <datestamp>2016-04-11T06:50:33Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2007/155</dc:identifier>
+      <dc:title>Efficient Non-interactive Proof Systems for Bilinear Groups</dc:title> 
+      <dc:creator>Jens Groth</dc:creator>
+      <dc:creator>Amit Sahai</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>Non-interactive zero-knowledge proofs and non-interactive witness-indistinguishable proofs have played a significant role in the theory of cryptography. However, lack of efficiency has prevented them from being used in practice. One of the roots of this inefficiency is that non-interactive zero-knowledge proofs have been constructed for general NP-complete languages such as Circuit Satisfiability, causing an expensive blowup in the size of the statement when reducing it to a circuit. The contribution of this paper is a general methodology for constructing very simple and efficient non-interactive zero-knowledge proofs and non-interactive witness-indistinguishable proofs that work directly for groups with a bilinear map, without needing a reduction to Circuit Satisfiability.
+
+Groups with bilinear maps have enjoyed tremendous success in the field of cryptography in recent years and have been used to construct a plethora of protocols. This paper provides non-interactive witness-indistinguishable proofs and non-interactive zero-knowledge proofs that can be used in connection with these protocols.  Our goal is to spread the use of non-interactive cryptographic proofs from mainly theoretical purposes to the large class of practical cryptographic protocols based on bilinear groups.</dc:description> 
+      <dc:date>2007-05-07T20:52:04Z</dc:date>
+      <dc:date>2016-04-11T06:50:33Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2007/128</identifier> 
+   <datestamp>2017-06-06T07:23:01Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2007/128</dc:identifier>
+      <dc:title>Computationally Sound Mechanized Proofs of Correspondence Assertions</dc:title> 
+      <dc:creator>Bruno Blanchet</dc:creator>
+      
+      <dc:subject>Cryptographic protocols</dc:subject>
+      <dc:description>We present a new mechanized prover for showing correspondence
+assertions for cryptographic protocols in the computational model.
+Correspondence assertions are useful in particular for establishing
+authentication.
+Our technique produces proofs by sequences of games, as standard in
+cryptography.  These proofs are valid for a number of sessions
+polynomial in the security parameter, in the presence of an active
+adversary.  Our technique can handle a wide variety of cryptographic
+primitives, including shared- and public-key encryption, signatures,
+message authentication codes, and hash functions.  It has been
+implemented in the tool CryptoVerif and successfully tested on
+examples from the literature.</dc:description> 
+      <dc:date>2007-04-04T09:55:42Z</dc:date>
+      <dc:date>2017-06-06T07:23:01Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2007/109</identifier> 
+   <datestamp>2015-02-27T03:53:15Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2007/109</dc:identifier>
+      <dc:title>How to Enrich the Message Space of a Cipher</dc:title> 
+      <dc:creator>Thomas Ristenpart</dc:creator>
+      <dc:creator>Phillip Rogaway</dc:creator>
+      
+      <dc:subject>Secret-key cryptography</dc:subject>
+      <dc:description>Given (deterministic) ciphers $\calE$ and~$E$ that can encipher messages of $\el$ and $n$ bits, respectively, we construct a cipher~$\calE^*=XLS[\calE,E]$ that can encipher messages of $\el+s$ bits for any $s&lt;n$. Enciphering such a string will take one call to~$\calE$ and two calls to~$E$. We prove that~$\calE^*$ is a strong pseudorandom permutation as long as~$\calE$ and~$E$ are. Our construction works even in the tweakable and VIL (variable-input-length) settings. It makes use of a multipermutation (a pair of orthogonal Latin squares), a combinatorial object not previously used to get a provable-security result.</dc:description> 
+      <dc:date>2007-03-26T07:21:55Z</dc:date>
+      <dc:date>2015-02-27T03:53:15Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2006/214</identifier> 
+   <datestamp>2018-03-01T14:03:35Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2006/214</dc:identifier>
+      <dc:title>Password-Authenticated Group Key Establishment from Smooth Projective Hash Functions</dc:title> 
+      <dc:creator>Jens-Matthias Bohli</dc:creator>
+      <dc:creator>Maria Isabel Gonzalez Vasco</dc:creator>
+      <dc:creator>Rainer Steinwandt</dc:creator>
+      
+      
+      <dc:description>Password-authenticated key exchange (PAKE) protocols allow users sharing a password to agree upon a high entropy secret. In this paper, a provably secure password-authenticated pro-
+tocol for group key establishment in the common reference string (CRS) model is presented. Our protocol is quite efficient, as regardless of the number of involved participants it can be imple-
+mented with only three communication rounds. We use a (by now classical) trick of Burmester and Desmedt for deriving group key exchange protocols using a two-party construction as main building block. In our case, the two party PAKE used as a base is a one-round protocol by  Katz and Vaikuntanatan, which in turn builds upon a special kind of smooth projective hash functions (KV-SPHFs). As evidenced by Benhamouda et al., KV-SPHFs can be instantiated on Cramer-Shoup ciphertexts, thus yielding very efficient (and pairing free) constructions.</dc:description> 
+      <dc:date>2006-06-28T21:42:49Z</dc:date>
+      <dc:date>2018-03-01T14:03:35Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2006/069</identifier> 
+   <datestamp>2020-12-03T15:12:03Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2006/069</dc:identifier>
+      <dc:title>Automated Security Proofs with Sequences of Games</dc:title> 
+      <dc:creator>Bruno Blanchet</dc:creator>
+      <dc:creator>David Pointcheval</dc:creator>
+      
+      
+      <dc:description>This paper presents the first automatic technique for proving not only
+protocols but also primitives in the exact security computational
+model.  Automatic proofs of cryptographic protocols were up to now
+reserved to the Dolev-Yao model, which however makes quite strong
+assumptions on the primitives.  On the other hand, with the proofs by
+reductions, in the complexity theoretic framework, more subtle
+security assumptions can be considered, but security analyses are
+manual. A process calculus is thus defined in order to take into
+account the probabilistic semantics of the computational model. It is
+already rich enough to describe all the usual security notions of both
+symmetric and asymmetric cryptography, as well as the basic
+computational assumptions. As an example, we illustrate the use of the
+new tool with the proof of a quite famous asymmetric primitive:
+unforgeability under chosen-message attacks (UF-CMA) of the
+Full-Domain Hash signature scheme under the (trapdoor)-one-wayness of
+some permutations.</dc:description> 
+      <dc:date>2006-02-23T22:43:12Z</dc:date>
+      <dc:date>2020-12-03T15:12:03Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2005/350</identifier> 
+   <datestamp>2026-06-12T12:30:38Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2005/350</dc:identifier>
+      <dc:title>Is SHA-1 conceptually sound?</dc:title> 
+      <dc:creator>Charanjit S.  Jutla</dc:creator>
+      <dc:creator>Anindya C.  Patthak</dc:creator>
+      
+      
+      <dc:description>We argue that if the message expansion code of SHA-1 is replaced
+by a linear code with a better minimum distance, then the resulting
+hash function is collision resistant. To support this argument,
+we characterize the disturbance vectors which are used to build
+local collision attacks as a linear code. This linear code is the xor-sum of two codes, the message expansion code  and a linear code representing the underlying block cipher in SHA-1.
+
+We also show that the  following constraint satisfaction problem is
+NP-hard. The constraints are restricted to being XOR constraints,
+or Majority constraints on at most three variables each. The
+instances are further restricted by requiring that the constraints
+can be listed in a sequence C_1, C_2,...,C_m, such that for
+every constraint C_i, two of the variables in it occur only in
+constraints C_j, with |j-i|&lt; 48. This problem is similar to the
+problem modeling the one-way function property of SHA-1.</dc:description> 
+      <dc:date>2005-10-05T15:52:05Z</dc:date>
+      <dc:date>2026-06-12T12:30:38Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2003/010</identifier> 
+   <datestamp>2025-08-19T10:15:42Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2003/010</dc:identifier>
+      <dc:title>Differential Fault Analysis on A.E.S.</dc:title> 
+      <dc:creator>O.  Vivolo</dc:creator>
+      <dc:creator>P.  Dusart</dc:creator>
+      <dc:creator>G.  Letourneux</dc:creator>
+      
+      <dc:subject>Secret-key cryptography</dc:subject>
+      <dc:description>This paper investigates Differential Fault Analysis (DFA) on the Advanced Encryption Standard (AES). Following the Bellcore fault model [2], we assume the injection of a single-byte error during the final rounds of encryption. 
+
+We show how such faults propagate through AES transformations and demonstrate that the last round key can be derived with only a small number of faulty ciphertexts. From this information, the original cipher key can be eﬀiciently reconstructed. Numerical simulations confirm the practicality of the attack, requiring fewer than ten faulty outputs to recover a complete subkey. Our results highlight the vulnerability of AES implementations in tamper-resistant devices, such as smart cards, when exposed to fault injections. 
+
+These findings emphasize the importance of incorporating robust error-detection and fault-resilient countermeasures in secure hardware.</dc:description> 
+      <dc:date>2003-01-20T19:23:59Z</dc:date>
+      <dc:date>2025-08-19T10:15:42Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2002/080</identifier> 
+   <datestamp>2018-04-30T22:30:37Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2002/080</dc:identifier>
+      <dc:title>Applications of Multilinear Forms to Cryptography</dc:title> 
+      <dc:creator>Dan Boneh</dc:creator>
+      <dc:creator>Alice Silverberg</dc:creator>
+      
+      
+      <dc:description>We study the problem of finding efficiently computable non-degenerate multilinear maps from $G_1^n$ to $G_2$, where $G_1$ and $G_2$ are groups of the same prime order, and where computing discrete logarithms in $G_1$ is hard.  We present several applications to cryptography, explore directions for building such maps, and give some reasons to believe that finding examples with $n&gt;2$ may be difficult.</dc:description> 
+      <dc:date>2002-06-24T17:47:45Z</dc:date>
+      <dc:date>2018-04-30T22:30:37Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2000/067</identifier> 
+   <datestamp>2020-02-12T02:10:48Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2000/067</dc:identifier>
+      <dc:title>Universally Composable Security: A New Paradigm for Cryptographic Protocols</dc:title> 
+      <dc:creator>Ran Canetti</dc:creator>
+      
+      <dc:subject>Foundations</dc:subject>
+      <dc:description>We present a general framework for representing cryptographic protocols and analyzing their security. The framework
+allows specifying the security requirements of practically any
+cryptographic task in a unified and systematic way.
+Furthermore, in this framework the security of protocols
+is maintained under a general composition operation, called
+universal composition.
+
+The proposed framework with its security-preserving composition property allow for modular design and analysis of complex cryptographic protocols from relatively simple building blocks.
+Moreover, within this framework, protocols are guaranteed to maintain their security within any context, even in the presence of an unbounded number of arbitrary protocol instances that run concurrently in an adversarially controlled manner.
+This is a useful guarantee, that allows arguing about the security of
+cryptographic protocols in complex and unpredictable environments such
+as modern communication networks.</dc:description> 
+      <dc:date>2000-12-23T19:15:09Z</dc:date>
+      <dc:date>2020-02-12T02:10:48Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+<record> 
+ <header>
+   <identifier>oai:eprint.iacr.org:2000/039</identifier> 
+   <datestamp>2018-04-08T14:29:09Z</datestamp>
+ </header>
+ 
+ <metadata>
+    <oai_dc:dc 
+        xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+        xmlns:dc="http://purl.org/dc/elements/1.1/" 
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+        xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+                            http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+      <dc:identifier>https://eprint.iacr.org/2000/039</dc:identifier>
+      <dc:title>Encryption Modes with Almost Free Message Integrity</dc:title> 
+      <dc:creator>Charanjit S.  Jutla</dc:creator>
+      
+      <dc:subject>Secret-key cryptography</dc:subject>
+      <dc:description>We define a new mode of operation for block ciphers which in addition to providing confidentiality also ensures message integrity. In contrast, previously for message integrity a separate pass was required to compute a cryptographic message authentication code (MAC). The new mode of operation, called Integrity Aware Parallelizable Mode (IAPM),
+requires a total of m+1 block cipher evaluations on a plain-text of length m blocks. For comparison, the well known CBC (cipher block chaining) encryption mode requires m block cipher evaluations, and  the second pass of computing the CBC-MAC  essentially requires additional m+1 block cipher evaluations. As the name suggests, the new mode is also highly parallelizable.</dc:description> 
+      <dc:date>2000-08-01T17:46:58Z</dc:date>
+      <dc:date>2018-04-08T14:29:09Z</dc:date>
+      <dc:rights>https://creativecommons.org/licenses/by/4.0/</dc:rights>
+      <dc:publisher>International Association for Cryptologic Research (IACR)</dc:publisher>
+      <dc:type>e-print</dc:type>
+      <dc:language>en</dc:language>
+      
+    </oai_dc:dc>
+ </metadata>
+</record>
+
+</ListRecords>
+
+</OAI-PMH>
