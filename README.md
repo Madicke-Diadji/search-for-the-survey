@@ -7,6 +7,9 @@ The full workflow also covers citation snowballing and relevance ranking.
 
 ## Survey run results
 
+- Search log. [Supplementary Table S1](tableS1-search-log.pdf): sources, dates,
+  counts, queries, syntax tests and deviations from the protocol.
+
 - Screening. [Decisions by record](filtre_decisions.csv) and [screening summary](filtre_resume.txt).
 - DBLP collection. [Preprint publication status](statut_preprints.csv), [collected records](dblp_notices.csv), and [titles matching QV](dblp_qv_titres.csv).
 - Citation snowballing. [Candidate links](couplage%20V2/couplage_candidats.csv), [corpus validation](couplage%20V2/validation_corpus.csv), and [citation graph](couplage%20V2/graphe_citations.json).
@@ -275,6 +278,14 @@ checks the union. The check needs `openpyxl`.
     - 11494442 (an issue of July–September 2026, a federated-learning paper)
       was removed.
     None of the 7 is among the 260 candidates (`candidats_260.csv`).
+  - The manuscript reports 74 IEEE Xplore records dated by the year 2026 only,
+    as counted by the original processing script, which was not kept. In
+    `notices_qv.csv`, 64 IEEE Xplore records have the year 2026 and no month in
+    their publication date (or no date), and 11 have a date written in a
+    non-standard form: 10 such as "15 April15, 2026", and EDPPACKT178, whose
+    year is 2026 and whose date reads "12/3/2025". That makes 75 in total; the
+    difference of one record cannot be traced without that script. All of them
+    were kept and screened.
   - All 1,991 records satisfy Vn on title and abstract, except EDPPACKT178,
     exported without an abstract.
 - ScienceDirect: see Section 4. The 474 records of `notices_qv.csv` are those
