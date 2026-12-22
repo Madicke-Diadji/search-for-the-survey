@@ -111,23 +111,27 @@ python sciencedirect/verification_mots_cles_sd.py
 ```
 
 The ScienceDirect queries searched the field "Title, abstract or
-author-specified keywords" (2015–2026). On 29/11/2026, `sd_traite.py` read the
-RIS exports and applied the exact QV check to the title, abstract and author
-keywords (RIS field `KW`) of each record. `build_tri_sd.py` then removed
-duplicates and wrote `registre_sd.csv` (529 records) and `tri_sd.xlsx`.
-`comptes_sd.txt` gives the counts. The 474 ScienceDirect records of
-`notices_qv.csv` are the rows of `registre_sd.csv` marked "à trier" or "date à
-vérifier".
+author-specified keywords" (2015–2026). On 29/11/2026, `sd_traite.py`
+(ScienceDirect processing) read the RIS exports and applied the exact QV check
+to the title, abstract and author keywords (RIS field `KW`) of each record.
+`build_tri_sd.py` (builds the screening workbook) then removed duplicates and
+wrote `registre_sd.csv` (ScienceDirect register, 529 records) and `tri_sd.xlsx`
+(screening workbook). The sheets of `tri_sd.xlsx` are in French; they list the
+records to be screened, the records whose date is to be checked, the duplicates
+removed, and the screening instructions. `comptes_sd.txt` (counts) gives the
+counts; it is in French. The 474 ScienceDirect records of `notices_qv.csv` are
+the rows of `registre_sd.csv` whose `etat` (status) column reads "à trier" (to
+be screened) or "date à vérifier" (date to be checked).
 
 These scripts ran in the environment of Claude on claude.ai, so they contain
 paths of that environment and are provided as they were run. Of the 25 RIS
-files listed in `empreintes_exports_sd.txt`, 22 were recovered with the same
-SHA-256 (`final/`). SD-1_p01, SD-22 and SD-24 were lost. The records of SD-22
-and SD-24 also appear in other files; SD-1_p01 held 43 records found in no
-other file.
+files listed in `empreintes_exports_sd.txt` (SHA-256 hashes of the exports),
+22 were recovered with the same SHA-256 (`final/`). SD-1_p01, SD-22 and SD-24
+were lost. The records of SD-22 and SD-24 also appear in other files; SD-1_p01
+held 43 records found in no other file.
 
-`verification_mots_cles_sd.py` reuses the term lists and functions of
-`sd_traite.py` and changes no input file.
+`verification_mots_cles_sd.py` (keyword check) reuses the term lists and
+functions of `sd_traite.py` and changes no input file.
 
 - It re-runs the check on the 22 files: the terms of all 486 records found
   there are identical to those of `registre_sd.csv`.
@@ -136,9 +140,11 @@ other file.
   the title and abstract.
 - 49 of the 52 satisfy QV once the author keywords of the RIS files are added.
   The other 3 come from SD-1_p01. They satisfy QV with the keywords copied from
-  their article pages on 20/12/2026 (`mots_cles_pages_sd_20261220.tsv`).
-- Outputs: `controle_qv_mots_cles_52.csv` (the 52 records, their keywords and
-  the terms found) and `journal_verification_sd.txt`.
+  their article pages on 20/12/2026 (`mots_cles_pages_sd_20261220.tsv`, author
+  keywords copied from the article pages).
+- Outputs: `controle_qv_mots_cles_52.csv` (QV check with keywords: the 52
+  records, their keywords and the terms found) and `journal_verification_sd.txt`
+  (run log; see `journal_*.txt` in GLOSSARY.md).
 - Some keyword matches are unrelated to the survey topic (for example
   "homomorphic filtering", an image processing technique). The filter then
   handles these records like any other record.
@@ -150,24 +156,27 @@ python make_statut.py candidats_260.csv "fusion + amelioration V2/classement_fus
 python verification_controles.py
 ```
 
-- `candidats_260_statut.csv` adds to each of the 260 candidates its ranking
-  scores and its screening status (Section 2.6.2): the outcome of the rapid
-  reading of titles and abstracts, whether the full text was assessed, the
-  decision and its rationale. 6 publications were assessed and included
-  (Hamster, THEF, Kim and Guyot, Ryffel et al., PAPER, HeFUN), nGraph-HE2 is
-  grouped with nGraph-HE, and 253 were not examined in detail. The rapid
-  reading was not logged, so no preliminary decision is recorded for them;
-  this is not an eligibility exclusion. `make_statut.py` writes the file and
-  checks these counts.
-- `controle_qv_titre_resume.csv` lists the 53 records of `notices_qv.csv` whose
-  title and abstract do not satisfy QV: the 52 ScienceDirect records of
-  Section 4 and one IEEE Xplore record exported without an abstract.
-- `dates_sciencedirect_apres_cutoff.csv` lists the 35 ScienceDirect records
-  whose exported date is the issue date and falls after 31 August 2026. They
-  were kept by the inclusive rule; their online date was not checked one by one.
-- `verification_controles.py` recomputes both lists from the archived files
-  and checks their columns against `filtre_decisions.csv`, the final ranking
-  and `candidats_260.csv`. It changes no file.
+- `candidats_260_statut.csv` (status of the 260 candidates) adds to each of the
+  260 candidates its ranking scores and its screening status (Section 2.6.2):
+  the outcome of the rapid reading of titles and abstracts, whether the full
+  text was assessed, the decision and its rationale. 6 publications were
+  assessed and included (Hamster, THEF, Kim and Guyot, Ryffel et al., PAPER,
+  HeFUN), nGraph-HE2 is grouped with nGraph-HE, and 253 were not examined in
+  detail. The rapid reading was not logged, so no preliminary decision is
+  recorded for them; this is not an eligibility exclusion. `make_statut.py`
+  writes the file and checks these counts.
+- `controle_qv_titre_resume.csv` (QV check on title and abstract) lists the 53
+  records of `notices_qv.csv` whose title and abstract do not satisfy QV: the 52
+  ScienceDirect records of Section 4 and one IEEE Xplore record exported without
+  an abstract.
+- `dates_sciencedirect_apres_cutoff.csv` (ScienceDirect dates after the cut-off)
+  lists the 35 ScienceDirect records whose exported date is the issue date and
+  falls after 31 August 2026. They were kept by the inclusive rule; their online
+  date was not checked one by one.
+- `verification_controles.py` (check of the control lists) recomputes both lists
+  from the archived files and checks their columns against
+  `filtre_decisions.csv`, the final ranking and `candidats_260.csv`. It changes
+  no file.
 
 ## 6. Collection of the four sources (`recherche_vn/`)
 
@@ -176,27 +185,39 @@ python recherche_vn/verification_sources.py
 ```
 
 `notices_qv.csv` (3,495 records) is the union of the four sources of the Vn
-search, after removal of duplicates. `recherche_vn/` holds the files of the
-collection and `verification_sources.py` checks the union. The check needs
-`openpyxl`.
+search, after removal of duplicates. `recherche_vn/` (Vn search) holds the
+files of the collection and `verification_sources.py` (check of the sources)
+checks the union. The check needs `openpyxl`.
 
-- `ecarts.csv`: log of the deviations from the search protocol (27–29/11/2026).
-- `requetes_ieee_sciencedirect.txt` and `vn_requetes_manuelles.py`, which
-  wrote it: queries of the manual sources. According to `ecarts.csv`, its IEEE
-  queries (first version, with wildcards) were replaced; the IEEE queries
-  actually run are stored in `ieee/ieee_qv_20261129.json`. Its ScienceDirect
-  queries SD-1 to SD-24 are those of Section 4.
+- `ecarts.csv` (log of deviations from the search protocol, 27–29/11/2026). The
+  file is in French; each row gives the date, the protocol rule concerned and
+  the reason.
+- `requetes_ieee_sciencedirect.txt` (IEEE Xplore and ScienceDirect queries) and
+  `vn_requetes_manuelles.py` (manual queries), which wrote it: queries of the
+  manual sources. According to `ecarts.csv`, its IEEE queries (first version,
+  with wildcards) were replaced; the IEEE queries actually run are stored in
+  `ieee/ieee_qv_20261129.json`. Its ScienceDirect queries SD-1 to SD-24 are
+  those of Section 4.
 - `arxiv_eprint/`: collection of 28/11/2026, 23:16–23:18 UTC.
-  - `Méthodologie de recherche systématique.py` queried the arXiv API and the
-    ePrint OAI-PMH interface. Its file was saved again after the run (29/11,
-    01:01, Paris time), and `journal.json` does not record its hash.
+  - `Méthodologie de recherche systématique.py` (systematic search
+    methodology) queried the arXiv API and the ePrint OAI-PMH interface. Its
+    file was saved again after the run (29/11, 01:01, Paris time), and
+    `journal.json` does not record its hash.
   - `raw/` holds the 47 raw responses (1,524 arXiv and 21,565 ePrint
-    records). `journal.json` and `journal.txt` give their SHA-256 hashes and
-    the request URLs.
-  - `vn_etape2_traitement.py` (SHA-256 recorded in `etape2/comptes_etape2.txt`)
-    applies the window, the exact Vn check and the arXiv/ePrint deduplication.
-    It writes `etape2/registre.csv`, `etape2/tri_vn.xlsx` and
-    `etape2/comptes_etape2.txt`: 961 arXiv and 375 ePrint records to sort.
+    records). `journal.json` and `journal.txt` (run log) give their SHA-256
+    hashes and the request URLs. `journal.txt` is in French; it gives the
+    collection times, the arXiv query and, for each request, its URL, size,
+    number of records and SHA-256 hash.
+  - `vn_etape2_traitement.py` (step 2 processing; SHA-256 recorded in
+    `etape2/comptes_etape2.txt`) applies the window, the exact Vn check and the
+    arXiv/ePrint deduplication. It writes `etape2/registre.csv` (register: one
+    row per record, with its status and the reason), `etape2/tri_vn.xlsx`
+    (screening workbook) and `etape2/comptes_etape2.txt` (step 2 counts): 961
+    arXiv and 375 ePrint records to sort. `comptes_etape2.txt` is in French; it
+    gives the counts at each filter, the duplicate pairs and the counts per
+    term. The sheets of `tri_vn.xlsx` are in French; they list the records to
+    be screened, the near-duplicate pairs to decide, and the screening
+    instructions.
   - The check re-runs this script on the raw responses: the new
     `registre.csv` is identical, byte for byte, to the archived one.
     `notices_qv.csv` holds these records except ePrint 2018/1056 (HCNN). The
@@ -210,20 +231,28 @@ collection and `verification_sources.py` checks the union. The check needs
     the archive.
   - The script that turned these 1,991 records into the 1,686 IEEE records of
     `notices_qv.csv` was not kept. The check accounts for the 305 other records
-    (`ieee/ieee_hors_notices_qv.csv`): 242 exact duplicates of an arXiv or
-    ePrint record (same normalized title or DOI), 18 near duplicates (title
-    similarity of at least 0.90) and 44 issues dated after 31 August 2026.
-  - Dates: according to the protocol of 29/11/2026, IEEE Xplore records were
+    (`ieee/ieee_hors_notices_qv.csv`, IEEE records not in `notices_qv.csv`): 242
+    exact duplicates of an arXiv or ePrint record (same normalized title or
+    DOI), 18 near duplicates (title similarity of at least 0.90) and 44 issues
+    dated after 31 August 2026.
+  - Dates: the IEEE Xplore interface filters by year only (2015–2026). After
+    collection, according to the search protocol of 29/11/2026, records were
     placed in the window by their publication date, and records dated by the
-    year only were kept. The check lists 7 records that this rule does not
-    explain at first sight. Two (11514511, 11657262) are 2025 conferences and
-    lie within the window. Four (11571796, 11589253, 11626118, 11703571) have a
-    publication date written in a non-standard form ("1 Sept.1, 2026") and were
-    probably read as dated by the year only. One (11494442, July–September
-    2026, a federated-learning paper) was removed. None of the 7 is among the
-    260 candidates.
+    year only were kept. The 44 records whose publication date falls after
+    31 August 2026 were removed, whereas the 35 ScienceDirect records in the
+    same situation were kept (Section 5). The check lists 7 records that this
+    rule does not explain at first sight:
+    - 11514511 and 11657262 are 2025 conferences published in 2026 and lie
+      within the window;
+    - 11571796, 11589253, 11626118 and 11703571 have a publication date
+      written in a non-standard form ("1 Sept.1, 2026", "15 Sept.15, 2026",
+      "1 Dec.1, 2026") and were probably read as dated by the year only, hence
+      kept;
+    - 11494442 (an issue of July–September 2026, a federated-learning paper)
+      was removed.
+    None of the 7 is among the 260 candidates (`candidats_260.csv`).
   - All 1,991 records satisfy Vn on title and abstract, except EDPPACKT178,
     exported without an abstract.
 - ScienceDirect: see Section 4. The 474 records of `notices_qv.csv` are those
   of `sciencedirect/registre_sd.csv`.
-- Output: `journal_verification_sources.txt`.
+- Output: `journal_verification_sources.txt` (run log).
