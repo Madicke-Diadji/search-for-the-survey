@@ -130,6 +130,18 @@ files listed in `empreintes_exports_sd.txt` (SHA-256 hashes of the exports),
 were lost. The records of SD-22 and SD-24 also appear in other files; SD-1_p01
 held 43 records found in no other file.
 
+`journal_exports_sd_chrome.csv` (log of the ScienceDirect exports, made in
+Chrome on 29/11/2026, 12:25–12:33 UTC) gives, for each query and result page,
+the number of results displayed (`nb_affiche`) and the number of records
+selected for export (`notices_selectionnees`). The file is in French. The
+displayed numbers add up to 918, and so do the selected records. The 21
+queries with results produced the 25 RIS files of `empreintes_exports_sd.txt`
+(4 pages for SD-1, 2 for SD-8, 1 for each of the others); SD-19, SD-20 and
+SD-23 returned no results. The remarks note that the first page of SD-1 was
+downloaded four times as identical files, of which one was kept. The click
+times (`horodatage_clic_ms`) were rounded by spreadsheet software, except in
+the first row.
+
 `verification_mots_cles_sd.py` (keyword check) reuses the term lists and
 functions of `sd_traite.py` and changes no input file.
 
@@ -192,6 +204,18 @@ checks the union. The check needs `openpyxl`.
 - `ecarts.csv` (log of deviations from the search protocol, 27–29/11/2026). The
   file is in French; each row gives the date, the protocol rule concerned and
   the reason.
+- `protocole-recherche.md` (search protocol, version of 24/11/2026) and
+  `protocole-recherche-manuelle.md` (protocol of the logged manual search,
+  26/11/2026). Both are in French and are earlier versions. The first one
+  gives the Vn query and its translation for each database, and the common
+  rules: a single day, the window January 2015 – August 2026 (databases that
+  filter by year only are searched over 2015–2026, and later records are then
+  classed as out of window), no other filter. It planned Scopus and the ACM
+  Digital Library and covered ScienceDirect through Scopus. The second one
+  replaced this plan with manual two-term queries. On 27/11/2026, version 2
+  of the protocol added IEEE Xplore and ScienceDirect to arXiv and ePrint
+  (`ecarts.csv`). Version 2 itself was not kept; its rules are known from
+  `ecarts.csv` and from the header of `requetes_ieee_sciencedirect.txt`.
 - `requetes_ieee_sciencedirect.txt` (IEEE Xplore and ScienceDirect queries) and
   `vn_requetes_manuelles.py` (manual queries), which wrote it: queries of the
   manual sources. According to `ecarts.csv`, its IEEE queries (first version,

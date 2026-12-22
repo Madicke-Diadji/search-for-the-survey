@@ -15,3 +15,5 @@ recherche_vn/arxiv_eprint/*.py -text
 # Scripts of the 29/11/2026 ScienceDirect run, kept as they were run.
 sciencedirect/sd_traite.py    -text
 sciencedirect/build_tri_sd.py -text
+# Search protocols of 24 and 26/11/2026, kept as they were written.
+recherche_vn/protocole-*.md   -text
