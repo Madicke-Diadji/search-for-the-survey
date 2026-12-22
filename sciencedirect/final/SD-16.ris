@@ -1,0 +1,530 @@
+TY  - JOUR
+T1  - Images cipher based on convolution with chaotic maps and retrieving using the alternating direction method of multipliers
+AU  - Chiu, Roger
+AU  - Castañeda, Carlos E.
+AU  - Orozco-López, Onofre
+AU  - López-Mancilla, Didier
+AU  - Villafaña-Rauda, Edgar
+JO  - Optics & Laser Technology
+VL  - 167
+SP  - 109680
+PY  - 2023
+DA  - 2023/12/01/
+SN  - 0030-3992
+DO  - https://doi.org/10.1016/j.optlastec.2023.109680
+UR  - https://www.sciencedirect.com/science/article/pii/S003039922300573X
+KW  - Alternating direction method of multipliers
+KW  - Cryptography
+KW  - Chaos
+AB  - Keeping information hidden has been of paramount importance in all civilizations. Cryptography has accompanied humanity for millennia and many encryption methods and models have been proposed. One of the main challenges for information encryption is the encryption method, which implies that the invulnerability of the encryption system is directly related to how this process is conducted. Herein, we propose an encryption model based on a convolution process, and because the convolution lacks a direct inversion process (such as the Fourier transform), restoring encrypted data to its original state is not a simple task. The results of this work show that the proposed model is highly resistant to external attacks, which makes it a good candidate for information encryption applications.
+ER  - 
+
+TY  - JOUR
+T1  - A weighted federated learning framework for privacy-preserving EEG-based diagnosis of major depressive disorder
+AU  - Parvej, Rahat
+AU  - Kamal, A.H.M.
+AU  - Bulbul, Abdullah Al-Mamun
+AU  - Aloteibi, Saad
+AU  - Moni, Mohammad Ali
+JO  - Signal Processing
+VL  - 247
+SP  - 110670
+PY  - 2026
+DA  - 2026/10/01/
+SN  - 0165-1684
+DO  - https://doi.org/10.1016/j.sigpro.2026.110670
+UR  - https://www.sciencedirect.com/science/article/pii/S0165168426001842
+KW  - Major depressive disorder
+KW  - Depression
+KW  - Electroencephalography
+KW  - Brainwaves
+KW  - Federated learning
+KW  - Privacy-preserving
+AB  - The high prevalence of Major Depressive Disorder (MDD) underscores the need for innovative diagnostic methods that are both accurate and respectful of patient privacy. This study addresses the challenge of accurately predicting MDD from distributed patient data while maintaining data confidentiality. We propose a two-step diagnostic framework: first, it analyzes EEG signals to detect unusual patterns, and then it uses a web-based system leveraging federated learning combined with a Convolutional Neural Network (CNN) for the final prediction of MDD. A key contribution of this research is the introduction of a weighted model averaging algorithm that enhances traditional federated learning by incorporating client-specific loss values, thereby improving model performance. The system is developed using the Django framework, ensuring robustness and scalability. Experimental results show an accuracy of 87.48%, a precision of 81.87%, a recall of 97.90%, and an Area Under the Curve (AUC) of 96.86%. These results demonstrate the potential of our federated learning approach for accurate and private prediction of MDD. By leveraging EEG signals, this approach provides a non-invasive, reliable diagnostic tool for early detection of MDD, with significant potential for clinical practice. The findings of this study contribute to neuropsychiatric research and support the development of privacy-preserving machine learning systems in healthcare.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter Twenty - Generative adversarial network-based deep learning technique for smart grid data security
+AU  - Himthani, Varsha
+AU  - Prakash, Vivek
+A2  - Basetti, Vedik
+A2  - Shiva, Chandan Kumar
+A2  - Ungarala, Mohan Rao
+A2  - Rangarajan, Shriram S.
+BT  - Artificial Intelligence and Machine Learning in Smart City Planning
+PB  - Elsevier
+SP  - 303
+EP  - 315
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 978-0-323-99503-0
+DO  - https://doi.org/10.1016/B978-0-323-99503-0.00013-2
+UR  - https://www.sciencedirect.com/science/article/pii/B9780323995030000132
+KW  - Data security
+KW  - Deep learning
+KW  - Data encryption
+KW  - Machine learning
+KW  - Cryptography
+KW  - Smart grid
+KW  - Computer security and privacy
+KW  - Smart meter
+KW  - Artificial intelligence
+AB  - The smart grid (SG) is an intelligent electricity grid that implements evolving information and communication infrastructure for controlling power generation, transmission, distribution, and consumers. In contrast to traditional electricity grids, SG facilitates a two-way dataflow between the consumer and electrical utilities. This facility enables real-time electricity generation based on consumers’ energy demands. Hence, consumer data secrecy becomes imperative while energy usage data collection. There are multiple inevitable security challenges that need to be addressed at the levels of consumer, communication, and energy provider. SG data security facets such as privacy, validation, approval, etc., require in-depth investigation to implement data security. In this method, data are encrypted first and then the encrypted data are embedded using a generative adversarial network (GAN). The encrypted data will be hidden in a cover image produced by GAN. Hence, confidential information is encrypted. Thus, the proposed technique can provide higher security.
+ER  - 
+
+TY  - JOUR
+T1  - A privacy-preserving cross-media retrieval on encrypted data in cloud computing
+AU  - Wang, Zhangdong
+AU  - Qin, Jiaohua
+AU  - Xiang, Xuyu
+AU  - Tan, Yun
+AU  - Peng, Jia
+JO  - Journal of Information Security and Applications
+VL  - 73
+SP  - 103440
+PY  - 2023
+DA  - 2023/03/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2023.103440
+UR  - https://www.sciencedirect.com/science/article/pii/S221421262300025X
+KW  - Cross-media
+KW  - Searchable encryption
+KW  - Convolutional neural network
+KW  - Privacy-preserving
+KW  - Cloud computing
+AB  - Frequent cloud data breaches cause irreparable damage to cloud users and providers. Cross-media retrieval can better leverage the value of data, but existing cross-media retrievals are conducted on plaintext data with limited security. In this paper, we propose a privacy-preserving cross-media retrieval on encrypted data in cloud computing (PPCMR). First, the user encrypts the data and uploads it to the cloud, which enhances cloud data security. Secondly, a two-branch feature extraction network based on a convolutional neural network is designed, which is used to extract cross-media features on encrypted data in a cloud environment. And the cosine distance between cross-media features is calculated for similarity metric to solve the ‘semantic gap’ problem of cross-media encrypted data. Finally, the user decrypts the encrypted retrieval results from the cloud to get the cross-media plaintext results. The scheme shifts complex computing operations from the client to the cloud server, with little client-side computation. We analytically evaluate PPCMR on real-world datasets: PPCMR outperforms plaintext retrieval schemes in terms of security and supports efficient cross-media encrypted retrieval on large-scale, dynamically updated cloud databases and mobile devices (lightweight).
+ER  - 
+
+TY  - JOUR
+T1  - Deep Learning Enabled Disease Diagnosis for Secure Internet of Medical Things
+AU  - Ahmad, Sultan
+AU  - Khan, Shakir
+AU  - AlAjmi, Mohamed Fahad
+AU  - Dutta, Ashit Kumar
+AU  - Minh Dang, L.
+AU  - Joshi, Gyanendra Prasad
+AU  - Moon, Hyeonjoon
+JO  - Computers, Materials and Continua
+VL  - 73
+IS  - 1
+SP  - 965
+EP  - 979
+PY  - 2022
+DA  - 2022/05/16/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2022.025760
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221822016721
+KW  - Internet of medical things
+KW  - privacy
+KW  - security
+KW  - encryption
+KW  - radix tree
+KW  - deep learning
+AB  - In recent times, Internet of Medical Things (IoMT) gained much attention in medical services and healthcare management domain. Since healthcare sector generates massive volumes of data like personal details, historical medical data, hospitalization records, and discharging records, IoMT devices too evolved with potentials to handle such high quantities of data. Privacy and security of the data, gathered by IoMT gadgets, are major issues while transmitting or saving it in cloud. The advancements made in Artificial Intelligence (AI) and encryption techniques find a way to handle massive quantities of medical data and achieve security. In this view, the current study presents a new Optimal Privacy Preserving and Deep Learning (DL)-based Disease Diagnosis (OPPDL-DD) in IoMT environment. Initially, the proposed model enables IoMT devices to collect patient data which is then preprocessed to optimize quality. In order to decrease the computational difficulty during diagnosis, Radix Tree structure is employed. In addition, ElGamal public key cryptosystem with Rat Swarm Optimizer (EIG-RSO) is applied to encrypt the data. Upon the transmission of encrypted data to cloud, respective decryption process occurs and the actual data gets reconstructed. Finally, a hybridized methodology combining Gated Recurrent Unit (GRU) with Convolution Neural Network (CNN) is exploited as a classification model to diagnose the disease. Extensive sets of simulations were conducted to highlight the performance of the proposed model on benchmark dataset. The experimental outcomes ensure that the proposed model is superior to existing methods under different measures.
+ER  - 
+
+TY  - JOUR
+T1  - SCARF: Key-efficient homomorphic inference via composed rotations and structured convolutions
+AU  - Wang, Bingbing
+AU  - Huang, Ruwei
+JO  - Neurocomputing
+VL  - 670
+SP  - 132499
+PY  - 2026
+DA  - 2026/03/14/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.132499
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225031716
+KW  - Fully homomorphic encryption
+KW  - Convolutional neural network
+KW  - Rotation key compression
+KW  - 2D convolutions
+KW  - Privacy-preserving machine learning
+AB  - Fully Homomorphic Encryption (FHE) enables privacy-preserving machine learning by supporting computation directly on encrypted data. However, FHE-based Convolutional Neural Networks (CNNs) incur high overhead due to the large number of ciphertext rotations required in convolutional sliding windows. Existing key reduction techniques alleviate part of this cost but fail to jointly optimize client-side communication and server-side latency. To address this gap, we propose Structured Convolution-Aware Rotation Folding (SCARF), a rotation key compression strategy tailored to the initialization of 2D homomorphic convolutions. SCARF selects a minimal generator subset of rotation indices from the structured sliding-window pattern and reconstructs the remaining rotations at inference by exploiting algebraic composability in RLWE-based schemes. This eliminates redundant key generation and transmission while remaining compatible with existing FHE acceleration methods. Under the CKKS scheme in Lattigo, SCARF reduces the number of required keys for a single 7×7 convolution by 75% (from 48 to 12). Applied to ResNet-18 on ImageNet, SCARF compresses 72 rotation keys across all convolution layers down to 20, cutting server memory usage from 16.38 GB to 4.55 GB while preserving model accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - SecureNet: A deep learning inspired security framework for healthcare data
+AU  - Parkala, Vishnu Bharadwaj Bayari
+AU  - Bhatnagar, Gaurav
+AU  - Chattopadhyay, Chiranjoy
+JO  - Computers and Electrical Engineering
+VL  - 128
+SP  - 110723
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2025.110723
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790625006664
+KW  - Smart Healthcare
+KW  - Internet of Medical Things
+KW  - Data Encryption
+KW  - Chaotic system
+KW  - Autoencoder
+KW  - Fractal Curve
+AB  - As medical devices become increasingly interconnected through the Internet of Medical Things (IoMT), safeguarding image data against unauthorized access and tampering has become a pressing challenge. Many existing solutions fall short in balancing computational efficiency with robust encryption, particularly when high-fidelity recovery of diagnostic images is required. This work presents SecureNet, a hybrid encryption framework tailored for medical imaging applications. This work proposes SecureNet, a compact and resilient encryption framework designed for secure medical image transmission. SecureNet leverages a convolutional autoencoder to extract compact latent features, applies spatial rearrangement using a Hilbert curve to disrupt pixel locality, and diffusion with a chaos-driven random projection. The result is a highly randomized and distorted representation, complicating any attempt at unauthorized analysis. The encrypted data can be accurately recovered through symmetric decryption operations. Experimental results, supported by security and comparative analyses, validate the effectiveness and generalizability of the proposed framework in resisting various attacks, demonstrating its encryption efficacy and performance on par with state-of-the-art approaches. The framework presents a scalable solution for securing healthcare data in dynamic and resource-constrained IoMT environments.
+ER  - 
+
+TY  - JOUR
+T1  - EAFL: Equilibrium Augmentation Mechanism to Enhance Federated Learning for Aspect Category Sentiment Analysis
+AU  - Ahmad, Khwaja Mutahir
+AU  - Liu, Qiao
+AU  - Khan, Abdullah Aman
+AU  - Gan, Yanglei
+AU  - Lin, Run
+JO  - Expert Systems with Applications
+VL  - 256
+SP  - 124828
+PY  - 2024
+DA  - 2024/12/05/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2024.124828
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417424016956
+KW  - Aspect Category Sentiment Analysis
+KW  - Federated Learning
+KW  - Data heterogeneity
+KW  - Data augmentation
+AB  - Aspect Category Sentiment Analysis (ACSA) involves identifying sentiment categories for specific aspects of a sentence. Despite the progress made in pre-trained language models for extracting semantic and categorical representations, the sharing of sensitive data remains challenging due to data privacy protection. Federated Learning (FL) offers a solution by enabling decentralized model training without accessing raw datasets. However, isolated data encounters difficulties with text heterogeneity, which is crucial for aspect-based sentiment analysis (ABSA) subtask like ACSA. To address these problems, this paper presents a novel method called the Equilibrium Augmentation Mechanism to Enhance Federated Learning for Aspect Category Sentiment Analysis (EAFL-ACSA). The EAFL mechanism seamlessly integrates FL’s data privacy preservation capabilities with a variety of augmented data representations. Our unified model safeguards data privacy through FL and incorporates multiple features through data augmentation to enhance encrypted data. Furthermore, the parameter-efficient tuning mechanism incorporated in our framework enhances model performance and generates fine-tuned augmented sentences. Extensive experiments on five benchmark datasets demonstrates that EAFL consistently outperforms the best models, achieving a competitive level of performance while protecting data privacy. The equilibrium data augmentation mechanism not only advances aspect category detection but also enhances semantic data representations, effectively addressing critical concerns surrounding data privacy preservation within a unified framework.
+ER  - 
+
+TY  - JOUR
+T1  - Design of a 2D Rulkov neuronal hyperchaotic map: Dynamical analysis and application in medical target encryption
+AU  - Li, Bang
+AU  - Chu, Ran
+AU  - Li, Pengxuan
+AU  - Cui, Yuanhui
+JO  - Chaos, Solitons & Fractals
+VL  - 213
+SP  - 119184
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 0960-0779
+DO  - https://doi.org/10.1016/j.chaos.2026.119184
+UR  - https://www.sciencedirect.com/science/article/pii/S0960077926013251
+KW  - Chaotic map
+KW  - Image encryption
+KW  - Neuron network
+KW  - Object detection
+KW  - Compressive sensing
+AB  - A lightweight encryption framework for medical image data is presented in this paper. A two-dimensional Hénon–Rulkov neuronal hyperchaotic map(2D-HRNHM), compressed sensing, and object detection technology are integrated to realize lightweight image encryption. The 2D-HRNHM chaotic map is constructed by coupling the Hénon map with a neuronal model to provide a pseudo-random key stream for the encryption algorithm. The phase diagram, bifurcation diagram and Lyapunov exponent spectrum of the constructed map are analyzed to verify its dynamic characteristics. A compressed sensing convolutional reconstruction network (CSCRN) is constructed to enhance the quality of image reconstruction. In the encryption workflow, regions of interest (ROI) are first extracted from medical image data by the target detection model. Subsequently, initial encryption and compression are performed on the ROI via chaotic sequences and compressed sensing, to reduce data volume while guaranteeing data security. Finally, the security level is further enhanced through an additional encryption step driven by chaotic sequences. Experimental results show that the ROI-based strategy reduces the encrypted data volume by approximately 40%. Across test images, the proposed method achieves average NPCR and UACI values of 99.6036% and 33.2931%, respectively, while the average information entropy of the encrypted images reaches 7.9996. At a compression sampling rate of 0.5, the reconstructed image achieves a PSNR of 35.2562 dB and an MSE of 19.3848, with an overall encryption time of 0.091 s. These results demonstrate that the proposed framework provides high security, efficient encryption, and robust reconstruction for medical image protection.
+ER  - 
+
+TY  - JOUR
+T1  - SLCCCNet: Hybrid steganography and AI system for secure cancer classification from histopathological images in internet of medical things applications
+AU  - Swetha, M
+AU  - Godi, Appa Rao
+JO  - MethodsX
+VL  - 15
+SP  - 103398
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 2215-0161
+DO  - https://doi.org/10.1016/j.mex.2025.103398
+UR  - https://www.sciencedirect.com/science/article/pii/S2215016125002444
+KW  - Lung cancer
+KW  - Colon cancer
+KW  - Histopathological images
+KW  - Secure transmission
+KW  - Two-level encryption adopted image steganography
+KW  - Quantum key distribution
+KW  - Fully homomorphic encryption
+KW  - Hybrid-iterative wavelet transform
+KW  - Iterative convolutional neural network
+KW  - Internet of medical things
+AB  - Lung and colon cancer contribute to cancer-related deaths globally. Early detection through histopathological image analysis is pivotal in improving patient outcomes. However, challenges exist in ensuring the confidentiality and security of sensitive medical data and achieving accurate classification. There are dual issues of maintaining data privacy during transmission and achieving high accuracy in automated cancer classification in existing methods.•This work introduces a novel Secure Lung-Colon Cancer Classification Network (SLCCCNet) approach, combining secure communication and advanced machine learning techniques to classify lung and colon cancer from histopathological images within a secured IoMT environment.•Here, the Two-Level Encryption Adopted Image Steganography (TLE-IS) method integrates Quantum Key Distribution (QKD) and Fully Homomorphic Encryption (FHE) for encrypting patient messages and medical images, ensuring both confidentiality and integrity of the data.•To enhance security, Hybrid-Inverse Wavelet Transform (HIWT)- based steganography embeds the encrypted data into histopathological images for secure transmission. On the receiver side, a Sand Cat Swarm Optimization with Genetic Weight Updating (SCSO-GWU) algorithm is employed for feature extraction from the stego image.•These extracted features are classified using an Interpretable Convolutional Neural Network (ICNN). Additionally, the inverse TLE-IS operation is performed to retrieve the original message.•The proposed SLCCCNet demonstrates exceptional performance with an accuracy of 99.672 %, precision of 99.258 %, and recall rates of 99.900 % and 99.701 %, highlighting its effectiveness in lung and colon cancer classification.
+ER  - 
+
+TY  - JOUR
+T1  - Diabetic foot ulcers segmentation challenge report: Benchmark and analysis
+AU  - Yap, Moi Hoon
+AU  - Cassidy, Bill
+AU  - Byra, Michal
+AU  - Liao, Ting-yu
+AU  - Yi, Huahui
+AU  - Galdran, Adrian
+AU  - Chen, Yung-Han
+AU  - Brüngel, Raphael
+AU  - Koitka, Sven
+AU  - Friedrich, Christoph M.
+AU  - Lo, Yu-wen
+AU  - Yang, Ching-hui
+AU  - Li, Kang
+AU  - Lao, Qicheng
+AU  - Ballester, Miguel A. González
+AU  - Carneiro, Gustavo
+AU  - Ju, Yi-Jen
+AU  - Huang, Juinn-Dar
+AU  - Pappachan, Joseph M.
+AU  - Reeves, Neil D.
+AU  - Chandrabalan, Vishnu
+AU  - Dancey, Darren
+AU  - Kendrick, Connah
+JO  - Medical Image Analysis
+VL  - 94
+SP  - 103153
+PY  - 2024
+DA  - 2024/05/01/
+SN  - 1361-8415
+DO  - https://doi.org/10.1016/j.media.2024.103153
+UR  - https://www.sciencedirect.com/science/article/pii/S1361841524000781
+KW  - Deep learning
+KW  - Diabetic foot ulcers
+KW  - Segmentation
+KW  - Convolutional neural networks
+KW  - Metrics
+AB  - Monitoring the healing progress of diabetic foot ulcers is a challenging process. Accurate segmentation of foot ulcers can help podiatrists to quantitatively measure the size of wound regions to assist prediction of healing status. The main challenge in this field is the lack of publicly available manual delineation, which can be time consuming and laborious. Recently, methods based on deep learning have shown excellent results in automatic segmentation of medical images, however, they require large-scale datasets for training, and there is limited consensus on which methods perform the best. The 2022 Diabetic Foot Ulcers segmentation challenge was held in conjunction with the 2022 International Conference on Medical Image Computing and Computer Assisted Intervention, which sought to address these issues and stimulate progress in this research domain. A training set of 2000 images exhibiting diabetic foot ulcers was released with corresponding segmentation ground truth masks. Of the 72 (approved) requests from 47 countries, 26 teams used this data to develop fully automated systems to predict the true segmentation masks on a test set of 2000 images, with the corresponding ground truth segmentation masks kept private. Predictions from participating teams were scored and ranked according to their average Dice similarity coefficient of the ground truth masks and prediction masks. The winning team achieved a Dice of 0.7287 for diabetic foot ulcer segmentation. This challenge has now entered a live leaderboard stage where it serves as a challenging benchmark for diabetic foot ulcer segmentation.
+ER  - 
+
+TY  - JOUR
+T1  - A sustainable urban optimization framework driven by a large language model based on multi-party trusted collaboration
+AU  - Zhihui, Wu
+AU  - Jinzhao, Chu
+AU  - Yang, Xiao
+AU  - Kumar, Sachin
+AU  - Jie, Feng
+AU  - Ming-Tai Wu, Jimmy
+AU  - Qingqi, Pei
+JO  - Applied Soft Computing
+VL  - 186
+SP  - 114255
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2025.114255
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494625015686
+KW  - Sustainable cities
+KW  - Large language models
+KW  - Multi-party trusted collaboration
+KW  - Verifiable computing
+KW  - Multi-party homomorphic encryption
+AB  - Multi-party data fusion and cross-institutional collaboration can empower large language models (LLMs) to unlock their full potential in sustainable urban data analytics. However, this approach faces critical challenges, including data privacy concerns and a lack of trust among stakeholders. While homomorphic encryption addresses privacy preservation by enabling computations on encrypted data, its inherent cryptographic properties hinder public verification of both the computation process and results, thereby exacerbating trust deficits between collaborating parties and data consumers. To tackle these issues, this paper proposes a large language model-driven urban optimization framework based on multi-party trusted collaboration, which enhances trust in weakly trusted environments and improves LLM performance in urban decision-making. Our framework introduces a publicly verifiable computation protocol based on multi-party homomorphic encryption, which can verify the correctness of ciphertext-based computations while protecting data privacy. This protocol ensures transparent validation of both computational workflows and outputs, establishing trust in multi-party interactions without exposing sensitive information. After completing the joint computation, the encrypted parameter set is decrypted and converted into structured descriptive text using predefined templates, which serves as input to LLMs for urban scenario analysis. Judging from the experimental results, compared to a single data source, the RMSE of this scheme is reduced by 66.25%, indicating that this scheme can effectively improve the prediction accuracy of LLMs. In addition, this scheme can realize efficient and reliable verification of the process and results of multi-party homomorphic encryption calculations under weak trust environment, solving the problem of security verification of multi-party collaboration in a weak trust environment.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving deep learning techniques for wearable sensor-based big data applications
+AU  - Hamza, Rafik
+AU  - Minh-Son, Dao
+JO  - Virtual Reality & Intelligent Hardware
+VL  - 4
+IS  - 3
+SP  - 210
+EP  - 222
+PY  - 2022
+DA  - 2022/06/01/
+T2  - Advances in Wireless Sensor Networks under AI-SG forAugmented Reality Special Issue
+SN  - 2096-5796
+DO  - https://doi.org/10.1016/j.vrih.2022.01.007
+UR  - https://www.sciencedirect.com/science/article/pii/S2096579622000237
+KW  - Wearable technology
+KW  - Augmented reality
+KW  - Privacy-preserving
+KW  - Deep learning
+KW  - Big data
+KW  - Secure prediction service
+AB  - Wearable technologies have the potential to become a valuable influence on human daily life where they may enable observing the world in new ways, including, for example, using augmented reality (AR) applications. Wearable technology uses electronic devices that may be carried as accessories, clothes, or even embedded in the user's body. Although the potential benefits of smart wearables are numerous, their extensive and continual usage creates several privacy concerns and tricky information security challenges. In this paper, we present a comprehensive survey of recent privacy-preserving big data analytics applications based on wearable sensors. We highlight the fundamental features of security and privacy for wearable device applications. Then, we examine the utilization of deep learning algorithms with cryptography and determine their usability for wearable sensors. We also present a case study on privacy-preserving machine learning techniques. Herein, we theoretically and empirically evaluate the privacy-preserving deep learning framework's performance. We explain the implementation details of a case study of a secure prediction service using the convolutional neural network (CNN) model and the Cheon-Kim-Kim-Song (CHKS) homomorphic encryption algorithm. Finally, we explore the obstacles and gaps in the deployment of practical real-world applications. Following a comprehensive overview, we identify the most important obstacles that must be overcome and discuss some interesting future research directions.
+ER  - 
+
+TY  - JOUR
+T1  - Parallel and memory-efficient homomorphically encrypted CNNs using vector and tensor representations
+AU  - Moreno-Chamorro, Núria
+AU  - Castillo, Maribel
+AU  - Aliaga, José I.
+AU  - Dolz, Manuel F.
+JO  - Journal of Computational and Applied Mathematics
+VL  - 488
+SP  - 117797
+PY  - 2026
+DA  - 2026/12/15/
+SN  - 0377-0427
+DO  - https://doi.org/10.1016/j.cam.2026.117797
+UR  - https://www.sciencedirect.com/science/article/pii/S0377042726004395
+KW  - Homomorphic encryption
+KW  - Deep neural networks
+KW  - High-performance encrypted inference
+KW  - CKKS scheme
+KW  - SIMD
+AB  - Homomorphic Encryption (HE) enables computation on encrypted data, providing strong privacy guarantees for sensitive applications such as healthcare, finance, and cloud computing. However, integrating HE into Convolutional Neural Networks (CNNs) introduces substantial computational challenges, including high memory usage, multiplicative depth limits, and error accumulation. This work presents a set of parallel and memory-efficient algorithms for encrypted CNN inference using the Residue Number System Cheon-Kim-Kim-Song (RNS-CKKS) scheme. We extend the TenSEAL library with four optimized convolution strategies (Direct, Toeplitz, Lowering, and Rotation). Three methods rely on the CKKSTensor representation, while a novel CKKSVector-based method encodes the entire input in a single ciphertext to reduce memory overhead. All implementations exploit multithreading and SIMD-style slot parallelism, and include optimized matrix multiplication primitives for encrypted linear algebra. These techniques are integrated into privacy-preserving versions of CryptoNets and LoLa, enabling end-to-end encrypted inference for convolutional and fully connected layers. Experimental evaluation on two CPU processors, an Intel Xeon Sapphire, a high-performance server processor, and an ARM Cortex-A78AE embedded in an NVIDIA Jetson Orin, an edge device processor, shows that Rotation excels in single-sample inference, Direct performs best for larger batch sizes, and Toeplitz minimizes memory usage. A detailed error analysis quantifies trade-offs among accuracy, efficiency, and memory, demonstrating the influence of polynomial modulus degree on numerical precision. Overall, vector-based representations combined with parallelism provide a practical and high-performance solution for secure CNN inference on both servers and resource-constrained edge devices.
+ER  - 
+
+TY  - JOUR
+T1  - Defending CNN against privacy leakage in edge computing via binary neural networks
+AU  - Qiang, Weizhong
+AU  - Liu, Renwan
+AU  - Jin, Hai
+JO  - Future Generation Computer Systems
+VL  - 125
+SP  - 460
+EP  - 470
+PY  - 2021
+DA  - 2021/12/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2021.06.037
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X21002326
+KW  - Privacy-preserving machine learning
+KW  - Binary neural network
+KW  - Edge computing
+AB  - As the IoT has developed, edge computing has played an increasingly important role in the IoT ecosystem. The edge computing paradigm offers low latency and high computing performance, which is conducive to machine learning tasks such as object detection in autonomous driving. However, data privacy risks in edge computing still exist and the existing privacy-preserving methods are not satisfactory due to the large computational overhead and unbearable accuracy loss. We have designed a privacy-preserving machine learning framework for both user and cloud data. Users and the cloud provide data for inference and training respectively, and the privacy protection of these two aspects is both considered in this paper. Users provide test data and want to access the data-processing models in cloud for inference, and the cloud provides the training data used for training an eligible model. For user data, in order to maintain the overall performance of the machine learning framework while using homomorphic encryption, instead of providing encrypted data to all machine learning tasks, we divide the neural network into two parts, with one part kept on the trusted edge and provided with plaintext, and the other deployed on the untrusted cloud and provided with encrypted input. For cloud data, we apply the binary neural network, a network with the binarized value of weights. This method is practical for narrowing the confidence score gap (between the training and test sets) predicted by the model, which accounts most for a successful exploratory attack on training data. Experiments demonstrate that the results of the adversary’s membership inference attack are close to random guessing, and the accuracy is only slightly affected. Compared with the unencrypted network on VGG19, when the network is split from conv4_1 to fc8, the efficiency of using HE is only 100 to 30 times slower.
+ER  - 
+
+TY  - JOUR
+T1  - Homomorphic federated learning schemes enabled pedestrian and vehicle detection system
+AU  - Mohammed, Mazin Abed
+AU  - Lakhan, Abdullah
+AU  - Abdulkareem, Karrar Hameed
+AU  - Zebari, Dilovan Asaad
+AU  - Nedoma, Jan
+AU  - Martinek, Radek
+AU  - Kadry, Seifedine
+AU  - Garcia-Zapirain, Begonya
+JO  - Internet of Things
+VL  - 23
+SP  - 100903
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2023.100903
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660523002263
+KW  - HMFLS
+KW  - Accuracy
+KW  - Pedestrian
+KW  - Vehicle
+KW  - VGG19
+KW  - Homomorphic
+KW  - Generative Adversarial Networks
+AB  - Intelligent transport systems are increasingly being used in practice these days. Fog nodes and cloud servers collect real-time pedestrian and vehicle data and train them based on machine learning models. Existing pedestrian and vehicle detection systems need more security, less resource leakage, and faster processing. This paper proposes a homomorphic, secure, federated learning-enabled pedestrian detection system named HMFLS. The HMFLS consists of base stations (BS) and homogeneous (homo) federated learning servers with weights, surveillance, and traffic light components, and these nodes serve as data generation and processing sources. Homomorphic encryption is a cryptographic technique that allows computations on encrypted data without decryption. In other words, it enables computations on encrypted data while preserving the privacy and confidentiality of the information. The HMFLS exploits Generative Adversarial Networks to train pedestrian and vehicle images and extract features based on VGG19 from fog nodes and surveillance sensor images. We trained the different tasks and weights based on the model’s 28,000 pedestrian and vehicle images. The goal is to identify pedestrians and vehicles in the system. The interface is based on an Android-based application that can be easily integrated into different vehicles and mobile phones. Simulation results demonstrated that HMFL performed well as compared to existing schemes (e.g., PEL, TFL-CNN, FLAV) in terms of security accuracy by 98%, resource leakage by 50%, and processing time by 52% for vehicle and pedestrian detection in the system.
+ER  - 
+
+TY  - JOUR
+T1  - Secure key based cloud security utilizing three-way protection with martino homomorphic encryption for preventing unauthorized data access
+AU  - Ramanjaiah, Ganji
+AU  - Kiran, Tummala Srinivasa Ravi
+AU  - Srisaila, Ampalam
+AU  - Lakshmanarao, Annemneedi
+AU  - Ramakrishna, Komanduri Venkata Sesha Sai
+AU  - Rao, Katakam Venkateswara
+JO  - Swarm and Evolutionary Computation
+VL  - 98
+SP  - 102131
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 2210-6502
+DO  - https://doi.org/10.1016/j.swevo.2025.102131
+UR  - https://www.sciencedirect.com/science/article/pii/S2210650225002895
+KW  - Cloud computing
+KW  - Cipher texts
+KW  - Key management
+KW  - Koopman theory graph convolutional network
+KW  - Martino homomorphic encryption
+AB  - Cloud computing has transformed data storage and access by providing scalable and on-demand services. Nevertheless, it remains a priority issue to ensure the protection of sensitive data in cloud environments. Several existing security methods has fundamental shortcomings like poor threat prediction features, a failure to process encrypted data securely and high encryption time. To overcome these issues, this study proposes a novel secure key based cloud security utilizing Three-Way Protection with Martino Homomorphic Encryption for preventing unauthorized data access (SKCS-TWP-MHE-PUDA). Initially, the data are collected from Enron Email dataset. Then the input data is given to Reverse Lognormal Kalman Filter (RLKF) for data cleaning and normalization. Next, Koopman Theory Graph Convolutional Network (KTGCN) is used to analyze packet status, predict potential threats and prevent unauthorized cloud access. This real-time intrusion detection mechanism enables early anticipation of malicious activity. Meanwhile, Martino Homomorphic Encryption (MHE) is used to ensure data confidentiality by encrypting cloud-stored data such that only legitimate users decrypt and access it. The three-way security mechanism comprising user registration, intrusion detection and intrusion prevention strengthens overall protection. The performance of the proposed SKCS-TWP-MHE-PUDA method provides 26.68%, 25.75%, and 26.16% higher accuracy 29.08%, 30.70% and 16.26% higher precision when compared with existing techniques: Stochastic Gradient Descent long short-term memory dependent secure encryption approach for cloud data storage and retrieval in cloud computing environs (SGDLSTM-CDS-CCE), Blockchain Key Management: A Solution for Cloud Data Security (AES-BKY-CDS) and deep learning method with cryptographic transformation for enhancing data security in cloud environs (SqueezeNet-DS-CE) respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Improved trajectory data encryption method for internet of vehicles using GAN-based chaotic logistic algorithm
+AU  - Lu, Xingmin
+AU  - Song, Wei
+JO  - Alexandria Engineering Journal
+VL  - 114
+SP  - 719
+EP  - 727
+PY  - 2025
+DA  - 2025/02/01/
+SN  - 1110-0168
+DO  - https://doi.org/10.1016/j.aej.2024.11.115
+UR  - https://www.sciencedirect.com/science/article/pii/S1110016824015862
+KW  - Chaos logistic algorithm
+KW  - Generative adversarial networks
+KW  - Trajectory encryption
+KW  - Key generation
+AB  - As vehicle networking technology advances, securing the transmission of vehicular trajectory data has become crucial. Trajectory encryption might be considered an image encryption issue. However, traditional image encryption algorithms need more critical space and a low correlation between the key and the original data. We introduce a trajectory data encryption method based on Generative Adversarial Networks (GANs) to address these challenges. The proposed method transforms IoV (Internet of Vehicles) trajectory data into image data. It utilises an optimised chaotic logistic algorithm enhanced by adding M-semi sensor product operations with six original parameters. A loss function that gauges the difficulty of cracking the encrypted data is incorporated into the GAN framework to improve key generation. Our experimental results indicate that the method can withstand common attacks like noise attacks, DoS, and MIM and outperforms existing methods in encryption metrics and computational speed during parallel processing. The proposed work is validated with findings that confirm this approach's suitability for regular encryption transmission of IoV data. The proposed work outperformance in the following experimentation: critical space analysis, statistical attack analysis, critical sensitivity analysis and system run time. Future work will focus on enriching the loss functions used in GAN training, expanding training objectives, exploring a semi-fixed critical pool, and developing a key data-matching algorithm to optimise the method further.
+ER  - 
+
+TY  - JOUR
+T1  - Towards high performance homomorphic encryption for inference tasks on CPU: An MPI approach
+AU  - Meftah, Souhail
+AU  - Tan, Benjamin Hong Meng
+AU  - Aung, Khin Mi Mi
+AU  - Yuxiao, Lu
+AU  - Jie, Lin
+AU  - Veeravalli, Bharadwaj
+JO  - Future Generation Computer Systems
+VL  - 134
+SP  - 13
+EP  - 21
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2022.03.033
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X22001145
+KW  - Fully homomorphic encryption
+KW  - Convolutional neural networks
+KW  - High performance computing
+KW  - Message passing interface
+AB  - Fully homomorphic encryption (FHE) is a powerful tool enabling secure outsourcing to untrusted third-parties. As AI technologies mature and companies start offering AI-as-a-service (AIaaS), the privacy of their customers’ data needs to be considered but the high overhead of existing FHE schemes is a major limitation. Prior work tried to address this but suffered accuracy degradation, lack of scalability, ciphertext expansion, and impractical performance issues. In this paper, we explore the utility of High-Performance Computing systems for accelerating the secure evaluation of deep convolutional neural networks (CNN) with FHE. We examine previous encrypted neural network architectures and propose a holistic re-design for the HPC environment, which introduces a new consideration for the latency of inter-node communication. The new architecture was implemented with MPI and OpenMP and its performance benchmarked against state-of-the-art FHE-based CNN evaluation methods. Our solution achieved improvements of between 6−34× for various CIFAR10 CNN architectures and more than 1500× for AlexNet, bringing FHE-based evaluation of AlexNet down from several hundred days to within 14 h. Such findings pave the way towards practical inference on encrypted medium resolution images through the use of HPC systems.
+ER  - 
+
+TY  - JOUR
+T1  - Deep Learning-Based Financial Forecasting with Post-Quantum Cryptographic Integration: A CNN-LSTM and F2N-ECC Hybrid Framework
+AU  - Almusfar, Latifa Abdullah
+AU  - Mallouli, Fatma
+JO  - Procedia Computer Science
+VL  - 270
+SP  - 4573
+EP  - 4584
+PY  - 2025
+DA  - 2025/01/01/
+T2  - 29th International Conference on Knowledge-Based and Intelligent Information & Engineering Systems (KES 2025)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2025.09.583
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050925032569
+KW  - financial forecasting
+KW  - CNN-LSTM
+KW  - cryptographic security
+KW  - F2N transformation
+KW  - elliptic curve cryptography
+KW  - quantum resilience
+KW  - time-series prediction
+AB  - This study presents a secure-by-design deep learning framework that combines CNN-LSTM-based forecasting with post-quantum cryptographic protection using Field-to-Number Elliptic Curve Cryptography (F2N-ECC). In contrast to earlier research that often relied on legacy financial data, our evaluation is conducted on a modern, high-frequency dataset that includes hourly cryptocurrency prices, global equity indices, and sentiment-based market indicators. The proposed architecture enables encrypted forecasting to be performed directly on sensitive financial inputs, preserving data confidentiality throughout the pipeline. Despite operating on encrypted data, the model achieves strong predictive performance, with an R2 score of approximately 0.89. Experimental results also highlight significant efficiency gains—F2N-ECC reduces encryption latency by up to 50% compared to traditional ECC methods. Furthermore, the system demonstrates robustness under highly volatile market conditions, validating its suitability for real-world, high-risk financial forecasting tasks.
+ER  - 
+
+TY  - JOUR
+T1  - Nearest neighbour search over encrypted data using intel SGX
+AU  - Ahmed, Kazi Wasif
+AU  - Aziz, Md Momin Al
+AU  - Sadat, Md Nazmus
+AU  - Alhadidi, Dima
+AU  - Mohammed, Noman
+JO  - Journal of Information Security and Applications
+VL  - 54
+SP  - 102579
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2020.102579
+UR  - https://www.sciencedirect.com/science/article/pii/S221421262030750X
+KW  - Content-based image retrieval (CBIR)
+KW  - Intel SGX
+KW  - Convolutional neural network (CNN)
+KW  - Secure search in the cloud
+KW  - Private CBIR
+KW  - Data privacy for social networking
+AB  - Content-based image retrieval (CBIR) retrieves desired digital images from large databases. “Content-based” means that the search analyzes the contents of the image rather than the metadata such as keywords, tags, or descriptions associated with images. It has different applications in different domains such as crime prevention, intellectual property, medical diagnosis, and face finding. Based on the aforementioned applications, there is a desideratum to retrieve users who have content-wise similar images, e.g., patients to speedup the diagnosis process or individuals to identify an unidentified criminals or group individuals with similar interests. Most image owners are outsourcing their images to the cloud because of low storage and computation costs. Although existing encryption mechanisms protect images from unauthorized access, these techniques increase the computational complexity of executing arbitrary functions on the outsourced images. In this paper, our focus is to efficiently and privately identify users who have content-wise similar encrypted images stored in the cloud. The proposed scheme utilizes the Intel Software Guard Extensions (Intel SGX) architecture, the Convolutional Neural Network (CNN), and Locality Sensitive Hashing (LSH) for minhash signatures. Considering symmetric encryption, we experimentally show that the proposed approach is only five times slower than the plaintext approach with just one round of interaction with the cloud server.
+ER  - 
+
+TY  - JOUR
+T1  - RIE-GAN: A retrievable image encryption method based on GAN
+AU  - Nan, Yang
+AU  - Wo, Yan
+JO  - Digital Signal Processing
+VL  - 163
+SP  - 105202
+PY  - 2025
+DA  - 2025/08/01/
+SN  - 1051-2004
+DO  - https://doi.org/10.1016/j.dsp.2025.105202
+UR  - https://www.sciencedirect.com/science/article/pii/S1051200425002246
+KW  - Image similarity retrieval
+KW  - Image encryption
+KW  - Cycle-GAN
+KW  - Feature division
+AB  - With the development of cloud computing, people tend to encrypt images and upload them to the cloud for saving storage space and protecting privacy. However, these image encryption methods will hinder the availability of images such as similarity retrieval. To address the issue, this paper proposes a retrievable image encryption method based on GAN(RIE-GAN), which ensures the high security and good retrieval performance of the ciphertext. RIE-GAN uses the convolutional neural network to extract image feature and utilizes the trained weight vector from the Group Normalization (GN) layer to evaluate the importance of each channel for retrieval and divide the feature into two subsets of different importance, the important subset for retrieval and the non-important subset. To achieve similarity retrieval of the encrypted important subset, we utilize Variable Feature Thumbnail Preserving Encryption (VF-TPE) to ensure that the mean value within a block of the encrypted important subset remains unchanged for retrieval. To further enhance security, we use a three-dimensional Lorenz chaotic system to encrypt the non-important subset. The two encrypted subsets are then merged into a whole, serving as the target domain for Cycle-GAN. By training the Cycle-GAN, we perform the feature transformation from the source domain to the target domain, thus ensuring both the security and retrieval functionality of the encrypted data. Experimental results on the Corel-1000 dataset demonstrate that our method can reach 0.886 in the accuracy of ciphertext retrieval, significantly outperforming other method and the security of the ciphertext is close to that of other encryption methods.
+ER  - 

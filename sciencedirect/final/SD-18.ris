@@ -1,0 +1,46 @@
+TY  - JOUR
+T1  - AdvOT: Oblivious transfer based on generative adversarial networks against multiple attackers
+AU  - Wang, Yuke
+AU  - Zhong, Zhentian
+AU  - Liu, Ninghao
+AU  - Li, Xiaohui
+AU  - Wang, Junfeng
+JO  - Neurocomputing
+VL  - 657
+SP  - 131449
+PY  - 2025
+DA  - 2025/12/07/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.131449
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225021216
+KW  - Oblivious transfer
+KW  - Generative adversarial networks
+KW  - Privacy protection
+KW  - Multiple attackers
+KW  - Homomorphic encryption
+AB  - Oblivious Transfer (OT) is crucial in various security protocols, as it serves as a privacy-preserving and secure communication protocol. However, traditional OT protocols often necessitate complex encryption algorithms and involve intricate steps. Given the rapid advancements in artificial intelligence, it is imperative to explore the potential of artificial neural networks in simplifying OT protocols while still meeting stringent security and privacy requirements. To this need, we introduce the Adversarial Oblivious Transfer (AdvOT) protocol, which integrates OT with the adversarial learning mechanism of Generative Adversarial Network (GAN). Our approach involves training a neural network model to learn encryption techniques through end-to-end adversarial training, thereby eliminating the reliance on specific algorithms. The AdvOT protocol comprises two phases. Firstly, a Random Oblivious Transfer (ROT) protocol is employed to generate and distribute keys based on the CKKS homomorphic encryption algorithm. Subsequently, neural networks are introduced to replace specific symmetric encryption algorithms and encrypt the messages to be transferred. These neural networks undergo training using the adversarial learning mechanism to develop a symmetric encryption algorithm. Furthermore, to enhance the model, attack networks with varying capabilities are created, resulting in a more secure encryption algorithm capable of withstanding multiple attackers. Experimental results demonstrate that the execution speed of the CKKS-based ROT algorithm is significantly faster compared to the BFV and Paillier algorithms. Moreover, in adversarial network models with multiple attackers, the decryption accuracy for the recipient approaches 100 %, while the accuracy or classification error rate for attackers is approximately 50 %. These findings indicate that the proposed method effectively safeguarded communication between parties from interception.
+ER  - 
+
+TY  - JOUR
+T1  - A hybrid and efficient Federated Learning for privacy preservation in IoT devices
+AU  - Cao, Shaohua
+AU  - Liu, Shangru
+AU  - Yang, Yansheng
+AU  - Du, Wenjie
+AU  - Zhan, Zijun
+AU  - Wang, Danxin
+AU  - Zhang, Weishan
+JO  - Ad Hoc Networks
+VL  - 170
+SP  - 103761
+PY  - 2025
+DA  - 2025/04/01/
+SN  - 1570-8705
+DO  - https://doi.org/10.1016/j.adhoc.2025.103761
+UR  - https://www.sciencedirect.com/science/article/pii/S1570870525000095
+KW  - Federated learning
+KW  - Differential privacy
+KW  - Internet of Things
+KW  - Threshold homomorphic encryption
+AB  - Federated learning (FL) allows multiple participants to collaborate to train a machine learning model while ensuring that the data remain local. This approach has seen extensive application in the Internet of Things (IoT). Compared to traditional centralized training methods, FL indeed protects the raw data, but it is difficult to defend against inference attacks and other data reconstruction methods. To address this issue, existing research has introduced a variety of cryptographic techniques, mainly encompassing secure multi-party Computation (SMC), homomorphic encryption (HE), and differential privacy (DP). However, approaches reliant on HE and SMC do not provide sufficient protection for the model data itself and often lead to significant communication and computation overhead; exclusively employing DP necessitates the incorporation of substantial noise, which harms model performance. In this paper, we propose an efficient and privacy-preserving dual-key black-box aggregation method that uses Paillier threshold homomorphic encryption (TPHE), which ensures the protection of the model parameters during the transmission and aggregation phases via a two-step decryption process. To defend various data reconstruction attacks, we also achieve a node-level DP to effectively eliminate the possibility of recovering raw data from the aggregated parameters. Through experiments on MNIST, CIFAR-10, and SVHN, we have shown that our method has up to a 11% smaller reduction in model accuracy compared to other schemes. Furthermore, compared to SMC-based FL schemes, our scheme significantly reduces communication overhead from 60% to 80%, depending on the number of participating nodes. We also conduct comparative experiments on the defense against GAN attacks and membership inference attacks, proving that our method provides effective protection for data privacy.
+ER  - 

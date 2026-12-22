@@ -1,0 +1,260 @@
+TY  - JOUR
+T1  - AdvOT: Oblivious transfer based on generative adversarial networks against multiple attackers
+AU  - Wang, Yuke
+AU  - Zhong, Zhentian
+AU  - Liu, Ninghao
+AU  - Li, Xiaohui
+AU  - Wang, Junfeng
+JO  - Neurocomputing
+VL  - 657
+SP  - 131449
+PY  - 2025
+DA  - 2025/12/07/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.131449
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225021216
+KW  - Oblivious transfer
+KW  - Generative adversarial networks
+KW  - Privacy protection
+KW  - Multiple attackers
+KW  - Homomorphic encryption
+AB  - Oblivious Transfer (OT) is crucial in various security protocols, as it serves as a privacy-preserving and secure communication protocol. However, traditional OT protocols often necessitate complex encryption algorithms and involve intricate steps. Given the rapid advancements in artificial intelligence, it is imperative to explore the potential of artificial neural networks in simplifying OT protocols while still meeting stringent security and privacy requirements. To this need, we introduce the Adversarial Oblivious Transfer (AdvOT) protocol, which integrates OT with the adversarial learning mechanism of Generative Adversarial Network (GAN). Our approach involves training a neural network model to learn encryption techniques through end-to-end adversarial training, thereby eliminating the reliance on specific algorithms. The AdvOT protocol comprises two phases. Firstly, a Random Oblivious Transfer (ROT) protocol is employed to generate and distribute keys based on the CKKS homomorphic encryption algorithm. Subsequently, neural networks are introduced to replace specific symmetric encryption algorithms and encrypt the messages to be transferred. These neural networks undergo training using the adversarial learning mechanism to develop a symmetric encryption algorithm. Furthermore, to enhance the model, attack networks with varying capabilities are created, resulting in a more secure encryption algorithm capable of withstanding multiple attackers. Experimental results demonstrate that the execution speed of the CKKS-based ROT algorithm is significantly faster compared to the BFV and Paillier algorithms. Moreover, in adversarial network models with multiple attackers, the decryption accuracy for the recipient approaches 100 %, while the accuracy or classification error rate for attackers is approximately 50 %. These findings indicate that the proposed method effectively safeguarded communication between parties from interception.
+ER  - 
+
+TY  - JOUR
+T1  - DPAMMRec: Distributed private graph aggregation for multimodal recommender systems
+AU  - Du, Fei
+AU  - Wang, Jian
+AU  - Qi, Jingwen
+AU  - Luo, Yefei
+AU  - Mu, Jingli
+JO  - Neurocomputing
+VL  - 706
+SP  - 135035
+PY  - 2026
+DA  - 2026/12/28/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2026.135035
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231226024331
+KW  - Multimodal recommender systems
+KW  - Distributed graph aggregation
+KW  - Privacy-preserving
+AB  - With the rapid development of the internet and the digital economy, personalized service recommendations based on massive multimodal data have become a critical application area. However, existing Graph Neural Network (GNN) methods that rely on centralized graph data face serious privacy risks in recommendation scenarios. Moreover, traditional privacy-preserving methods often introduce excessive noise, compromising the integrity of the graph structure and leading to a significant degradation in recommendation utility. To address the privacy-utility trade-off, this paper proposes a privacy-preserving multimodal recommendation framework called DPAMMRec. First, we design a distributed privacy-preserving graph aggregation (DPA) protocol based on secure multi-party computation. By combining additive secret sharing with a distributed noise mechanism, DPA can collaboratively compute neighbor aggregation in ciphertext while satisfying strict differential privacy. Furthermore, injecting noise only in the first layer of graph convolution propagation largely preserves high-order structural signals. Second, to alleviate structural distortion, we propose a dual-gated adaptive fusion mechanism and a contrastive denoising task, utilizing clean multimodal features as semantic supplements to dynamically repair and calibrate structural representations disturbed by the injected noise. Extensive experiments on three public datasets demonstrate that DPAMMRec provides stringent privacy guarantees while significantly outperforming existing privacy-preserving baseline models in terms of recommendation performance.
+ER  - 
+
+TY  - JOUR
+T1  - A federated learning system with data fusion for healthcare using multi-party computation and additive secret sharing
+AU  - Muazu, Tasiu
+AU  - Mao, Yingchi
+AU  - Muhammad, Abdullahi Uwaisu
+AU  - Ibrahim, Muhammad
+AU  - Kumshe, Umar Muhammad Mustapha
+AU  - Samuel, Omaji
+JO  - Computer Communications
+VL  - 216
+SP  - 168
+EP  - 182
+PY  - 2024
+DA  - 2024/02/15/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2024.01.006
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366424000069
+KW  - Additive secret sharing
+KW  - Data fusion
+KW  - Data privacy
+KW  - Federated learning
+KW  - Multi-party computation
+AB  - In the Internet of medical things, data from a single source can be easily analyzed. Besides, it is paramount to collect data from multiple sources to provide consistent, accurate, and vital information as compared to that collected from a single source. Data fusion enables the combination of data from multiple sensors. However, privacy concerns need to be addressed during data aggregation. Furthermore, since medical data is becoming increasingly sophisticated via multimodal means, there is a high likelihood that a complex relationship among biological processes exists. This challenge motivates the study. This study is proposing a secure federated learning system based on data fusion using multi-party computation and additive secret-sharing method. The gradient parameters of the federated training model are protected rather than the actual data. The purpose of protecting the gradient parameters is to address the tradeoff between prediction accuracy and data privacy. In the proposed model, a convolutional neural network, which has an efficient weight-sharing approach, is employed for the prediction. The weight of the model is encrypted using a multi-computation and additive secret sharing. Extensive simulations are carried out to ascertain the efficiency of the proposed model. Besides, the proposed system model is compared with existing works in the literature in terms of accuracy, precision, recall and f1-score. Simulation results show that the proposed model has 97% accuracy as compared to 93% for random forest, 91% for Naive Bayes, 92% for logistic regression and 95% for decision tree. Furthermore, F1-score of the proposed model is 89% as compared to 85% for random forest, 80% for Naive Bayes, 82% for logistic regression and 79% for decision tree. Security analysis of the proposed system model is performed, which shows that the system is robust against weighted majority vote attack, honest-but-curious party and other security related attacks.
+ER  - 
+
+TY  - JOUR
+T1  - A decentralized privacy-preserving framework for diabetic retinopathy detection using federated learning and blockchain
+AU  - Dib, Omar
+JO  - Results in Engineering
+VL  - 26
+SP  - 105456
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 2590-1230
+DO  - https://doi.org/10.1016/j.rineng.2025.105456
+UR  - https://www.sciencedirect.com/science/article/pii/S2590123025015269
+KW  - Federated learning
+KW  - Blockchain
+KW  - Secure multi-party computation (SMPC)
+KW  - Deep learning
+KW  - Interplanetary file system (IPFS)
+KW  - Telemedicine
+KW  - Privacy-preserving diagnostics
+KW  - Scalable systems
+AB  - Diabetic Retinopathy (DR) detection in distributed telemedicine environments requires secure, scalable, and privacy-preserving solutions. Traditional federated learning (FL) relies on a central server, raising concerns about data privacy and system trust. We propose a novel serverless framework, FL-BC-SMPC-SMOTE, that integrates deep learning, FL, secure multi-party computation (SMPC), the Synthetic Minority Over-sampling Technique (SMOTE), Blockchain (Hyperledger Fabric), and the InterPlanetary File System (IPFS) to address these challenges. Using the APTOS 2019 dataset, we trained CNN-based models (e.g., EfficientNet-B0, ResNet-18) across 2–10 clients, achieving approximately 90% accuracy without raw data sharing. SMPC eliminates the need for a central aggregator by distributing encrypted model updates among clients, enabling privacy-preserving learning. Blockchain ensures auditable and tamper-resistant aggregation, while IPFS significantly reduces communication overhead—from 64 GB to 100 KB per round. Local SMOTE enhances recall for minority classes by 10–15%, promoting equity in DR severity classification. Compared to differentially private baselines (52.18% accuracy), our framework delivers a robust balance of performance, privacy, and fairness. This GDPR/HIPAA-compliant solution offers a practical and trustworthy approach to decentralized DR detection in real-world telemedicine settings.
+ER  - 
+
+TY  - JOUR
+T1  - Vertin: Fast, Communication-friendly and Key-compact secure inference system for NNs and LLMs
+AU  - Bie, Xin
+AU  - Liu, Zhenhua
+AU  - Liang, Han
+JO  - Journal of Information Security and Applications
+VL  - 91
+SP  - 104060
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2025.104060
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212625000973
+KW  - Secure multi-party computation
+KW  - Secure machine learning inference
+KW  - Neural network
+KW  - Large language models
+KW  - Vector oblivious linear evaluation
+KW  - Function secret sharing
+AB  - Existing secure inference schemes based on function secret sharing (FSS) allow the client to obtain inference results while protecting the client’s inputs, the server’s neural networks (NNs), and large language models (LLMs), ensuring high online efficiency. However, there is still room for improvement in terms of storage, communication, and inference speed for linear layers in these schemes. In this work, we introduce a novel semi-honest secure two-party inference system tailored for NNs and LLMs, which surpasses state-of-the-art solutions in speed, communication efficiency, and key storage. Our system leverages plaintext weight matrices for the server, introducing FMLO, a secure two-party computation protocol supporting linear operations. By using precomputed random matrices correlated with weight matrices, FMLO minimizes key storage, online computation, and communication demands. We also develop two efficient protocols, πMulPre for matrix multiplication and πConvPre for matrix convolution, by using vector oblivious linear evaluation. Both protocols batch-generate required random numbers securely in the offline phase, reducing preprocessing overhead in FMLO. Compared to the leading FSS-based scheme Orca, Vertin reduces key storage by 5.37%, online communication by 16.46%, and online inference time by 10.71% in secure inference with ResNet-50. When compared to the state-of-the-art SIGMA on BERT-large model with the sequence length of 64, Vertin achieves reductions in key storage, online communication, and online runtime by 9.81%, 9.17%, and 8.9% respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Secure multi-party computations for privacy-preserving machine learning
+AU  - Zapechnikov, Sergey
+JO  - Procedia Computer Science
+VL  - 213
+SP  - 523
+EP  - 527
+PY  - 2022
+DA  - 2022/01/01/
+T2  - 2022 Annual International Conference on Brain-Inspired Cognitive Architectures for Artificial Intelligence: The 13th Annual Meeting of the BICA Society
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2022.11.100
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050922017914
+KW  - machine learning
+KW  - privacy
+KW  - secure multi-party computations
+KW  - secret sharing scheme
+KW  - homomorphic encryption
+AB  - The paper is devoted to the analysis of privacy-preserving machine learning (PPML) systems based on secure multi-party computations. It reviews PPML systems, analyses the goals and objectives of its application. A generalized model of PPML architecture is proposed, reflecting the main functional blocks of such systems. The formulation of the problem of secure multi-party computation is considered. The descriptions of cryptographic primitives and protocols used to implement multi-party secure computation protocols, including garbled circuits, secret sharing schemes, and homomorphic encryption are given. The current PPML systems based on two-, three-, and four-party secure computations are analyzed. The main attention is paid to algorithmic aspects of systems, methods and protocols of securing information. Systems secure against semi-honest and active adversaries are considered, both based on universal modules for secure multi-party computations, and specialized ones designed to ensure the privacy of specific machine learning technologies, such as convolutional neural networks. We consider examples of implemented prototypes of several PPML systems. Based on the results of the analysis, conclusions are formulated about the features of the future PPML systems.
+ER  - 
+
+TY  - JOUR
+T1  - Secure Multi-Party Computation for Magnetic Resonance Imaging Classification
+AU  - Lytvyn, Oleksandr
+AU  - Nguyen, Giang
+JO  - Procedia Computer Science
+VL  - 220
+SP  - 24
+EP  - 31
+PY  - 2023
+DA  - 2023/01/01/
+T2  - The 14th International Conference on Ambient Systems, Networks and Technologies Networks (ANT) and The 6th International Conference on Emerging Data and Industry 4.0 (EDI40)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2023.03.006
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050923005410
+KW  - privacy-preserving
+KW  - distributed secure computation
+KW  - homomorphic encryption
+KW  - deep learning
+KW  - medical image classification
+AB  - Accessing private data always requires a complex negotiation process. This process becomes even more challenging under privacy regulations such as the General Data Protection Regulation and the California Consumer Privacy Act. However, in most cases, the availability of greater amounts of data leads to significant technological breakthroughs. The perfect example is the ImageNet classification challenge, which leads to significant improvements in the image recognition area. The combination of these concerns raises the question of performing computations on data that cannot be seen, and a whole new research field that consolidates privacy-preserving concepts and modern data mining techniques comes into place. This is also the purpose of the work presented in this paper, the discovery of Secure Multi-Party Computation (SMPC) capabilities on protecting privacy during the machine learning process. The main attention is paid towards the combination of SMPC and image classification approach based on the convolutional neural network, especially the secure inference process on the encrypted magnetic resonance images.
+ER  - 
+
+TY  - JOUR
+T1  - FViT: A focal vision transformer with gabor filter
+AU  - Shi, Yulong
+AU  - Sun, Mingwei
+AU  - Wang, Yongshuai
+AU  - Chen, Zengqiang
+JO  - Applied Soft Computing
+VL  - 186
+SP  - 114032
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2025.114032
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494625013456
+KW  - Vision transformer
+KW  - Learnable gabor filter
+KW  - Pyramid backbone network
+AB  - Vision transformers have achieved encouraging progress in various computer vision tasks. A common belief is that this is attributed to the ability of self-attention mechanisms to capture global dependencies among feature tokens. However, in dense prediction tasks, self-attention continues to pose challenges, including high computational cost and lack of desirable inductive bias. To alleviate these limitations, the potential advantages of combining vision transformers with Gabor filters are revisited, and a learnable Gabor filter (LGF) is proposed using depthwise convolution. The LGF does not rely on self-attention, and it is used to simulate the response patterns of fundamental cells in the biological visual system to input images. This enables vision transformers to focus on discriminative feature representations of targets across varying scales and orientations. Based on the LGF, a neuroscience inspired Bionic Focal Vision (BFV) block is developed. It incorporates a Dual-Path Feed-Forward Network (DPFFN) to emulate the parallel and cascaded information processing scheme of the biological visual cortex. Furthermore, a unified and efficient family of pyramid backbone networks called Focal Vision Transformers (FViTs) is developed by stacking BFV blocks. Experimental results demonstrate that FViTs achieve superior performance across various vision tasks while exhibiting significant advantages in computational efficiency and scalability compared with other counterparts. The code is available at https://github.com/nkusyl/FViT
+ER  - 
+
+TY  - JOUR
+T1  - LEGO: A hybrid toolkit for efficient 2PC-based privacy-preserving machine learning
+AU  - Zhou, Zhipeng
+AU  - Fu, Qiang
+AU  - Wei, Qianjun
+AU  - Li, Qiang
+JO  - Computers & Security
+VL  - 120
+SP  - 102782
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102782
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822001778
+KW  - Secure multi-party computation
+KW  - Privacy-preserving machine learning
+KW  - Oblivious transfer
+KW  - Secret sharing
+KW  - Garbled circuits
+AB  - Recently, privacy-preserving machine learning (PPML) has received a lot of research attention, due to the increasing demand for multiple data owners in training machine learning models. Thus, many works have been proposed for privacy-preserving machine learning, in which many breakthroughs have been made. However, However, there is still much room for improvement in terms of efficiency and accuracy. In this paper, we design a toolkit called LEGO that efficiently combines garbled circuits, secret sharing, oblivious transfer, and homomorphic encryption to reduce time and improve accuracy. Our work focuses on the two-server model where the two servers train the models on the different owners’ private data. For fully connected layers and convolutional layers, we utilize the associated multiplication triplets to reduce the communication. For the offline phase, we design a novel protocol based on oblivious transfer and improved the previous protocol based on homomorphic encryption. We use the MPC-friendly activation function to improve the performance. Besides, we accelerate the local computation by adding GPU support. Our work is implemented in C++, and it can securely train machine learning models, including linear regression, logistic regression, neural networks, and convolutional neural networks. The experimental results show that our work is significantly faster than the state-of-the-art works.
+ER  - 
+
+TY  - JOUR
+T1  - An efficient privacy-preserving transformer inference scheme for cloud-based intelligent decision-making in AIoT
+AU  - Luo, Mingshun
+AU  - He, Haolei
+AU  - Yang, Wenti
+AU  - Yuan, Shuai
+AU  - Guan, Zhitao
+JO  - Journal of Systems Architecture
+VL  - 172
+SP  - 103687
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2026.103687
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762126000056
+KW  - Artificial Intelligence of Things
+KW  - Privacy-preserving machine learning
+KW  - Private transformer inference
+KW  - Secure multi-party computation
+KW  - Homomorphic encryption
+AB  - The Artificial Intelligence of Things (AIoT) is transforming modern society by combining the data-collection capabilities of IoT devices with the inference power of cloud-based large language models (LLMs). However, transmitting sensitive data to the cloud for intelligent decision-making raises significant privacy concerns. Cryptographic techniques such as homomorphic encryption (HE) and secure multi-party computation (MPC) provide promising solutions for privacy-preserving inference. However, existing schemes primarily target small-scale models and are inefficient when applied to Transformer-based LLMs, which involve large-scale matrix multiplications and complex non-linear functions, and deep model architectures. To address these challenges, we propose an efficient privacy-preserving Transformer inference scheme for cloud-based AIoT scenarios. Our framework integrates HE and MPC to ensure data confidentiality while minimizing computational and communication overhead. We design a fast HE-based matrix multiplication protocol using an offline-online collaborative pipeline and single instruction multiple data (SIMD)-based packing rules. Furthermore, we develop an accurate and efficient MPC-based non-linear function evaluation protocol using optimized piecewise polynomial approximation and integer-fraction decomposition. Experimental results show that our approach achieves 8.3×–91.6× faster in matrix multiplication, 1.4×–19× faster in non-linear function evaluation, and 3.5×–137.9× reduction in communication overhead with the LAN network, while maintaining lossless accuracy, thus enabling secure and scalable intelligent decision-making in AIoT environments.
+ER  - 
+
+TY  - JOUR
+T1  - Private-preserving language model inference based on secure multi-party computation
+AU  - Song, Chen
+AU  - Huang, Ruwei
+AU  - Hu, Sai
+JO  - Neurocomputing
+VL  - 592
+SP  - 127794
+PY  - 2024
+DA  - 2024/08/01/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2024.127794
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231224005654
+KW  - Privacy-preserving inference
+KW  - Natural language processing
+KW  - Secret sharing
+KW  - Secure multi-party computation
+AB  - With the exponential expansion of Internet information, technology that combines big data and artificial intelligence has gradually developed. Pre-trained large-scale language models with the transformer architecture as the core have begun to be used in daily life, resulting in the huge market of MLaaS. leading to the significant market of Machine Learning as a Service (MLaaS). Although MLaaS brings huge benefits to users, it requires receiving users’ data for processing, which includes many sensitive data. While MLaaS offers considerable benefits, it necessitates processing users’ data, which includes much sensitive data.Therefore, the problem of privacy data leakage has also been exposed. In this article paper, we propose a novel language model secure inference scheme based on secure multi-party computation (MPC) technology. This solution involves three non-colluding parties: the data provider, the model provider, and the computing power provider. Compared with direct inference on pre-trained large models, the proposed security inference framework improves the inference speed by 1.55–6.25 times. Our findings demonstrate that, when compared to conventional inference methods on pre-trained large-scale models, our approach significantly enhances inference efficiency, achieving speed improvements ranging from 1.55 to 6.25 times.
+ER  - 
+
+TY  - JOUR
+T1  - SCARF: Key-efficient homomorphic inference via composed rotations and structured convolutions
+AU  - Wang, Bingbing
+AU  - Huang, Ruwei
+JO  - Neurocomputing
+VL  - 670
+SP  - 132499
+PY  - 2026
+DA  - 2026/03/14/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.132499
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225031716
+KW  - Fully homomorphic encryption
+KW  - Convolutional neural network
+KW  - Rotation key compression
+KW  - 2D convolutions
+KW  - Privacy-preserving machine learning
+AB  - Fully Homomorphic Encryption (FHE) enables privacy-preserving machine learning by supporting computation directly on encrypted data. However, FHE-based Convolutional Neural Networks (CNNs) incur high overhead due to the large number of ciphertext rotations required in convolutional sliding windows. Existing key reduction techniques alleviate part of this cost but fail to jointly optimize client-side communication and server-side latency. To address this gap, we propose Structured Convolution-Aware Rotation Folding (SCARF), a rotation key compression strategy tailored to the initialization of 2D homomorphic convolutions. SCARF selects a minimal generator subset of rotation indices from the structured sliding-window pattern and reconstructs the remaining rotations at inference by exploiting algebraic composability in RLWE-based schemes. This eliminates redundant key generation and transmission while remaining compatible with existing FHE acceleration methods. Under the CKKS scheme in Lattigo, SCARF reduces the number of required keys for a single 7×7 convolution by 75% (from 48 to 12). Applied to ResNet-18 on ImageNet, SCARF compresses 72 rotation keys across all convolution layers down to 20, cutting server memory usage from 16.38 GB to 4.55 GB while preserving model accuracy.
+ER  - 

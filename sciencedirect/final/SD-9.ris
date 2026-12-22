@@ -1,0 +1,1446 @@
+TY  - JOUR
+T1  - PINE: Efficient Privacy-Preserving Fine-Tuning and Inference for Pre-Trained Language Models
+AU  - Gao, Junting
+AU  - He, Kun
+AU  - Li, Yuqing
+AU  - Chen, Gang
+AU  - Yang, Xuanang
+AU  - Bai, Hao
+AU  - Chen, Jing
+AU  - Du, Ruiying
+JO  - Expert Systems with Applications
+SP  - 135220
+PY  - 2026
+DA  - 2026/11/25/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2026.135220
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417426041229
+KW  - Privacy-preserving fine-tuning
+KW  - Pre-trained language models
+KW  - Intelligent systems applications
+KW  - Secure two-party computation
+AB  - Pre-trained language models (PLMs) underpin a growing class of intelligent systems. A specialized model is obtained by fine-tuning PLMs on domain data, then queried through inference. It raises concerns about sensitive information leakage. Yet existing privacy-preserving solutions incur prohibitive computational and communication costs from linear operations and the Gaussian Error Linear Unit (GeLU). We propose PINE, a two-party privacy-preserving framework for PLM fine-tuning and inference. For linear operations, we design a freeze-exploiting matrix multiplication protocol that pre-composes consecutive frozen linear operations into a quadratic form. This reduces encrypt-compute-decrypt cycles from per-layer to per-block. A tailored encoding scheme for this quadratic form reuses intermediate ciphertexts, further cutting per-block cost. For GeLU, we develop a derivative-friendly protocol that embeds gradient information as latent intermediates of the forward pass. Its piecewise-linear slopes serve as derivatives, so backpropagation incurs negligible additional cost. A curvature-adaptive lookup table then allocates budget proportionally to local curvature, reducing overhead while preserving accuracy. Experiments show that PINEreduces fine-tuning runtime by 1.59 × –3.34 ×  and inference runtime by 1.78 × –5.87 × . It also cuts communication by up to 8.90 ×  and 22.51 × . It retains 99.1%–99.4% of the plaintext accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - LLM-augmented semantic edge intelligence in wireless sensor networks and IoT: a review-led evidence synthesis and conceptual framework
+AU  - Khan, Koffka
+JO  - Internet of Things
+VL  - 40
+SP  - 102137
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2026.102137
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660526002672
+KW  - Wireless sensor networks
+KW  - Internet of Things
+KW  - Semantic communication
+KW  - Edge intelligence
+KW  - Large language models
+KW  - Digital twins
+KW  - Security
+KW  - Permissioned blockchain
+KW  - Device identity
+KW  - Homomorphic encryption
+AB  - Wireless sensor networks (WSNs) increasingly support sensing-to-decision loops in which the value of a transmission depends on task utility, freshness, uncertainty, privacy, and safety rather than on bit fidelity alone. This article presents a review-led evidence synthesis and, as a secondary contribution, an author-proposed conceptual framework; it does not report a validated control algorithm. The review analyzes a 178-record evidence corpus, complemented by seven separately logged mathematical-outlook references, across WSN and IoT foundations, semantic communication, TinyML and split inference, federated learning, generative AI, retrieval-augmented generation (RAG), digital twins, wireless foundation models, and language-model-assisted operations. The supplementary materials release a machine-readable extraction sheet with one row per record, a field codebook, a reference and screening ledger, qualification and completeness audits, and an integrity manifest. A work qualifies as LLM-augmented semantic edge intelligence only when an identifiable large language model (LLM) consumes task-relevant WSN/IoT state or operator intent and can affect sensing, communication, diagnosis, resource allocation, or control through a typed and auditable path. Under this boundary, only one retained work supplies direct E2 simulation evidence of an LLM-mediated communication or control path. Most LLM/RAG evidence is bridging or adjacent and remains at E0–E2. The synthesis therefore distinguishes the roles and maturity of the component technologies instead of treating them as an interchangeable stack. It identifies bounded examples of LLM/RAG utility in communication-policy generation, cross-task networking adaptation, global evidence synthesis, tool orchestration, and natural-language formulation for an external solver. It does not support a general claim of superiority over rules, exact optimization, structured retrieval, or task-specific machine learning and reinforcement learning. To translate the documented gaps into testable requirements, the article proposes an IoT-native reference architecture, a seven-axis taxonomy, a threat model, a formal synthesis and selection/cost model, typed cross-layer interface contracts, and an eight-phase benchmark protocol. These normative artifacts are proposed by the author. They are not established methods extracted from the corpus, consensus standards, a deployable solver or controller, or experimentally validated results. An explicitly hypothetical wildfire-monitoring case makes the formalism inspectable: it defines semantic distortion, normalizes and elicits the penalty weights, evaluates a finite candidate set under hard constraints, applies the non-dominance and LLM-admission rules, reports switch-point sensitivity, and exercises one LLM-to-optimizer interface contract. Its values are tutorial inputs, not measurements. A provenance audit separates cited evidence, author-defined review and coding constructs, conventional notation, and proposed framework artifacts. Each contribution is linked to measurable outcomes and a minimum support condition, but these quantities define future tests rather than imply new performance gains. An LLM is retained only when it closes a declared open-vocabulary or heterogeneous-knowledge capability gap, satisfies hard energy, deadline, privacy, safety, and verifier constraints, and provides positive incremental value over the strongest feasible simpler baseline. Resource-constrained nodes continue to handle sensing, routing, medium access control, and lightweight inference. Grounded LLM/RAG components operate at gateway, edge, cloud, or digital-twin tiers, and their outputs are limited to evidence-linked, tool-checked, reversible proposals. The review remains the evidentiary core; the conceptual framework converts its gaps into falsifiable design and evaluation requirements for future semantic IoT systems.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient Dropout-resilient and Verifiable Federated learning scheme for AIoT healthcare system
+AU  - Kang, Yazhe
+AU  - Xie, Yong
+AU  - Wu, Libing
+AU  - Zhou, Pingchao
+AU  - Du, Yue
+JO  - Journal of Systems Architecture
+VL  - 168
+SP  - 103575
+PY  - 2025
+DA  - 2025/11/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2025.103575
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762125002474
+KW  - Federated learning
+KW  - Artificial intelligence of things (AIoT)
+KW  - Dropout-resilient
+KW  - Collusion-resistant
+KW  - Linearly homomorphic hash
+AB  - Federated learning (FL) with healthcare AIoT data from multiple healthcare institutions can enhance device intelligence and further protect people’s health. The preservation of confidentiality in healthcare data has emerged as a central concern in healthcare FL systems. Under the premise of emphasizing privacy protection, it is particularly inefficient to maintain system robustness after a participant drops out. Furthermore, it proves more complex to confirm whether the aggregation server faithfully executes the aggregation task, especially given that the aggregation server may collude with corrupt users to intentionally return carefully crafted aggregation results. At present, few works focus on the two issues concurrently. To address this challenge, an efficient dropout-resilient and verifiable FL scheme (EDV-FL for short) is proposed in this paper. Our scheme addresses the issue of dropped users rejoining in the future, while reducing both communication and computation overhead. Moreover, we ensure that even if the server colludes with corrupt users to forge the aggregation result, users can still detect the correctness of the aggregation result. We theoretically demonstrate the effectiveness of EDV-FL and reproduce the scheme using Convolutional Neural Network (CNN) models on the MNIST, CIFAR-10, and Fashion-MNIST datasets. Theoretical proofs and experimental analyses show that our EDV-FL is an efficient, dropout-resistant, and collusion-resistant, verifiable FL scheme.
+ER  - 
+
+TY  - JOUR
+T1  - PLeFF-Net: parallel Le-Net forward fractional network for sarcoma cancer detection using histopathological image
+AU  - Palanivel, Balashanmuga Vadivu
+AU  - Sriramakrishnan, Gopalsamy Venkadakrishnan
+AU  - Prasad, Vadamodula
+AU  - Vairamuthu, Subbiah
+AU  - Gnanasekaran, Deena
+AU  - Sargunan, Ilavarasan
+JO  - Knowledge-Based Systems
+VL  - 338
+SP  - 115476
+PY  - 2026
+DA  - 2026/04/08/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2026.115476
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705126002194
+KW  - Fully convolutional neural networks
+KW  - Harmonic filtering
+KW  - Convolutional neural network
+KW  - Fractional calculus
+KW  - Le-Net
+AB  - A sarcoma is considered a rare kind of tumor that generally occurs in various connective tissues that surround and support different organs and bones in the human body. Sarcoma cancer mainly affects the connective tissues, like nerves, blood vessels, muscles, fat, joints, and bones. The primary symptoms of sarcoma cancer are based on the location and size of tumors. Various imaging techniques have been recently applied to identify sarcoma cancer. However, these approaches do not adequately detect the cell response of individuals. Thus, a novel Deep Learning (DL) model, Parallel Le-Net Forward Fractional Network (PLeFF-Net), is proposed for the detection of sarcoma cancer from histopathological images. The histopathological images are primarily preprocessed utilizing homomorphic filtering, and then a Fully Convolutional Neural Network (FCNN) is exploited to segment the cells. Later, image-level features, shape-based features, color-based features, and network-level features are extracted from the segmented areas. For sarcoma cancer detection, the PLeFF-Net model receives the extracted features as its input. Using the k-fold cross-validation for k-value 8 on dataset 2, the proposed PLeFF-Net revealed superior performance with maximum accuracy of 93.789%, True Positive Rate (TNR) of 94.667%, True Negative Rate (TNR) of 92.100%, Precision of 93.357%, and F1-score of 94.007%.
+ER  - 
+
+TY  - JOUR
+T1  - SCARF: Key-efficient homomorphic inference via composed rotations and structured convolutions
+AU  - Wang, Bingbing
+AU  - Huang, Ruwei
+JO  - Neurocomputing
+VL  - 670
+SP  - 132499
+PY  - 2026
+DA  - 2026/03/14/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.132499
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225031716
+KW  - Fully homomorphic encryption
+KW  - Convolutional neural network
+KW  - Rotation key compression
+KW  - 2D convolutions
+KW  - Privacy-preserving machine learning
+AB  - Fully Homomorphic Encryption (FHE) enables privacy-preserving machine learning by supporting computation directly on encrypted data. However, FHE-based Convolutional Neural Networks (CNNs) incur high overhead due to the large number of ciphertext rotations required in convolutional sliding windows. Existing key reduction techniques alleviate part of this cost but fail to jointly optimize client-side communication and server-side latency. To address this gap, we propose Structured Convolution-Aware Rotation Folding (SCARF), a rotation key compression strategy tailored to the initialization of 2D homomorphic convolutions. SCARF selects a minimal generator subset of rotation indices from the structured sliding-window pattern and reconstructs the remaining rotations at inference by exploiting algebraic composability in RLWE-based schemes. This eliminates redundant key generation and transmission while remaining compatible with existing FHE acceleration methods. Under the CKKS scheme in Lattigo, SCARF reduces the number of required keys for a single 7×7 convolution by 75% (from 48 to 12). Applied to ResNet-18 on ImageNet, SCARF compresses 72 rotation keys across all convolution layers down to 20, cutting server memory usage from 16.38 GB to 4.55 GB while preserving model accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - FGDN: A Federated Graph Convolutional Network framework for multi-site major depression disorder diagnosis
+AU  - Liu, Chun
+AU  - Shan, Shengchang
+AU  - Ding, Xinshun
+AU  - Wang, Huan
+AU  - Jiao, Zhuqing
+JO  - Computerized Medical Imaging and Graphics
+VL  - 124
+SP  - 102612
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 0895-6111
+DO  - https://doi.org/10.1016/j.compmedimag.2025.102612
+UR  - https://www.sciencedirect.com/science/article/pii/S0895611125001211
+KW  - Healthcare data
+KW  - Major depression disorder
+KW  - Federated Graph Convolutional Network
+KW  - Multi-site
+KW  - Non-Independent and Identically Distributed data
+AB  - The vast amount of healthcare data is characterized by its diversity, dynamic nature, and large scale. It is a challenge that directly training a Graph Convolutional Neural Network (GCN) in a multi-site dataset poses to protecting the privacy of Major Depressive Disorder (MDD) patients. Federated learning enables the training of a global model without the need to share data. However, some previous methods overlook the potential value of non-image information, such as gender, age, education years, and site information. Multi-site datasets often exhibit the problem of Non-Independent and Identically Distributed (Non-IID) data, which leads to the loss of edge information across local models, ultimately weakening the generalization ability of the federated learning models. Accordingly, we propose a Federated Graph Convolutional Network framework with Dual Graph Attention Network (FGDN) for multi-site MDD diagnosis. Specifically, both linear and nonlinear information are extracted from the functional connectivity matrix via different correlation measures. A Dual Graph Attention Network (DGAT) module is designed to capture complementary information between these two types. Then a Federated Graph Convolutional Network (FedGCN) module is introduced to address the issue of missing edge information across local models. It allows each local model to receive aggregated feature information from neighboring nodes of other local models. Additionally, the privacy of patients is protected with fully homomorphic encryption. The experimental results demonstrate that FGDN achieves a classification accuracy of 61.8% on 841 subjects from three different sites, and outperforms some recent centralized learning frameworks and federated learning frameworks. This proves it fully mines the feature information in brain functional connectivity, alleviates the information loss caused by Non-IID data, and secures the healthcare data.
+ER  - 
+
+TY  - JOUR
+T1  - COVID-19 detection on chest X-ray images using Homomorphic Transformation and VGG inspired deep convolutional neural network
+AU  - Shibu George, Gerosh
+AU  - Raj Mishra, Pratyush
+AU  - Sinha, Panav
+AU  - Ranjan Prusty, Manas
+JO  - Biocybernetics and Biomedical Engineering
+VL  - 43
+IS  - 1
+SP  - 1
+EP  - 16
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 0208-5216
+DO  - https://doi.org/10.1016/j.bbe.2022.11.003
+UR  - https://www.sciencedirect.com/science/article/pii/S0208521622000997
+KW  - COVID-19
+KW  - Homomorphic Transformation Filter
+KW  - Deep CNN
+KW  - VGG
+KW  - ANOVA
+AB  - COVID-19 had caused the whole world to come to a standstill. The current detection methods are time consuming as well as costly. Using Chest X-rays (CXRs) is a solution to this problem, however, manual examination of CXRs is a cumbersome and difficult process needing specialization in the domain. Most of existing methods used for this application involve the usage of pretrained models such as VGG19, ResNet, DenseNet, Xception, and EfficeintNet which were trained on RGB image datasets. X-rays are fundamentally single channel images, hence using RGB trained model is not appropriate since it increases the operations by involving three channels instead of one. A way of using pretrained model for grayscale images is by replicating the one channel image data to three channel which introduces redundancy and another way is by altering the input layer of pretrained model to take in one channel image data, which comprises the weights in the forward layers that were trained on three channel images which weakens the use of pre-trained weights in a transfer learning approach. A novel approach for identification of COVID-19 using CXRs, Contrast Limited Adaptive Histogram Equalization (CLAHE) along with Homomorphic Transformation Filter which is used to process the pixel data in images and extract features from the CXRs is suggested in this paper. These processed images are then provided as input to a VGG inspired deep Convolutional Neural Network (CNN) model which takes one channel image data as input (grayscale images) to categorize CXRs into three class labels, namely, No-Findings, COVID-19, and Pneumonia. Evaluation of the suggested model is done with the help of two publicly available datasets; one to obtain COVID-19 and No-Finding images and the other to obtain Pneumonia CXRs. The dataset comprises 6750 images in total; 2250 images for each class. Results obtained show that the model has achieved 96.56% for multi-class classification and 98.06% accuracy for binary classification using 5-fold stratified cross validation (CV) method. This result is competitive and up to the mark when compared with the performance shown by existing approaches for COVID-19 classification.
+ER  - 
+
+TY  - JOUR
+T1  - HybridCrypt-LLM: Lightweight privacy for LLM training and inference
+AU  - Li, Te
+AU  - Guo, Yi
+AU  - Fu, Jiaojiao
+JO  - Expert Systems with Applications
+VL  - 314
+SP  - 131632
+PY  - 2026
+DA  - 2026/06/05/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2026.131632
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417426005452
+KW  - LLMs
+KW  - Diffie-Hellman
+KW  - Model obfuscation
+KW  - Privacy preservation
+AB  - The rapid proliferation of Large Language Models (LLMs) has introduced severe privacy risks, as LLMs often require access to sensitive proprietary data during training and inference. Existing privacy-preserving techniques fail to balance security and utility: Federated Learning (FL) remains susceptible to gradient-based inversion attacks; Differential Privacy (DP) significantly degrades model accuracy due to noise injection; and Homomorphic Encryption (HE) incurs prohibitive computational overhead, rendering it impractical for real-time applications. This paper proposes HybridCrypt-LLM, a lightweight, end-to-end encryption framework designed to protect data confidentiality without compromising model performance. The framework integrates a vocabulary-level encryption scheme with randomized token substitution to introduce noise into n-gram statistics, thereby increasing the computational complexity required for semantic reconstruction. Furthermore, a key-driven model obfuscation mechanism leverages Diffie-Hellman (DH) key agreement, and encrypted output authentication is implemented to secure the entire computation pipeline. Our analysis demonstrates that the framework provides a practical layer of defense by increasing the complexity of data reconstruction to a computationally unfeasible level for common adversarial threats.
+ER  - 
+
+TY  - JOUR
+T1  - SLCCCNet: Hybrid steganography and AI system for secure cancer classification from histopathological images in internet of medical things applications
+AU  - Swetha, M
+AU  - Godi, Appa Rao
+JO  - MethodsX
+VL  - 15
+SP  - 103398
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 2215-0161
+DO  - https://doi.org/10.1016/j.mex.2025.103398
+UR  - https://www.sciencedirect.com/science/article/pii/S2215016125002444
+KW  - Lung cancer
+KW  - Colon cancer
+KW  - Histopathological images
+KW  - Secure transmission
+KW  - Two-level encryption adopted image steganography
+KW  - Quantum key distribution
+KW  - Fully homomorphic encryption
+KW  - Hybrid-iterative wavelet transform
+KW  - Iterative convolutional neural network
+KW  - Internet of medical things
+AB  - Lung and colon cancer contribute to cancer-related deaths globally. Early detection through histopathological image analysis is pivotal in improving patient outcomes. However, challenges exist in ensuring the confidentiality and security of sensitive medical data and achieving accurate classification. There are dual issues of maintaining data privacy during transmission and achieving high accuracy in automated cancer classification in existing methods.•This work introduces a novel Secure Lung-Colon Cancer Classification Network (SLCCCNet) approach, combining secure communication and advanced machine learning techniques to classify lung and colon cancer from histopathological images within a secured IoMT environment.•Here, the Two-Level Encryption Adopted Image Steganography (TLE-IS) method integrates Quantum Key Distribution (QKD) and Fully Homomorphic Encryption (FHE) for encrypting patient messages and medical images, ensuring both confidentiality and integrity of the data.•To enhance security, Hybrid-Inverse Wavelet Transform (HIWT)- based steganography embeds the encrypted data into histopathological images for secure transmission. On the receiver side, a Sand Cat Swarm Optimization with Genetic Weight Updating (SCSO-GWU) algorithm is employed for feature extraction from the stego image.•These extracted features are classified using an Interpretable Convolutional Neural Network (ICNN). Additionally, the inverse TLE-IS operation is performed to retrieve the original message.•The proposed SLCCCNet demonstrates exceptional performance with an accuracy of 99.672 %, precision of 99.258 %, and recall rates of 99.900 % and 99.701 %, highlighting its effectiveness in lung and colon cancer classification.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient rotation-friendly framework for arbitrary-dimension homomorphic matrix multiplication in neural network
+AU  - Li, Chenglong
+AU  - Zhang, Zixiang
+AU  - Guo, Meiyi
+AU  - Tao, Yunting
+AU  - Kong, Fanyu
+AU  - Wang, Fengyu
+AU  - Shi, Yuliang
+AU  - Zhang, Xidan
+JO  - Neurocomputing
+VL  - 689
+SP  - 133799
+PY  - 2026
+DA  - 2026/08/07/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2026.133799
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231226011963
+KW  - Fully homomorphic encryption
+KW  - Secure outsourced computation
+KW  - Matrix multiplication
+KW  - Privacy-preserving neural network
+AB  - Privacy-Preserving Neural Network (PPNN) based on Fully Homomorphic Encryption (FHE) is emerging as a critical solution for secure cloud-based neural network services. However, the performance of homomorphic neural networks is severely bottlenecked by matrix multiplication (Cm×n=Am×l×Bl×n)–the fundamental kernel of fully connected and convolutional layers. Existing FHE matrix multiplication schemes either suffer from high computational complexity in general settings or impose strict square-dimension constraints that are incompatible with the diverse layer structures of modern neural networks (e.g., m×l×n where dimensions vary significantly). To address this, we propose a rotation-friendly framework tailored for arbitrary-dimension homomorphic matrix multiplication, eliminating the need for inefficient zero-padding. Our key contribution is AP-Decomposition, a technique that exploits arithmetic-progression regularities in sparse linear transformation matrices to reduce ciphertext rotation complexity from O(k) to O(k). We further incorporate a hoisting-inspired optimization to amortize and minimize the overhead associated with these rotations. Experimental results demonstrate that our optimization accelerates the underlying linear transformations by up to 12.92×. Consequently, our framework significantly outperforms state-of-the-art methods in full matrix multiplication tasks, achieving an 8.28× speedup for encrypted 256×256 square matrices and a 10.53× speedup for non-square matrices of dimension (1024×512)×(512×512). These results confirm that our approach achieves both dimension generality and substantial efficiency gains.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient and secure pattern matching with wildcards using lightweight cryptography
+AU  - Darivandpour, Javad
+AU  - Atallah, Mikhail J.
+JO  - Computers & Security
+VL  - 77
+SP  - 666
+EP  - 674
+PY  - 2018
+DA  - 2018/08/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2018.01.004
+UR  - https://www.sciencedirect.com/science/article/pii/S016740481830021X
+KW  - Pattern matching
+KW  - Convolution
+KW  - Number Theoretic Transform
+KW  - Multi-party secure protocol
+KW  - Wildcard matching
+KW  - Perfect secrecy
+AB  - Many secure protocols exist for the problem of determining occurrences of a pattern P as a substring of a text string T. That is, when Alice has T, and Bob has P, the protocol computes the answer(s) without revealing to Alice or Bob anything that cannot be deduced from the jointly computed answer. The existing protocols work for various adversarial models (some use the powerful malicious model), but they all have drawbacks that detract from practical deployment. For some, the drawback is their quadratic computation time (proportional to |T||P|), for others, it is their use of expensive cryptographic primitives such as homomorphic encryption; some have both drawbacks. Moreover, some restrict alphabet and input size to be bounded by a polynomial in a security parameter. This paper presents a scheme that overcomes these drawbacks in that it works for arbitrary alphabet and input sizes, has O(|T|log|P|) computational cost, does not use expensive cryptographic primitives, and has information-theoretic security (one-time pad). It can also handle single-character wildcards (symbols that match any alphabet symbol). These improvements come at the cost of using a weaker adversarial model than the malicious one (the semi-honest), and an offline helper (e.g., cloud server) that computes and provides Alice and Bob with randoms that they can subsequently use in protocols. We implemented our scheme, that we call LiLiP (Lightweight, Linearithmic & Private), and it performs very well in practice.
+ER  - 
+
+TY  - JOUR
+T1  - Optimized CNN-based denoising strategy for enhancing longitudinal monitoring of heart failure
+AU  - Alali, Salman Almuhammad
+AU  - Kachenoura, Amar
+AU  - Albera, Laurent
+AU  - Hernandez, Alfredo I.
+AU  - Michel, Cindy
+AU  - Senhadji, Lotfi
+AU  - Karfoul, Ahmad
+JO  - Computers in Biology and Medicine
+VL  - 184
+SP  - 109430
+PY  - 2025
+DA  - 2025/01/01/
+SN  - 0010-4825
+DO  - https://doi.org/10.1016/j.compbiomed.2024.109430
+UR  - https://www.sciencedirect.com/science/article/pii/S0010482524015154
+KW  - Heart failure
+KW  - Gastric implant
+KW  - Denoising
+KW  - Cardiac vibration
+KW  - Cardiac events segmentation
+KW  - Matrix/tensor factorization
+KW  - CNN
+KW  - Classification
+AB  - Cardiac vibration signal analysis emerges as a remarkable tool for the diagnosis of heart conditions. Our recent study shows the feasibility of the longitudinal monitoring of chronic heart diseases, particularly heart failure, using a gastric fundus implant. However, cardiac vibration data, captured from the implant, positioned at the gastric fundus, can be highly affected by different noises and artefacts. This study introduces a novel methodology for addressing denoising challenges in the longitudinal monitoring of chronic heart diseases, using gastric fundus implants. More precisely, a novel method is designed, by repurposing pre-trained convolutional neural network models, originally designed for classification tasks, with adequately chosen convolution filters. The proposed approach efficiently tackles noise and artefacts reduction in the acquired accelerometer signals. Moreover, the integration of additional Hilbert and Homomorphic envelopes enhances the implant’s ability to better segment heart sounds, namely S1 and S2. The quality assessment of this denoising strategy is performed, in the lack of ground truth, by rather evaluating its impact on a classification stage that is introduced to the proposed pipeline. Compared to standard denoising matrix factorization and tensor decomposition-based methods, results on a real 3D accelerometer dataset acquired from a set of pigs, with and without heart failure, demonstrate the efficacy of such a proposed optimized CNN-based approach with the best balance between enhancing the segmentation accuracy and preserving a maximum usable record.
+ER  - 
+
+TY  - JOUR
+T1  - A Privacy-Preserving Convolutional Neural Network Inference Framework for AIoT Applications
+AU  - Wang, Haoran
+AU  - Yang, Shuhong
+AU  - Shao, Kuan
+AU  - Xiao, Tao
+AU  - Zhang, Zhenyong
+JO  - Computers, Materials and Continua
+VL  - 86
+IS  - 1
+SP  - 1
+EP  - 18
+PY  - 2025
+DA  - 2025/11/10/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2025.069404
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221825010872
+KW  - Artificial Intelligence of Things (AIoT)
+KW  - convolutional neural network
+KW  - privacy-preserving
+KW  - fully homomorphic encryption
+AB  - With the rapid development of the Artificial Intelligence of Things (AIoT), convolutional neural networks (CNNs) have demonstrated potential and remarkable performance in AIoT applications due to their excellent performance in various inference tasks. However, the users have concerns about privacy leakage for the use of AI and the performance and efficiency of computing on resource-constrained IoT edge devices. Therefore, this paper proposes an efficient privacy-preserving CNN framework (i.e., EPPA) based on the Fully Homomorphic Encryption (FHE) scheme for AIoT application scenarios. In the plaintext domain, we verify schemes with different activation structures to determine the actual activation functions applicable to the corresponding ciphertext domain. Within the encryption domain, we integrate batch normalization (BN) into the convolutional layers to simplify the computation process. For nonlinear activation functions, we use composite polynomials for approximate calculation. Regarding the noise accumulation caused by homomorphic multiplication operations, we realize the refreshment of ciphertext noise through minimal “decryption-encryption” interactions, instead of adopting bootstrapping operations. Additionally, in practical implementation, we convert three-dimensional convolution into two-dimensional convolution to reduce the amount of computation in the encryption domain. Finally, we conduct extensive experiments on four IoT datasets, different CNN architectures, and two platforms with different resource configurations to evaluate the performance of EPPA in detail.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving deep learning techniques for wearable sensor-based big data applications
+AU  - Hamza, Rafik
+AU  - Minh-Son, Dao
+JO  - Virtual Reality & Intelligent Hardware
+VL  - 4
+IS  - 3
+SP  - 210
+EP  - 222
+PY  - 2022
+DA  - 2022/06/01/
+T2  - Advances in Wireless Sensor Networks under AI-SG forAugmented Reality Special Issue
+SN  - 2096-5796
+DO  - https://doi.org/10.1016/j.vrih.2022.01.007
+UR  - https://www.sciencedirect.com/science/article/pii/S2096579622000237
+KW  - Wearable technology
+KW  - Augmented reality
+KW  - Privacy-preserving
+KW  - Deep learning
+KW  - Big data
+KW  - Secure prediction service
+AB  - Wearable technologies have the potential to become a valuable influence on human daily life where they may enable observing the world in new ways, including, for example, using augmented reality (AR) applications. Wearable technology uses electronic devices that may be carried as accessories, clothes, or even embedded in the user's body. Although the potential benefits of smart wearables are numerous, their extensive and continual usage creates several privacy concerns and tricky information security challenges. In this paper, we present a comprehensive survey of recent privacy-preserving big data analytics applications based on wearable sensors. We highlight the fundamental features of security and privacy for wearable device applications. Then, we examine the utilization of deep learning algorithms with cryptography and determine their usability for wearable sensors. We also present a case study on privacy-preserving machine learning techniques. Herein, we theoretically and empirically evaluate the privacy-preserving deep learning framework's performance. We explain the implementation details of a case study of a secure prediction service using the convolutional neural network (CNN) model and the Cheon-Kim-Kim-Song (CHKS) homomorphic encryption algorithm. Finally, we explore the obstacles and gaps in the deployment of practical real-world applications. Following a comprehensive overview, we identify the most important obstacles that must be overcome and discuss some interesting future research directions.
+ER  - 
+
+TY  - JOUR
+T1  - Defending CNN against privacy leakage in edge computing via binary neural networks
+AU  - Qiang, Weizhong
+AU  - Liu, Renwan
+AU  - Jin, Hai
+JO  - Future Generation Computer Systems
+VL  - 125
+SP  - 460
+EP  - 470
+PY  - 2021
+DA  - 2021/12/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2021.06.037
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X21002326
+KW  - Privacy-preserving machine learning
+KW  - Binary neural network
+KW  - Edge computing
+AB  - As the IoT has developed, edge computing has played an increasingly important role in the IoT ecosystem. The edge computing paradigm offers low latency and high computing performance, which is conducive to machine learning tasks such as object detection in autonomous driving. However, data privacy risks in edge computing still exist and the existing privacy-preserving methods are not satisfactory due to the large computational overhead and unbearable accuracy loss. We have designed a privacy-preserving machine learning framework for both user and cloud data. Users and the cloud provide data for inference and training respectively, and the privacy protection of these two aspects is both considered in this paper. Users provide test data and want to access the data-processing models in cloud for inference, and the cloud provides the training data used for training an eligible model. For user data, in order to maintain the overall performance of the machine learning framework while using homomorphic encryption, instead of providing encrypted data to all machine learning tasks, we divide the neural network into two parts, with one part kept on the trusted edge and provided with plaintext, and the other deployed on the untrusted cloud and provided with encrypted input. For cloud data, we apply the binary neural network, a network with the binarized value of weights. This method is practical for narrowing the confidence score gap (between the training and test sets) predicted by the model, which accounts most for a successful exploratory attack on training data. Experiments demonstrate that the results of the adversary’s membership inference attack are close to random guessing, and the accuracy is only slightly affected. Compared with the unencrypted network on VGG19, when the network is split from conv4_1 to fc8, the efficiency of using HE is only 100 to 30 times slower.
+ER  - 
+
+TY  - JOUR
+T1  - FedSHE–CQ: A communication-efficient homomorphic encryption framework for federated learning
+AU  - Wei, Xiyi
+AU  - Huang, Ruwei
+AU  - Lei, Lei
+AU  - Wu, Jiayi
+JO  - Computer Networks
+VL  - 274
+SP  - 111813
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2025.111813
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128625007790
+KW  - Federated learning
+KW  - Homomorphic encryption
+KW  - CKKS
+KW  - Communication compression
+KW  - Edge-intelligent networks
+KW  - Sparsification
+KW  - Quantization
+AB  - Federated learning (FL) allows multiple clients to train a shared model without exposing raw data, yet encrypted model updates can impose heavy traffic on bandwidth-limited networks. To mitigate this issue, we present FedSHE–CQ, a communication-efficient federated learning framework that couples homomorphic encryption with multi-level compression. Specifically, FedSHE–CQ integrates Top-K sparsification to keep only salient weight updates, CPIQP packing to compact sparse indices, and SBQ quantization to shrink floating-point values, all embedded into a segmented CKKS pipeline for seamless ciphertext aggregation. We implement the framework in PyTorch and evaluate it on MNIST and CIFAR-10 using convolutional networks. Experiments show that FedSHE–CQ cuts uplink traffic to about 15 % of the vanilla encrypted FL, while retaining accuracy within 1 % and causing a total-runtime change ranging from a 9.3 % reduction to a 2.5 % increase versus state-of-the-art HE-FL baselines. These results suggest that, under our evaluation settings, FedSHE–CQ offers practical communication-efficiency and privacy benefits for edge-intelligent and other resource-constrained environments.
+ER  - 
+
+TY  - JOUR
+T1  - Optimized homomorphic linear computation in privacy-preserving CNN inference
+AU  - Li, Chenglong
+AU  - Ma, Xirong
+AU  - Wang, Xiuhao
+AU  - Kong, Fanyu
+AU  - Tao, Yunting
+AU  - Ge, Chunpeng
+JO  - Expert Systems with Applications
+VL  - 298
+SP  - 129767
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2025.129767
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417425033822
+KW  - MLaaS
+KW  - Homomorphic encryption
+KW  - Privacy-preserving machine learning
+KW  - Secure hybrid inference
+AB  - Machine Learning as a Service (MLaaS) provides robust solutions for deploying deep learning inference in cloud environments. However, it also raises serious privacy concerns regarding user data and proprietary model parameters. Numerous hybrid cryptographic protocols that integrate homomorphic encryption (HE) and garbled circuits (GC) have been proposed to enable secure inference with low latency. In these protocols, the homomorphic evaluation of linear operations remains the primary performance bottleneck and warrants further optimization. In this work, we propose novel optimizations for HE-based linear computations within the hybrid cryptographic framework for secure neural network inference. Specifically, we devise two efficient strategies for homomorphic matrix-vector multiplication and convolution. For matrix-vector multiplication, we introduce a grouped diagonal extraction technique that encodes the weight matrix more compactly and enables configurable ciphertext rotation reuse, while for homomorphic convolution, we present a group-wise combine-and-merge evaluation method. Both methods significantly reduce the number of required ciphertext rotations. Our approach achieves up to a 3.9× speedup in matrix-vector multiplication and a 2.9× improvement in convolution over state-of-the-art (SOTA) solutions. The HE-GC hybrid secure convolutional neural networks (CNN) inference framework incorporating these enhancements yields speedups of 2.5× on widely used ResNets deep learning architectures.
+ER  - 
+
+TY  - JOUR
+T1  - Detection of volcanic microearthquakes based on homomorphic deconvolution and STA/LTA
+AU  - Lara, Fernando
+AU  - León, Rubén
+AU  - Lara-Cueva, Román
+AU  - Tinoco-S., Alexis F.
+AU  - Ruiz, Mario
+JO  - Journal of Volcanology and Geothermal Research
+VL  - 421
+SP  - 107439
+PY  - 2022
+DA  - 2022/01/01/
+SN  - 0377-0273
+DO  - https://doi.org/10.1016/j.jvolgeores.2021.107439
+UR  - https://www.sciencedirect.com/science/article/pii/S0377027321002687
+KW  - Deconvolution
+KW  - Microearthquake
+KW  - Seismic detection
+KW  - Seismic volcanic
+KW  - STA/LTA
+AB  - Maintaining the seismic monitoring of volcanoes has resulted in a greater understanding of the relationship between the volcano and its environment. This monitoring also provides information on the relationship between the seismic activity of a volcano and possible eruptions. Therefore, automatic detection systems of microearthqueakes are of great importance in this task. In this sense, The aim of this work is to develop a microearthquake detector that search to estimate the signal of the seismic source by reducing the noise present in the registered signal by sensors. For this purpose, it has been proposed the use of homomorphic deconvolution to estimate the signal of the volcanic microearthquake from the signal received by the different seismic sensors that monitor the Cotopaxi volcano. The homomorphic deconvolution technique is accompanied by the calculation of the root mean square energy as a function g(x) for the Short Time Average over Long Time Average (STA/LTA) algorithm. The proposed detector was evaluated with several datasets, including a record of approximately 5 days (7000 min) with 350 seismic events, the data set was provided and labeled by experts from IGEPN, where, a 98.29% of detection probability and an 99.31% of accuracy it was obtained. Additionally, the volcanic microearthquake signals show a gain of 10dB on average after homomorphic deconvolution, when estimating the Signal to Noise Ratio (SNR).
+ER  - 
+
+TY  - JOUR
+T1  - Secure Multi-Party Computation for Magnetic Resonance Imaging Classification
+AU  - Lytvyn, Oleksandr
+AU  - Nguyen, Giang
+JO  - Procedia Computer Science
+VL  - 220
+SP  - 24
+EP  - 31
+PY  - 2023
+DA  - 2023/01/01/
+T2  - The 14th International Conference on Ambient Systems, Networks and Technologies Networks (ANT) and The 6th International Conference on Emerging Data and Industry 4.0 (EDI40)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2023.03.006
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050923005410
+KW  - privacy-preserving
+KW  - distributed secure computation
+KW  - homomorphic encryption
+KW  - deep learning
+KW  - medical image classification
+AB  - Accessing private data always requires a complex negotiation process. This process becomes even more challenging under privacy regulations such as the General Data Protection Regulation and the California Consumer Privacy Act. However, in most cases, the availability of greater amounts of data leads to significant technological breakthroughs. The perfect example is the ImageNet classification challenge, which leads to significant improvements in the image recognition area. The combination of these concerns raises the question of performing computations on data that cannot be seen, and a whole new research field that consolidates privacy-preserving concepts and modern data mining techniques comes into place. This is also the purpose of the work presented in this paper, the discovery of Secure Multi-Party Computation (SMPC) capabilities on protecting privacy during the machine learning process. The main attention is paid towards the combination of SMPC and image classification approach based on the convolutional neural network, especially the secure inference process on the encrypted magnetic resonance images.
+ER  - 
+
+TY  - JOUR
+T1  - HT2ML: An efficient hybrid framework for privacy-preserving Machine Learning using HE and TEE
+AU  - Wang, Qifan
+AU  - Zhou, Lei
+AU  - Bai, Jianli
+AU  - Koh, Yun Sing
+AU  - Cui, Shujie
+AU  - Russello, Giovanni
+JO  - Computers & Security
+VL  - 135
+SP  - 103509
+PY  - 2023
+DA  - 2023/12/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2023.103509
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404823004194
+KW  - Cloud computing
+KW  - Homomorphic encryption
+KW  - SGX enclave
+KW  - Privacy-preserving
+KW  - Machine learning
+AB  - Outsourcing Machine Learning (ML) tasks to cloud servers is a cost-effective solution when dealing with distributed data. However, outsourcing these tasks to cloud servers could lead to data breaches. Secure computing methods, such as Homomorphic Encryption (HE) and Trusted Execution Environments (TEE), have been used to protect outsourced data. Nevertheless, HE remains inefficient in processing complicated functions (e.g., non-linear functions) and TEE (e.g., Intel SGX) is not ideal for directly processing ML tasks due to side-channel attacks and parallel-unfriendly computation. In this paper, we propose a hybrid framework integrating SGX and HE, called HT2ML, to protect user's data and models. In HT2ML, HE-friendly functions are protected with HE and performed outside the enclave, while the remaining operations are performed inside the enclave obliviously. HT2ML leverages optimised HE matrix multiplications to accelerate HE computations outside the enclave while using oblivious blocks inside the enclave to prevent access-pattern-based attacks. We evaluate HT2ML using Linear Regression (LR) training and Convolutional Neural Network (CNN) inference as two instantiations. The performance results show that HT2ML is up to ∼11× faster than HE only baseline with 6-dimensional data in LR training. For CNN inference, HT2ML is ∼196× faster than the most recent approach (Xiao et al., ICDCS'21).
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 2 - Ladder processes: Symmetric functions and semigroups
+AU  - Feinsilver, Philip
+A2  - Rao, C.R.
+A2  - Rao, Arni S.R. Srinivasa
+BT  - Handbook of Statistics
+PB  - Elsevier
+VL  - 52
+SP  - 29
+EP  - 85
+PY  - 2025
+DA  - 2025/01/01/
+T2  - Markov Chains: Theory and Applications
+SN  - 0169-7161
+DO  - https://doi.org/10.1016/bs.host.2025.01.004
+UR  - https://www.sciencedirect.com/science/article/pii/S0169716125000057
+KW  - Markov chain
+KW  - Symmetric functions
+KW  - Completely simple semigroup
+KW  - Schur functions
+KW  - Minimal ideal
+KW  - Finite semigroups
+AB  - We consider a ladder process on d states. From state 1 the system may jump to any of the d states, with probability pj of jumping to state j. From any state i other than 1, the system moves down to state i − 1 with probability 1. Powers of the transition matrix provide formulas relating the basic families of symmetric functions in the eigenvalues. We look as well at the multinomial extension of the ladder process and verify the trace formula for the homogeneous symmetric functions. To conclude the section on symmetric functions, we show how Schur functions may be found from powers of the transition matrix. In Section 3, the transition matrix is decomposed into a convex sum of matrices representing transformations on the set of states. We study the semigroup generated by these transformations. In particular, powers of the transition matrix, considered as an element of the semigroup algebra, correspond to convolution powers of a measure on the semigroup. The limiting measure is concentrated on the kernel, the minimal ideal consisting of matrices of minimal rank in the semigroup. We show how extending the transformations to tensor powers of the semigroup elements as well as to induced matrices, an induced matrix corresponding to a multinomial extension of the transition matrix, leads to descriptions of the kernel whereby one can find the rank of the kernel, the range classes, and further pertinent information about the kernel via these homomorphic maps.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy Protection of Blockchain Utilize Transaction Obfuscation Model based on Generative Adversarial Networks
+AU  - Gao, Haoyang
+AU  - Wang, Xinyue
+JO  - Procedia Computer Science
+VL  - 281
+SP  - 1504
+EP  - 1510
+PY  - 2026
+DA  - 2026/01/01/
+T2  - The 6th International Conference on Multi-modal Information Analytics
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2026.05.041
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050926013700
+KW  - Blockchain
+KW  - Privacy protection
+KW  - Neural network
+KW  - Generate adversarial networks
+KW  - Trading confusion
+AB  - With its decentralized, tamper proof, transparent and traceable characteristics, blockchain technology has shown great potential in fields such as finance, supply chain, and the Internet of Things. However, the public transparency of its ledger poses a serious challenge to user transaction privacy. Traditional privacy protection schemes such as homomorphic encryption and zero knowledge proofs can enhance privacy, but often struggle to balance computational overhead, communication costs, and data availability. This article explores the innovative application of neural networks in blockchain privacy protection and proposes a transaction obfuscation model based on generative adversarial networks. This model utilizes a generator to learn the statistical features of raw transactions and generate difficult to track obfuscated transactions, while ensuring the validity and compliance of obfuscated transactions through discriminators and blockchain verification contracts. The experimental results show that compared with traditional obfuscation methods and differential privacy methods, the proposed model significantly reduces the consumption of privacy budget and computation delay while ensuring high transaction utility (such as reducing address correlation by more than 85%), achieving a better balance between privacy and utility. This study provides new ideas for building efficient and practical blockchain privacy enhancement solutions.
+ER  - 
+
+TY  - JOUR
+T1  - Application of MIMO-UNET with homomorphic filtering technology in pulse-dilation framing camera
+AU  - Huang, Guochun
+AU  - Bai, Yanli
+AU  - Xu, Futao
+AU  - Lv, Wenlong
+AU  - Jiang, Yi
+AU  - Gao, Haiying
+JO  - Optics Communications
+VL  - 596
+SP  - 132553
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0030-4018
+DO  - https://doi.org/10.1016/j.optcom.2025.132553
+UR  - https://www.sciencedirect.com/science/article/pii/S0030401825010818
+KW  - Ultrafast diagnostic instrument
+KW  - Pulse-dilation framing camera
+KW  - Homomorphic filtering
+KW  - MIMO-UNet
+KW  - Spatial resolution
+AB  - The 10-ps pulse-dilation framing camera (PDFC) is an ultrafast diagnostic instrument capable of achieving high temporal resolution, meeting the demands of transient process characterization in implosion compression studies. However, its relatively limited spatial resolution restricts the acquisition of high-precision two-dimensional structural details. While conventional imaging system optimizations can enhance spatial resolution, they often entail substantial hardware modifications and resource overhead. To avoid physical upgrades and explore advanced computational solutions, this study proposes a hybrid image enhancement framework that integrates a homomorphic filter (HF)—designed using a band-pass Gaussian operator—with a MIMO-UNet (MU) architecture incorporating shallow convolution modules, feature attention mechanisms, residual blocks, and a hybrid loss function. These two components are cascaded and jointly optimized to improve the quality of PDFC-acquired images. Comprehensive evaluations based on network ablation studies, frequency-domain analysis, and comparative experiments demonstrate that the HF effectively amplifies high-frequency image components by selectively enhancing features within targeted frequency bands, whereas the MU achieves comprehensive deblurring—both globally and locally—through multi-scale feature fusion. The integrated method increases the overall average gradient (OAG) from 1.456 to 5.131, elevates the paraxial local average gradient (LAG) at 5 lp/mm from 7.618 to 41.317, and improves the local average modulation (LAM) from 7.2 % to 32.592 %. The abaxial LAG from 3.926 to 15.892, and the LAM from 5.83 % to 21.75 %. These quantitative improvements indicate a significant enhancement in the spatial resolution performance of PDFC, surpassing both traditional signal processing methods and state-of-the-art deep learning-based deblurring approaches. This work not only provides a practical and non-invasive strategy for improving the spatial resolution of pulse-dilation framing cameras but also establishes a novel paradigm for applying deep image restoration techniques in two-dimensional ultrafast diagnostic applications.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient privacy-preserving convolutional neural network inference with skip-perm
+AU  - Zeng, Bo
+AU  - Wu, Tian
+AU  - Peng, Shizheng
+AU  - Pang, Zhi
+AU  - Yu, Rongwei
+AU  - Wang, Lina
+JO  - Advanced Engineering Informatics
+VL  - 69
+SP  - 104081
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1474-0346
+DO  - https://doi.org/10.1016/j.aei.2025.104081
+UR  - https://www.sciencedirect.com/science/article/pii/S1474034625009747
+KW  - Convolutional neural networks
+KW  - Private inference
+KW  - Data privacy
+KW  - Homomorphic encryption
+AB  - Within the Deep Learning as a Service (DLaaS) framework, the deployment of Convolutional Neural Networks (CNNs) upon cloud infrastructures has emerged as a dominant methodology, substantially empowering users in the execution of inference operations. While Private Inference (PI) endeavors to ameliorate security vulnerabilities inherent in this process, its computational efficacy is frequently curtailed by the cryptographic methodologies integral to its architecture. Recognizing that PI within CNNs customarily involves complex and extensive ciphertext protocols and operations, particularly manifest in the linear layer, we introduce Skip-Perm, engineered to augment the performance of encrypted matrix–vector multiplication and 3D convolution operations. Specifically, our approach selects an order of homomorphic operations characterized by attenuated noise growth and introduces a novel ciphertext accumulation strategy. This dual mechanism curtails the requisite number of homomorphic operational rounds whilst concurrently ensuring that noise escalation remains minimal. Moreover, to obviate superfluous and protracted encoding domain conversions, we meticulously refine the protocol’s operational flow, thereby achieving a half reduction in the frequency of such conversions. Additionally, the complement of rotation keys necessitated by Skip-Perm is determinate, comprising predominantly certain rotations; these can be pre-calculated offline and conveyed in a solitary batch, thus substantially mitigating online communication overhead. Experimental results demonstrate that compared to prior work, Skip-Perm accelerates matrix–vector multiplication and 3D convolution by 2.6× and 1.7× , respectively. Additionally, end-to-end deployments of Skip-Perm on widely used CNNs, including SqueezeNet, ResNet50 and DenseNet121, also exhibit improved computational efficiency with lower communication overhead.
+ER  - 
+
+TY  - JOUR
+T1  - A novel privacy-preserving deep learning scheme without a cryptography component
+AU  - Sun, Chin-Yu
+AU  - Wu, Allen C.-H.
+AU  - Hwang, TingTing
+JO  - Computers & Electrical Engineering
+VL  - 94
+SP  - 107325
+PY  - 2021
+DA  - 2021/09/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2021.107325
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790621002974
+KW  - Deep learning
+KW  - Convolutional neural networks
+KW  - Privacy-preserving
+KW  - Model protection
+KW  - Security
+AB  - Recently, deep learning using Convolutional Neural Networks has played an essential role in many fields. Traditional cryptography, such as the technologies of the garbled circuit and the homomorphic encryption, may provide both parties with a private and secure computation in the neural networks as well as a secure inference scheme. However, it suffers heavy computation in practical designs especially for the training of a CNN model. Hence, the scalability of the model is restricted by these components. In this paper, we propose a novel deep learning model and a secure inferencing scheme in an application of a neural network. We utilize the inherent properties of a convolutional neural network to design a secure mechanism without using any complicated cryptography component. The security analysis shows our proposed scheme is secure, and the experimental results demonstrate that our method is very efficient and suitable for practical applications.
+ER  - 
+
+TY  - JOUR
+T1  - CAML: Cryptographic-Based Cloud Security for Healthcare Data with Machine Learning Technique
+AU  - M.H., Chaithra
+AU  - S., Vagdevi
+JO  - Recent Patents on Engineering
+VL  - 19
+IS  - 2
+PY  - 2025
+DA  - 2025/01/01/
+SN  - 2212-4047
+DO  - https://doi.org/10.2174/0118722121241098230926064800
+UR  - https://www.sciencedirect.com/science/article/pii/S221240472500017X
+KW  - Security
+KW  - healthcare
+KW  - classifier
+KW  - cryptography
+KW  - attack
+KW  - homomorphic
+AB  - Background
+The Cloud model is one of the most realistic frameworks with a vast range of social networking interactions. In medical data, security is a major constraint as it incorporates information about the patients. The cloud environment subjected to mobility and openness is exposed to security issues and limits authorization levels for data transmission.
+Objective
+This patent paper aims to propose a security model for attack prevention within the healthcare environment.
+Methods
+The proposed Cryptographic Attribute-based Machine Learning (CAML) scheme incorporates three stages. Initially, the homomorphic encryption escrow is performed for secure data transmission in the cloud. Secondly, the information of the users is evaluated based on the consideration of users' authorization. The authorization process for the users is carried out with the attribute-based ECC technique. Finally, the ML model with the classifier is applied for the detection and classification of attacks in the medical network.
+Results
+The detected attack is computed and processed with the CNN model. Simulation analysis is performed for the proposed CAML with conventional ANN, CNN, and RNN models. The simulation analysis of proposed CAML achieves a higher accuracy of 0.96 while conventional SVM, RF, and DT achieve an accuracy of 0.82, 0.89 and 0.93, respectively.
+Conclusion
+With the analysis, it is concluded that the proposed CAML model achieves higher classification accuracy for attack detection and prevention in the cloud computing environment.
+ER  - 
+
+TY  - JOUR
+T1  - Secure content based image retrieval for mobile users with deep neural networks in the cloud
+AU  - Hassan, Abdelrhman
+AU  - Liu, Fei
+AU  - Wang, Fanchuan
+AU  - Wang, Yong
+JO  - Journal of Systems Architecture
+VL  - 116
+SP  - 102043
+PY  - 2021
+DA  - 2021/06/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2021.102043
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762121000412
+KW  - Content-based image retrieval
+KW  - Convolutional neural network (CNN)
+KW  - Lattice-based homomorphic scheme
+KW  - Secure multiparty computation
+AB  - With the tremendous growth of smart mobile devices, the Content-Based Image Retrieval (CBIR) becomes popular and has great market potentials. Secure image retrieval has attracted considerable interests recently due to the outsourcing of CBIR onto the cloud. In this paper, we propose and implement a secure CBIR framework that performs image retrieval on the cloud without the user’s interaction. A pre-trained generic DNN model (e.g., VGG-16) is used to extract the feature vectors of an image on the user side. The cloud servers perform secure image inference with a private pre-trained DNN model and execute Approximate Nearest Neighbor (ANN) image retrieval protocols without the user’s anymore interaction. We design and implement a set of protocols for the secure evaluation of the non-linear functions in DNNs. The information about the image contents, the private DNN model parameters, the intermediate and the retrieval results is strictly concealed by the conjunctive use of the lattice-based homomorphic scheme and two-party computation (2-PC) techniques. We further propose a secure image similarity scoring and a result sorting protocols, which enable the cloud servers to compare and sort images without knowing any information about their features or contents. The comprehensive experimental results show that our framework is efficient, accurate and secure.
+ER  - 
+
+TY  - JOUR
+T1  - Parallel and memory-efficient homomorphically encrypted CNNs using vector and tensor representations
+AU  - Moreno-Chamorro, Núria
+AU  - Castillo, Maribel
+AU  - Aliaga, José I.
+AU  - Dolz, Manuel F.
+JO  - Journal of Computational and Applied Mathematics
+VL  - 488
+SP  - 117797
+PY  - 2026
+DA  - 2026/12/15/
+SN  - 0377-0427
+DO  - https://doi.org/10.1016/j.cam.2026.117797
+UR  - https://www.sciencedirect.com/science/article/pii/S0377042726004395
+KW  - Homomorphic encryption
+KW  - Deep neural networks
+KW  - High-performance encrypted inference
+KW  - CKKS scheme
+KW  - SIMD
+AB  - Homomorphic Encryption (HE) enables computation on encrypted data, providing strong privacy guarantees for sensitive applications such as healthcare, finance, and cloud computing. However, integrating HE into Convolutional Neural Networks (CNNs) introduces substantial computational challenges, including high memory usage, multiplicative depth limits, and error accumulation. This work presents a set of parallel and memory-efficient algorithms for encrypted CNN inference using the Residue Number System Cheon-Kim-Kim-Song (RNS-CKKS) scheme. We extend the TenSEAL library with four optimized convolution strategies (Direct, Toeplitz, Lowering, and Rotation). Three methods rely on the CKKSTensor representation, while a novel CKKSVector-based method encodes the entire input in a single ciphertext to reduce memory overhead. All implementations exploit multithreading and SIMD-style slot parallelism, and include optimized matrix multiplication primitives for encrypted linear algebra. These techniques are integrated into privacy-preserving versions of CryptoNets and LoLa, enabling end-to-end encrypted inference for convolutional and fully connected layers. Experimental evaluation on two CPU processors, an Intel Xeon Sapphire, a high-performance server processor, and an ARM Cortex-A78AE embedded in an NVIDIA Jetson Orin, an edge device processor, shows that Rotation excels in single-sample inference, Direct performs best for larger batch sizes, and Toeplitz minimizes memory usage. A detailed error analysis quantifies trade-offs among accuracy, efficiency, and memory, demonstrating the influence of polynomial modulus degree on numerical precision. Overall, vector-based representations combined with parallelism provide a practical and high-performance solution for secure CNN inference on both servers and resource-constrained edge devices.
+ER  - 
+
+TY  - JOUR
+T1  - Towards practical and privacy-preserving CNN inference service for cloud-based medical imaging analysis: A homomorphic encryption-based approach
+AU  - Bai, Yanan
+AU  - Zhao, Hongbo
+AU  - Shi, Xiaoyu
+AU  - Chen, Lin
+JO  - Computer Methods and Programs in Biomedicine
+VL  - 261
+SP  - 108599
+PY  - 2025
+DA  - 2025/04/01/
+SN  - 0169-2607
+DO  - https://doi.org/10.1016/j.cmpb.2025.108599
+UR  - https://www.sciencedirect.com/science/article/pii/S0169260725000161
+KW  - Medical imaging analysis
+KW  - Privacy computing
+KW  - Machine learning
+KW  - Homomorphic encryption
+KW  - Convolutional neural network
+KW  - Cloud computing
+AB  - Background and Objective:
+Cloud-based Deep Learning as a Service (DLaaS) has transformed biomedicine by enabling healthcare systems to harness the power of deep learning for biomedical data analysis. However, privacy concerns emerge when sensitive user data must be transmitted to untrusted cloud servers. Existing privacy-preserving solutions are hindered by significant latency issues, stemming from the computational complexity of inner product operations in convolutional layers and the high communication costs of evaluating nonlinear activation functions. These limitations make current solutions impractical for real-world applications.
+Methods:
+In this paper, we address the challenges in mobile cloud-based medical imaging analysis, where users aim to classify private body-related radiological images using a Convolutional Neural Network (CNN) model hosted on a cloud server while ensuring data privacy for both parties. We propose PPCNN, a practical and privacy-preserving framework for CNN Inference. It introduces a novel mixed protocol that combines a low-expansion homomorphic encryption scheme with the noise-based masking method. Our framework is designed based on three key ideas: (1) optimizing computation costs by shifting unnecessary and expensive homomorphic multiplication operations to the offline phase, (2) introducing a coefficient-aware packing method to enable efficient homomorphic operations during the linear layer of the CNN, and (3) employing data masking techniques for nonlinear operations of the CNN to reduce communication costs.
+Results:
+We implemented PPCNN and evaluated its performance on three real-world radiological image datasets. Experimental results show that PPCNN outperforms state-of-the-art methods in mobile cloud scenarios, achieving superior response times and lower usage costs.
+Conclusions:
+This study introduces an efficient and privacy-preserving framework for cloud-based medical imaging analysis, marking a significant step towards practical, secure, and trustworthy AI-driven healthcare solutions.
+ER  - 
+
+TY  - JOUR
+T1  - Secure multi-party computations for privacy-preserving machine learning
+AU  - Zapechnikov, Sergey
+JO  - Procedia Computer Science
+VL  - 213
+SP  - 523
+EP  - 527
+PY  - 2022
+DA  - 2022/01/01/
+T2  - 2022 Annual International Conference on Brain-Inspired Cognitive Architectures for Artificial Intelligence: The 13th Annual Meeting of the BICA Society
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2022.11.100
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050922017914
+KW  - machine learning
+KW  - privacy
+KW  - secure multi-party computations
+KW  - secret sharing scheme
+KW  - homomorphic encryption
+AB  - The paper is devoted to the analysis of privacy-preserving machine learning (PPML) systems based on secure multi-party computations. It reviews PPML systems, analyses the goals and objectives of its application. A generalized model of PPML architecture is proposed, reflecting the main functional blocks of such systems. The formulation of the problem of secure multi-party computation is considered. The descriptions of cryptographic primitives and protocols used to implement multi-party secure computation protocols, including garbled circuits, secret sharing schemes, and homomorphic encryption are given. The current PPML systems based on two-, three-, and four-party secure computations are analyzed. The main attention is paid to algorithmic aspects of systems, methods and protocols of securing information. Systems secure against semi-honest and active adversaries are considered, both based on universal modules for secure multi-party computations, and specialized ones designed to ensure the privacy of specific machine learning technologies, such as convolutional neural networks. We consider examples of implemented prototypes of several PPML systems. Based on the results of the analysis, conclusions are formulated about the features of the future PPML systems.
+ER  - 
+
+TY  - JOUR
+T1  - Secure key based cloud security utilizing three-way protection with martino homomorphic encryption for preventing unauthorized data access
+AU  - Ramanjaiah, Ganji
+AU  - Kiran, Tummala Srinivasa Ravi
+AU  - Srisaila, Ampalam
+AU  - Lakshmanarao, Annemneedi
+AU  - Ramakrishna, Komanduri Venkata Sesha Sai
+AU  - Rao, Katakam Venkateswara
+JO  - Swarm and Evolutionary Computation
+VL  - 98
+SP  - 102131
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 2210-6502
+DO  - https://doi.org/10.1016/j.swevo.2025.102131
+UR  - https://www.sciencedirect.com/science/article/pii/S2210650225002895
+KW  - Cloud computing
+KW  - Cipher texts
+KW  - Key management
+KW  - Koopman theory graph convolutional network
+KW  - Martino homomorphic encryption
+AB  - Cloud computing has transformed data storage and access by providing scalable and on-demand services. Nevertheless, it remains a priority issue to ensure the protection of sensitive data in cloud environments. Several existing security methods has fundamental shortcomings like poor threat prediction features, a failure to process encrypted data securely and high encryption time. To overcome these issues, this study proposes a novel secure key based cloud security utilizing Three-Way Protection with Martino Homomorphic Encryption for preventing unauthorized data access (SKCS-TWP-MHE-PUDA). Initially, the data are collected from Enron Email dataset. Then the input data is given to Reverse Lognormal Kalman Filter (RLKF) for data cleaning and normalization. Next, Koopman Theory Graph Convolutional Network (KTGCN) is used to analyze packet status, predict potential threats and prevent unauthorized cloud access. This real-time intrusion detection mechanism enables early anticipation of malicious activity. Meanwhile, Martino Homomorphic Encryption (MHE) is used to ensure data confidentiality by encrypting cloud-stored data such that only legitimate users decrypt and access it. The three-way security mechanism comprising user registration, intrusion detection and intrusion prevention strengthens overall protection. The performance of the proposed SKCS-TWP-MHE-PUDA method provides 26.68%, 25.75%, and 26.16% higher accuracy 29.08%, 30.70% and 16.26% higher precision when compared with existing techniques: Stochastic Gradient Descent long short-term memory dependent secure encryption approach for cloud data storage and retrieval in cloud computing environs (SGDLSTM-CDS-CCE), Blockchain Key Management: A Solution for Cloud Data Security (AES-BKY-CDS) and deep learning method with cryptographic transformation for enhancing data security in cloud environs (SqueezeNet-DS-CE) respectively.
+ER  - 
+
+TY  - JOUR
+T1  - CNN-augmented SAR image despeckling using modified speckle reducing anisotropic diffusion and discrete wavelet transform
+AU  - Baraha, Satyakam
+AU  - Kumar, Buddepu Santhosh
+AU  - Mishra, Abhijit
+AU  - Ghosh, Monalisa
+JO  - Signal Processing: Image Communication
+VL  - 138
+SP  - 117380
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 0923-5965
+DO  - https://doi.org/10.1016/j.image.2025.117380
+UR  - https://www.sciencedirect.com/science/article/pii/S0923596525001262
+KW  - Anisotropic diffusion
+KW  - DWAT
+KW  - SAR
+KW  - Speckle
+KW  - WLS filter
+KW  - Guided filter
+AB  - Speckle, a multiplicative granular noise, inherently appears in coherent imaging techniques such as synthetic aperture radar (SAR). It deteriorates the visual quality of images, which leads to difficulty in image interpretation for further analysis. Hence, speckle filtering is essential to recover the image details for applications like segmentation and classification. Several despeckling techniques have been developed in the literature, among which anisotropic diffusion (AD) and discrete wavelet transform (DWT) based methods have achieved state-of-the-art despeckling performance. However, AD cannot be employed indefinitely owing to blurring and detail loss. Similarly, DWT produces spurious noise around edges. This paper proposes a high-performance despeckling technique that uses modified speckle reducing anisotropic diffusion as the preprocessing step in a homomorphic architecture. The architecture uses discrete wavelet transform, dynamic weighted adaptive thresholding (DWAT), weighted least squares, and guided filtering to recover the clean image. In addition, to enhance the performance of the despeckling process, a convolutional neural network (CNN) is used as a subsequent processing module to remove residual speckle while preserving the edges. The CNN uses a supervised learning paradigm trained on simulated speckled and clean image pairs to fine-tune the despeckled output. Subjective (visual) and objective evaluations on both simulated and real SAR datasets demonstrate that the proposed hybrid approach achieves robust despeckling performance, particularly excelling in edge preservation, radiometric consistency, and detail reconstruction across varied scene types as compared to the existing methods.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-enhanced facial recognition for IoT based on homomorphic encryption
+AU  - Wang, Haoming
+AU  - Liu, Wenhao
+AU  - Wang, Xu An
+AU  - Jiang, Weiwei
+AU  - Liu, Jiasen
+AU  - Yang, Xiaoyuan
+AU  - Zhao, Wei
+AU  - Zheng, Kaifa
+JO  - Internet of Things
+VL  - 34
+SP  - 101757
+PY  - 2025
+DA  - 2025/11/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2025.101757
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660525002707
+KW  - Facial recognition
+KW  - Homomorphic encryption
+KW  - Edge processing
+KW  - Convolutional neural network
+KW  - Human–machine interaction
+AB  - The combination of face recognition technology and IoT system shows great potential. However, how to ensure the security of personal private information has become an urgent problem. In this paper, a system combining face recognition based on convolutional neural network with homomorphic encryption and edge processing is proposed. Firstly, MTCNN is used to correct the error of photos, then FaceNet model is used to extract the biometric information of users, and finally homomorphic encryption is used to ensure that the face feature information is always in ciphertext state during the whole data transmission process, thus effectively reducing the probability of user information leakage. In scenarios involving multiple faces and multiple targets, the project is upgraded using the FaceNet library and edge computing technology to adapt to multi-face and multi-target detection tasks. The experimental results show that the FaceNet model achieves a detection accuracy of 98.06% on the LFW dataset. Therefore, the system can meet the practical requirements and improve the robustness and accuracy of face recognition to a certain extent.
+ER  - 
+
+TY  - JOUR
+T1  - Secure and efficient V2ES authentication protocol and faster-RCNN based object detection scheme for connected autonomous vehicles
+AU  - Ying, Shucheng
+AU  - Li, Xiumei
+AU  - Xie, Qi
+JO  - Vehicular Communications
+VL  - 58
+SP  - 100997
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 2214-2096
+DO  - https://doi.org/10.1016/j.vehcom.2025.100997
+UR  - https://www.sciencedirect.com/science/article/pii/S221420962500124X
+KW  - Connected autonomous vehicles
+KW  - Object detection
+KW  - Authentication protocol
+KW  - Faster region-convolutional neural network (CNN)
+KW  - Privacy-preserving deep learning,
+AB  - Connected Autonomous Vehicles (CAVs) can significantly enhance perception accuracy, optimize driving routes, and improve traffic efficiency and safety through collaborative road environment sensing. However, sharing image data among vehicles raises serious privacy concerns. Although various privacy-preserving computation techniques, such as homomorphic encryption, garbled circuits, and additive secret sharing, have been proposed to address this issue, most existing methods lack secure communication protocols between vehicles and edge servers (Vehicle-to-Edge Server, V2ES) as well as between edge servers. As a result, they remain vulnerable to collusion attacks, device capture attacks, and side-channel attacks, as well as incur high computational overhead. To address these challenges, an efficient and privacy-preserving computation scheme designed specifically for the faster region-convolutional neural network (R-CNN) object detection of CAVs is proposed, which has several advantages: (1) The first safe and practical object detection system model for CAVs is established; (2) The first secure and lightweight road side unit(RSU)-assisted V2ES authentication protocol and secure communication mechanism between edge servers are proposed to effectively resist collusion attacks and side channel attacks in the object detection scheme for CAVs; and (3) The multiplication and division protocols of Bi et al.’s scheme are optimized, significantly improving both computational and communication efficiency. The proposed RSU-assisted V2ES authentication protocol is provably secure under the Canetti-Krawczyk (CK) model and the extended security model. The experimental results further confirm that the proposed scheme significantly improves computational performance while ensuring data privacy, with multiplication efficiency improved by about 3.13 times and its communication overhead reduced by 50%, and division efficiency improved by 2.26 times and its communication overhead reduced by 60%.
+ER  - 
+
+TY  - JOUR
+T1  - Secure and intelligent IoT DDoS detection framework using modified AlexNet and blockchain-based Paillier homomorphic encryption
+AU  - Rajan, Dhanya M
+AU  - Aravindhar, D John
+JO  - Journal of Parallel and Distributed Computing
+VL  - 215
+SP  - 105298
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 0743-7315
+DO  - https://doi.org/10.1016/j.jpdc.2026.105298
+UR  - https://www.sciencedirect.com/science/article/pii/S0743731526000766
+KW  - Paillier encryption
+KW  - Blockchain
+KW  - Data privacy
+KW  - Network integrity
+KW  - IoT security
+KW  - DDoS detection
+KW  - Deep learning
+KW  - Cybersecurity
+KW  - Decentralized security
+AB  - In this paper, the researcher suggests a secure deep learning-based DDoS detection system that implements a Modified AlexNet with Dual Attention Mechanism, Paillier Homomorphic Encryption (PHE), and blockchain technology to ensure data integrity and confidentiality in the IoT setting. The Modified AlexNet extracts spatial and channel-level traffic features, and the dual attention mechanism improves the discrimination of the features to detect an attack correctly. Paillier Homomorphic Encryption is used to ensure that sensitive data is secured when transmitting and storing, and blockchain smart contracts are used to offer a decentralized, tamper-proof system for attack logs. It is experimentally shown that the proposed model has an accuracy of 98, precision of 97, recall of 99, and F1-score of 98, which is better than the baseline CNN, LSTM, and hybrid models. These findings support the efficiency of the dual attention mechanism in enhancing detection strength and reducing false positives. The blockchain implementation guarantees network event transparency, traceability, and secure auditability. In general, the suggested framework provides a holistic and privacy-centric DDoS detection system that can be applicable to large-scale IoT and edge computing systems, and can be extended to next-generation 5G and quantum-resilient network environments.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving federated neural network learning for disease-associated cell classification
+AU  - Sav, Sinem
+AU  - Bossuat, Jean-Philippe
+AU  - Troncoso-Pastoriza, Juan R.
+AU  - Claassen, Manfred
+AU  - Hubaux, Jean-Pierre
+JO  - Patterns
+VL  - 3
+IS  - 5
+SP  - 100487
+PY  - 2022
+DA  - 2022/05/13/
+SN  - 2666-3899
+DO  - https://doi.org/10.1016/j.patter.2022.100487
+UR  - https://www.sciencedirect.com/science/article/pii/S2666389922000721
+KW  - privacy-preserving machine learning
+KW  - neural networks
+KW  - single-cell analysis
+KW  - federated learning
+KW  - multiparty homomorphic encryption
+KW  - private training
+AB  - Summary
+Training accurate and robust machine learning models requires a large amount of data that is usually scattered across data silos. Sharing or centralizing the data of different healthcare institutions is, however, unfeasible or prohibitively difficult due to privacy regulations. In this work, we address this problem by using a privacy-preserving federated learning-based approach, PriCell, for complex models such as convolutional neural networks. PriCell relies on multiparty homomorphic encryption and enables the collaborative training of encrypted neural networks with multiple healthcare institutions. We preserve the confidentiality of each institutions’ input data, of any intermediate values, and of the trained model parameters. We efficiently replicate the training of a published state-of-the-art convolutional neural network architecture in a decentralized and privacy-preserving manner. Our solution achieves an accuracy comparable with the one obtained with the centralized non-secure solution. PriCell guarantees patient privacy and ensures data utility for efficient multi-center studies involving complex healthcare data.
+ER  - 
+
+TY  - JOUR
+T1  - AdvOT: Oblivious transfer based on generative adversarial networks against multiple attackers
+AU  - Wang, Yuke
+AU  - Zhong, Zhentian
+AU  - Liu, Ninghao
+AU  - Li, Xiaohui
+AU  - Wang, Junfeng
+JO  - Neurocomputing
+VL  - 657
+SP  - 131449
+PY  - 2025
+DA  - 2025/12/07/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.131449
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225021216
+KW  - Oblivious transfer
+KW  - Generative adversarial networks
+KW  - Privacy protection
+KW  - Multiple attackers
+KW  - Homomorphic encryption
+AB  - Oblivious Transfer (OT) is crucial in various security protocols, as it serves as a privacy-preserving and secure communication protocol. However, traditional OT protocols often necessitate complex encryption algorithms and involve intricate steps. Given the rapid advancements in artificial intelligence, it is imperative to explore the potential of artificial neural networks in simplifying OT protocols while still meeting stringent security and privacy requirements. To this need, we introduce the Adversarial Oblivious Transfer (AdvOT) protocol, which integrates OT with the adversarial learning mechanism of Generative Adversarial Network (GAN). Our approach involves training a neural network model to learn encryption techniques through end-to-end adversarial training, thereby eliminating the reliance on specific algorithms. The AdvOT protocol comprises two phases. Firstly, a Random Oblivious Transfer (ROT) protocol is employed to generate and distribute keys based on the CKKS homomorphic encryption algorithm. Subsequently, neural networks are introduced to replace specific symmetric encryption algorithms and encrypt the messages to be transferred. These neural networks undergo training using the adversarial learning mechanism to develop a symmetric encryption algorithm. Furthermore, to enhance the model, attack networks with varying capabilities are created, resulting in a more secure encryption algorithm capable of withstanding multiple attackers. Experimental results demonstrate that the execution speed of the CKKS-based ROT algorithm is significantly faster compared to the BFV and Paillier algorithms. Moreover, in adversarial network models with multiple attackers, the decryption accuracy for the recipient approaches 100 %, while the accuracy or classification error rate for attackers is approximately 50 %. These findings indicate that the proposed method effectively safeguarded communication between parties from interception.
+ER  - 
+
+TY  - JOUR
+T1  - Decentralized and robust privacy-preserving model using blockchain-enabled Federated Deep Learning in intelligent enterprises
+AU  - Fotohi, Reza
+AU  - Shams Aliee, Fereidoon
+AU  - Farahani, Bahar
+JO  - Applied Soft Computing
+VL  - 161
+SP  - 111764
+PY  - 2024
+DA  - 2024/08/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2024.111764
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494624005386
+KW  - Privacy-preserving
+KW  - Federated learning
+KW  - Poisoning attacks
+KW  - Inference attacks
+KW  - Intelligent enterprises
+AB  - In Federated Deep Learning (FDL), multiple local enterprises are allowed to train a model jointly. Then, they submit their local updates to the central server, and the server aggregates the updates to create a global model. However, trained models usually perform worse than centralized models, especially when the training data distribution is non-independent and identically distributed (non-IID). Because non-IID data harms the accuracy and performance of the model. Second, due to the centrality of federated learning (FL) and the untrustworthiness of enterprises, traditional FL solutions are vulnerable to security and privacy attacks. Therefore, to tackle this issue, we propose FEDANIL, a secure blockchain-enabled Federated Deep LeArning Model that improves enterprise models’ decentralized, performance, and tamper-proof properties, including two main phases. The first phase is proposed to address the non-IID challenge (label and feature distribution skew). In this phase, local models with similar data distributions are grouped into homogeneous clusters using the cosine similarity (CS) and affinity propagation (AP) techniques. Then, for each homogeneous cluster, Wasserstein Generative Adversarial Networks (WGAN) are used to deal with label and feature distribution skew. The second phase was adopted to address security and privacy concerns against poisoning and inference attacks via three steps. In the first step, data poisoning attacks are prevented by using CS. Then, in the second step, collude attacks were prevented by randomly selecting enterprises in the consortium blockchain. Finally, in the third step, model poisoning, membership inference, and reconstruction attacks have been prevented using the CKKS Fully Homomorphic Encryption (CKKS-FHE) technique and consortium blockchain. Extensive experiments were conducted using the Sent140, Fashion-MNIST, FEMNIST, and CIFAR-10 new real-world datasets to evaluate FedAnil’s robustness and performance. The simulation results demonstrate that FEDANIL satisfies FDL privacy-preserving requirements. In terms of convergence analysis, the model parameter obtained with the FEDANIL converges to the optimum of the model parameter. In addition, it performs better in terms of accuracy (more than 11, 15, and 24%) and computation overhead (less than 8, 10, and 15%) compared with baseline approaches, namely SHIELDFL, RVPFL, and RFA, respectively. The FEDANIL source code can be found on GitHub.11Code available on GitHub Repository: https://github.com/rezafotohi/FedAnil. For any questions about the code, please contact Fotohi.reza@gmail.com.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-Preserving Convolution Neural Network Inference with Edge-assistance
+AU  - Guo, Li
+AU  - Yu, Jia
+AU  - Yang, Ming
+AU  - Kong, Fanyu
+JO  - Computers & Security
+VL  - 123
+SP  - 102910
+PY  - 2022
+DA  - 2022/12/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102910
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822003030
+KW  - Convolution Neural Network (CNN), Cloud computing
+KW  - Internet of Things (IoT), Privacy preserving
+KW  - machine learning
+AB  - Nowadays the wide application of Convolution Neural Network(CNN) has promoted the rapid development of new intelligence fields. However, the inference of complex CNN usually includes a large number of computational operations. It is hard for the resource-limited user to complete the complicated CNN inference by his own. Privacy-preserving convolution neural network inference schemes allow the user to leverage the edge/cloud server to complete CNN inference under the condition that the privacy is protected. Nevertheless, existing schemes either require time-consuming cryptographic techniques, such as secure multi-party computing and homomorphic encryption, or fail to protect the privacy of the trained CNN model. To address this problem, we propose a novel privacy-preserving CNN inference scheme with edge-assistance. In this scheme, the privacy of the input data and the trained model is well protected and no complex cryptographic technique is involved. We blind the data to be predicted and the trained model to the edge servers, and then the edge servers calculate the most time-consuming layers. The user only deals with computationally efficient layers, fast encryption and recovery. Analysis and experimental results demonstrate that the proposed scheme is secure and efficient, which obviously saves the computational overhead of the user.
+ER  - 
+
+TY  - JOUR
+T1  - Third-party private set intersection with application to privacy-preserving training of large language models
+AU  - Liu, Zhenhua
+AU  - Liang, Han
+AU  - Wang, Jinhua
+AU  - Wang, Baocang
+JO  - Journal of Information Security and Applications
+VL  - 91
+SP  - 104061
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2025.104061
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212625000985
+KW  - Large language models
+KW  - Private set intersection
+KW  - Third-party PSI
+KW  - Fully homomorphic encryption
+KW  - Semi-honest security
+AB  - In the training of large language models (LLMs), the protection of private dataset is especially crucial. The private set intersection (PSI) mechanism acts as a potent privacy-preserving collaborative learning technique, allowing participants to collaborate in model training without revealing their own data, and thereby meeting the training requirements of LLMs. In this paper, we consider a variant of PSI, namely third-party PSI, where a third-party with no input privately receives the intersection of the other two parties’ sets, while the two parties output nothing. We propose a general construction of third-party PSI protocol from leveled fully homomorphic encryption, which ensures privacy-preserving training of large language models. The proposed construction can support intersection of arbitrary-length items by using polynomial links, and its security can be proven in the presence of semi-honest adversaries. Compared with existing protocols, the instantiation of the proposed general construction achieves higher computational efficiency while maintaining equivalent level of communication complexity. More importantly, the proposed protocol offers better utility, effectively safeguarding the privacy of the data without compromising model accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - Smart IoT-Cloud Healthcare System for Heart Disease Detection using Hierarchical Auto-Associative Polynomial Convolutional Neural Network
+AU  - Sambandam Raju, Preethi
+AU  - Woodward, Dexter
+AU  - Prasad, R. Giri
+AU  - Muniyandy, Elangovan
+JO  - Smart Health
+VL  - 38
+SP  - 100612
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 2352-6483
+DO  - https://doi.org/10.1016/j.smhl.2025.100612
+UR  - https://www.sciencedirect.com/science/article/pii/S235264832500073X
+KW  - Heart disease prediction
+KW  - Hierarchical Auto-Associative Polynomial Convolutional Neural Network
+KW  - Modified ResNet-152
+KW  - Shape-aware mesh normal filtering
+KW  - Triangulation topology aggregation optimizer
+AB  - Real-time patient health monitoring and remote management of health seem to be getting closer to revolutionizing healthcare with the swift growth of IoT and cloud-based services. Considering heart disease as the biggest killer, timely and precise prediction systems are also needed to enhance patient outcomes. Current systems lack real-time data processing, security vulnerabilities, and challenges in optimizing prediction accuracy. This paper proposes a Smart IoT-Cloud Healthcare Monitoring System for the prediction of heart illness based on a Hierarchical Auto-Associative Polynomial Convolutional Neural Network (HAAP-CNN-TTAO) to address these inefficiencies. The system employs IoT sensors to collect heart-related data, It is pre-processed with Shape-Aware Mesh Normal Filtering to guarantee high-quality input and remove noise. Feature extraction is performed using a Modified ResNet-152 Network, followed by heart disease prediction with HAAP-CNN. To overcome the limitations of traditional HAAP-CNN in parameter optimization, the Triangulation Topology Aggregation Optimizer (TTAO) is incorporated, enhancing prediction accuracy and scalability. Additionally, the Lightweight Homomorphic Cryptographic Algorithm (LHCA) is employed to secure patient data during transmission. Experimental results validate the system's efficacy, achieving a remarkable 98.7 % accuracy, 98.1 % precision, and 97.5 % recall, while reducing computational time by 22 % compared to existing methods. The proposed system effectively addresses critical challenges in real-time health monitoring, providing a strong and expandable solution for early identification of heart disease, greatly enhancing patient care and results.
+ER  - 
+
+TY  - JOUR
+T1  - Group behavior dissemination model of social hotspots based on data enhancement and data representation
+AU  - Li, Qian
+AU  - Chen, Hui
+AU  - Li, Wen
+AU  - Xiao, Yunpeng
+JO  - Information Sciences
+VL  - 617
+SP  - 293
+EP  - 309
+PY  - 2022
+DA  - 2022/12/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2022.10.092
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025522012129
+KW  - Social networks
+KW  - Hotspots
+KW  - Information dissemination
+KW  - Group behavior
+KW  - Representation learning
+KW  - Data enhancement
+AB  - The emergence and dissemination of hotspots in social networks mainly depend on the participation of group users. In this paper, considering the sparsity and complexity of effective data, we propose a group behavior dissemination model on the basis of data enhancement and data representation. First, given the inaccurate prediction results caused by the sparsity of valid data and the advantages of Generative Adversarial Networks (GAN) in learning data distribution and enhancing data, GAN is introduced to generate homomorphic data. We found that the accuracy improved by at least 6%. Second, with the diversity and complexity of the hotspot feature space and the ability of representation learning to mine hidden features of the hotspot, we designed a new method, called HP2vec, convert the feature space to a low rank and dense vector. Finally, considering the dynamic time limit of hotspot spreading, we create time slices to discretize the life of a hotspot and propose a dynamic dissemination method based on CNN. The experimental section shows that the accuracy of this method is as high as 86% in Weibo dataset and as high as 93% in twitter dataset. The model alleviates data sparseness and effectively predicts the group behavior in hotspots.
+ER  - 
+
+TY  - JOUR
+T1  - Extension of physical activity recognition with 3D CNN using encrypted multiple sensory data to federated learning based on multi-key homomorphic encryption
+AU  - Pham, Chi-Hieu
+AU  - Huynh-The, Thien
+AU  - Sedgh-Gooya, Ehsan
+AU  - El-Bouz, Marwa
+AU  - Alfalou, Ayman
+JO  - Computer Methods and Programs in Biomedicine
+VL  - 243
+SP  - 107854
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 0169-2607
+DO  - https://doi.org/10.1016/j.cmpb.2023.107854
+UR  - https://www.sciencedirect.com/science/article/pii/S0169260723005205
+KW  - Biomedical informatics
+KW  - Physical activity recognition
+KW  - Wearable sensor system
+KW  - Deep learning
+KW  - Federated learning
+AB  - Background and Objective: The Internet of medical things is enhancing smart healthcare services using physical wearable sensor-based devices connected to the Internet. Machine learning techniques play an important role in the core of these services for remotely consulting patients thanks to the pattern recognition from on-device data, which is transferred to the central servers from local devices. However, transferring personally identifiable information data to servers could become a source for hackers to steal from, manipulate and perform illegal activities. Federated learning is a new branch of machine learning that creates directly training models from on-device data and aggregates these learned models on the servers without centralized data. Another way to protect data confidentiality on computer systems is data encryption. Data encryption transforms data into another form that only users with authority to a decryption key can read. In this work, we propose a novel method enabling preservation of client privacy and protection of client biomedical data from illegal hackers while transmitting through the Internet. Methods: We propose a method applying 3-dimensional convolutional neural networks for human activity recognition using multiple sensory data. In order to protect the data, we apply the bitwise XOR operator encryption technique. Then, we extend our 3-dimensional convolutional neural network methods to both traditional federated learning and the federated learning based on multi-key homomorphic encryption using the proposed encrypting data. Results: Based on leave-one-out-cross-validation, the 3-dimensional method obtains an accuracy of 94.6% and of 94.9% (without data encrypting and without federated learning) tested on two different benchmarked datasets, Sport and DaLiAC respectively. Accuracy is decreased slightly to 89.5% (from 94.6% of the baseline) when we use the proposed encrypting data method. However, the encryption-data-based method still has a potential result compared to the state-of-the-art which only uses raw data. In addition, the proposed full federated learning scheme of this work shows that illegal persons who somehow can get the trained model transmitted via networks cannot infer the private result. Conclusions: This novel method for sensory data representation which translates temporal and frequency bio-signal values to voxel intensities that can encode 3-dimensional activity images. Secondly, the proposed 3-dimensional convolutional neural network methods outperform other deep-learning-based human activity recognition approaches. Finally, extensive experiments show the proposed data-encrypted federated learning approach can achieve feasibility in terms of efficiency in privacy preservation.
+ER  - 
+
+TY  - JOUR
+T1  - A privacy-preserving heterogeneous federated learning framework with class imbalance learning for electricity theft detection
+AU  - Wen, Hanguan
+AU  - Liu, Xiufeng
+AU  - Lei, Bo
+AU  - Yang, Ming
+AU  - Cheng, Xu
+AU  - Chen, Zhe
+JO  - Applied Energy
+VL  - 378
+SP  - 124789
+PY  - 2025
+DA  - 2025/01/15/
+SN  - 0306-2619
+DO  - https://doi.org/10.1016/j.apenergy.2024.124789
+UR  - https://www.sciencedirect.com/science/article/pii/S030626192402172X
+KW  - Electricity theft detection
+KW  - Feature extraction
+KW  - Heterogeneous federated learning
+KW  - Protection mechanism
+KW  - Sensitivity analysis
+AB  - Electricity theft is a critical issue in smart grids, leading to significant financial losses for utilities and compromising the stability and reliability of the power system. Existing centralized methods for electricity theft detection raise privacy and security concerns due to the need for sharing sensitive customer data. To address these challenges, we propose HeteroFL, a novel heterogeneous federated learning framework for privacy-preserving electricity theft detection in smart grids. HeteroFL enables retailers to collaboratively train a global model without sharing their private data, while accounting for the class imbalance problem prevalent in electricity theft datasets. We introduce a data partitioning and aggregation scheme that assigns different weights to classes, ensuring a balanced contribution and representation of each class in the global model. In addition, our framework leverages the CKKS homomorphic encryption scheme to perform secure computations on encrypted parameters and employs a CNN-LSTM model to capture the spatial and temporal dependencies in electricity consumption patterns. We evaluate HeteroFL using a real-world smart grid dataset and demonstrate its effectiveness and efficiency in detecting energy theft. Furthermore, we analyze the robustness and perform ablation studies to validate the framework’s stability and identify the contributions of its key components. Although the impact of approximation errors introduced by the CKKS scheme on the CNN-LSTM model’s performance requires further investigation, our framework presents a promising solution for privacy-preserving and accurate electricity theft detection in smart grids using heterogeneous federated learning.
+ER  - 
+
+TY  - JOUR
+T1  - PEPFL: A framework for a practical and efficient privacy-preserving federated learning
+AU  - Chen, Yange
+AU  - Wang, Baocang
+AU  - Jiang, Hang
+AU  - Duan, Pu
+AU  - Ping, Yuan
+AU  - Hong, Zhiyong
+JO  - Digital Communications and Networks
+VL  - 10
+IS  - 2
+SP  - 355
+EP  - 368
+PY  - 2024
+DA  - 2024/04/01/
+SN  - 2352-8648
+DO  - https://doi.org/10.1016/j.dcan.2022.05.019
+UR  - https://www.sciencedirect.com/science/article/pii/S2352864822001122
+KW  - Federated learning
+KW  - Partially single instruction multiple data
+KW  - Momentum gradient descent
+KW  - ElGamal
+KW  - Multi-key
+KW  - Homomorphic encryption
+AB  - As an emerging joint learning model, federated learning is a promising way to combine model parameters of different users for training and inference without collecting users’ original data. However, a practical and efficient solution has not been established in previous work due to the absence of efficient matrix computation and cryptography schemes in the privacy-preserving federated learning model, especially in partially homomorphic cryptosystems. In this paper, we propose a Practical and Efficient Privacy-preserving Federated Learning (PEPFL) framework. First, we present a lifted distributed ElGamal cryptosystem for federated learning, which can solve the multi-key problem in federated learning. Secondly, we develop a Practical Partially Single Instruction Multiple Data (PSIMD) parallelism scheme that can encode a plaintext matrix into single plaintext for encryption, improving the encryption efficiency and reducing the communication cost in partially homomorphic cryptosystem. In addition, based on the Convolutional Neural Network (CNN) and the designed cryptosystem, a novel privacy-preserving federated learning framework is designed by using Momentum Gradient Descent (MGD). Finally, we evaluate the security and performance of PEPFL. The experiment results demonstrate that the scheme is practicable, effective, and secure with low communication and computation costs.
+ER  - 
+
+TY  - JOUR
+T1  - Homomorphic federated learning schemes enabled pedestrian and vehicle detection system
+AU  - Mohammed, Mazin Abed
+AU  - Lakhan, Abdullah
+AU  - Abdulkareem, Karrar Hameed
+AU  - Zebari, Dilovan Asaad
+AU  - Nedoma, Jan
+AU  - Martinek, Radek
+AU  - Kadry, Seifedine
+AU  - Garcia-Zapirain, Begonya
+JO  - Internet of Things
+VL  - 23
+SP  - 100903
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2023.100903
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660523002263
+KW  - HMFLS
+KW  - Accuracy
+KW  - Pedestrian
+KW  - Vehicle
+KW  - VGG19
+KW  - Homomorphic
+KW  - Generative Adversarial Networks
+AB  - Intelligent transport systems are increasingly being used in practice these days. Fog nodes and cloud servers collect real-time pedestrian and vehicle data and train them based on machine learning models. Existing pedestrian and vehicle detection systems need more security, less resource leakage, and faster processing. This paper proposes a homomorphic, secure, federated learning-enabled pedestrian detection system named HMFLS. The HMFLS consists of base stations (BS) and homogeneous (homo) federated learning servers with weights, surveillance, and traffic light components, and these nodes serve as data generation and processing sources. Homomorphic encryption is a cryptographic technique that allows computations on encrypted data without decryption. In other words, it enables computations on encrypted data while preserving the privacy and confidentiality of the information. The HMFLS exploits Generative Adversarial Networks to train pedestrian and vehicle images and extract features based on VGG19 from fog nodes and surveillance sensor images. We trained the different tasks and weights based on the model’s 28,000 pedestrian and vehicle images. The goal is to identify pedestrians and vehicles in the system. The interface is based on an Android-based application that can be easily integrated into different vehicles and mobile phones. Simulation results demonstrated that HMFL performed well as compared to existing schemes (e.g., PEL, TFL-CNN, FLAV) in terms of security accuracy by 98%, resource leakage by 50%, and processing time by 52% for vehicle and pedestrian detection in the system.
+ER  - 
+
+TY  - JOUR
+T1  - DBAC-DSR-BT: A secure and reliable deep speech recognition based-distributed biometric access control scheme over blockchain technology
+AU  - Mounnan, Oussama
+AU  - Boubchir, Larbi
+AU  - Manad, Otman
+AU  - El Mouatasim, Abdelkrim
+AU  - Daachi, Boubaker
+JO  - Computer Standards & Interfaces
+VL  - 92
+SP  - 103929
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 0920-5489
+DO  - https://doi.org/10.1016/j.csi.2024.103929
+UR  - https://www.sciencedirect.com/science/article/pii/S0920548924000989
+KW  - Blockchain
+KW  - Biometrics
+KW  - Cybersecurity
+KW  - Speech recognition
+KW  - Deep learning
+KW  - Access control
+AB  - Speech recognition systems have been widely employed in several fields including biometric access control. In such systems, handling sensitive data represents a real threat and risk to security and privacy, namely in the central environment. This paper proposes an innovative solution that integrates speech recognition power as a biometric modality with the decentralized and tamper-resistant nature of blockchain technology aims at designing, implementing, and evaluating an access control system that not only leverages the unique characteristics of speech recognition through the AutoEncoding Generative Adversarial Network (AE-GAN) model for user authentication but also ensures the enforcement of access policies and voice templates storage through two distinct Smart Contracts. The first smart contract aims at storing the ID of encrypted templates matched to the hash of the public address and encrypted attributes. While the second smart contract incorporates the security policy and takes charge of generating an access token if the conditions have been satisfied. Which makes it easier to upgrade specific components without affecting the entire system. Moreover, this architecture delegates the extraction features, conversion into template, encryption, and similarity calculation functions of encrypted templates using homomorphic encryption to an API to provide more security, privacy, scalability and interoperability and reduce the overhead within the blockchain. This API interacts with the smart contract using Oracle services that ensure the interaction between on-chain and off-chain, which provide a reliable, fine-grained, and robust scheme. The simulation of this proposed scheme proves its robustness, efficiency, and performance in terms of security, reliability, and resistance to several attacks.
+ER  - 
+
+TY  - JOUR
+T1  - LEGO: A hybrid toolkit for efficient 2PC-based privacy-preserving machine learning
+AU  - Zhou, Zhipeng
+AU  - Fu, Qiang
+AU  - Wei, Qianjun
+AU  - Li, Qiang
+JO  - Computers & Security
+VL  - 120
+SP  - 102782
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102782
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822001778
+KW  - Secure multi-party computation
+KW  - Privacy-preserving machine learning
+KW  - Oblivious transfer
+KW  - Secret sharing
+KW  - Garbled circuits
+AB  - Recently, privacy-preserving machine learning (PPML) has received a lot of research attention, due to the increasing demand for multiple data owners in training machine learning models. Thus, many works have been proposed for privacy-preserving machine learning, in which many breakthroughs have been made. However, However, there is still much room for improvement in terms of efficiency and accuracy. In this paper, we design a toolkit called LEGO that efficiently combines garbled circuits, secret sharing, oblivious transfer, and homomorphic encryption to reduce time and improve accuracy. Our work focuses on the two-server model where the two servers train the models on the different owners’ private data. For fully connected layers and convolutional layers, we utilize the associated multiplication triplets to reduce the communication. For the offline phase, we design a novel protocol based on oblivious transfer and improved the previous protocol based on homomorphic encryption. We use the MPC-friendly activation function to improve the performance. Besides, we accelerate the local computation by adding GPU support. Our work is implemented in C++, and it can securely train machine learning models, including linear regression, logistic regression, neural networks, and convolutional neural networks. The experimental results show that our work is significantly faster than the state-of-the-art works.
+ER  - 
+
+TY  - JOUR
+T1  - Towards high performance homomorphic encryption for inference tasks on CPU: An MPI approach
+AU  - Meftah, Souhail
+AU  - Tan, Benjamin Hong Meng
+AU  - Aung, Khin Mi Mi
+AU  - Yuxiao, Lu
+AU  - Jie, Lin
+AU  - Veeravalli, Bharadwaj
+JO  - Future Generation Computer Systems
+VL  - 134
+SP  - 13
+EP  - 21
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2022.03.033
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X22001145
+KW  - Fully homomorphic encryption
+KW  - Convolutional neural networks
+KW  - High performance computing
+KW  - Message passing interface
+AB  - Fully homomorphic encryption (FHE) is a powerful tool enabling secure outsourcing to untrusted third-parties. As AI technologies mature and companies start offering AI-as-a-service (AIaaS), the privacy of their customers’ data needs to be considered but the high overhead of existing FHE schemes is a major limitation. Prior work tried to address this but suffered accuracy degradation, lack of scalability, ciphertext expansion, and impractical performance issues. In this paper, we explore the utility of High-Performance Computing systems for accelerating the secure evaluation of deep convolutional neural networks (CNN) with FHE. We examine previous encrypted neural network architectures and propose a holistic re-design for the HPC environment, which introduces a new consideration for the latency of inter-node communication. The new architecture was implemented with MPI and OpenMP and its performance benchmarked against state-of-the-art FHE-based CNN evaluation methods. Our solution achieved improvements of between 6−34× for various CIFAR10 CNN architectures and more than 1500× for AlexNet, bringing FHE-based evaluation of AlexNet down from several hundred days to within 14 h. Such findings pave the way towards practical inference on encrypted medium resolution images through the use of HPC systems.
+ER  - 
+
+TY  - JOUR
+T1  - Lightweight deep learning model to secure authentication in Mobile Cloud Computing
+AU  - Zeroual, Abdelhakim
+AU  - Amroune, Mohamed
+AU  - Derdour, Makhlouf
+AU  - Bentahar, Atef
+JO  - Journal of King Saud University - Computer and Information Sciences
+VL  - 34
+IS  - 9
+SP  - 6938
+EP  - 6948
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 1319-1578
+DO  - https://doi.org/10.1016/j.jksuci.2021.09.016
+UR  - https://www.sciencedirect.com/science/article/pii/S1319157821002676
+KW  - Biometric
+KW  - Deep learning
+KW  - Convolutional neural network
+KW  - Homomorphic encryption
+KW  - Pattern recognition
+KW  - Mobile Cloud Computing
+AB  - The present paper suggests a hybrid solution to address two key authentication challenges: data privacy and the limitations of mobile devices resources. The former is addressed using Partially Homomorphic Encryption based on Paillier Algorithm for the encryption. While the latter is handled using a combination of Deep Convolutional Neural Network and Local Ternary Pattern for face recognition. We compare the accuracy and performance of our proposed solution to others proposed by the literature on ORL dataset and Extended Yale data set. Our findings suggest our proposed methods return higher recognition rates including 98.75% on encrypted ORL data set and 98.78% on encrypted Extended Yale data. In contrast, the existing methods achieved lower recognition rates, which have achieved only 92.50% and 95.44% of recognition rates on encrypted ORL and Extended Yale data set, respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Research on coal gangue recognition based on the fusion of image quality enhancement and improved YOLOv11
+AU  - Yang, Yang
+AU  - Chen, Penghui
+AU  - Xun, Qikai
+AU  - Zhang, Xiangyu
+AU  - Yang, Zhe
+AU  - Liao, Xinyi
+AU  - Liu, Yong
+AU  - Cao, Yiqing
+JO  - Computational Particle Mechanics
+VL  - 16
+SP  - 51
+EP  - 85
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 2196-4386
+DO  - https://doi.org/10.1016/j.cpms.2026.06.004
+UR  - https://www.sciencedirect.com/science/article/pii/S2196438626002603
+KW  - Coal gangue identification
+KW  - Bad working conditions
+KW  - Dark channel prior defogging
+KW  - Homomorphic filtering
+KW  - Improved YOLOv11
+AB  - As one of the key technologies for realizing intelligent and green coal mining, the intelligent separation of coal and gangue has attracted increasing attention. Accurate recognition of coal–gangue is a prerequisite for intelligent separation. However, in practical mining environments, factors such as insufficient illumination, high humidity, and dust interference severely degrade image quality, thereby reducing recognition accuracy. To address these challenges, an image enhancement method combining dark channel prior dehazing and homomorphic filtering is proposed in this study, and an improved YOLOv11-AMC coal gangue recognition model is constructed. In the image enhancement stage, the denoising performances of mean filtering, dark channel prior dehazing, and Wiener filtering are compared. The results demonstrate that dark channel prior dehazing achieves superior noise suppression under dust interference conditions. Subsequently, CLAHE, homomorphic filtering, and MSRCR are applied to the denoised image for contrast enhancement, with the results indicating that homomorphic filtering yields the best performance. Finally, the optimal image quality enhancement strategy, combining dark channel prior dehazing and homomorphic filtering, is established. In terms of model construction, the original YOLOv11 model is improved in three aspects. Firstly, the variable kernel convolution (AKConv) is introduced in the Neck part to replace the standard convolution (Conv), which significantly reduces the parameter quantity and computational complexity of the model. Secondly, the multi-scale attention mechanism (MSCA) is introduced before the Detect layer, which effectively improves the multi-scale feature fusion ability. Finally, in the Neck part, the content-aware recombination upsampling (CARAFE) is used to replace the ordinary upsampling operation, which enhances the feature perception ability. Based on this, the YOLOv11-AMC (where A represents variable kernel convolution AKConv, M represents multi-scale attention mechanism MSCA, and C represents recombination upsampling CARAFE) model is constructed. Experimental results demonstrate that, compared with the original YOLOv11 model, the proposed method significantly reduces model parameters and computational cost while improving detection accuracy and speed. The proposed approach shows strong applicability in both static and dynamic coal–gangue recognition scenarios and exhibits enhanced robustness in detecting small, occluded, and high-speed moving targets. The study achieves accurate and rapid identification of coal gangue under challenging operational conditions, providing a solid technical foundation for the development of intelligent coal gangue separation technologies.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving federated learning via secret sharing and multi-key homomorphic encryption
+AU  - Wang, Yuntao
+AU  - Inoue, Fumiya
+AU  - Gu, Yujie
+AU  - Shen, Xun
+AU  - Zhang, Mingwu
+JO  - Information Sciences
+VL  - 753
+SP  - 123619
+PY  - 2026
+DA  - 2026/10/15/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2026.123619
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025526005505
+KW  - Federated learning
+KW  - Privacy preserving
+KW  - LLM security
+KW  - Post-quantum cryptography
+KW  - Multi-key homomorphic encryption
+KW  - Secret sharing
+AB  - Large Language Models (LLMs) and other foundation models are increasingly trained and fine-tuned using data distributed across organizations and edge devices. Federated Learning (FL) is a natural paradigm for such collaboration, yet privacy leakage from model updates remains a major barrier, especially because powerful generative priors can amplify reconstruction and inference attacks in the LLM era. Privacy-Preserving Federated Learning (PPFL) based on multi-key homomorphic encryption, notably the CDKS scheme proposed by Chen et al. at CCS 2019, enables server-side aggregation over encrypted updates without sacrificing model utility. However, CDKS-based PPFL requires each participant to disclose a partial decryption value, and naive disclosure allows an honest-but-curious server (or colluding participants) to recover individual plaintext updates. In this paper, we propose CDKS-LSS, a PPFL framework that integrates Shamir-style Linear Secret Sharing (LSS) into the CDKS decryption workflow. Our design (i) removes the need for a trusted third party, (ii) upgrades a critical part of the decryption-stage confidentiality from computational security to information-theoretic security via LSS over Rq, and (iii) supports latency-tolerant aggregation by allowing the server to complete decryption after receiving only a threshold t of shares rather than all N participants. We formalize security under a semi-honest and collusion model and analyze communication costs. The resulting protocol provides a practical, post-quantum-secure cryptographic primitive for privacy-preserving federated training and fine-tuning of LLMs and other high-capacity models in cross-silo and cross-device settings.
+ER  - 
+
+TY  - JOUR
+T1  - Heterogeneous Graph Neural Network with Adaptive Relation Reconstruction
+AU  - Lin, Weihong
+AU  - Chen, Zhaoliang
+AU  - Chen, Yuhong
+AU  - Wang, Shiping
+JO  - Neural Networks
+VL  - 187
+SP  - 107313
+PY  - 2025
+DA  - 2025/07/01/
+SN  - 0893-6080
+DO  - https://doi.org/10.1016/j.neunet.2025.107313
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608025001923
+KW  - Graph learning
+KW  - Heterogeneous information networks
+KW  - Graph neural networks
+KW  - Graph augmentation
+KW  - Semi-supervised classification
+AB  - Topological structures of real-world graphs often exhibit heterogeneity involving diverse nodes and relation types. In recent years, heterogeneous graph learning methods utilizing meta-paths to capture composite relations and guide neighbor selection have garnered considerable attention. However, meta-path based approaches may establish connections between nodes of different categories while overlooking relations between nodes of the same category, decreasing the quality of node embeddings. In light of this, this paper proposes a Heterogeneous Graph Neural Network with Adaptive Relation Reconstruction (HGNN-AR2) that adaptively adjusts the relations to alleviate connection deficiencies and heteromorphic issues. HGNN-AR2 is grounded on distinct connections derived from multiple meta-paths. By examining the homomorphic correlations of latent features from each meta-path, we reshape the cross-node connections to explore the pertinent latent relations. Through the relation reconstruction, we unveil unique connections reflected by each meta-path and incorporate them into graph convolutional networks for more comprehensive representations. The proposed model is evaluated on various benchmark heterogeneous graph datasets, demonstrating superior performance compared to state-of-the-art competitors.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving image search (PPIS): Secure classification and searching using convolutional neural network over large-scale encrypted medical images
+AU  - Guo, Cheng
+AU  - Jia, Jing
+AU  - Choo, Kim-Kwang Raymond
+AU  - Jie, Yingmo
+JO  - Computers & Security
+VL  - 99
+SP  - 102021
+PY  - 2020
+DA  - 2020/12/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2020.102021
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404820302947
+KW  - Cloud storage
+KW  - Content-based image searching
+KW  - Homomorphic encryption
+KW  - Large-scale medical images
+KW  - Secure feature extracting
+KW  - Electronic healthcare systems
+AB  - The real-time sharing and retrieval of medical data, such as medical imaging data, via cloud systems can facilitate timely medical/disease diagnosis, for example during pandemics (e.g., COVID-19). While encryption can be used to ensure that patients’ private and medical information are not accessible by unauthorised individuals, it is challenging for cloud servers to search for and locate encrypted medical images (e.g. those relating to similar medical conditions). In this paper, we propose a novel and practical classification and retrieval method to search for and locate relevant cases over encrypted images. Specifically, we construct a privacy-preserving Convolutional Neural Network (CNN) framework that allows the classification and searching of secure, content-based, large-scale encrypted images (including large-size medical images) with homomorphic encryption. We analyze the security of our proposed method to ensure that no sensitive information from the encrypted images is leaked. Using four real-world datasets (i.e., chest X-Ray images, retinal OCT images, blood cell images, and Caltech101 image set), we evaluate and demonstrate the utility of our privacy-preserving method for searching images performed as well as CNN-based classification and searching of original images. This is an important step towards practical automated clinical diagnoses.
+ER  - 
+
+TY  - JOUR
+T1  - Enhancing Federated Learning Privacy Through Encrypted Computation
+AU  - K K, Anfas
+AU  - Manoj, Athulya
+AU  - Kunjumon, Anuja
+AU  - Nair, Jyothisha J
+JO  - Procedia Computer Science
+VL  - 283
+SP  - 3452
+EP  - 3462
+PY  - 2026
+DA  - 2026/01/01/
+T2  - International Conference on Machine Learning and Data Engineering
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2026.06.408
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050926020417
+KW  - Privacy-Preserving Machine Learning
+KW  - Federated Learning
+KW  - Homomorphic Encryption
+KW  - CKKS Scheme
+KW  - Medical Imaging
+KW  - Brain Tumor Classification
+KW  - MRI Scans
+KW  - Secure Feature Sharing
+KW  - MobileNetV3
+AB  - Ensuring patient privacy while leveraging artificial intelligence in healthcare is a critical challenge. This work presents a privacy-preserving federated learning framework for classifying brain tumors from MRI scans. Without disclosing private patient information, the proposed system enables collaborative model training across multiple healthcare institutions. To prevent long-term key compromise and ensure secure transmission of intermediate CNN features, we employ homomorphic encryption using the CKKS scheme with periodic key rotation. Each institution locally trains a lightweight MobileNetV3-Small model and encrypts the extracted features with TenSEAL before transmitting them to a central server for aggregation. Our approach presents a novel encrypted feature sharing mechanism that improves privacy without sacrificing model performance, in contrast to traditional methods that encrypt gradients or model updates. Experimental evaluations on a brain MRI dataset demonstrate that the proposed framework increases the accuracy of models from 84.5% (traditional FL) and 87.1% (LEAF) to 94.1%. It safeguards sensitive healthcare data using full CKKS encryption with key rotation and achieves a 5× compression ratio, reducing communication overhead compared to LEAF’s 3×. These results highlight its potential for scalable, secure, and high-performance federated AI in real-world clinical settings
+ER  - 
+
+TY  - JOUR
+T1  - An efficient privacy-preserving transformer inference scheme for cloud-based intelligent decision-making in AIoT
+AU  - Luo, Mingshun
+AU  - He, Haolei
+AU  - Yang, Wenti
+AU  - Yuan, Shuai
+AU  - Guan, Zhitao
+JO  - Journal of Systems Architecture
+VL  - 172
+SP  - 103687
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2026.103687
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762126000056
+KW  - Artificial Intelligence of Things
+KW  - Privacy-preserving machine learning
+KW  - Private transformer inference
+KW  - Secure multi-party computation
+KW  - Homomorphic encryption
+AB  - The Artificial Intelligence of Things (AIoT) is transforming modern society by combining the data-collection capabilities of IoT devices with the inference power of cloud-based large language models (LLMs). However, transmitting sensitive data to the cloud for intelligent decision-making raises significant privacy concerns. Cryptographic techniques such as homomorphic encryption (HE) and secure multi-party computation (MPC) provide promising solutions for privacy-preserving inference. However, existing schemes primarily target small-scale models and are inefficient when applied to Transformer-based LLMs, which involve large-scale matrix multiplications and complex non-linear functions, and deep model architectures. To address these challenges, we propose an efficient privacy-preserving Transformer inference scheme for cloud-based AIoT scenarios. Our framework integrates HE and MPC to ensure data confidentiality while minimizing computational and communication overhead. We design a fast HE-based matrix multiplication protocol using an offline-online collaborative pipeline and single instruction multiple data (SIMD)-based packing rules. Furthermore, we develop an accurate and efficient MPC-based non-linear function evaluation protocol using optimized piecewise polynomial approximation and integer-fraction decomposition. Experimental results show that our approach achieves 8.3×–91.6× faster in matrix multiplication, 1.4×–19× faster in non-linear function evaluation, and 3.5×–137.9× reduction in communication overhead with the LAN network, while maintaining lossless accuracy, thus enabling secure and scalable intelligent decision-making in AIoT environments.
+ER  - 
+
+TY  - JOUR
+T1  - A sustainable urban optimization framework driven by a large language model based on multi-party trusted collaboration
+AU  - Zhihui, Wu
+AU  - Jinzhao, Chu
+AU  - Yang, Xiao
+AU  - Kumar, Sachin
+AU  - Jie, Feng
+AU  - Ming-Tai Wu, Jimmy
+AU  - Qingqi, Pei
+JO  - Applied Soft Computing
+VL  - 186
+SP  - 114255
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2025.114255
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494625015686
+KW  - Sustainable cities
+KW  - Large language models
+KW  - Multi-party trusted collaboration
+KW  - Verifiable computing
+KW  - Multi-party homomorphic encryption
+AB  - Multi-party data fusion and cross-institutional collaboration can empower large language models (LLMs) to unlock their full potential in sustainable urban data analytics. However, this approach faces critical challenges, including data privacy concerns and a lack of trust among stakeholders. While homomorphic encryption addresses privacy preservation by enabling computations on encrypted data, its inherent cryptographic properties hinder public verification of both the computation process and results, thereby exacerbating trust deficits between collaborating parties and data consumers. To tackle these issues, this paper proposes a large language model-driven urban optimization framework based on multi-party trusted collaboration, which enhances trust in weakly trusted environments and improves LLM performance in urban decision-making. Our framework introduces a publicly verifiable computation protocol based on multi-party homomorphic encryption, which can verify the correctness of ciphertext-based computations while protecting data privacy. This protocol ensures transparent validation of both computational workflows and outputs, establishing trust in multi-party interactions without exposing sensitive information. After completing the joint computation, the encrypted parameter set is decrypted and converted into structured descriptive text using predefined templates, which serves as input to LLMs for urban scenario analysis. Judging from the experimental results, compared to a single data source, the RMSE of this scheme is reduced by 66.25%, indicating that this scheme can effectively improve the prediction accuracy of LLMs. In addition, this scheme can realize efficient and reliable verification of the process and results of multi-party homomorphic encryption calculations under weak trust environment, solving the problem of security verification of multi-party collaboration in a weak trust environment.
+ER  - 
+
+TY  - JOUR
+T1  - On the motion of a heavy bead sliding on a rotating wire – Fractional treatment
+AU  - Baleanu, Dumitru
+AU  - Asad, Jihad H.
+AU  - Alipour, Mohsen
+JO  - Results in Physics
+VL  - 11
+SP  - 579
+EP  - 583
+PY  - 2018
+DA  - 2018/12/01/
+SN  - 2211-3797
+DO  - https://doi.org/10.1016/j.rinp.2018.09.007
+UR  - https://www.sciencedirect.com/science/article/pii/S2211379718310465
+KW  - Motion of a heavy bead on a rotating wire
+KW  - Euler-Lagrange equation
+KW  - Fractional derivative
+KW  - Grünwald-Letnikov approximation
+AB  - In this work, we consider the motion of a heavy particle sliding on a rotating wire. The first step carried for this model is writing the classical and fractional Lagrangian. Secondly, the fractional Hamilton’s equations (FHEs) of motion of the system is derived. The fractional equations are formulated in the sense of Caputo. Thirdly, numerical simulations of the FHEs within the fractional operators are presented and discussed for some fractional derivative orders. Numerical results are based on a discretization scheme using the Euler convolution quadrature rule for the discretization of the convolution integral. Finally, simulation results verify that, taking into account the fractional calculus provides more flexible models demonstrating new aspects of the real world phenomena.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-Preserving Transformer Inference with Optimized Homomorphic Encryption and Secure Collaborative Computing
+AU  - Bai, Tao
+AU  - Tang, Yang
+AU  - Shao, Kuan
+AU  - Zhang, Zhenyong
+AU  - Liu, Yuanteng
+JO  - Computers, Materials and Continua
+VL  - 88
+IS  - 1
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2026.078473
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221826004698
+KW  - Machine learning as a service
+KW  - privacy preservation
+KW  - Transformer
+KW  - collaborative computing
+AB  - In recent years, the rapid development of artificial intelligence has greatly promoted the application of Machine Learning as a Service (MLaaS). Users can upload their requirements through front-end applications, and the server provides model inference services after receiving the user input. However, MLaaS may lead to serious privacy breaches. Large language model services are typical representatives of MLaaS, and the Transformer is a typical structure in large language models. Therefore, this paper proposes a privacy-protected Transformer inference scheme based on the CKKS fully homomorphic encryption scheme to optimize computational and communication efficiency. Firstly, this paper implements efficient matrix multiplication based on ring multiplication and optimizes the matrix partition parameters to adapt to different types (including ciphertext-plaintext and ciphertext-ciphertext) and different matrix dimensions. Secondly, this paper optimizes and designs secure Softmax, LayerNorm, and Gelu protocols based on parameter fuzzing and collaborative computing to perform efficient, secure atomic computations over ciphertexts. Finally, experiments on text classification were conducted on the IMDB and AGNEWS datasets. The results show that, under our experimental settings (including an AMD Ryzen 7 5700G CPU with 32 GB RAM and 8-thread parallel computing using the Lattigo library), the scheme proposed in this paper completes the inference process within 3 s, with communication costs below 1 GB, and the computing accuracy is comparable to that of plaintext computing.
+ER  - 
+
+TY  - JOUR
+T1  - A practical multi-layered framework for post-quantum secure machine learning
+AU  - Hamza, Rafik
+AU  - Alotaibi, Aziz
+AU  - Muhammad, Khan
+JO  - Engineering Applications of Artificial Intelligence
+VL  - 163
+SP  - 113044
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 0952-1976
+DO  - https://doi.org/10.1016/j.engappai.2025.113044
+UR  - https://www.sciencedirect.com/science/article/pii/S0952197625030751
+KW  - Post-quantum cryptography
+KW  - Secure machine learning
+KW  - Fully homomorphic encryption
+KW  - Zero-knowledge proofs
+KW  - Threshold cryptography
+KW  - Blockchain
+KW  - Quantum threats
+AB  - This paper addresses the challenge of securing machine learning (ML) model weights against both classical and quantum threats. Current cryptographic protections risk obsolescence in the quantum era and centralized trust creates single points of failure. We present a practical end-to-end system that integrates multiple post-quantum cryptographic primitives to secure deep learning in distributed environments. The system implements a customized Convolutional Neural Network (CNN) for privacy-preserving image classification and integrates five primitives: a Key Encapsulation Mechanism (KEM) for threshold-based distributed key management; Fully Homomorphic Encryption (FHE) for private inference; a Zero-Knowledge Scalable Transparent Argument of Knowledge (zk-STARK) for verifiable computation; Authenticated Encryption with Associated Data using Galois/Counter Mode (AEAD-GCM) for authenticated model wrapping; and Hyperledger Fabric for governance and audit logging. Measured performance shows the first private-inference invocation completes subsequent steady-state runs take 1.4 s end-to-end on a single image from the Modified National Institute of Standards and Technology (MNIST) dataset. The system provides at least 128-bit quantum security across layers and scales threshold key generation from three to fifteen parties in under 200 ms. These results demonstrate the feasibility of multi-layered post-quantum defenses for implemented Artificial Intelligence (AI) systems and its applications.
+ER  - 
+
+TY  - JOUR
+T1  - Deep CNN Model for Multimodal Medical Image Denoising
+AU  - El-Shafai, Walid
+AU  - Mahmoud, Amira A.
+AU  - Ali, Anas M.
+AU  - El-Rabaie, El-Sayed M.
+AU  - Taha, Taha E.
+AU  - Zahran, Osama F.
+AU  - El-Fishawy, Adel S.
+AU  - Soliman, Naglaa F.
+AU  - Alhussan, Amel A.
+AU  - El-Samie, Fathi E. Abd
+JO  - Computers, Materials and Continua
+VL  - 73
+IS  - 2
+SP  - 3795
+EP  - 3814
+PY  - 2022
+DA  - 2022/06/14/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2022.029134
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221822006208
+KW  - Image enhancement
+KW  - medical imaging
+KW  - speckle noise
+KW  - Gaussian noise
+KW  - denoising filters
+KW  - CNN denoising
+AB  - In the literature, numerous techniques have been employed to decrease noise in medical image modalities, including X-Ray (XR), Ultrasonic (Us), Computed Tomography (CT), Magnetic Resonance Imaging (MRI), and Positron Emission Tomography (PET). These techniques are organized into two main classes: the Multiple Image (MI) and the Single Image (SI) techniques. In the MI techniques, images usually obtained for the same area scanned from different points of view are used. A single image is used in the entire procedure in the SI techniques. SI denoising techniques can be carried out both in a transform or spatial domain. This paper is concerned with single-image noise reduction techniques because we deal with single medical images. The most well-known spatial domain noise reduction techniques, including Gaussian filter, Kuan filter, Frost filter, Lee filter, Gabor filter, Median filter, Homomorphic filter, Speckle reducing anisotropic diffusion (SRAD), Nonlocal-Means (NL-Means), and Total Variation (TV), are studied. Also, the transform domain noise reduction techniques, including wavelet-based and Curvelet-based techniques, and some hybridization techniques are investigated. Finally, a deep (Convolutional Neural Network) CNN-based denoising model is proposed to eliminate Gaussian and Speckle noises in different medical image modalities. This model utilizes the Batch Normalization (BN) and the ReLU as a basic structure. As a result, it attained a considerable improvement over the traditional techniques. The previously mentioned techniques are evaluated and compared by calculating qualitative visual inspection and quantitative parameters like Peak Signal-to-Noise Ratio (PSNR), Correlation Coefficient (Cr), and system complexity to determine the optimum denoising algorithm to be applied universally. Based on the quality metrics, it is demonstrated that the proposed deep CNN-based denoising model is efficient and has superior denoising performance over the traditional denoising techniques.
+ER  - 

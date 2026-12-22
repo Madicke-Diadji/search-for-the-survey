@@ -1,0 +1,1660 @@
+TY  - JOUR
+T1  - Training Support Vector Machines with privacy-protected data
+AU  - González-Serrano, Francisco-Javier
+AU  - Navia-Vázquez, Ángel
+AU  - Amor-Martín, Adrián
+JO  - Pattern Recognition
+VL  - 72
+SP  - 93
+EP  - 107
+PY  - 2017
+DA  - 2017/12/01/
+SN  - 0031-3203
+DO  - https://doi.org/10.1016/j.patcog.2017.06.016
+UR  - https://www.sciencedirect.com/science/article/pii/S0031320317302406
+KW  - Machine learning
+KW  - Privacy protection
+KW  - Homomorphic encryption
+KW  - Support Vector Machines
+AB  - In this paper, we address a machine learning task using encrypted training data. Our basic scenario has three parties: Data Owners, who own private data; an Application, which wants to train and use an arbitrary machine learning model on the Users’ data; and an Authorization Server, which provides Data Owners with public and secret keys of a partial homomorphic cryptosystem (that protects the privacy of their data), authorizes the Application to get access to the encrypted data, and assists it in those computations not supported by the partial homomorphism. As machine learning model, we have selected the Support Vector Machine (SVM) due to its excellent performance in supervised classification tasks. We evaluate two well known SVM algorithms, and we also propose a new semiparametric SVM scheme better suited for the privacy-protected scenario. At the end of the paper, a performance analysis regarding the accuracy and the complexity of the developed algorithms and protocols is presented.
+ER  - 
+
+TY  - JOUR
+T1  - Preventing collusion in secure computation with preprocessing via function secret sharing
+AU  - Heydari, Gholamreza
+AU  - Mahdavi, Mojtaba
+AU  - Mala, Hamid
+JO  - Expert Systems with Applications
+VL  - 289
+SP  - 128285
+PY  - 2025
+DA  - 2025/09/15/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2025.128285
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417425019049
+KW  - Collusion
+KW  - Function secret sharing
+KW  - Neural networks
+KW  - Privacy
+AB  - Function Secret Sharing (FSS) is a vital cryptographic primitive that facilitates the distributed evaluation of a function while ensuring that neither the function itself nor the inputs are disclosed to any individual party. FSS is an essential element for cryptographic protocols, enabling secure aggregation and privacy-preserving machine learning and data analysis. New FSS schemes that enhance efficiency, security, and functionality are developing. Recent studies have investigated efficient FSS for particular function classes, such as point functions and decision trees, and applied them in secure inference from neural networks. Deep neural networks (DNNs), composed of numerous layers that execute various linear and non-linear functions, can achieve secure inference if these functions are implemented securely. Homomorphic encryption (HE), oblivious transfer (OT), garbled circuits (GC), and secret sharing (SS) play crucial roles in this context. FSS schemes, in particular, provide a robust mechanism for securely sharing functions among participants, demonstrating superior performance in secure neural network inference compared to alternative approaches. To enhance computational efficiency, FSS schemes typically operate in two phases. During the offline phase, a trusted third party (TTP) generates and distributes keys to participants via a secure channel. In the subsequent online phase, participants utilise their private keys for local computations, minimising the need for extensive communication. The output of the secret function is then obtained by aggregating the individual outputs. However, most FSS schemes operate under the assumption of no collusion between the TTP and participants, an optimistic rather than realistic premise. Addressing this vulnerability could elevate the security framework of FSS schemes while preserving their computational efficiency. In this paper, we introduce algorithms designed to mitigate potential collusion between the TTP and participants, achieving this with a minimal increase in communication and computational complexity.
+ER  - 
+
+TY  - JOUR
+T1  - Secure three-party clustering with identifying malicious behavior
+AU  - Luo, Qingcai
+AU  - Li, Hui
+AU  - Yang, Xiaolin
+AU  - Qin, Hong
+JO  - High-Confidence Computing
+VL  - 6
+IS  - 1
+SP  - 100342
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 2667-2952
+DO  - https://doi.org/10.1016/j.hcc.2025.100342
+UR  - https://www.sciencedirect.com/science/article/pii/S2667295225000467
+KW  - Clustering algorithm
+KW  - Multiparty computation
+KW  - Machine learning
+KW  - Secure outsourced
+AB  - Clustering algorithms are pivotal tools in data science and machine learning, offering a diverse array of applications ranging from customer segmentation to anomaly detection. With the development of cloud computing and outsourced computing, the adoption of clustering techniques has significantly accelerated. Despite the remarkable benefits of cloud computing, outsourcing sensitive data to remote cloud servers introduces considerable privacy and security concerns. Specifically, there is a risk that cloud service providers may engage in malicious behavior, such as data tampering. In response to these concerns, we propose four basic protocols based on vector space secret sharing, including secure Euclidean distance protocol, comparison protocol, minimum protocol, and division protocol. By applying these protocols, we construct a secure clustering scheme that can identify malicious behaviors. We thoroughly demonstrate the security of each underlying protocol as well as the overall clustering scheme. To validate the practicality and effectiveness of our approach, we conduct experiments on standard datasets. The results show that our clustering scheme performs efficiently while maintaining strong security guarantees.
+ER  - 
+
+TY  - JOUR
+T1  - Robust privacy-preserving KNN for smart healthcare with participant dropout resilience
+AU  - Chen, Xin
+AU  - He, Debiao
+AU  - Feng, Qi
+AU  - Yang, Xiaolin
+AU  - Luo, Qingcai
+JO  - Journal of Information Security and Applications
+VL  - 94
+SP  - 104225
+PY  - 2025
+DA  - 2025/11/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2025.104225
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212625002625
+KW  - -nearest Neighbors
+KW  - Privacy protection
+KW  - Secure multi-party computation
+KW  - Robustness
+KW  - Dropout
+AB  - The k-nearest neighbor (KNN) algorithm, as a simple and effective machine learning method, has been widely used in smart healthcare for disease diagnosis and drug recommendation. However, with the continuous generation and use of personal health data, KNN algorithms face data privacy challenges in smart healthcare systems. To address these challenges, numerous privacy-preserving KNN schemes have been put forward, mostly using secure multi-party computation (SMPC) or differential privacy techniques. Nevertheless, these approaches often concentrate on two-party models and lead to substantial computational overhead or compromise the accuracy of model training/prediction. In this article, we present a three-party privacy-preserving KNN scheme with a privileged party. We employ vector space secret sharing (VSSS) and additive secret sharing to devise a suite of lightweight sub-protocols for implementing the crucial operations in KNN: distance evaluation and ascending sorting. Additionally, the scheme ensures robustness by leveraging the access control structure of VSSS. Concretely, this solution allows two auxiliary parties to collude, and the model prediction task remains achievable even if one of the auxiliary parties becomes unavailable. We also analyze the communication and computational overhead of proposed algorithms. Furthermore, we conduct extensive experiments to evaluate the performance of our scheme on common benchmark datasets Breast Cancer Wisconsin (Diagnostic) and MNIST. The results demonstrate our scheme’s performance outperforms most of the compared schemes.
+ER  - 
+
+TY  - JOUR
+T1  - Secured communication using efficient artificial neural synchronization
+AU  - Sarkar, Arindam
+AU  - Khan, Mohammad Zubair
+AU  - Noorwali, Abdulfattah
+JO  - Engineering Applications of Artificial Intelligence
+VL  - 106
+SP  - 104478
+PY  - 2021
+DA  - 2021/11/01/
+SN  - 0952-1976
+DO  - https://doi.org/10.1016/j.engappai.2021.104478
+UR  - https://www.sciencedirect.com/science/article/pii/S0952197621003262
+KW  - Hash function
+KW  - Neural synchronization
+KW  - Session key
+KW  - Artificial Neural Network (ANN)
+AB  - In this paper, an efficient artificial neural group synchronization is proposed for secured neural key exchange over public channels. To share the key over a public network, two Artificial Neural Networks (ANNs) are coordinated by mutual learning. The primary issue of neural coordination is assessing the synchronization of two parties’ ANNs in the absence of weights from the other. There is a delay in coordination measurement in existing techniques, which affects the confidentiality of neural coordination. Furthermore, research into the mutual learning of a cluster of ANNs is limited. This paper introduces a mutual learning methodology for measuring the entire synchronization of the set of ANNs quickly and efficiently. The measure of coordination is determined by the frequency with which the two networks have had the same outcome in prior rounds. When a particular threshold is reached, the hash is used to decide whether all networks are properly coordinated. The modified methodology uses has value of the weight vectors to achieve full coordination between two communicating entities. This technique has several advantages, including (1) Generation of session key via complete binary tree-based group mutual neural synchronization of ANNs over the public channel. (2) Unlike existing methods, the suggested method allows two communication entities to recognize full coordination faster. (3) Brute force, geometric, impersonation, and majority attacks are all considered in this proposed scheme. Tests to validate the performance of the proposed methodology are carried out, and the results show that the proposed methodology outperforms similar approaches already in use.
+ER  - 
+
+TY  - JOUR
+T1  - A data-driven approach for predicting cash flow performance of public owners in building projects: insights from Turkish cases
+AU  - Kazar, Gokhan
+JO  - Engineering, Construction and Architectural Management
+VL  - 32
+IS  - 11
+SP  - 7507
+EP  - 7538
+PY  - 2024
+DA  - 2024/09/24/
+SN  - 0969-9988
+DO  - https://doi.org/10.1108/ECAM-06-2024-0706
+UR  - https://www.sciencedirect.com/science/article/pii/S0969998824001802
+KW  - Progress payment
+KW  - Cash flow
+KW  - Public agencies
+KW  - Building projects
+KW  - Optimization
+KW  - Predictive model
+KW  - Turkish construction industry
+AB  - Purpose
+The cash flow from government agencies to contractors, called progress payment, is a critical step in public projects. The delays in progress payments significantly affect the project performance of contractors and lead to conflicts between two parties in the Turkish construction industry. Although some previous studies focused on the issues in internal cash flows (e.g. inflows and outflows) of construction companies, the context of cash flows from public agencies to contractors in public projects is still unclear. Therefore, the primary objective of this study is to develop and test diverse machine learning-based predictive models on the progress payment performance of Turkish public agencies and improve the predictive performance of these models with two different optimization algorithms (e.g. first-order and second-order). In addition, this study explored the attributes that make the most significant contribution to predicting the payment performance of Turkish public agencies.
+Design/methodology/approach
+In total, project information of 2,319 building projects tendered by the Turkish public agencies was collected. Six different machine learning algorithms were developed and two different optimization methods were applied to achieve the best machine learning (ML) model for Turkish public agencies' cash flow performance in this study. The current research tested the effectiveness of each optimization algorithm for each ML model developed. In addition, the effect size achieved in the ML models was evaluated and ranked for each attribute, so that it is possible to observe which attributes make significant contributions to predicting the cash flow performance of Turkish public agencies.
+Findings
+The results show that the attributes “inflation rate” (F5; 11.2%), “consumer price index” (F6; 10.55%) and “total project duration” (T1; 10.9%) are the most significant factors affecting the progress payment performance of government agencies. While decision tree (DT) shows the best performance among ML models before optimization process, the prediction performance of models support vector machine (SVM) and genetic algorithm (GA) has been significantly improved by Broyden–Fletcher–Goldfarb–Shanno (BFGS)-based Quasi-Newton optimization algorithm by 14.3% and 18.65%, respectively, based on accuracy, AUROC (Area Under the Receiver Operating Characteristics) and F1 values.
+Practical implications
+The most effective ML model can be used and integrated into proactive systems in real Turkish public construction projects, which provides management of cash flow issues from public agencies to contractors and reduces conflicts between two parties.
+Originality/value
+The development and comparison of various predictive ML models on the progress payment performance of Turkish public owners in construction projects will be the first empirical attempt in the body of knowledge. This study has been carried out by using a high number of project information with diverse 27 attributes, which distinguishes this study in the body of knowledge. For the optimization process, a new hyper parameter tuning strategy, the Bayesian technique, was adopted for two different optimization methods. Thus, it is available to find the best predictive model to be integrated into real proactive systems in forecasting the cash flow performance of Turkish public agencies in public works projects. This study will also make novel contributions to the body of knowledge in understanding the key parameters that have a negative impact on the payment progress of public agencies.
+ER  - 
+
+TY  - JOUR
+T1  - Secure and Efficient Regression Analysis Using a Hybrid Cryptographic Framework: Development and Evaluation
+AU  - Sadat, Md Nazmus
+AU  - Jiang, Xiaoqian
+AU  - Aziz, Md Momin Al
+AU  - Wang, Shuang
+AU  - Mohammed, Noman
+JO  - JMIR Medical Informatics
+VL  - 6
+IS  - 1
+PY  - 2018
+DA  - 2018/01/01/
+SN  - 2291-9694
+DO  - https://doi.org/10.2196/medinform.8286
+UR  - https://www.sciencedirect.com/science/article/pii/S2291969418000121
+KW  - privacy-preserving regression analysis
+KW  - Intel SGX
+KW  - somewhat homomorphic encryption
+AB  - Background
+Machine learning is an effective data-driven tool that is being widely used to extract valuable patterns and insights from data. Specifically, predictive machine learning models are very important in health care for clinical data analysis. The machine learning algorithms that generate predictive models often require pooling data from different sources to discover statistical patterns or correlations among different attributes of the input data. The primary challenge is to fulfill one major objective: preserving the privacy of individuals while discovering knowledge from data.
+Objective
+Our objective was to develop a hybrid cryptographic framework for performing regression analysis over distributed data in a secure and efficient way.
+Methods
+Existing secure computation schemes are not suitable for processing the large-scale data that are used in cutting-edge machine learning applications. We designed, developed, and evaluated a hybrid cryptographic framework, which can securely perform regression analysis, a fundamental machine learning algorithm using somewhat homomorphic encryption and a newly introduced secure hardware component of Intel Software Guard Extensions (Intel SGX) to ensure both privacy and efficiency at the same time.
+Results
+Experimental results demonstrate that our proposed method provides a better trade-off in terms of security and efficiency than solely secure hardware-based methods. Besides, there is no approximation error. Computed model parameters are exactly similar to plaintext results.
+Conclusions
+To the best of our knowledge, this kind of secure computation model using a hybrid cryptographic framework, which leverages both somewhat homomorphic encryption and Intel SGX, is not proposed or evaluated to this date. Our proposed framework ensures data security and computational efficiency at the same time.
+ER  - 
+
+TY  - JOUR
+T1  - Highly efficient federated learning with strong privacy preservation in cloud computing
+AU  - Fang, Chen
+AU  - Guo, Yuanbo
+AU  - Wang, Na
+AU  - Ju, Ankang
+JO  - Computers & Security
+VL  - 96
+SP  - 101889
+PY  - 2020
+DA  - 2020/09/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2020.101889
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404820301620
+KW  - Highly efficient
+KW  - Federated learning
+KW  - Privacy preservation
+KW  - Optimization strategy
+KW  - Secure multi-party computation
+AB  - Federated learning is a new machine learning framework that allows mutually distrusting clients to reap the benefits from the joint training model without explicitly disclosing their private datasets. However, the high communication cost between the cloud server and clients has become the main challenge due to the limited network bandwidth. Moreover, the model parameters it shares may be utilized to perform model inversion attacks. Aimed at these problems, a new scheme for highly efficient federated learning with strong privacy preservation in cloud computing is presented. We design a lightweight encryption protocol to provide provably privacy preservation while maintaining desirable model utility. Additionally, an efficient optimization strategy is employed to enhance the training efficiency. Under the defined threat model, we prove the proposed scheme is secure against the honest-but-curious server and extreme collusion. We evaluate the effectiveness of our scheme and compare it with existing related works on MNIST and UCI Human Activity Recognition Dataset. Results show that our scheme reduces the execution time by 20% and transmitted ciphertext size by 85% on average while achieving similar accuracy as the compared secure multiparty computation (SMC) based methods.
+ER  - 
+
+TY  - JOUR
+T1  - Research on cooperative control model of power grid equipment manufacturing quality risk under blockchain
+AU  - Chen, Yunfeng
+AU  - Liu, Jicheng
+AU  - Song, Yanan
+AU  - Duan, Bingfan
+AU  - Meng, Xian
+JO  - Computers & Industrial Engineering
+VL  - 208
+SP  - 111400
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 0360-8352
+DO  - https://doi.org/10.1016/j.cie.2025.111400
+UR  - https://www.sciencedirect.com/science/article/pii/S0360835225005467
+KW  - Blockchain
+KW  - Grid equipment
+KW  - Manufacturing quality
+KW  - Risk assessment
+KW  - Collaborative management
+AB  - Power grid equipment is a major infrastructure for constructing a new power system and promoting the rapid development of new quality productivity. The reliability of power grid equipment manufacturing quality is particularly important. In order to improve the quality risk management capability of power grid equipment, this study firstly identifies and evaluates the quality risk factors based on text mining technology, complex network theory and machine learning algorithm. Secondly, it constructs a blockchain-based cloud supervision manufacturing model for real-time quality risk control. It analyses the gaming behaviours and strategy choices of grid company, manufacturer and quality inspector in the blockchain environment for realizing the collaborative control. Thirdly, with the above three-party game strategy, a multi-objective quality risk control model is further presented under the blockchain. It considers the quality traceability, quality consistency, and customer satisfaction, for controlling the grid equipment manufacturing quality risk. Finally, the improved particle swarm algorithm (IPSO) is used to solve the case study. The results show that the blockchain technology can help to reduce the equipment manufacturing quality risk, and improve the equipment manufacturing quality performance. This study provides a theoretical basis and practical guidance for the management and control of quality risk in the grid equipment manufacturing.
+ER  - 
+
+TY  - JOUR
+T1  - Secure Multi-Party Computation for Magnetic Resonance Imaging Classification
+AU  - Lytvyn, Oleksandr
+AU  - Nguyen, Giang
+JO  - Procedia Computer Science
+VL  - 220
+SP  - 24
+EP  - 31
+PY  - 2023
+DA  - 2023/01/01/
+T2  - The 14th International Conference on Ambient Systems, Networks and Technologies Networks (ANT) and The 6th International Conference on Emerging Data and Industry 4.0 (EDI40)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2023.03.006
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050923005410
+KW  - privacy-preserving
+KW  - distributed secure computation
+KW  - homomorphic encryption
+KW  - deep learning
+KW  - medical image classification
+AB  - Accessing private data always requires a complex negotiation process. This process becomes even more challenging under privacy regulations such as the General Data Protection Regulation and the California Consumer Privacy Act. However, in most cases, the availability of greater amounts of data leads to significant technological breakthroughs. The perfect example is the ImageNet classification challenge, which leads to significant improvements in the image recognition area. The combination of these concerns raises the question of performing computations on data that cannot be seen, and a whole new research field that consolidates privacy-preserving concepts and modern data mining techniques comes into place. This is also the purpose of the work presented in this paper, the discovery of Secure Multi-Party Computation (SMPC) capabilities on protecting privacy during the machine learning process. The main attention is paid towards the combination of SMPC and image classification approach based on the convolutional neural network, especially the secure inference process on the encrypted magnetic resonance images.
+ER  - 
+
+TY  - JOUR
+T1  - Me first: Neural representations of fairness during three-party interactions
+AU  - Yoder, Keith J.
+AU  - Decety, Jean
+JO  - Neuropsychologia
+VL  - 147
+SP  - 107576
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0028-3932
+DO  - https://doi.org/10.1016/j.neuropsychologia.2020.107576
+UR  - https://www.sciencedirect.com/science/article/pii/S0028393220302499
+KW  - Fairness
+KW  - Social decision-making
+KW  - fMRI
+KW  - EEG
+KW  - Machine learning
+KW  - Egocentric bias
+KW  - Neuroeconomics
+KW  - Morality
+AB  - One hallmark of human morality is a deep sense of fairness. People are motivated by both self-interest and a concern for the welfare of others. However, it remains unclear whether these motivations rely on similar neural computations, and the extent to which such computations influence social decision-making when self-fairness and other-fairness motivations compete. In this study, two groups of participants engaged in the role of responder in a three-party Ultimatum Game while being scanned with functional MRI (N = 32) or while undergoing high-density electroencephalography (N = 40). In both studies, participants accepted more OtherFair offers when they themselves received fair offers. Though SelfFairness was reliably decoded from scalp voltages by 170 ms, and from hemodynamic responses in right insula and dorsolateral prefrontal cortex, there was no overlap between neural representations of fairness for self and for other. Distinct neural computations and mechanisms seem to be involved when making decisions about fairness in three-party contexts, which are anchored in an egocentric, self-serving bias.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient maliciously secure two-party mixed-protocol framework for data-driven computation tasks
+AU  - Wu, Yulin
+AU  - Wang, Xuan
+AU  - Susilo, Willy
+AU  - Yang, Guomin
+AU  - Jiang, Zoe L.
+AU  - Wang, Hao
+AU  - Wu, Tong
+JO  - Computer Standards & Interfaces
+VL  - 80
+SP  - 103571
+PY  - 2022
+DA  - 2022/03/01/
+SN  - 0920-5489
+DO  - https://doi.org/10.1016/j.csi.2021.103571
+UR  - https://www.sciencedirect.com/science/article/pii/S0920548921000660
+KW  - Mixed-protocol
+KW  - Secure two-party computation
+KW  - Committed oblivious linear evaluation
+KW  - Homomorphic commitments
+AB  - In the artificial intelligence era, data-driven computation tasks, such as machine learning, have been playing an essential role as the decision-maker to unlock the value of big data in many fields. Moreover, the ultimate goal of pursuing accuracy and efficiency improvement to better promote the application of data-driven computation has never changed. Since the main method to improve the accuracy of these tasks (e.g., the model training of machine learning) is to increase the diversity of datasets, this requires multiple data providers to share their data. However, data providers, e.g., private companies, are reluctant to share their datasets directly, considering the privacy protection of user information and the leakage prevention of their business secrets. Therefore, how to securely and efficiently perform joint datasets based data-driven computation tasks has become the main problem. In this work, without getting the aid of any trusted-third party (e.g., the cloud server), we construct an efficient maliciously secure two-party mixed-protocol framework for data-driven computation tasks. In particular, we construct a new cryptography gadget called committed oblivious linear evaluation (C-OLE) based on the homomorphic commitments in the malicious model. Then we construct two types of share conversion protocols in the malicious model with the above C-OLE gadget to construct the two-party mixed-protocol framework for data-driven computation tasks. Without utilizing the random oracle, our framework can provide a stronger security guarantee than the other two-party mixed-protocol frameworks in the literature. Furthermore, we conscientiously evaluate the theoretical efficiency of the two shares conversion protocols and provide the result as an important reference for future developers who intend to securely and efficiently instantiate the data-driven computation tasks (e.g., privacy-preserving machine learning applications) in the malicious model.
+ER  - 
+
+TY  - JOUR
+T1  - Scalable multiparty threshold private set intersection based on additive secret sharing
+AU  - Zhang, En
+AU  - Jia, Zhengkun
+AU  - Huang, Yuchen
+JO  - Journal of Information Security and Applications
+VL  - 102
+SP  - 104598
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2026.104598
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212626002280
+KW  - Multi-party computation
+KW  - Threshold private set intersection
+KW  - Oblivious key-value stores
+KW  - Additive secret sharing
+AB  - MTPSI is a special case of secure multiparty computation, where each party has a set and computes the intersection of these sets if the intersection cardinality is greater than a threshold. If the intersection cardinality is less than the threshold, the parties do not get any information about it. Although the TPSI protocol has many real-world applications, such as online carpooling, contact discovery, machine learning, etc., most of the current research concentrates on two-party setting and pay less attention to multi-party setting. In addition, the existing TPSI protocols have the problems of high computational overhead, leaking intersection cardinality, inefficiency in running on large sets (e.g., 220) and inability to scale to more parties (e.g., 15 parties). In order to solve these problems, this paper proposes a new Multiparty Private Membership Test (MPMT) protocol based on multi-point oblivious PRF, oblivious key-value stores, Cuckoo hash, and additive secret sharing. Then, we implement MTPSI protocol using Vector Oblivious Match Test (VOMT) and the MPMT protocol, which outperforms previous work in runtime and proves its security under a semi-honest model. We implemented our protocol in C++ and evaluated it under different settings of set size and the number of parties. Our experimental results demonstrate that the running time of our protocol is 0.766 seconds when the set size is 211 and 2 parties (the threshold t=0.5×211), whereas the previous state-of-the-art TPSI protocol takes 700 seconds. Additionally, our protocol has a running time of 268.788 seconds under the setting of 220 set size and 15 parties (the threshold t=0.5×220). Our MTPSI protocol is a practical solution that can perform efficiently in scenarios with large datasets and multiple parties.
+ER  - 
+
+TY  - JOUR
+T1  - 3-party game: A practical clean-label backdoor attack via adversarial game for image classification
+AU  - Wang, Jinbo
+AU  - Wang, Ruijin
+AU  - Zhang, Fengli
+JO  - Neurocomputing
+VL  - 706
+SP  - 134936
+PY  - 2026
+DA  - 2026/12/28/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2026.134936
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231226023349
+KW  - Image classification
+KW  - Neural network
+KW  - Clean-label backdoor
+KW  - Adaptive trigger
+AB  - Backdoor attacks manipulate a subset of training data and labels to embed backdoors into a model, causing it to misbehave when a test input contains a predefined trigger pattern. To improve stealthiness, the attacker preserves the correct labels of poisoned data—known as clean-label attacks—and injects backdoors by using many poisoned samples from the target label. However, in practice, training data is often collected from multiple third-party sources, making effective clean-label attacks challenging for a single malicious data holder. In this paper, we recognize the importance of adaptive triggers and propose 3-Party Game. By patching adaptive triggers to a small amount of target-label data (0.05% of the total), the model can deeply “remember” the mapping between triggers and the target label. Specifically, 3-Party Game consists of a trigger generator, a discriminator, and a surrogate model. It alternately trains these three parties using local target-label data and a surrogate dataset collected from the Web, enabling the trigger generator to produce highly aggressive adaptive triggers through adversarial game training. Extensive experiments on five datasets demonstrate that 3-Party Game achieves state-of-the-art (SOTA) attack performance and exhibits stronger robustness against SOTA defenses than competing attacks.
+ER  - 
+
+TY  - JOUR
+T1  - Batched verifiable distributed secure matrix polynomial computation
+AU  - Xu, Yi
+AU  - Tan, Weijie
+AU  - Li, Chunguo
+AU  - Ma, Minyao
+JO  - Knowledge-Based Systems
+VL  - 348
+SP  - 116197
+PY  - 2026
+DA  - 2026/08/03/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2026.116197
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705126009238
+KW  - Verifiable
+KW  - Matrix polynomial
+KW  - Large-scale matrix
+KW  - Distributed secure computation
+AB  - Massive matrix operations are fundamental to large-scale machine learning, and distributed computing frameworks with multiple workers and a master enable parallel sub-tasks execution for acceleration. However, the acceleration effect is hindered by two key issues: performance bottlenecks from stragglers and security risks from collusion attacks. Although matrix coding can mitigate these problems, existing works either optimize performance for a single distributed matrix multiplication or support semi-honest secure consecutive distributed matrix multiplication for matrix polynomial, failing to address efficient verification for distributed matrix polynomial computation robust to malicious collusion attacks. To fill this gap, we propose a new batched Verifiable Distributed Secure Matrix Polynomial Computation (VDSMPC) framework. It supports one-time verification for continuous distributed matrix multiplications even when subject to malicious collusion attacks. Performance evaluations confirm that the scheme outperforms existing approaches significantly in online communication overhead, computational complexity, and verification cost for distributed workers.
+ER  - 
+
+TY  - JOUR
+T1  - Quantum-resistant blockchain and federated learning integrated secure and scalable smart grid framework for sustainable and privacy-preserving energy management
+AU  - Yarrabothu, Ravi Sekhar
+AU  - Benni, Nirmalkumar S.
+AU  - Nirmal Raj, S.
+AU  - N, Mahesh Kumar
+AU  - Singh, Brajesh Kumar
+AU  - Divya, A.
+AU  - Bhojan, Rajendran
+AU  - Tirth, Vineet
+JO  - Sustainable Computing: Informatics and Systems
+VL  - 50
+SP  - 101305
+PY  - 2026
+DA  - 2026/06/01/
+SN  - 2210-5379
+DO  - https://doi.org/10.1016/j.suscom.2026.101305
+UR  - https://www.sciencedirect.com/science/article/pii/S2210537926000156
+KW  - Quantum-Resistant Blockchain
+KW  - Smart Grid Security
+KW  - Post-Quantum Cryptography
+KW  - Federated machine Learning
+KW  - Homomorphic Encryption
+KW  - Energy-Efficient Consensus
+KW  - IoT Cybersecurity
+AB  - The rapid expansion of IoT-based smart grids demands scalable, energy-efficient, and secure solutions, particularly against emerging quantum computing threats. Traditional blockchain-based systems face limitations such as high processing demands and vulnerability to quantum decryption algorithms like Shor and Grover. To address these issues, this study proposes a **Quantum-Resistant Hybrid Blockchain (QR-HB)** model that integrates NTRU lattice-based cryptography, Proof-of-Authentication (PoA) consensus, homomorphic encryption, and federated learning-guided optimization. The NTRU-based cryptographic layer ensures resistance to quantum attacks, while the PoA consensus reduces centralization risks associated with Proof-of-Stake (PoS) and significantly lowers energy consumption compared to Proof-of-Work (PoW). Homomorphic encryption enables secure computations on encrypted data, maintaining privacy during energy transactions. Additionally, federated learning enhances real-time anomaly detection, fraud prevention, and adaptive energy management across decentralized nodes. Experimental evaluations reveal that QR-HB consumes approximately 67 % less energy than PoW and operates up to 40 times more efficiently than PoS, while maintaining high throughput and minimal latency. Designed for next-generation smart grids with integrated energy storage, QR-HB provides a robust, quantum-secure, and scalable blockchain framework capable of sustaining future decentralized energy ecosystems with strong cybersecurity and operational resilience.
+ER  - 
+
+TY  - JOUR
+T1  - On the power and limits of foundation model image embeddings for privacy-preserving federated learning
+AU  - Lohmann, Jens J.G.
+AU  - Witte, Anja
+AU  - Maier, Andreas
+AU  - Saak, Christina C.
+AU  - Sauter, Guido
+AU  - Zimmermann, Marina
+AU  - Bonn, Stefan
+AU  - Baumbach, Jan
+JO  - Array
+VL  - 29
+SP  - 100725
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 2590-0056
+DO  - https://doi.org/10.1016/j.array.2026.100725
+UR  - https://www.sciencedirect.com/science/article/pii/S2590005626000482
+KW  - Foundation models
+KW  - Federated learning
+KW  - Deep learning
+KW  - Medical imaging
+KW  - Histopathology
+KW  - Prostate cancer
+AB  - While machine learning models generally benefit from including more training data, aggregating data, in particular medical data, can be difficult due to data privacy regulations. In response, federated learning has emerged in the last few years to train models on distributed data without the need of exchanging sensitive information between different locations. However, federated learning demands large computational resources, especially in the field of AI-based image analysis. Our empirical study demonstrates that utilizing the embeddings of foundation models can reduce the trainable model size by more than 90%, thereby reducing communication overhead during model training, as demonstrated by numerical estimations. This could enable institutions with limited compute resources to participate in federated model training and ensure the inclusion of more diverse data resources, potentially leading towards more robust model performance. To additionally enhance data privacy during the model transfer secure multiparty computation was integrated. Furthermore, we propose a method, using the HSV image space, to assess inter-cohort imaging biases. With our work we demonstrate that federated learning is still relevant in the era of general-purpose foundation models and that the utilization of image embedding by foundation models during preprocessing reduces the model size during federated training.
+ER  - 
+
+TY  - JOUR
+T1  - B-LNN: Inference-time linear model for secure neural network inference
+AU  - Wang, Qizheng
+AU  - Ma, Wenping
+AU  - Wang, Weiwei
+JO  - Information Sciences
+VL  - 638
+SP  - 118966
+PY  - 2023
+DA  - 2023/08/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2023.118966
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025523005352
+KW  - Neural networks
+KW  - Activation function
+KW  - Privacy protection
+KW  - Secure neural network inference
+AB  - Machine Learning as a Service (MLaaS) provides clients with well-trained neural networks for predicting private data. Conventional prediction processes of MLaaS require clients to send sensitive inputs to the server, or proprietary models must be stored on the client-side device. The former reveals client privacy, while the latter harms the interests of model providers. Existing works on privacy-preserving MLaaS introduce cryptographic primitives to allow two parties to perform neural network inference without revealing either party's data. However, nonlinear activation functions bring high computational overhead and response delays to the inference process of these schemes. In this paper, we analyze the mechanism by which activation functions enhance model expressivity, and design an activation function S-cos that is friendly to secure neural network inference. Our proposed S-cos can be re-parameterized into a linear layer during the inference phase. Further, we propose an inference-time linear model called Beyond Linear Neural Network (B-LNN) equipped with S-cos, which exhibits promising performance on several benchmark datasets.
+ER  - 
+
+TY  - JOUR
+T1  - Vertin: Fast, Communication-friendly and Key-compact secure inference system for NNs and LLMs
+AU  - Bie, Xin
+AU  - Liu, Zhenhua
+AU  - Liang, Han
+JO  - Journal of Information Security and Applications
+VL  - 91
+SP  - 104060
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2025.104060
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212625000973
+KW  - Secure multi-party computation
+KW  - Secure machine learning inference
+KW  - Neural network
+KW  - Large language models
+KW  - Vector oblivious linear evaluation
+KW  - Function secret sharing
+AB  - Existing secure inference schemes based on function secret sharing (FSS) allow the client to obtain inference results while protecting the client’s inputs, the server’s neural networks (NNs), and large language models (LLMs), ensuring high online efficiency. However, there is still room for improvement in terms of storage, communication, and inference speed for linear layers in these schemes. In this work, we introduce a novel semi-honest secure two-party inference system tailored for NNs and LLMs, which surpasses state-of-the-art solutions in speed, communication efficiency, and key storage. Our system leverages plaintext weight matrices for the server, introducing FMLO, a secure two-party computation protocol supporting linear operations. By using precomputed random matrices correlated with weight matrices, FMLO minimizes key storage, online computation, and communication demands. We also develop two efficient protocols, πMulPre for matrix multiplication and πConvPre for matrix convolution, by using vector oblivious linear evaluation. Both protocols batch-generate required random numbers securely in the offline phase, reducing preprocessing overhead in FMLO. Compared to the leading FSS-based scheme Orca, Vertin reduces key storage by 5.37%, online communication by 16.46%, and online inference time by 10.71% in secure inference with ResNet-50. When compared to the state-of-the-art SIGMA on BERT-large model with the sequence length of 64, Vertin achieves reductions in key storage, online communication, and online runtime by 9.81%, 9.17%, and 8.9% respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Towards secure and practical machine learning via secret sharing and random permutation
+AU  - Zheng, Fei
+AU  - Chen, Chaochao
+AU  - Zheng, Xiaolin
+AU  - Zhu, Mingjie
+JO  - Knowledge-Based Systems
+VL  - 245
+SP  - 108609
+PY  - 2022
+DA  - 2022/06/07/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2022.108609
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705122002738
+KW  - Privacy-preserving machine learning
+KW  - Secret sharing
+KW  - Random permutation
+KW  - Multiparty computation
+KW  - Distance correlation
+AB  - With the increasing demand for privacy protection, privacy-preserving machine learning has been drawing much attention from both academia and industry. However, most existing methods have their limitations in practical applications. On the one hand, although most cryptographic methods are provable secure, they bring heavy computation and communication. On the other hand, the security of many relatively efficient privacy-preserving techniques (e.g., federated learning and split learning) is being questioned, since they are non-provable secure. Inspired by previous work on privacy-preserving machine learning, we build a privacy-preserving machine learning framework by combining random permutation and arithmetic secret sharing via our compute-after-permutation technique. Our method is more efficient than existing cryptographic methods, since it can reduce the cost of element-wise function computation. Moreover, by adopting distance correlation as a metric for evaluating privacy leakage, we demonstrate that our method is more secure than previous non-provable secure methods. Overall, our proposal achieves a good balance between security and efficiency. Experimental results show that our method not only is up to 5× faster and reduces up to 80% network traffic compared with state-of-the-art cryptographic methods, but also leaks less privacy during the training process compared with non-provable secure methods.
+ER  - 
+
+TY  - JOUR
+T1  - A novel privacy-preserving deep learning scheme without a cryptography component
+AU  - Sun, Chin-Yu
+AU  - Wu, Allen C.-H.
+AU  - Hwang, TingTing
+JO  - Computers & Electrical Engineering
+VL  - 94
+SP  - 107325
+PY  - 2021
+DA  - 2021/09/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2021.107325
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790621002974
+KW  - Deep learning
+KW  - Convolutional neural networks
+KW  - Privacy-preserving
+KW  - Model protection
+KW  - Security
+AB  - Recently, deep learning using Convolutional Neural Networks has played an essential role in many fields. Traditional cryptography, such as the technologies of the garbled circuit and the homomorphic encryption, may provide both parties with a private and secure computation in the neural networks as well as a secure inference scheme. However, it suffers heavy computation in practical designs especially for the training of a CNN model. Hence, the scalability of the model is restricted by these components. In this paper, we propose a novel deep learning model and a secure inferencing scheme in an application of a neural network. We utilize the inherent properties of a convolutional neural network to design a secure mechanism without using any complicated cryptography component. The security analysis shows our proposed scheme is secure, and the experimental results demonstrate that our method is very efficient and suitable for practical applications.
+ER  - 
+
+TY  - JOUR
+T1  - Collaborative IoT learning with secure peer-to-peer federated approach
+AU  - Hijazi, Neveen Mohammad
+AU  - Aloqaily, Moayad
+AU  - Guizani, Mohsen
+JO  - Computer Communications
+VL  - 228
+SP  - 107948
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2024.107948
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366424002950
+KW  - Federated learning
+KW  - IoT
+KW  - Security
+KW  - Homomorphic encryption
+KW  - Peer to peer
+KW  - Cosine similarity
+AB  - Federated Learning (FL) has emerged as a powerful model for training collaborative machine learning (ML) models while maintaining the privacy of participants’ data. However, traditional FL methods can exhibit limitations such as increased communication overhead, vulnerability to poisoning attacks, and reliance on a central server, which can impede their practicality in certain IoT applications. In such cases, the necessity of a central server to oversee the learning process may be infeasible, particularly in situations with limited connectivity and energy management. To address these challenges, peer-to-peer FL (P2PFL) offers an alternative approach, providing greater adaptability by enabling participants to collaboratively train their own models alongside their peers. This paper introduces an original framework that combines P2PFL and Homomorphic Encryption (HE), enabling secure computations on encrypted data. Furthermore, a defense approach against poisoning attacks based on cosine similarity is introduced These techniques enable users to collectively learn while preserving data privacy and accounting for ideal energy optimization. The proposed approach has demonstrated superior performance metrics in terms of accuracy, F-scores, and loss when compared to other similar approaches. Furthermore, it offers robust privacy and security measures, leading to an enhanced security level, with improvements ranging from 5.5% to 14.6%. Moreover, we demonstrate that the proposed approach effectively reduces the communication overhead. The proposed approach resulted in impressive reductions in communication overhead ranging from 63.8% to 79.6%. The implementation of these security models was cumbersome, but we have made the code publicly available for your reference 11https://github.com/Artifitialleap-MBZUAI/Collaborative-Learning-with-Secure-Peer-to-Peer-Federated-Approach..
+ER  - 
+
+TY  - JOUR
+T1  - Achieving federated logistic regression training towards model confidentiality with semi-honest TEE
+AU  - Wang, Fengwei
+AU  - Zhu, Hui
+AU  - Liu, Xingdong
+AU  - Zheng, Yandong
+AU  - Li, Hui
+AU  - Hua, Jiafeng
+JO  - Information Sciences
+VL  - 679
+SP  - 121115
+PY  - 2024
+DA  - 2024/09/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2024.121115
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025524010296
+KW  - Privacy protection
+KW  - Federated learning
+KW  - Logistic regression
+KW  - Trusted execution environment
+KW  - Confidential computing
+AB  - In the distributed machine learning field, federated learning (FL) serves as a highly effective framework for dismantling data silos and integrating data from multiple sources. However, the flourishing of FL still encounters significant challenges, particularly in the realms of data security and information privacy. In recent years, plenty of privacy-preserving FL schemes have been proposed, yet few of them support global model confidentiality protection for the training server. In this paper, by combining Trusted Execution Environment (TEE) and homomorphic encryption, we propose a TEE-assisted federated logistic regression training scheme with model confidentiality protection, named TFLR. Specifically, we first formalize a cryptography-TEE hybrid security model under the multi-party cooperative computation scenario. Subsequently, within this hybrid security model, we design a series of secure computation protocols with semi-honest TEE to execute non-linear operations while maintaining the encryption form of global model parameters. Therefore, the global model of the training server can be well protected. In addition, TFLR incorporates a double masking technique, further fortifying the privacy of data owners' local updates. Detailed security analysis shows that TFLR is able to protect all sensitive information of data owners and the training server. Furthermore, we evaluate the performance of TFLR with real machine learning datasets, and the results substantiate that TFLR is indeed efficient.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient and privacy-enhanced outsourcing for batch polynomial computation in cloud
+AU  - Gu, Bilei
+AU  - Gao, Wenjing
+JO  - Journal of Systems Architecture
+VL  - 180
+SP  - 103951
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2026.103951
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762126002699
+KW  - Cloud computing
+KW  - Secure outsourcing
+KW  - Polynomial computation
+KW  - Privacy protection
+AB  - Polynomials are fundamental and essential mathematical functions consisting of variables, coefficients and non-negative integer exponents. It is widely used in fields such as algebra, numerical analysis and machine learning. Polynomial computation involves exponential operations, which require significant computational resources and storage space in high-degree cases. Computing high-degree polynomials is a challenging task for resource-constrained clients. The existing secure outsourcing schemes for polynomial computation often struggle to achieve lightweight computation on the client side and comprehensive privacy protection of the client’s data. Moreover, they are unable to support the efficient outsourcing of batch polynomial computation. To address this issue, we propose an efficient and privacy-enhanced outsourcing scheme for batch polynomial computation. We adopt the secret sharing and random addition techniques to achieve privacy protection, which can effectively preserve the privacy of input data, output data, and the polynomial function. The proposed scheme enables the client to achieve batch polynomial computation outsourcing by performing only one single blinding operation. The designed client-side algorithms do not involve complex time-consuming operations, thus ensuring the lightweight computation on the client side. Furthermore, we extend the proposed scheme by applying it to the scenario where the ownership of the polynomial function and the input variables belong to two parties, which makes the scheme more flexible. Finally, theoretical analysis and experimental results demonstrate the feasibility and efficiency of the proposed scheme.
+ER  - 
+
+TY  - JOUR
+T1  - Cipher chaining key re-synchronization in LPWAN IoT network using a deep learning approach
+AU  - Alizadeh, Faezeh
+AU  - Bidgoly, Amir Jalaly
+JO  - Computer Networks
+VL  - 179
+SP  - 107373
+PY  - 2020
+DA  - 2020/10/09/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2020.107373
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128620301006
+KW  - Cipher chaining encryption
+KW  - Key resynchronization
+KW  - Deep learning
+KW  - LPWAN
+AB  - Low Power Wide Area Network (LPWAN) technology enables low power consumption, long range wireless connectivity, and low cost for strengthening the business cases and achieved eminence as the preferred choice for IoT applications as well. Despite these advantages, they have critical limitations such as very restricted payload size and computation power which creates new challenges in their encryption methods including cipher chaining. A resynchronization mechanism is required in the cipher chaining methods, to sync the keys in case of receiving messages out of order due to events such as packet loss (which is very likely in LPWANs). Since current key resynchronization methods consume a part of the transmitting message, they are not applicable in LPWANs considering their very limited payload size. In this paper, a novel mechanism is proposed for key resynchronization using deep learning. The deep learning is used to learn the pattern of messages and recognize whether or not a message is decrypted corruptly. Then, this model is employed as a tool to identify correct key to decrypt messages. The proposed method enables two parties to keep track of their key sequence without having to add any overload to the payload. Various case studies are provided and simulated to exhibit the efficiency of the proposed method. The case studies proved the robustness of the method in different situations such as single and multiple events loss and different lossy networks. Case studies show up to 99.9% accuracy in key resynchronization with the proposed method after message loss.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving and verifiable deep learning inference based on secret sharing
+AU  - Duan, Jia
+AU  - Zhou, Jiantao
+AU  - Li, Yuanman
+AU  - Huang, Caishi
+JO  - Neurocomputing
+VL  - 483
+SP  - 221
+EP  - 234
+PY  - 2022
+DA  - 2022/04/28/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2022.01.061
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231222000807
+KW  - Deep neural network inference
+KW  - Deep learning prediction
+KW  - Secure multi-party computation
+KW  - Privacy-preserving
+KW  - Verifiable computation
+AB  - Deep learning inference, providing the model utilization of deep learning, is usually deployed as a cloud-based framework for the resource-constrained client. However, the existing cloud-based frameworks suffer from severe information leakage or lead to significant increase of communication cost. In this work, we address the problem of privacy-preserving deep learning inference in a way that both the privacy of the input data and the model parameters can be protected with low communication and computational costs. Additionally, the user can verify the correctness of results with small overhead, which is very important for critical application. Specifically, by designing secure sub-protocols, we introduce a new layer to collaboratively perform the secure computations involved in the inference. With the cooperation of the secret sharing, we inject the verifiable data into the input, enabling us to check the correctness of the returned inference results. Theoretical analyses and extensive experimental results over MNIST and CIFAR10 datasets are provided to validate the superiority of our proposed privacy-preserving and verifiable deep learning inference (PVDLI) framework.
+ER  - 
+
+TY  - JOUR
+T1  - Secure content based image retrieval for mobile users with deep neural networks in the cloud
+AU  - Hassan, Abdelrhman
+AU  - Liu, Fei
+AU  - Wang, Fanchuan
+AU  - Wang, Yong
+JO  - Journal of Systems Architecture
+VL  - 116
+SP  - 102043
+PY  - 2021
+DA  - 2021/06/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2021.102043
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762121000412
+KW  - Content-based image retrieval
+KW  - Convolutional neural network (CNN)
+KW  - Lattice-based homomorphic scheme
+KW  - Secure multiparty computation
+AB  - With the tremendous growth of smart mobile devices, the Content-Based Image Retrieval (CBIR) becomes popular and has great market potentials. Secure image retrieval has attracted considerable interests recently due to the outsourcing of CBIR onto the cloud. In this paper, we propose and implement a secure CBIR framework that performs image retrieval on the cloud without the user’s interaction. A pre-trained generic DNN model (e.g., VGG-16) is used to extract the feature vectors of an image on the user side. The cloud servers perform secure image inference with a private pre-trained DNN model and execute Approximate Nearest Neighbor (ANN) image retrieval protocols without the user’s anymore interaction. We design and implement a set of protocols for the secure evaluation of the non-linear functions in DNNs. The information about the image contents, the private DNN model parameters, the intermediate and the retrieval results is strictly concealed by the conjunctive use of the lattice-based homomorphic scheme and two-party computation (2-PC) techniques. We further propose a secure image similarity scoring and a result sorting protocols, which enable the cloud servers to compare and sort images without knowing any information about their features or contents. The comprehensive experimental results show that our framework is efficient, accurate and secure.
+ER  - 
+
+TY  - JOUR
+T1  - Analysis on methods to effectively improve transfer learning performance
+AU  - Xu, Honghui
+AU  - Li, Wei
+AU  - Cai, Zhipeng
+JO  - Theoretical Computer Science
+VL  - 940
+SP  - 90
+EP  - 107
+PY  - 2023
+DA  - 2023/01/09/
+SN  - 0304-3975
+DO  - https://doi.org/10.1016/j.tcs.2022.09.023
+UR  - https://www.sciencedirect.com/science/article/pii/S0304397522005655
+KW  - Transfer learning
+KW  - Collaborative transfer learning
+KW  - PAC
+AB  - Transfer learning has become a prevailing machine learning technique thanks to its superiority in learning knowledge from limited training data for prediction. In the existing works, collection and collaboration are two major approaches to realize the improvement of transfer learning performance. Even though the effectiveness of these approaches has been validated in extensive experiments, there lacks the support of theoretical analysis. Consequently, how to enhance transfer learning effectively is an open problem. In light of this, in this paper, we thoroughly and deeply study the methods of improving transfer learning performance in order to provide the guidelines for applying transfer learning in real applications. Through our proof process, critical conclusions are drawn to help learn the motivation of implementing collection and collaboration, the performance gap between collection and collaboration, and the impacts of data sharing strategies on transfer learning in collaboration. These conclusions can further build a theoretical foundation for future research on transfer learning.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving federated learning system under malicious collaborators and aggregators
+AU  - Azad, Muhammad Ajmal
+AU  - Shah, Syed Attique
+JO  - Future Generation Computer Systems
+VL  - 183
+SP  - 108530
+PY  - 2026
+DA  - 2026/10/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2026.108530
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X26001640
+KW  - Federated learning
+KW  - Privacy-preserving machine learning
+KW  - Secret sharing
+KW  - Zero-knowledge proofs
+KW  - Secure aggregation
+AB  - Centralised machine learning offers optimised computation while performing data processing, predictions and classification tasks; however, it suffers from challenges related to data privacy, compliance and user trust. The transfer and processing of sensitive data at the centralised trusted system could create a single point of failure, a single point of attack, and introduce significant security and privacy risks, and violate data sovereignty principles. This centralised implementation is not feasible in domains where privacy is a major concern for users and service providers. Federated Learning (FL) offers a decentralised alternative by enabling collaborative model training without sharing raw data with the centralised system or among collaborators. However, FL introduces new vulnerabilities, for example, inference, membership and poisoning attacks. Existing privacy-preserving approaches, such as homomorphic encryption, secure multiparty computation, and differential privacy, either impose computation or communication overheads or fail to guarantee both confidentiality and integrity simultaneously. To address these limitations, we propose a system that incorporates robust mechanisms to facilitate the privacy-preserving aggregation of model updates and ensures that shared updates cannot be exploited to infer sensitive information. To this extent, we leverage secret sharing protocol for the collaborative update of the Machine learning models and incorporate a zero-knowledge proof for the verifiability of the communicated model score and respective aggregated model. The process ensures confidentiality, integrity and verifiability of models communicated with the centralised system under honest but curious and malicious adversaries. It also enables the secure verification of the submitted (or commented) model updates. We present a rigorous security and privacy analysis alongside a comprehensive experimental evaluation using microbenchmarks that quantify computation and communication overhead. The security and privacy analysis shows that the proposed approach achieves strong privacy-preservation and robustness under different threat models. The system overheads are minimal which make it scalable and well-suited for deployment in real-world applications, for example healthcare, finance, and the Internet of Things (IoT).
+ER  - 
+
+TY  - JOUR
+T1  - Secure multi-party computations for privacy-preserving machine learning
+AU  - Zapechnikov, Sergey
+JO  - Procedia Computer Science
+VL  - 213
+SP  - 523
+EP  - 527
+PY  - 2022
+DA  - 2022/01/01/
+T2  - 2022 Annual International Conference on Brain-Inspired Cognitive Architectures for Artificial Intelligence: The 13th Annual Meeting of the BICA Society
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2022.11.100
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050922017914
+KW  - machine learning
+KW  - privacy
+KW  - secure multi-party computations
+KW  - secret sharing scheme
+KW  - homomorphic encryption
+AB  - The paper is devoted to the analysis of privacy-preserving machine learning (PPML) systems based on secure multi-party computations. It reviews PPML systems, analyses the goals and objectives of its application. A generalized model of PPML architecture is proposed, reflecting the main functional blocks of such systems. The formulation of the problem of secure multi-party computation is considered. The descriptions of cryptographic primitives and protocols used to implement multi-party secure computation protocols, including garbled circuits, secret sharing schemes, and homomorphic encryption are given. The current PPML systems based on two-, three-, and four-party secure computations are analyzed. The main attention is paid to algorithmic aspects of systems, methods and protocols of securing information. Systems secure against semi-honest and active adversaries are considered, both based on universal modules for secure multi-party computations, and specialized ones designed to ensure the privacy of specific machine learning technologies, such as convolutional neural networks. We consider examples of implemented prototypes of several PPML systems. Based on the results of the analysis, conclusions are formulated about the features of the future PPML systems.
+ER  - 
+
+TY  - JOUR
+T1  - Efficiency and Security Trade-offs of Secure Multi-Party Computation for Machine Learning
+AU  - Lytvyn, Oleksandr
+AU  - Nguyen, Giang
+JO  - Procedia Computer Science
+VL  - 225
+SP  - 655
+EP  - 664
+PY  - 2023
+DA  - 2023/01/01/
+T2  - 27th International Conference on Knowledge Based and Intelligent Information and Engineering Sytems (KES 2023)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2023.10.051
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050923012097
+KW  - privacy-preserving
+KW  - distributed secure computation
+KW  - secure multi-party computation
+KW  - machine learning
+KW  - regression
+AB  - Machine learning methods require massive data collection to produce accurate predictions, raising privacy concerns. Secure Multi-Party Computation (SMPC) is one of the possible techniques to preserve data privacy during the computation process. Despite recent advances, the efficiency and scalability of SMPC in combination with machine learning remains an uncertain area. Moreover, various implementations of protocols exist that were optimized for the particular use cases, making the decision towards a suitable solution more complicated. The question of which protocol should be used under what circumstances naturally arises. In this case, when is defined as a security requirement and participant number. This work focuses on exploring the feasibility of using SMPC and machine learning in different settings. The work presents a comparison of selected multi-party computation protocols with different numbers of participants, malicious, and semihonest security models. Each relevant group of settings was constructed for the given input parameters, and the same inference scenario is performed within those settings. The inference scenario involves using a model trained on private statistical data inside a simulated multi-party computation session with a given number of participants and a security model. The results revealed a noticeable increase in computation time when moving from two to three participants, and the addition of a fourth participant led to a less substantial increase in computation time. Furthermore, as the number of participants continued to increase, the increase pattern became less aggressive. The study also noted that transitioning from a semi-honest to a malicious setting resulted in a significant increase in computation time. The results achieved help to outline the trade-offs between the protocol, the security model, and the number of participants, and help to choose the most efficient approach for future work.
+ER  - 
+
+TY  - JOUR
+T1  - Secure and efficient V2ES authentication protocol and faster-RCNN based object detection scheme for connected autonomous vehicles
+AU  - Ying, Shucheng
+AU  - Li, Xiumei
+AU  - Xie, Qi
+JO  - Vehicular Communications
+VL  - 58
+SP  - 100997
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 2214-2096
+DO  - https://doi.org/10.1016/j.vehcom.2025.100997
+UR  - https://www.sciencedirect.com/science/article/pii/S221420962500124X
+KW  - Connected autonomous vehicles
+KW  - Object detection
+KW  - Authentication protocol
+KW  - Faster region-convolutional neural network (CNN)
+KW  - Privacy-preserving deep learning,
+AB  - Connected Autonomous Vehicles (CAVs) can significantly enhance perception accuracy, optimize driving routes, and improve traffic efficiency and safety through collaborative road environment sensing. However, sharing image data among vehicles raises serious privacy concerns. Although various privacy-preserving computation techniques, such as homomorphic encryption, garbled circuits, and additive secret sharing, have been proposed to address this issue, most existing methods lack secure communication protocols between vehicles and edge servers (Vehicle-to-Edge Server, V2ES) as well as between edge servers. As a result, they remain vulnerable to collusion attacks, device capture attacks, and side-channel attacks, as well as incur high computational overhead. To address these challenges, an efficient and privacy-preserving computation scheme designed specifically for the faster region-convolutional neural network (R-CNN) object detection of CAVs is proposed, which has several advantages: (1) The first safe and practical object detection system model for CAVs is established; (2) The first secure and lightweight road side unit(RSU)-assisted V2ES authentication protocol and secure communication mechanism between edge servers are proposed to effectively resist collusion attacks and side channel attacks in the object detection scheme for CAVs; and (3) The multiplication and division protocols of Bi et al.’s scheme are optimized, significantly improving both computational and communication efficiency. The proposed RSU-assisted V2ES authentication protocol is provably secure under the Canetti-Krawczyk (CK) model and the extended security model. The experimental results further confirm that the proposed scheme significantly improves computational performance while ensuring data privacy, with multiplication efficiency improved by about 3.13 times and its communication overhead reduced by 50%, and division efficiency improved by 2.26 times and its communication overhead reduced by 60%.
+ER  - 
+
+TY  - JOUR
+T1  - Preserving data privacy in machine learning systems
+AU  - El Mestari, Soumia Zohra
+AU  - Lenzini, Gabriele
+AU  - Demirci, Huseyin
+JO  - Computers & Security
+VL  - 137
+SP  - 103605
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2023.103605
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404823005151
+KW  - Privacy enhancing technologies
+KW  - Trustworthy machine learning
+KW  - Machine learning
+KW  - Differential privacy
+KW  - Homomorphic encryption
+KW  - Functional encryption
+KW  - Secure multiparty computation
+KW  - Privacy threats
+AB  - The wide adoption of Machine Learning to solve a large set of real-life problems came with the need to collect and process large volumes of data, some of which are considered personal and sensitive, raising serious concerns about data protection. Privacy-enhancing technologies (PETs) are often indicated as a solution to protect personal data and to achieve a general trustworthiness as required by current EU regulations on data protection and AI. However, an off-the-shelf application of PETs is insufficient to ensure a high-quality of data protection, which one needs to understand. This work systematically discusses the risks against data protection in modern Machine Learning systems taking the original perspective of the data owners, who are those who hold the various data sets, data models, or both, throughout the machine learning life cycle and considering the different Machine Learning architectures. It argues that the origin of the threats, the risks against the data, and the level of protection offered by PETs depend on the data processing phase, the role of the parties involved, and the architecture where the machine learning systems are deployed. By offering a framework in which to discuss privacy and confidentiality risks for data owners and by identifying and assessing privacy-preserving countermeasures for machine learning, this work could facilitate the discussion about compliance with EU regulations and directives. We discuss current challenges and research questions that are still unsolved in the field. In this respect, this paper provides researchers and developers working on machine learning with a comprehensive body of knowledge to let them advance in the science of data protection in machine learning field as well as in closely related fields such as Artificial Intelligence.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving and efficient two-party inference for transformer
+AU  - Hou, Yuhao
+AU  - Xiao, Yongcai
+AU  - Zhang, Jun
+AU  - Zhan, Junjie
+AU  - Dou, Zhao
+AU  - Lai, Yuping
+JO  - Neurocomputing
+VL  - 704
+SP  - 134696
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2026.134696
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231226020941
+KW  - Privacy preservation
+KW  - Transformer
+KW  - Secure inference
+KW  - Secure computation
+AB  - Transformer-based large models have been widely applied to real-world tasks, demonstrating state-of-the-art performance. However, their deployment as cloud-based services raises privacy concerns, as sensitive data may be exposed during inference. In this work, we consider a privacy-preserving two-party inference setting for Transformers, where the server holds a proprietary Transformer model and the client holds private data. We propose a privacy-preserving and efficient two-party inference framework for Transformer-based models. Specifically, we design a high-accuracy secure approximation method that uses lookup tables and piecewise linear polynomials to approximate the GELU function and the exponential function in Softmax. The dynamic precision optimization model is further proposed to reduce the overhead of these two non-linear functions. Moreover, we integrate the proposed approaches into BERT-base and evaluate its performance in practical inference. Experimental results show that end-to-end ciphertext inference achieves accuracy comparable to that of plaintext inference. Compared with SEAF and Bolt, our GELU protocol achieves a 1.22-3.08× runtime speedup and a 1.21-3.21× reduction in communication. For Softmax, compared with Bolt and Iron, our protocol achieves a 1.39-3.93× runtime speedup and a 1.52-4.03× reduction in communication. After replacing the original non-linear function modules in Iron and Bolt with our GELU and exponential protocols, they account for only 6.94% and 15.99% of the total inference time, and 8.12% and 33.81% of the total communication, respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Trustworthy privacy-preserving federated learning for urban sensing: Simultaneous mitigation of inference and poisoning attacks
+AU  - Kumar, Lingam Srinivas Ram
+AU  - Kumar, Dheeraj
+JO  - Knowledge-Based Systems
+VL  - 347
+SP  - 116242
+PY  - 2026
+DA  - 2026/07/19/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2026.116242
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705126009688
+KW  - Federated learning
+KW  - Poisoning attack
+KW  - Inference attack
+KW  - Anomaly detection
+KW  - Trustworthy
+KW  - Urban sensing
+KW  - Participatory sensing
+AB  - Federated learning is a collaborative distributed machine learning paradigm that does not require participating users to share their raw data with the application server for model training. Still, privacy threats like gradient leakage, inference attacks, and reverse model attacks emerged, challenging the core principle of federated learning. Different techniques that hide individual participants’ local model updates from the aggregator were developed to tackle such threats. Moreover, federated learning is also prone to poisoning attacks, where a user or a group of users attempt to degrade the performance of the learning task or modify the final model by using incorrect data to train the application model. Detecting and mitigating these poisoning attacks requires the application server to analyze the local model updates submitted by the individual users before their aggregation into a global model. Due to their contradictory nature, defending against the twin threats of inference and poisoning attacks simultaneously is a challenging task that very few works have attempted to solve. In this study, we propose a novel privacy-preserving approach that defends participants against inference attacks by the curious but honest application server and simultaneously protects the system against byzantine poisoning attacks and enhances the trustworthiness of the federated learning-trained application model. The proposed approach achieves its goal by combining inference attack mitigation schemes such as homomorphic encryption or secure multiparty computation with parameter level anomaly detection and mitigation to counter the adverse effects of poisoning attack. We apply the proposed scheme to two urban sensing applications: ambient noise map generation and road pothole detection. The proposed approach outperform the state-of-the-art approaches proposed in the literature by achieving an improvement in F-1 score of up to 41.3% and 15.5% respectively in detecting poisoned contributions by the participants in a privacy-preserving manner.
+ER  - 
+
+TY  - JOUR
+T1  - Impact of homomorphic encryption schemes on the performance of data handling in machine learning
+AU  - Seth, Anushka
+AU  - Gawali, Shubhangi
+AU  - Corman, Amy
+AU  - Goveas, Neena
+AU  - Rao, Asha
+JO  - Machine Learning with Applications
+VL  - 25
+SP  - 100991
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 2666-8270
+DO  - https://doi.org/10.1016/j.mlwa.2026.100991
+UR  - https://www.sciencedirect.com/science/article/pii/S2666827026001568
+KW  - Machine learning
+KW  - HE
+KW  - Data privacy
+KW  - Encrypted inference
+KW  - TenSEAL
+KW  - Concrete-ML
+AB  - Integrating encryption into Machine Learning (ML) pipelines allows organizations to leverage data-driven intelligence without compromising user privacy, ensuring confidentiality across data storage, transmission, and computation. However, encrypting data during both training and testing phases introduces significant computational overhead. To mitigate this cost, this paper analyses a hybrid paradigm: training models on plaintext data and performing inference on encrypted data. While Homomorphic Encryption (HE) enables secure computation, it often requires modifying ML algorithms to be compatible. This study evaluates ML performance metrics, including accuracy, inference time, latency, and throughput, by benchmarking multiple HE schemes across diverse datasets. Our dual-advantage approach reduces training overhead while maintaining flexibility in selecting encryption-ML pairs. The results show that Fully Homomorphic Encryption (FHE) offers better privacy protections than Partial Homomorphic Encryption (PHE). However, it comes with higher computational costs, including longer delays and lower processing speed. These trade-offs should be considered according to the performance needs of the specific machine learning application. This research, in the broader development of artificial intelligence, not only provides a systematic guide based on evidence for the matching between different machine learning algorithms and cryptographic schemes, but also pushes forward the transformation of trustworthy AI from theory to engineering practice.
+ER  - 
+
+TY  - JOUR
+T1  - EVA-S3PC: Efficient, verifiable, accurate secure matrix multiplication protocol assembly and its application in regression
+AU  - Peng, Shizhao
+AU  - Tao, Tianle
+AU  - Zhao, Derun
+AU  - Liu, Tianrui
+AU  - Li, Shoumo
+AU  - Sheng, Hao
+AU  - Zhu, Haogang
+JO  - Information Fusion
+VL  - 127
+SP  - 103803
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 1566-2535
+DO  - https://doi.org/10.1016/j.inffus.2025.103803
+UR  - https://www.sciencedirect.com/science/article/pii/S1566253525008656
+KW  - Privacy preserving
+KW  - Verifiable
+KW  - Data security
+KW  - Matrix multiplication
+KW  - Data disguising
+KW  - Linear regression
+AB  - Efficient multi-party secure matrix multiplication (SMM) is crucial for privacy-preserving machine learning (PPML), but existing mixed-protocol frameworks often face challenges in balancing security, efficiency, and accuracy. This paper presents an efficient, verifiable and accurate secure three-party computing (EVA-S3PC) framework that addresses these challenges by proposing elementary two-party and three-party matrix operations based on data obfuscation techniques. Our approach includes basic protocols for secure matrix multiplication, inversion, and hybrid multiplication, ensuring computational security and result verifiability. EVA-S3PC leverages Monte Carlo methods for robust anomaly detection, achieving a negligible error rate with a verification overhead that drops below 10 % for large-scale tasks. Experimental results demonstrate that EVA-S3PC achieves up to 14 significant decimal digits of precision in Float64 calculations, while reducing communication overhead by up to 54.8% compared to state-of-the-art methods. Furthermore, regression models trained using EVA-S3PC on vertically partitioned data achieve accuracy nearly identical to plaintext training. The framework’s practical application in secure three-party linear regression illustrates its potential in distributed PPML scenarios, offering a scalable, efficient, and precise solution for secure collaborative modeling across various domains such as healthcare and finance.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 15 - Secure federated learning in the Internet of Health Things for improved patient privacy and data security
+AU  - Kalinaki, Kassim
+AU  - Alli, Adam A.
+AU  - Asuman, Baguma
+AU  - Zakari, Rufai Yusuf
+A2  - Imoize, Agbotiname Lucky
+A2  - Obaidat, Mohammad S.
+A2  - Song, Houbing Herbert
+BT  - Federated Learning for Digital Healthcare Systems
+PB  - Academic Press
+SP  - 387
+EP  - 408
+PY  - 2024
+DA  - 2024/01/01/
+T2  - Intelligent Data-Centric Systems
+SN  - 978-0-443-13897-3
+DO  - https://doi.org/10.1016/B978-0-443-13897-3.00003-5
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443138973000035
+KW  - Federated learning
+KW  - IoHT
+KW  - healthcare
+KW  - security
+KW  - privacy
+AB  - The field of smart healthcare has witnessed a remarkable revolution propelled by recent advancements in communication technologies and complemented by pivotal support techniques, including artificial intelligence (AI) and the Internet of Health Things (IoHT). Traditional AI approaches, which relied on centralized data gathering and processing, have proven impractical and unattainable within the healthcare domain due to the expanding scale of healthcare domain networks and escalating privacy concerns. Addressing these challenges, federated learning (FL), an emerging distributed and collaborative technique, appears as a potential solution to resolve security and privacy concerns associated with conventional AI methodologies. By enabling the training of machine learning (ML) models on decentralized data stored across a myriad of devices, such as smartphones and IoT devices, FL schemes facilitate the analysis and interpretation of data originating from diverse wearable devices, including fitness trackers, smartwatches, and implantable healthcare devices, such as pacemakers, while upholding the privacy and security of the underlying devices and raw data. Consequently, this study focuses on elucidating the prevailing security and privacy challenges encountered when deploying FL in the context of IoHT while delving into various techniques for implementing and enhancing the security and privacy of FL within the healthcare realm. We extensively explore privacy-preserving techniques such as differential privacy, homomorphic encryption, secure multiparty computation, and other methodologies that bolster the security and privacy of FL in the healthcare sector. Furthermore, we shed light on promising avenues for future research in secure FL within the IoHT landscape. This comprehensive analysis promises valuable insights for researchers, students, and stakeholders deeply invested in this burgeoning field.
+ER  - 
+
+TY  - JOUR
+T1  - IDPriU: A two-party ID-private data union protocol for privacy-preserving machine learning
+AU  - Yan, Jianping
+AU  - Wei, Lifei
+AU  - Qian, Xiansong
+AU  - Zhang, Lei
+JO  - Journal of Information Security and Applications
+VL  - 88
+SP  - 103913
+PY  - 2025
+DA  - 2025/02/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2024.103913
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212624002151
+KW  - Private data union
+KW  - Privacy-preserving machine learning
+KW  - Data security
+KW  - Data preprocessing
+KW  - Private set union
+AB  - Due to significant data security concerns in machine learning, such as the data silo problem, there has been a growing trend towards the development of privacy-preserving machine learning applications. The initial step in training data across silos involves establishing secure data joins, specifically private data joins, to ensure the consistency and accuracy of the dataset. While the majority of current research focuses on the inner join of private data, this paper specifically addresses the privacy-preserving full join of private data and develops two-party unbalanced private data full join protocols utilizing secure multi-party computation tools. Notably, our paper introduces the novel component of Private Match-and-Connect (PMC), which performs a union operation on the ID and feature values, and ensure the secret sharing of the resulting union set. Each participant receives only a portion of the secret share, thereby guaranteeing data security during the pre-processing phase. Furthermore, we propose the two-party ID-private data union protocol (IDPriU), which facilitates secure and accurate matching of feature value shares and ID shares and also enables the data alignment. Our protocol represents a significant advancement in the field of privacy-preserving data preprocessing in machine learning and privacy-preserving federated queries. It extends the concept that private data joins are limited to inner connections, offering a novel approach by Private Set Union (PSU). We have experimentally implemented our protocol and obtained favorable results in terms of both runtime and communication overhead.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving inference resistant to model extraction attacks
+AU  - Byun, Junyoung
+AU  - Choi, Yujin
+AU  - Lee, Jaewook
+AU  - Park, Saerom
+JO  - Expert Systems with Applications
+VL  - 256
+SP  - 124830
+PY  - 2024
+DA  - 2024/12/05/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2024.124830
+UR  - https://www.sciencedirect.com/science/article/pii/S095741742401697X
+KW  - Homomorphic encryption
+KW  - Secure computation
+KW  - Model extraction attacks
+KW  - Model extraction defenses
+AB  - Privacy-Preserving Deep Learning (PPDL) has been successfully applied in the inference phase to preserve the privacy of input data. However, PPDL models are vulnerable to model extraction attacks, in which an adversary attempts to steal the trained model itself. In this paper, we propose a new defense method against model extraction attacks that is specifically designed for PPDL based on secure multi-party computations and homomorphic encryption. The proposed method confounds inference queries for out-of-distribution data by using a fake network with the target network while optimizing computational efficiency for PPDL environments. Furthermore, we introduce Wasserstein regularization to ensure that the fake network’s output distribution is indistinguishable from the target network, thwarting adversaries’ attempts to discern any discrepancies within the PPDL framework. The experimental results demonstrate that our defense method attains a good accuracy-security trade-off and is effective against a wide range of attacks, including adaptive attacks and transfer attacks. Our work contributes to the field of PPDL by providing an extended perspective to improve the algorithm’s security and reliability beyond privacy.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-Preserving Framework for Multi-Institutional Medical Time-Series Analysis via Homomorphic Encryption: Design and Development Study
+AU  - Lu, Yao
+AU  - Tian, Yu
+AU  - Zhou, Tianshu
+AU  - Xia, Jing
+AU  - Zhao, Zhensong
+AU  - Sun, Huiyao
+AU  - Liu, Kangli
+AU  - Li, Jingsong
+JO  - JMIR Formative Research
+VL  - 10
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 2561-326X
+DO  - https://doi.org/10.2196/87306
+UR  - https://www.sciencedirect.com/science/article/pii/S2561326X26006025
+KW  - privacy-preserving learning
+KW  - homomorphic encryption
+KW  - secure multiparty computation
+KW  - patient data privacy
+KW  - medical time-series analysis
+KW  - recurrent neural networks
+AB  - 
+Background The development of robust medical AI for knowledge discovery and decision support commonly necessitates large-scale datasets from multiple institutions. However, such data aggregation is severely constrained by privacy regulations and the inherent risk of sensitive information leakage, making it difficult to navigate the utility-privacy trade-off.
+
+Objective We aimed to design a secure multiparty deep learning system that enables privacy-preserving modeling from distributed medical time-series data without centralizing raw information or exposing model parameters. Our goal was to achieve predictive accuracy comparable to nonsecure models while providing strong security and efficiency.
+
+Methods We developed a framework using threshold homomorphic encryption to securely train recurrent neural networks on distributed longitudinal data. To improve the efficiency, we proposed an optimized encrypted matrix multiplication scheme, a secure ciphertext refresh protocol, and used lightweight encryption parameters and low-degree approximated activation polynomials. The system was evaluated on 4 real-world intensive care unit datasets for tasks like mortality and sepsis prediction.
+
+Results The system demonstrated practical efficiency, requiring approximately 1 minute per training iteration for processing 125 local batches over 39 variables and 48 time steps, and scaling well with data size and participant number. Securely trained models achieved predictive performance that was comparable to, and in some cases superior to, nonsecure centralized models, highlighting their ability to learn generalizable patterns in different unseen data distributions. For example, on the PhysioNet Challenge 2012 dataset, our secure model achieved an area under the curve (AUC) of 0.8480, outperforming the nonsecure baseline AUC of 0.8404.
+
+Conclusions This work provides a viable and efficient solution for cross-institutional, privacy-preserving analysis of longitudinal medical data. The framework successfully bridges the utility-privacy gap, facilitating safer collaborative research and enabling robust knowledge discovery and decision support while adhering to strict data protection standards.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 16 - Privacy-preserving federated learning in IoT for smart and sustainable healthcare
+AU  - Rajagopal, Shinu M.
+AU  - M, Supriya
+AU  - Buyya, Rajkumar
+A2  - Buyya, Rajkumar
+A2  - Mukherjee, Anwesha
+A2  - Das, Sajal K.
+BT  - Federated Learning
+PB  - Morgan Kaufmann
+SP  - 275
+EP  - 283
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 978-0-443-44433-3
+DO  - https://doi.org/10.1016/B978-0-44-344433-3.00021-6
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443444333000216
+KW  - Federated learning
+KW  - Internet of Things in healthcare
+KW  - Privacy-preserving machine learning
+KW  - Smart and sustainable healthcare systems
+KW  - Secure distributed intelligence
+AB  - The increasing integration of Internet of Things (IoT) technologies in healthcare has enabled continuous patient monitoring, intelligent diagnostics, and personalized medical services. However, the large-scale collection and processing of sensitive medical data raise critical concerns related to privacy, security, regulatory compliance, and sustainability. Traditional centralized machine learning approaches often struggle to address these challenges due to risks of data leakage, high energy consumption, and limited scalability. Federated Learning (FL) has emerged as an effective decentralized paradigm that enables collaborative model training across distributed healthcare entities without requiring raw data sharing. This book chapter presents a comprehensive overview of privacy-preserving federated learning frameworks for IoT-enabled smart healthcare systems. It examines the role of advanced privacy-enhancing techniques, including differential privacy, homomorphic encryption, secure multiparty computation, blockchain-based secure aggregation, and lightweight cryptography tailored for resource-constrained IoT devices. Furthermore, the chapter explores edge-assisted, fog-cloud hybrid, and cross-device and cross-silo federated learning architectures, highlighting their impact on system performance, energy efficiency, and sustainability. Through representative healthcare applications such as wearable-based patient monitoring, medical imaging, chronic disease prediction, and pandemic management, the chapter demonstrates how federated learning supports secure, scalable, and patient-centric healthcare solutions. The discussion also outlines current challenges and future research directions, emphasizing the importance of sustainable and privacy-aware intelligence for next-generation digital healthcare ecosystems.
+ER  - 
+
+TY  - JOUR
+T1  - A Road Segmentation Model Based on Mixture of the Convolutional Neural Network and the Transformer Network
+AU  - Xu, Fenglei
+AU  - Zhao, Haokai
+AU  - Hu, Fuyuan
+AU  - Shen, Mingfei
+AU  - Wu, Yifei
+JO  - CMES - Computer Modeling in Engineering and Sciences
+VL  - 135
+IS  - 2
+SP  - 1559
+EP  - 1570
+PY  - 2022
+DA  - 2022/10/21/
+SN  - 1526-1492
+DO  - https://doi.org/10.32604/cmes.2022.023217
+UR  - https://www.sciencedirect.com/science/article/pii/S1526149222003034
+KW  - Image segmentation
+KW  - transformer
+KW  - mix block
+KW  - U-shaped structures
+AB  - Convolutional neural networks (CNN) based on U-shaped structures and skip connections play a pivotal role in various image segmentation tasks. Recently, Transformer starts to lead new trends in the image segmentation task. Transformer layer can construct the relationship between all pixels, and the two parties can complement each other well. On the basis of these characteristics, we try to combine Transformer pipeline and convolutional neural network pipeline to gain the advantages of both. The image is put into the U-shaped encoder-decoder architecture based on empirical combination of self-attention and convolution, in which skip connections are utilized for local-global semantic feature learning. At the same time, the image is also put into the convolutional neural network architecture. The final segmentation result will be formed by Mix block which combines both. The mixture model of the convolutional neural network and the Transformer network for road segmentation (MCTNet) can achieve effective segmentation results on KITTI dataset and Unstructured Road Scene (URS) dataset built by ourselves. Codes, self-built datasets and trainable models will be available on https://github.com/xflxfl1992/MCTNet.
+ER  - 
+
+TY  - JOUR
+T1  - Mapp: A model-agnostic privacy-preserving framework for two-party graph neural network inference
+AU  - Zeng, Juxiang
+AU  - Wang, Pinghui
+AU  - Qian, Yangchao
+AU  - Liu, Tingqin
+AU  - Tao, Jing
+AU  - Guan, Xiaohong
+JO  - Neural Networks
+VL  - 203
+SP  - 109133
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 0893-6080
+DO  - https://doi.org/10.1016/j.neunet.2026.109133
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608026005940
+KW  - Graph neural network
+KW  - Privacy-preserving computation
+KW  - Neural network inference
+KW  - Machine learning as a service
+AB  - Graph neural networks (GNNs) have achieved remarkable success in critical domains such as healthcare and finance, yet deploying GNN-based prediction services raises privacy concerns for both clients’ sensitive graph data and servers’ proprietary models. Existing secure inference protocols for neural networks face significant challenges when applied to GNNs: CNN-oriented approaches cannot efficiently handle graph-specific operations, while GNN-specific protocols either make restrictive assumptions (e.g., public topology) or employ architecture-specific designs, necessitating substantial redesign for each new GNN variant and hindering broad deployment. We present MAPP, a model-agnostic privacy-preserving framework addressing these challenges through two innovations. First, we employ knowledge distillation to train lightweight proxy GNNs that replicate diverse target architectures. This enables a single optimized secure protocol to serve multiple GNN variants, eliminating architecture-specific redesign while reducing protocol complexity through lightweight proxy models. Second, we introduce graph-aware protocol optimizations that exploit sparsity to eliminate encrypted multiplications in neighborhood aggregation and move encrypted weight multiplications to the offline phase. Evaluation across 7 datasets and 4 target architectures demonstrates that 79% of proxy models match or exceed target accuracy, with improvements up to 5 percentage points. Our optimized protocol achieves 8.8-14.2 ×  online latency reduction and 4.8-7.6 ×  communication reduction, enabling efficient secure GNN inference.
+ER  - 
+
+TY  - JOUR
+T1  - CCM-FL: Covert communication mechanisms for federated learning in crowd sensing IoT
+AU  - Zhang, Hongruo
+AU  - Zou, Yifei
+AU  - Yin, Haofei
+AU  - Yu, Dongxiao
+AU  - Cheng, Xiuzhen
+JO  - Digital Communications and Networks
+VL  - 10
+IS  - 3
+SP  - 597
+EP  - 608
+PY  - 2024
+DA  - 2024/06/01/
+SN  - 2352-8648
+DO  - https://doi.org/10.1016/j.dcan.2023.02.013
+UR  - https://www.sciencedirect.com/science/article/pii/S2352864823000494
+KW  - Covert communications
+KW  - Federated learning
+KW  - Crowd sensing
+KW  - SINR model
+AB  - The past decades have witnessed a wide application of federated learning in crowd sensing, to handle the numerous data collected by the sensors and provide the users with precise and customized services. Meanwhile, how to protect the private information of users in federated learning has become an important research topic. Compared with the differential privacy (DP) technique and secure multiparty computation (SMC) strategy, the covert communication mechanism in federated learning is more efficient and energy-saving in training the machine learning models. In this paper, we study the covert communication problem for federated learning in crowd sensing Internet-of-Things networks. Different from the previous works about covert communication in federated learning, most of which are considered in a centralized framework and experimental-based, we firstly proposes a centralized covert communication mechanism for federated learning among n learning agents, the time complexity of which is O(log n), approximating to the optimal solution. Secondly, for the federated learning without parameter server, which is a harder case, we show that solving such a problem is NP-hard and prove the existence of a distributed covert communication mechanism with O(log log Δ log n) times, approximating to the optimal solution. Δ is the maximum distance between any pair of learning agents. Theoretical analysis and numerical simulations are presented to show the performance of our covert communication mechanisms. We hope that our covert communication work can shed some light on how to protect the privacy of federated learning in crowd sensing from the view of communications.
+ER  - 
+
+TY  - JOUR
+T1  - P3LS: Partial Least Squares under privacy preservation
+AU  - Nguyen Duy, Du
+AU  - Nikzad-Langerodi, Ramin
+JO  - Journal of Process Control
+VL  - 138
+SP  - 103229
+PY  - 2024
+DA  - 2024/06/01/
+SN  - 0959-1524
+DO  - https://doi.org/10.1016/j.jprocont.2024.103229
+UR  - https://www.sciencedirect.com/science/article/pii/S0959152424000696
+KW  - Cross-organizational process modeling
+KW  - Partial least squares regression
+KW  - Privacy preserving machine learning
+KW  - Vertical Federated Learning
+AB  - Modern manufacturing value chains require intelligent orchestration of processes across company borders in order to maximize profits while fostering social and environmental sustainability. However, the implementation of integrated, systems-level approaches for data-informed decision-making along value chains is currently hampered by privacy concerns associated with cross-organizational data exchange and integration. We here propose Privacy-Preserving Partial Least Squares (P3LS) regression, a novel federated learning technique that enables cross-organizational data integration and process modeling with privacy guarantees. P3LS involves a singular value decomposition (SVD) based PLS algorithm and employs removable, random masks generated by a trusted authority in order to protect the privacy of the data contributed by each data holder. We demonstrate the capability of P3LS to vertically integrate process data along a hypothetical value chain consisting of three parties and to improve the prediction performance on several process-related key performance indicators. Furthermore, we show the numerical equivalence of P3LS and PLS model components on both a synthetic and a real-world dataset and provide a thorough privacy analysis of the former. Moreover, we propose privacy-preserving explained X- and Y-block variance computations for determining the contribution of each data holder to the federated process model as a basis to incentivize data federation and fair profit-sharing.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy Preserving Genomic Data Imputation using Autoencoders
+AU  - Pratapa, Mounika
+AU  - Essex, Aleksander
+JO  - Procedia Computer Science
+VL  - 246
+SP  - 1730
+EP  - 1739
+PY  - 2024
+DA  - 2024/01/01/
+T2  - 28th International Conference on Knowledge Based and Intelligent information and Engineering Systems (KES 2024)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2024.09.669
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050924027273
+KW  - Secure Computations
+KW  - Secure Genotype Imputation
+KW  - Privacy Preserving Deep Learning
+KW  - Homomorphic Encryption
+KW  - Genomic Data Security
+KW  - Private Health Informatics
+AB  - Next-generation sequencing technologies have significantly increased the availability of genomic databases. These databases can be used for numerous applications in genome-wide association studies, such as disease prediction and precision medicine. Missing values in genotype data diminish the database quality. Genotype imputation is an essential low-cost tool in genomics that statistically infers missing genotype variants from an experimentally observed set of variants. Owing to the computationally intensive nature of the problem, genotype imputation is often outsourced to an external service provider. However, sharing genomic data as a plaintext raises privacy concerns and leaks sensitive information. Existing privacy-preserving approaches perform genotype imputation using linear classification models, which require training a separate classifier for each variant using previously labeled data. Self-supervised deep learning models, such as autoencoders, have recently become popular because of their ability to model complex patterns in genomic datasets and achieve significantly high accuracy. However, deep learning-based genotype imputation under a privacy-preserving setting remains largely unexplored. In this work, we propose a novel adaptation of an autoencoder-based genotype imputation model that preserves the privacy of sensitive genomic data. To our knowledge, ours is the first work to do so. Genomic data privacy is preserved using fully homomorphic encryption (FHE). FHE schemes enable Efficient computations over encrypted data but suffer from noise growth as the number of computations increases. To overcome the issue of noise growth due to computationally complex deep learning, we use neural network quantization, which considerably reduces the network size while achieving high accuracy, as demonstrated in our results. We present all the necessary parameters to perform deep learning-based genotype imputation in the privacy-preserving setting.
+ER  - 
+
+TY  - JOUR
+T1  - mHealth Systems Need a Privacy-by-Design Approach: Commentary on “Federated Machine Learning, Privacy-Enhancing Technologies, and Data Protection Laws in Medical Research: Scoping Review”
+AU  - Tewari, Ambuj
+JO  - Journal of Medical Internet Research
+VL  - 25
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 1438-8871
+DO  - https://doi.org/10.2196/46700
+UR  - https://www.sciencedirect.com/science/article/pii/S1438887123002583
+KW  - mHealth
+KW  - differential privacy
+KW  - private synthetic data
+KW  - federated learning
+KW  - data protection regulation
+KW  - data protection by design
+KW  - privacy protection
+KW  - General Data Protection Regulation
+KW  - GDPR compliance
+KW  - privacy-preserving technologies
+KW  - secure multiparty computation
+KW  - multiparty computation
+KW  - machine learning
+KW  - privacy
+AB  - Brauneck and colleagues have combined technical and legal perspectives in their timely and valuable paper “Federated Machine Learning, Privacy-Enhancing Technologies, and Data Protection Laws in Medical Research: Scoping Review.” Researchers who design mobile health (mHealth) systems must adopt the same privacy-by-design approach that privacy regulations (eg, General Data Protection Regulation) do. In order to do this successfully, we will have to overcome implementation challenges in privacy-enhancing technologies such as differential privacy. We will also have to pay close attention to emerging technologies such as private synthetic data generation.
+ER  - 
+
+TY  - JOUR
+T1  - Neural synchronization of optimal structure-based group of neural networks
+AU  - Sarkar, Arindam
+JO  - Neurocomputing
+VL  - 450
+SP  - 156
+EP  - 167
+PY  - 2021
+DA  - 2021/08/25/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2021.04.024
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231221005518
+KW  - Neural synchronization
+KW  - Session key
+KW  - Three Layer Tree Parity Machine (TLTPM)
+KW  - Neural network
+KW  - Simulations
+AB  - In this paper, a neural synchronization of the optimal structure-based group of neural networks is proposed. Asymmetric cryptography is widely used to generate a key amongst two parties and to exchange the key through an insecure channel. However, since the methods that used this strategy, like RSA, have been compromised, new methods for producing a key that can offer security must be discovered. A new group of cryptography known as neural cryptography was created to solve this issue. The primary aim of neural cryptography is to produce a secret key over an unreliable medium. The optimal neural network architecture for creating and defining a secret key between the two authorized individuals is examined in this article. Furthermore, studies into the coordination of a group of neural networks are uncommon. For the design of the public key exchange protocol, synchronization of a cluster of neural networks with Three Layer Tree Parity Machine (TLTPM) is proposed. To calculate the synchronization time, steps taken, and the number of times the attacking neural network could replicate the actions of the two accepted networks, more than 15 million simulations were run. Various parametric experiments have been conducted on the proposed methodology. Simulations of the approach show that it is correct, according to the results of the paper.
+ER  - 
+
+TY  - JOUR
+T1  - PriFLRC: A secure multi-party computation-based privacy-enhanced federated learning scheme resilient to collusion
+AU  - Tran, Anh-Tu
+AU  - Luong, The-Dung
+AU  - Huynh, Van-Nam
+JO  - Neurocomputing
+VL  - 670
+SP  - 132574
+PY  - 2026
+DA  - 2026/03/14/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.132574
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225032461
+KW  - Secure multiparty computation
+KW  - Privacy-preserving deep learning
+KW  - Federated learning
+KW  - Deep learning
+KW  - Data privacy
+AB  - By leveraging deep learning-based technologies, a range of complex problems across various domains has been effectively addressed. However, privacy concerns render traditional centralized training methods unsuitable for sensitive data-driven scenarios, such as those in healthcare and finance. Recently, federated learning has attracted significant attention for enabling participants to collaboratively train a shared model without disclosing their local data. Nonetheless, research has shown that adversaries can still exploit the shared parameters to compromise the applications. To address this issue, we propose PriFLRC, an efficient and privacy-enhanced federated learning scheme. Unlike existing solutions, PriFLRC can prevent private data leaks even in the presence of colluding entities, without the need for a fully trusted party. Experimental evaluations conducted on multiple datasets, including MNIST, CSIC 2010, SMS Spam and CIFAR-10, demonstrate that PriFLRC excels in both accuracy and efficiency. These results lay the groundwork for implementing privacy-preserving machine learning applications in real-world scenarios.
+ER  - 
+
+TY  - JOUR
+T1  - Cycling topic graph learning for neural topic modeling
+AU  - Liu, Yanyan
+AU  - Gong, Zhiguo
+JO  - Knowledge-Based Systems
+VL  - 310
+SP  - 112905
+PY  - 2025
+DA  - 2025/02/15/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2024.112905
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705124015399
+KW  - Neural topic model
+KW  - Graph neural networks
+KW  - Wasserstein autoencoder
+KW  - Graph attention networks
+AB  - Topic models aim to discover a set of latent topics in a textual corpus. Graph Neural Networks (GNNs) have been recently utilized in Neural Topic Models (NTMs) due to their strong capacity to model document representations with the text graph. Most of the previous works construct the text graph by considering documents and words as nodes and document embeddings are learned through the topology structure of the text graph. However, while conducting graph learning on topic modeling, sorely considering document-word propagation will lose the guidance of topic relevance and the graph propagation cannot reflect the true relationship at the topic level which will result in inaccurate topic extraction. To address the above-mentioned issue, we propose a novel neural topic model based on Cycling Topic Graph Learning (CyTGL). Specifically, we design a novel three-party topic graph for document-topic-word to incorporate topic propagation into graph-based topic models. In the three-party topic graph, the topic layer is latent and we recursively extract the topic layer through the learning process. Leveraging this topic graph, we employ topic attention message passing to propagate topical information to enhance the document representations. What is more, the topic layer in the three-party graph can be regarded as the prior knowledge that offers guidance for the process of topic extraction. Crucially, the hierarchical relationships in the three-party graph are maintained during the learning process. We conduct experiments on several widely used datasets and the results show our proposed approach outperforms state-of-the-art topic models.
+ER  - 
+
+TY  - JOUR
+T1  - Protocol design of non-linear function in secure multi-party computation based on secret sharing
+AU  - Li, Zhongkai
+AU  - Fan, Shuyang
+AU  - Jin, Lingfei
+JO  - Journal of Information Security and Applications
+VL  - 96
+SP  - 104293
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2025.104293
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212625003308
+KW  - MPC
+KW  - Cryptography
+KW  - Privacy protection
+KW  - Machine learning
+AB  - Secure Multi-Party Computation (MPC) enables a group of untrusted parties to collaboratively compute the output of a specified function, while ensuring that each party’s private input remains confidential. Coupled with secret sharing, MPC facilitates privacy-preserving computations, a technique increasingly utilized in diverse fields, such as machine learning. While efficient protocols exist within MPC for linear functions, the evaluation of non-linear functions presents a significant challenge. Existing methods for non-linear functions are often either inefficient or lack the generality for widespread adoption, making them a major impediment in both the design and practical implementation of MPC schemes. In this study, we explore the development of a generic protocol for non-linear function computation in MPC, grounded in secret sharing. We have devised a series of protocols to compute fundamental non-linear functions in a three-party setting under a semi-honest security model, representing secret-shared decimal numbers in fixed-point format. These protocols include Πexp for exponential functions, Πlog for logarithmic functions, and ΠInv for inverse proportion functions. By integrating these basic functions, we can formulate protocols for a broad spectrum of non-linear functions. Specifically, we have developed the ΠSigmoid and ΠTanh protocols based on the aforementioned methods. Throughout this paper, unless otherwise specified, comparisons refer exclusively to secret-sharing-based (SS-based) MPC protocols in the three-party, semi-honest setting; constant-round garbled-circuit (GC) approaches are outside our comparison scope due to different cost trade-offs. Within this SS-based literature, our protocols offer the lowest online communication rounds. Furthermore, Πexp and Πinv support an extended range of inputs, and Πlog represents the first protocol capable of handling logarithmic functions with fixed-point inputs. This paper provides a thorough analysis of the security and performance of these innovative protocols.
+ER  - 
+
+TY  - JOUR
+T1  - Computation and communication efficient approach for federated learning based urban sensing applications against inference attacks
+AU  - Kapoor, Ayshika
+AU  - Kumar, Dheeraj
+JO  - Pervasive and Mobile Computing
+VL  - 98
+SP  - 101875
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 1574-1192
+DO  - https://doi.org/10.1016/j.pmcj.2024.101875
+UR  - https://www.sciencedirect.com/science/article/pii/S1574119224000014
+KW  - Urban sensing
+KW  - Federated learning
+KW  - Spatial–temporal entropy
+KW  - Secure multiparty computation
+KW  - Privacy
+KW  - Kullback–Leibler divergence
+AB  - Federated learning based participatory sensing has gained much attention lately for the vital task of urban sensing due to privacy and security issues in conventional machine learning. However, inference attacks by the honest-but-curious application server or a malicious adversary can leak the personal attributes of the participants, such as their home and workplace locations, routines, and habits. Approaches proposed in the literature to prevent such information leakage, such as secure multi-party computation and homomorphic encryption, are infeasible for urban sensing applications owing to high communication and computation costs due to multiple rounds of communication between the user and the server. Moreover, for effective modeling of urban sensing phenomenon, the application model needs to be updated frequently — every few minutes or hours, resulting in periodic data-intensive updates by the participants, which severely strains the already limited resources of their mobile devices. This paper proposes a novel low-cost privacy-preserving framework for enhanced protection against the inference of participants’ personal and private attributes from the data leaked through inference attacks. We propose a novel approach of strategically leaking selected location traces by providing computation and communication-light direct (local) model updates, whereas the rest of the model updates (when the user is at sensitive locations) are provided using secure multi-party computation. We propose two new methods based on spatiotemporal entropy and Kullback–Leibler divergence for automatically deciding which model updates need to be sent through secure multi-party computation and which can be sent directly. The proposed approach significantly reduces the computation and communication overhead for participants compared to the fully secure multi-party computation protocols. It provides enhanced protection against the deduction of personal attributes from inferred location traces compared to the direct model updates by confusing the application server or malicious adversary while inferring personal attributes from location traces. Numerical experiments on the popular Geolife GPS trajectories dataset validate our proposed approach by reducing the computation and communication requirements by the participants significantly and, at the same time, enhancing privacy by decreasing the number of inferred sensitive and private locations of participants.
+ER  - 
+
+TY  - JOUR
+T1  - SMCD: Privacy-preserving deep learning based malicious code detection
+AU  - Mu, Gaoli
+AU  - Zhang, Hanlin
+AU  - Lin, Jie
+AU  - Kong, Fanyu
+JO  - Computers & Security
+VL  - 150
+SP  - 104226
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2024.104226
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404824005327
+KW  - Malicious code detection
+KW  - Secret sharing
+KW  - Secure multi-party computation
+KW  - Privacy set intersection
+KW  - Deep learning
+AB  - With the rapid development of the Internet, malicious code has been continuously exposing security issues, posing a significant threat to people’s online lives. Deep learning has shown significant impact in the field of malicious code detection, multiple providers of malicious code data can offer more diverse data for deep learning, thereby improving the accuracy of malicious code detection models. However, this may raise privacy and security concerns regarding the training data and models. To address this challenge, our paper introduces an advanced, secure deep learning framework collaboratively trained across multiple parties. We first use privacy set intersection techniques to align the provided malicious code data from the participants, ensuring that they have the same attributes. The aligned data from each data provider is then securely shared with three cloud servers through secret sharing. The three cloud servers implemented a secure model training process through secure multiparty computation. Our experiment demonstrates that our secure malicious code detection protocol exhibits satisfactory performance.
+ER  - 
+
+TY  - JOUR
+T1  - SecureTLM: Private inference for transformer-based large model with MPC
+AU  - Chen, Yuntian
+AU  - Meng, Xianjia
+AU  - Shi, Zhiying
+AU  - Ning, Zhiyuan
+AU  - Lin, Jingzhi
+JO  - Information Sciences
+VL  - 667
+SP  - 120429
+PY  - 2024
+DA  - 2024/05/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2024.120429
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025524003426
+KW  - Secure multiparty computation
+KW  - Transformer
+KW  - Private inference
+KW  - Hybrid secret sharing
+AB  - Transformer-based Large Models (TLM), such as generative pre-trained models (GPT), have become increasingly popular for practical applications through Deep Learning as a Service (DLaaS). They have been extensively used in natural language processing and computer vision. However, concerns regarding potential private data leakage arise with this type of inference service. While some private inference techniques can protect privacy, they often introduce high latency and approximate replacements in the design protocols, resulting in changes to the model structure and decreased accuracy. In this research, we present SecureTLM, a private inference method based on secure multi-party computation (MPC) that does not require modifications to the underlying model structure. SecureTLM offers protocols for crucial computations in TLM, such as Multiplication, Softmax, GeLU, and LayerNorm, without altering the model structure. Experimental results demonstrate that SecureTLM ensures data privacy, maintains correctness, and achieves efficiency in private inference tasks.
+ER  - 
+
+TY  - JOUR
+T1  - EG-STC: An Efficient Secure Two-Party Computation Scheme Based on Embedded GPU for Artificial Intelligence Systems
+AU  - Dong, Zhenjiang
+AU  - Ge, Xin
+AU  - Huang, Yuehua
+AU  - Dong, Jiankuo
+AU  - Xu, Jiang
+JO  - Computers, Materials and Continua
+VL  - 79
+IS  - 3
+SP  - 4021
+EP  - 4044
+PY  - 2024
+DA  - 2024/06/20/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2024.049233
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221824000237
+KW  - Secure two-party computation
+KW  - embedded GPU acceleration
+KW  - privacy-preserving machine learning
+KW  - edge computing
+AB  - This paper presents a comprehensive exploration into the integration of Internet of Things (IoT), big data analysis, cloud computing, and Artificial Intelligence (AI), which has led to an unprecedented era of connectivity. We delve into the emerging trend of machine learning on embedded devices, enabling tasks in resource-limited environments. However, the widespread adoption of machine learning raises significant privacy concerns, necessitating the development of privacy-preserving techniques. One such technique, secure multi-party computation (MPC), allows collaborative computations without exposing private inputs. Despite its potential, complex protocols and communication interactions hinder performance, especially on resource-constrained devices. Efforts to enhance efficiency have been made, but scalability remains a challenge. Given the success of GPUs in deep learning, leveraging embedded GPUs, such as those offered by NVIDIA, emerges as a promising solution. Therefore, we propose an Embedded GPU-based Secure Two-party Computation (EG-STC) framework for Artificial Intelligence (AI) systems. To the best of our knowledge, this work represents the first endeavor to fully implement machine learning model training based on secure two-party computing on the Embedded GPU platform. Our experimental results demonstrate the effectiveness of EG-STC. On an embedded GPU with a power draw of 5 W, our implementation achieved a secure two-party matrix multiplication throughput of 5881.5 kilo-operations per millisecond (kops/ms), with an energy efficiency ratio of 1176.3 kops/ms/W. Furthermore, leveraging our EG-STC framework, we achieved an overall time acceleration ratio of 5–6 times compared to solutions running on server-grade CPUs. Our solution also exhibited a reduced runtime, requiring only 60% to 70% of the runtime of previously best-known methods on the same platform. In summary, our research contributes to the advancement of secure and efficient machine learning implementations on resource-constrained embedded devices, paving the way for broader adoption of AI technologies in various applications.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving techniques for decentralized and secure machine learning in drug discovery
+AU  - Smajić, Aljoša
+AU  - Grandits, Melanie
+AU  - Ecker, Gerhard F.
+JO  - Drug Discovery Today
+VL  - 28
+IS  - 12
+SP  - 103820
+PY  - 2023
+DA  - 2023/12/01/
+SN  - 1359-6446
+DO  - https://doi.org/10.1016/j.drudis.2023.103820
+UR  - https://www.sciencedirect.com/science/article/pii/S1359644623003367
+AB  - Data availability, data security, and privacy concerns often hamper optimal performance efficiency of machine learning (ML) techniques. Therefore, novel techniques for the utilization of private/sensitive data in the field of drug discovery have been proposed for ML model-building tasks. Some examples of the different techniques are secure multiparty computation, distributed deep learning, homomorphic encryption, blockchain-based peer-to-peer networking, differential privacy, and federated learning, as well as combinations of such techniques. In this paper, we present an overview of these techniques for decentralized ML to illustrate its benefits and drawbacks in the field of drug discovery.
+ER  - 
+
+TY  - JOUR
+T1  - SecOFF-FCIoT: Machine learning based secure offloading in Fog-Cloud of things for smart city applications
+AU  - Alli, Adam A.
+AU  - Alam, Muhammad Mahbub
+JO  - Internet of Things
+VL  - 7
+SP  - 100070
+PY  - 2019
+DA  - 2019/09/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2019.100070
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660518301938
+KW  - Secure computation offloading
+KW  - Internet of Things
+KW  - Fog-Cloud
+KW  - Neuro-Fuzzy systems
+KW  - Smart city application
+KW  - Reinforcement learning
+AB  - Computation offloading is one of the important application in Internet of Things (IoT) ecosystem. Computational offloading provides assisted means of processing large amounts of data generated by abundant IoT devices, speed up processing of intensive tasks and save battery life. In this paper, we propose a secure computation offloading scheme in Fog-Cloud-IoT environment (SecOFF-FCIoT). Using machine learning strategies, we accomplish efficient, secure offloading in Fog-IoT setting. In particular, we employ Neuro-Fuzzy Model to secure data at the smart gateway, then the IoT device selects an optimal Fog node to which it can offload its workload using Particle Swarm Optimization(PSO) via the smart gateway. If the fog node is not capable of handling the workload, it is forwarded to the cloud after being classified as either sensitive or non-sensitive. Sensitive data is maintained in private cloud. Whereas non-sensitive data is offloaded using dynamic offloading strategy. In PSO, the availability of fog node is computed using two metrics; i) Available Processing Capacity (APC), and ii) Remaining Node Energy (RNE). Selection of cloud is based on Reinforcement Learning. Our proposed approach is implemented for smart city applications using NS-3 simulator with JAVA Programming. We compare our proposed secure computation offloading model with previous approaches which include DTO-SO, FCFS, LOTEC, and CMS-ACO. Simulation results show that our proposed scheme minimizes latency as compared to selected benchmarks.
+ER  - 
+
+TY  - JOUR
+T1  - Is Deep Learning ready to satisfy Industry needs?
+AU  - Tripicchio, Paolo
+AU  - D’Avella, Salvatore
+JO  - Procedia Manufacturing
+VL  - 51
+SP  - 1192
+EP  - 1199
+PY  - 2020
+DA  - 2020/01/01/
+T2  - 30th International Conference on Flexible Automation and Intelligent Manufacturing (FAIM2021)
+SN  - 2351-9789
+DO  - https://doi.org/10.1016/j.promfg.2020.10.167
+UR  - https://www.sciencedirect.com/science/article/pii/S2351978920320242
+KW  - Deep Learning
+KW  - Quality Inspection
+KW  - Data Imbalance
+KW  - Transfer Learning
+AB  - The impact that Artificial Intelligence is having in modern society is undeniable. Many companies are now using AI to improve the throughput and automate their processes. But the challenge is that Artificial Intelligence is both a source of enthusiasm and skepticism for industries. The manuscript points out the main causes of skepticism giving at the same time some possible technical solutions to exploit at the best the potentialities of AI even in those conditions in which the data are imbalanced and the object classes are not well separated. This work also emphasizes the delicate relationship between artificial intelligence, researchers, and industries, and tries to give an overview of a possible trade-off between the two parties. The document ends up proposing an ‘interpretable learning’ approach that can be exploited as a common language between the two players. The desirable practice would be to make AI explainable, provable, and easily understandable by the companies.
+ER  - 
+
+TY  - JOUR
+T1  - SecureRC: A system for privacy-preserving relation classification using secure multi-party computation
+AU  - Gao, Chen
+AU  - Yu, Jia
+JO  - Computers & Security
+VL  - 128
+SP  - 103142
+PY  - 2023
+DA  - 2023/05/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2023.103142
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404823000524
+KW  - Relation classification
+KW  - Natural language processing
+KW  - Deep neural network
+KW  - Privacy-preserving
+KW  - Secure multi-party computation
+AB  - Natural Language Processing (NLP) transforms human language into machine language that can be understood by machines through computer technology. Relation classification is an important semantic extraction task in NLP, which can accurately obtain the semantic relationship between two entities in a text. It has been used extensively in many NLP applications, such as information extraction and question answering. Relation classification can extract accurately relationships between two entities from large amounts of linguistic data. However, collecting such vast amounts of data in relation classification poses serious privacy issues. As far as we know, there is no existing work that implements privacy-preserving relation classification task. In this paper, we consider how to implement privacy-preserving relation classification using attention-based gated recurrent unit (GRU) network. Specifically, we first design three basic privacy-preserving protocols for the non-linear functions (sigmoid and tanh) using secure multi-party computation (MPC). Then, we propose a secure computation protocol SecureGRU for the GRU network based on these three basic protocols. Finally, based on the SecureGRU and the attention mechanism, we obtain the privacy-preserving relation classification system SecureRC. In the semi-honest adversary model, we prove the security of these protocols. Any honest-but-curious adversary is not able to obtain anything beyond what he is allowed to learn. The proposed system is implemented in Python. Experimental results demonstrate the performance of our proposed protocols.
+ER  - 
+
+TY  - JOUR
+T1  - A privacy-preserving approach for cloud-based protein fold recognition
+AU  - Ünal, Ali Burak
+AU  - Pfeifer, Nico
+AU  - Akgün, Mete
+JO  - Patterns
+VL  - 5
+IS  - 9
+SP  - 101023
+PY  - 2024
+DA  - 2024/09/13/
+SN  - 2666-3899
+DO  - https://doi.org/10.1016/j.patter.2024.101023
+UR  - https://www.sciencedirect.com/science/article/pii/S2666389924001569
+KW  - protein fold recognition
+KW  - machine learning as a service
+KW  - recurrent kernel networks
+KW  - data privacy
+KW  - multi-party computation
+KW  - cloud-based machine learning
+KW  - privacy preserving machine learning
+AB  - Summary
+The complexity and cost of training machine learning models have made cloud-based machine learning as a service (MLaaS) attractive for businesses and researchers. MLaaS eliminates the need for in-house expertise by providing pre-built models and infrastructure. However, it raises data privacy and model security concerns, especially in medical fields like protein fold recognition. We propose a secure three-party computation-based MLaaS solution for privacy-preserving protein fold recognition, protecting both sequence and model privacy. Our efficient private building blocks enable complex operations privately, including addition, multiplication, multiplexer with a different methodology, most-significant bit, modulus conversion, and exact exponential operations. We demonstrate our privacy-preserving recurrent kernel network (RKN) solution, showing that it matches the performance of non-private models. Our scalability analysis indicates linear scalability with RKN parameters, making it viable for real-world deployment. This solution holds promise for converting other medical domain machine learning algorithms to privacy-preserving MLaaS using our building blocks.
+ER  - 
+
+TY  - JOUR
+T1  - SEDML: Securely and efficiently harnessing distributed knowledge in machine learning
+AU  - Gao, Yansong
+AU  - Li, Qun
+AU  - Zheng, Yifeng
+AU  - Wang, Guohong
+AU  - Wei, Jiannan
+AU  - Su, Mang
+JO  - Computers & Security
+VL  - 121
+SP  - 102857
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102857
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822002516
+KW  - Distributed learning
+KW  - Knowledge transfer
+KW  - Privacy protection
+KW  - Secure computation
+KW  - Differential privacy
+AB  - Training high-performing machine learning models require a rich amount of data which is usually distributed among multiple data sources in practice. Simply centralizing these multi-sourced data for training would raise critical security and privacy concerns, and might be prohibited given the increasingly strict data regulations. To resolve the tension between privacy and data utilization in distributed learning, a machine learning framework called private aggregation of teacher ensembles (PATE) has been recently proposed. PATE harnesses the knowledge (label predictions for an unlabeled dataset) from distributed teacher models to train a student model, obviating access to distributed datasets. Despite being enticing, PATE does not offer protection for the individual label predictions from teacher models, which still entails privacy risks. In this paper, we propose SEDML, a new protocol which allows to securely and efficiently harness the distributed knowledge in machine learning. SEDML builds on lightweight cryptography and provides strong protection for the individual label predictions, as well as differential privacy guarantees on the aggregation results. Extensive evaluations show that while providing privacy protection, SEDML preserves the accuracy as in the plaintext baseline. Meanwhile, SEDML outperforms the state-of-the-art work of Xiang et al. (ICDCS’20) by 43× in computation and 1.23× in communication.
+ER  - 
+
+TY  - JOUR
+T1  - Toward the development of learning methods with distributed processing using securely divided data
+AU  - Miyajima, Hirofumi
+AU  - Shigei, Noritaka
+AU  - Miyajima, Hiromi
+AU  - Shiratori, Norio
+JO  - Computers and Electrical Engineering
+VL  - 123
+SP  - 110160
+PY  - 2025
+DA  - 2025/04/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2025.110160
+UR  - https://www.sciencedirect.com/science/article/pii/S004579062500103X
+KW  - Secure distributed processing
+KW  - Utility and confidentiality
+KW  - Decomposed data and parameters
+KW  - Backpropagation and neural gas methods
+AB  - To pave the way to a super-smart society, artificial intelligence (AI) methods are being developed to discover and analyze necessary information instantly from cyberspace and utilize it in physical space. However, privacy protection is necessary for AI to process big data in cyberspace. From the viewpoint of developing safe and secure machine learning methods, research on (1) homomorphic cryptography, (2) differential privacy, (3) secure multiparty computation, and (4) federated learning is underway. The goal of these studies is to develop useful learning methods while maintaining data privacy. We propose a method to address the trade-off between security and usability in machine learning. This method balances usability and data confidentiality by using decomposed data to achieve secure distributed processing. However, such methods using distributed processing increase computational and communication overhead as the number of servers increases. To address this problem, we propose a method to control the computational complexity as the number of servers increases. On the basis of these studies, this study first systematically addresses the construction of secure distributed processing methods with decomposed data. A comprehensive approach is essential to advance the field and allow these methods to be effectively applied to different domains. On the basis of these methods, we propose back-propagation and neural gas learning methods with reduced computational and communication requirements. We then apply the proposed methods to numerical simulations of class classification and clustering problems and show that accuracy comparable to that of conventional models can be achieved with 1/Q computational and communication complexity for distributed models with Q servers.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient optimisation framework for convolutional neural networks with secure multiparty computation
+AU  - Berry, Cate
+AU  - Komninos, Nikos
+JO  - Computers & Security
+VL  - 117
+SP  - 102679
+PY  - 2022
+DA  - 2022/06/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102679
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822000773
+KW  - Secure multiparty computation
+KW  - Convolutional neural network
+KW  - Polynomial approximation
+KW  - Parametric polynomial
+KW  - Secret sharing
+AB  - In recent years, deep learning has become an increasingly popular approach to modelling data due to its ability to detect abstract underlying patterns in data. Its practical applications have been limited, however, by data privacy concerns, restricting its use in major sectors such as healthcare and banking. Secure multiparty computation (MPC) is a scheme which allows multiple parties to perform joint computations over private data, while keeping the content of their data secret. MPC can enable privacy-preserving machine learning, however current implementations are rarely applied in practice due to the prohibitively high cost of performing thousands of computations and transmitting data between parties. In this paper we propose a framework incorporating various optimisation approaches from the wider field of privacy-preserving deep learning, including privacy-preserving batch normalisation and polynomial approximation of activation functions, and evaluate their performance when applied to a privacy-preserving convolutional neural network (CNN), discussing the trade-off each offers in terms of their accuracy and efficiency. We experiment with parametric polynomial (PPoly) activations by deriving polynomial approximations to activation functions and allowing the network to tune the coefficients as learning weights. We will show that, in shallow CNNs, the application of batch normalisation in combination with a PPoly activation layer can result in faster convergence, with testing accuracy exceeding that achieved with an unencrypted network, at the cost of longer running times.
+ER  - 
+
+TY  - JOUR
+T1  - Malicious 3PC secure neural network inference system with efficient communication and low round complexity via dynamic ring and bit-injection
+AU  - Bie, Xin
+AU  - Liu, Zhenhua
+JO  - Neurocomputing
+VL  - 706
+SP  - 135038
+PY  - 2026
+DA  - 2026/12/28/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2026.135038
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231226024367
+KW  - Privacy preserving inference
+KW  - Secure multi-party computation
+KW  - Secret sharing
+KW  - Neural network inference
+AB  - Secure machine-learning inference via maliciously secure three-party computation (3PC) with a helper, under both known-corrupted and fully malicious adversarial models, is a foundational building block for privacy-preserving neural computing and machine learning inference. However, secure evaluation of nonlinear functions such as activation functions, which are essential components of neural networks, typically incurs prohibitive communication cost and round complexity. In this work, we present two core contributions: an efficient dynamic ring technique that reduces the ring size for secure inference in neural networks, and an efficient Bit-Injection (BitInj) protocol that combines bit-to-arithmetic (B2 A) conversion and multiplication operations into a single unified primitive within the secure ReLU protocol framework. Both constructions achieve lower communication cost and round complexity than prior approaches. Existing dynamic ring protocols require generating ⟨r⟩ and ⟨msb(r)⟩ during the offline phase, while naively combining B2 A with multiplication increases multiplicative depth; both issues introduce substantial offline overhead in communication and rounds. To mitigate these excessive offline costs, we employ [⋅]-sharing rather than ⟨⋅⟩-sharing in the offline phase. Although [⋅]-sharing may marginally raise online communication in certain scenarios, it allows generating [r] and [msb(r)] in a single round and supports arbitrary-depth multiplications within one round. This guarantees that our dynamic ring and BitInj protocols achieve high efficiency in both offline and online phases in terms of communication and round complexity. To adapt to [⋅]-sharing and further reduce communication overhead, we introduce a lightweight primitive called FSSMV to efficiently verify quadratic relations contributed by a single party. By pre-generating the necessary randomness offline, we shift all FSSMV computations to the offline phase, enabling highly efficient online execution. Our dynamic ring and BitInj protocols outperform state-of-the-art schemes including Mosformer and Swift in both communication cost and round complexity. Experiments over various neural networks and datasets for inference tasks show up to a 92.36% reduction in communication and up to a 5.31× runtime speedup compared to state-of-the-art schemes Auxiliator, Socium, and Swift.
+ER  - 
+
+TY  - JOUR
+T1  - Federated Machine Learning, Privacy-Enhancing Technologies, and Data Protection Laws in Medical Research: Scoping Review
+AU  - Brauneck, Alissa
+AU  - Schmalhorst, Louisa
+AU  - Kazemi Majdabadi, Mohammad Mahdi
+AU  - Bakhtiari, Mohammad
+AU  - Völker, Uwe
+AU  - Baumbach, Jan
+AU  - Baumbach, Linda
+AU  - Buchholtz, Gabriele
+JO  - Journal of Medical Internet Research
+VL  - 25
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 1438-8871
+DO  - https://doi.org/10.2196/41588
+UR  - https://www.sciencedirect.com/science/article/pii/S1438887123002017
+KW  - federated learning
+KW  - data protection regulation
+KW  - data protection by design
+KW  - privacy protection
+KW  - General Data Protection Regulation compliance
+KW  - GDPR compliance
+KW  - privacy-preserving technologies
+KW  - differential privacy
+KW  - secure multiparty computation
+AB  - Background
+The collection, storage, and analysis of large data sets are relevant in many sectors. Especially in the medical field, the processing of patient data promises great progress in personalized health care. However, it is strictly regulated, such as by the General Data Protection Regulation (GDPR). These regulations mandate strict data security and data protection and, thus, create major challenges for collecting and using large data sets. Technologies such as federated learning (FL), especially paired with differential privacy (DP) and secure multiparty computation (SMPC), aim to solve these challenges.
+Objective
+This scoping review aimed to summarize the current discussion on the legal questions and concerns related to FL systems in medical research. We were particularly interested in whether and to what extent FL applications and training processes are compliant with the GDPR data protection law and whether the use of the aforementioned privacy-enhancing technologies (DP and SMPC) affects this legal compliance. We placed special emphasis on the consequences for medical research and development.
+Methods
+We performed a scoping review according to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews). We reviewed articles on Beck-Online, SSRN, ScienceDirect, arXiv, and Google Scholar published in German or English between 2016 and 2022. We examined 4 questions: whether local and global models are “personal data” as per the GDPR; what the “roles” as defined by the GDPR of various parties in FL are; who controls the data at various stages of the training process; and how, if at all, the use of privacy-enhancing technologies affects these findings.
+Results
+We identified and summarized the findings of 56 relevant publications on FL. Local and likely also global models constitute personal data according to the GDPR. FL strengthens data protection but is still vulnerable to a number of attacks and the possibility of data leakage. These concerns can be successfully addressed through the privacy-enhancing technologies SMPC and DP.
+Conclusions
+Combining FL with SMPC and DP is necessary to fulfill the legal data protection requirements (GDPR) in medical research dealing with personal data. Even though some technical and legal challenges remain, for example, the possibility of successful attacks on the system, combining FL with SMPC and DP creates enough security to satisfy the legal requirements of the GDPR. This combination thereby provides an attractive technical solution for health institutions willing to collaborate without exposing their data to risk. From a legal perspective, the combination provides enough built-in security measures to satisfy data protection requirements, and from a technical perspective, the combination provides secure systems with comparable performance with centralized machine learning applications.
+ER  - 
+
+TY  - JOUR
+T1  - Analysis of world trade data with machine learning to enhance policies of mineral supply chain transparency
+AU  - Saka, Umut Mete
+AU  - Duzgun, Sebnem
+AU  - Bazilian, Morgan D.
+JO  - Resources Policy
+VL  - 89
+SP  - 104671
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 0301-4207
+DO  - https://doi.org/10.1016/j.resourpol.2024.104671
+UR  - https://www.sciencedirect.com/science/article/pii/S0301420724000382
+AB  - The increasing integration of supply chains worldwide and the establishment of resilient material flows emphasize the significance of transparency. As regulations and policies around mineral supply become more stringent, organizations are actively seeking effective tools to assess the transparency of their supply chains. Ensuring supply chain transparency plays a vital role in international trade data since it addresses the issue of inconsistent reporting by two parties involved in a transaction, sometimes referred to as bilateral asymmetries. Nevertheless, bilateral asymmetries might be utilized as a proxy to examine discrepancies in the transparency of supply chains. This paper presents a methodology to evaluate supply chain transparency using bilateral asymmetries as a proxy and provide insights into policy changes. We used a machine learning-based methodology on UN Comtrade data to study asymmetry trends in 116 million trade transactions over 30 years. The analysis demonstrates different levels of asymmetry among commodities and countries, suggesting differences in the transparency of supply chains. We exemplified the implementation of the methodology by analyzing 14 commodities associated with lithium batteries and their primary resources. The findings identify seven commodities that exhibit good (reliable) reporting practices, while two commodities (Cobalt and Lithium Primary Batteries) demonstrate bad (unreliable) reporting patterns. This indicates specific areas that should be examined and improved through policy changes. The paper presents a succinct and practical approach to measuring and strengthening supply chain transparency, giving actionable insights for policymakers and stakeholders for future actions.
+ER  - 
+
+TY  - JOUR
+T1  - HEaaN-ID3: Fully Homomorphic Privacy-Preserving ID3-Decision Trees Using CKKS
+AU  - Lee, Dain
+AU  - Shin, Hojune
+AU  - Choi, Jihyeon
+AU  - Lee, Younho
+JO  - Computers, Materials and Continua
+VL  - 84
+IS  - 2
+SP  - 3673
+EP  - 3705
+PY  - 2025
+DA  - 2025/07/03/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2025.064161
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221825005880
+KW  - Homomorphic encryption
+KW  - privacy preserving machine learning
+KW  - applied cryptography
+KW  - information security
+AB  - In this study, we investigated privacy-preserving ID3 Decision Tree (PPID3) training and inference based on fully homomorphic encryption (FHE), which has not been actively explored due to the high computational cost associated with managing numerous child nodes in an ID3 tree. We propose HEaaN-ID3, a novel approach to realize PPID3 using the Cheon-Kim-Kim-Song (CKKS) scheme. HEaaN-ID3 is the first FHE-based ID3 framework that completes both training and inference without any intermediate decryption, which is especially valuable when decryption keys are inaccessible or a single-cloud security domain is assumed. To enhance computational efficiency, we adopt a modified Gini impurity (MGI) score instead of entropy to evaluate information gain, thereby avoiding costly inverse operations. In addition, we fully leverage the Single Instruction Multiple Data (SIMD) property of CKKS to parallelize computations at multiple tree nodes. Unlike previous approaches that require decryption at each node or rely on two-party secure computation, our method enables a fully non-interactive training and inference pipeline in the encrypted domain. We validated the proposed scheme using UCI datasets with both numerical and nominal features, demonstrating inference accuracy comparable to plaintext implementations in Scikit-Learn. Moreover, experiments show that HEaaN-ID3 significantly reduces training and inference time per node relative to earlier FHE-based approaches.
+ER  - 
+
+TY  - JOUR
+T1  - An Adaptive Hybrid Edge-Cloud Collaborative Offloading Method for Large-Scale Computational Tasks of Intelligent Machine Tool: Low-Latency, Energy-Efficient, and Secure
+AU  - Lin, Zhiwen
+AU  - Wei, Kaien
+AU  - Wang, Yiqiao
+AU  - Chen, Chuanhai
+AU  - Guo, Jinyan
+AU  - Cheng, Qiang
+AU  - Liu, Zhifeng
+JO  - Engineering
+VL  - 56
+SP  - 201
+EP  - 218
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 2095-8099
+DO  - https://doi.org/10.1016/j.eng.2025.09.030
+UR  - https://www.sciencedirect.com/science/article/pii/S2095809925007222
+KW  - Intelligent machine tools
+KW  - Edge-cloud collaboration
+KW  - Task offloading
+KW  - Resilient resources
+KW  - Sustainable computing
+AB  - Intelligent machine tools operating in continuous machining environments are commonly influenced by the coupled effects of multi-component degradation and updates in machining tasks. These factors result in the generation of vast multi-source sensor data streams and numerous computational tasks with interdependent data relationships. The stringent real-time constraints and intricate dependency structures present considerable challenges to traditional single-mode computational frameworks. Furthermore, there is a growing demand for computational offloading solutions in intelligent machine tools that extend beyond merely optimizing latency. These solutions must also address energy management for sustainable manufacturing and ensure security to protect sensitive industrial data. This paper introduces an adaptive hybrid edge-cloud collaborative offloading mechanism that combines single-edge-cloud collaboration with multi-edge-cloud collaboration. This mechanism is capable of dynamically switching between collaborative modes based on the status of computational nodes, task characteristics, dependency complexity, and resource availability, ultimately facilitating low-latency, energy-efficient, and secure task processing. A novel hybrid hyper-heuristic algorithm has been developed to address large-scale task allocation challenges in heterogeneous edge-cloud environments, enabling the flexible allocation of computational resources and performance optimization. Extensive experiments indicate that the proposed approach achieves average enhancements of 27.36% in task processing time and 7.89% in energy efficiency when compared to state-of-the-art techniques, all while maintaining superior security performance. Validation through case studies on a digital twin gantry five-axis machining center illustrates that the mechanism effectively coordinates task execution across multi-source concurrent data processing, complex dependency task collaboration, high-computational machine learning workloads, and continuous batch task deployment scenarios, achieving a 37.03% reduction in latency and a 25.93% optimization in energy use relative to previous generation collaboration methods. These results provide both theoretical and technical backing for sustainable and secure computational offloading in intelligent machine tools, thereby contributing to the evolution of next-generation smart manufacturing systems.
+ER  - 
+
+TY  - JOUR
+T1  - SENTINEY: Securing ENcrypted mulTI-party computatIoN for Enhanced data privacY and phishing detection
+AU  - Hendaoui, Fatma
+AU  - Hendaoui, Saloua
+JO  - Expert Systems with Applications
+VL  - 256
+SP  - 124896
+PY  - 2024
+DA  - 2024/12/05/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2024.124896
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417424017639
+KW  - Machine learning
+KW  - Phishing attacks
+KW  - URL
+KW  - Dataset
+KW  - Efficiency
+KW  - String-matching
+AB  - Phishing attacks have recently become a real danger that threatens the security of sensitive data. This research paper presents a new approach based on Secure Multi-Party Computation (SMPC) to identify phishing attacks on encrypted emails while ensuring data confidentiality and privacy. The proposed approach, SENTINEY (Securing ENcrypted mulTIparty computatIoN for Enhanced data privacY and phishing detection), combines unsupervised machine learning and string matching techniques to detect phishing links over encrypted data, making it adaptive. Subsequently, an adaptive system dynamically selects the appropriate phishing detection technique taking into account various factors (e.g, the volume of new attacks, the accuracy of the machine learning model, attack specificity and available system resources) is suggested. For efficiency reasons, the learning model uses network virtualization features to improve computational resources. This new approach has shown good performance in taking advantage of network virtualization to create a secure and collaborative environment for the SMPC. The dataset used to train and test the proposal is generated on the basis of real phishing emails, including real phishing URLs and keywords. An in-depth performance analysis evaluated the performance of the proposed approach in terms of efficiency (processing time) and robustness (accuracy, precision, recall and F1 score). Simulation results and comparison with relevant solutions show that the proposed approach achieves superior robustness at lower costs. Using a string-matching approach, the multilayer perceptron achieved the highest accuracy of 98% with a detection time of 0.89 s. On the other hand, Isolation Forest showed high efficiency in combating zero-day phishing attacks. The MLP model combined with other tools achieved an accuracy of 99.4%.
+ER  - 
+
+TY  - JOUR
+T1  - Benchmarking secure multiparty computation frameworks for real-world workloads in diverse network settings
+AU  - Harth-Kitzerow, Christopher
+AU  - Schiller, Jonas
+AU  - Schwanke, Nina
+AU  - Prantl, Thomas
+AU  - Carle, Georg
+JO  - Journal of Information Security and Applications
+VL  - 102
+SP  - 104571
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2026.104571
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212626002012
+KW  - Secure multiparty computation
+KW  - Use case study
+KW  - Benchmark
+AB  - Secure Multiparty Computation (MPC) enables distributed parties to jointly evaluate functions over their combined datasets while preserving the confidentiality of their individual data. Although MPC protocols and frameworks have achieved significant performance improvements in recent years, particularly for complex workloads like secure neural network inference, systematic standardization and benchmarking of these frameworks remain underexplored. This work comprehensively analyzes 65 MPC applications to identify the most common core algorithmic structures in real-world MPC applications. From this analysis, we derive six reference use cases and implement them across four state-of-the-art MPC frameworks: HPMPC, MPyC, MP-SPDZ, and MOTION. We develop an open-source benchmarking framework that evaluates these implementations under varying security settings and network conditions, including bandwidth constraints, latency, packet loss, and input sizes. Using our framework, we conduct a comprehensive analysis that offers new insights into the practical capabilities of MPC. We also deliver evidence-based recommendations for selecting appropriate frameworks across various operational scenarios.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 10 - Secure distributed machine learning for edge computing
+AU  - Plug, Ruduan Benjamin Franklin
+AU  - Amare, Samson Yohannes
+AU  - Jati, Putu Hadi Purnama
+AU  - Kievit, Rens
+AU  - Kawu, Abdullahi Abubakar
+AU  - Liang, Yan
+AU  - Reisen, Mirjam van
+A2  - Imoize, Agbotiname Lucky
+A2  - Obaidat, Mohammad S.
+A2  - Song, Houbing Herbert
+BT  - Cybersecurity Defensive Walls in Edge Computing
+PB  - Academic Press
+SP  - 245
+EP  - 273
+PY  - 2026
+DA  - 2026/01/01/
+T2  - Intelligent Data-Centric Systems
+SN  - 978-0-443-34109-0
+DO  - https://doi.org/10.1016/B978-0-443-34109-0.00001-2
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443341090000012
+KW  - Machine learning
+KW  - distributed machine learning federated learning
+KW  - secure multiparty computation cybersecurity
+KW  - data privacy edge computing
+AB  - In this chapter we introduce a secure distributed machine learning (SDML) technique for edge computing based on two prominent techniques used in collaborative machine learning: federated learning (FL) and secure multiparty computation (SMPC). FL enables decentralized model training across edge devices without exchanging granular data, reducing communication overhead while also being privacy preserving. SMPC uses cryptography on collaborative computations to ensure that inputs remain secure, even in zero-trust environments. We propose the SDML architecture, which combines the distributed model training methodology of FL with the cryptographic properties of SMPC. SDML enables secure, collaborative model training while preserving complete data privacy and ownership, even in adversarial settings. We formalize the SDML architecture and examine its potential to enhance security, privacy, and scalability in edge-based machine learning.
+ER  - 
+
+TY  - JOUR
+T1  - Can twitter analytics predict election outcome? An insight from 2017 Punjab assembly elections
+AU  - Singh, Prabhsimran
+AU  - Dwivedi, Yogesh K.
+AU  - Kahlon, Karanjeet Singh
+AU  - Pathania, Annie
+AU  - Sawhney, Ravinder Singh
+JO  - Government Information Quarterly
+VL  - 37
+IS  - 2
+SP  - 101444
+PY  - 2020
+DA  - 2020/04/01/
+SN  - 0740-624X
+DO  - https://doi.org/10.1016/j.giq.2019.101444
+UR  - https://www.sciencedirect.com/science/article/pii/S0740624X19303521
+KW  - Analytics
+KW  - Election prediction
+KW  - Social media
+KW  - Natural language processing
+KW  - Machine learning
+KW  - Sentiment analysis
+KW  - Twitter
+AB  - Since the beginning of this decade, there has seen an exponential growth in number of internet users using social media, especially Twitter for sharing their views on various topics of common interest like sports, products, politics etc. Due to the active participation of large number of people on Twitter, huge amount of data (i.e. big data) is being generated, which can be put to use (after refining) to analyze real world problems. This paper takes into consideration the Twitter data related to the 2017 Punjab (a state of India) assembly elections and applies different social media analytic techniques on collected tweets to extract and unearth hidden but useful information. In addition to this, we have employed machine learning algorithm to perform polarity analysis and have proposed a new seat forecasting method to accurately predict the number of seats that a political party is likely to win in the elections. Our results confirmed that Indian National Congress was likely to emerge winner and that in fact was the outcome, when results got declared.
+ER  - 

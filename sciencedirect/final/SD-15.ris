@@ -1,0 +1,336 @@
+TY  - JOUR
+T1  - PrivCore: Multiplication-activation co-reduction for efficient private inference
+AU  - Pang, Zhi
+AU  - Wang, Lina
+AU  - Yu, Fangchao
+AU  - Zhao, Kai
+AU  - Zeng, Bo
+AU  - Xu, Shuwang
+JO  - Neural Networks
+VL  - 187
+SP  - 107307
+PY  - 2025
+DA  - 2025/07/01/
+SN  - 0893-6080
+DO  - https://doi.org/10.1016/j.neunet.2025.107307
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608025001868
+KW  - Deep neural network
+KW  - Secure 2-party computation
+KW  - Private inference
+KW  - Winograd convolution
+KW  - Network pruning
+KW  - ReLU optimization
+AB  - The marriage of deep neural network (DNN) and secure 2-party computation (2PC) enables private inference (PI) on the encrypted client-side data and server-side models with both privacy and accuracy guarantees, coming at the cost of orders of magnitude communication and latency penalties. Prior works on designing PI-friendly network architectures are confined to mitigating the overheads associated with non-linear (e.g., ReLU) operations, assuming other linear computations are free. Recent works have shown that linear convolutions can no longer be ignored and are responsible for the majority of communication in PI protocols. In this work, we present PrivCore, a framework that jointly optimizes the alternating linear and non-linear DNN operators via a careful co-design of sparse Winograd convolution and fine-grained activation reduction, to improve high-efficiency ciphertext computation without impacting the inference precision. Specifically, being aware of the incompatibility between the spatial pruning and Winograd convolution, we propose a two-tiered Winograd-aware structured pruning method that removes spatial filters and Winograd vectors from coarse to fine-grained for multiplication reduction, both of which are specifically optimized for Winograd convolution in a structured pattern. PrivCore further develops a novel sensitivity-based differentiable activation approximation to automate the selection of ineffectual ReLUs and polynomial options. PrivCore also supports the dynamic determination of coefficient-adaptive polynomial replacement to mitigate the accuracy degradation. Extensive experiments on various models and datasets consistently validate the effectiveness of PrivCore, achieving 2.2× communication reduction with 1.8% higher accuracy compared with SENet (ICLR 2023) on CIFAR-100, and 2.0× total communication reduction with iso-accuracy compared with CoPriv (NeurIPS 2023) on ImageNet.
+ER  - 
+
+TY  - JOUR
+T1  - Vertin: Fast, Communication-friendly and Key-compact secure inference system for NNs and LLMs
+AU  - Bie, Xin
+AU  - Liu, Zhenhua
+AU  - Liang, Han
+JO  - Journal of Information Security and Applications
+VL  - 91
+SP  - 104060
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2025.104060
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212625000973
+KW  - Secure multi-party computation
+KW  - Secure machine learning inference
+KW  - Neural network
+KW  - Large language models
+KW  - Vector oblivious linear evaluation
+KW  - Function secret sharing
+AB  - Existing secure inference schemes based on function secret sharing (FSS) allow the client to obtain inference results while protecting the client’s inputs, the server’s neural networks (NNs), and large language models (LLMs), ensuring high online efficiency. However, there is still room for improvement in terms of storage, communication, and inference speed for linear layers in these schemes. In this work, we introduce a novel semi-honest secure two-party inference system tailored for NNs and LLMs, which surpasses state-of-the-art solutions in speed, communication efficiency, and key storage. Our system leverages plaintext weight matrices for the server, introducing FMLO, a secure two-party computation protocol supporting linear operations. By using precomputed random matrices correlated with weight matrices, FMLO minimizes key storage, online computation, and communication demands. We also develop two efficient protocols, πMulPre for matrix multiplication and πConvPre for matrix convolution, by using vector oblivious linear evaluation. Both protocols batch-generate required random numbers securely in the offline phase, reducing preprocessing overhead in FMLO. Compared to the leading FSS-based scheme Orca, Vertin reduces key storage by 5.37%, online communication by 16.46%, and online inference time by 10.71% in secure inference with ResNet-50. When compared to the state-of-the-art SIGMA on BERT-large model with the sequence length of 64, Vertin achieves reductions in key storage, online communication, and online runtime by 9.81%, 9.17%, and 8.9% respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient privacy-preserving convolutional neural network inference with skip-perm
+AU  - Zeng, Bo
+AU  - Wu, Tian
+AU  - Peng, Shizheng
+AU  - Pang, Zhi
+AU  - Yu, Rongwei
+AU  - Wang, Lina
+JO  - Advanced Engineering Informatics
+VL  - 69
+SP  - 104081
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1474-0346
+DO  - https://doi.org/10.1016/j.aei.2025.104081
+UR  - https://www.sciencedirect.com/science/article/pii/S1474034625009747
+KW  - Convolutional neural networks
+KW  - Private inference
+KW  - Data privacy
+KW  - Homomorphic encryption
+AB  - Within the Deep Learning as a Service (DLaaS) framework, the deployment of Convolutional Neural Networks (CNNs) upon cloud infrastructures has emerged as a dominant methodology, substantially empowering users in the execution of inference operations. While Private Inference (PI) endeavors to ameliorate security vulnerabilities inherent in this process, its computational efficacy is frequently curtailed by the cryptographic methodologies integral to its architecture. Recognizing that PI within CNNs customarily involves complex and extensive ciphertext protocols and operations, particularly manifest in the linear layer, we introduce Skip-Perm, engineered to augment the performance of encrypted matrix–vector multiplication and 3D convolution operations. Specifically, our approach selects an order of homomorphic operations characterized by attenuated noise growth and introduces a novel ciphertext accumulation strategy. This dual mechanism curtails the requisite number of homomorphic operational rounds whilst concurrently ensuring that noise escalation remains minimal. Moreover, to obviate superfluous and protracted encoding domain conversions, we meticulously refine the protocol’s operational flow, thereby achieving a half reduction in the frequency of such conversions. Additionally, the complement of rotation keys necessitated by Skip-Perm is determinate, comprising predominantly certain rotations; these can be pre-calculated offline and conveyed in a solitary batch, thus substantially mitigating online communication overhead. Experimental results demonstrate that compared to prior work, Skip-Perm accelerates matrix–vector multiplication and 3D convolution by 2.6× and 1.7× , respectively. Additionally, end-to-end deployments of Skip-Perm on widely used CNNs, including SqueezeNet, ResNet50 and DenseNet121, also exhibit improved computational efficiency with lower communication overhead.
+ER  - 
+
+TY  - JOUR
+T1  - Safeguarding user data privacy in online Large Language Model services
+AU  - Bai, Tianyu
+AU  - Feng, Yunhe
+AU  - Fu, Song
+JO  - Journal of Systems Architecture
+VL  - 168
+SP  - 103555
+PY  - 2025
+DA  - 2025/11/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2025.103555
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762125002279
+KW  - Large Language Models
+KW  - Data privacy
+KW  - Online services
+KW  - Enhanced transformers
+AB  - Large Language Models (LLMs), such as GPT, have become central to modern AI applications, including conversational agents, language translation, and document processing. Due to their computational demands, these models are typically hosted on remote servers, requiring users to transmit potentially sensitive data for inference. This raises serious privacy concerns, as user inputs may contain personally identifiable information (PII) and are vulnerable to misuse or unauthorized retention. To address this challenge, we present PPGPT, a novel and practical privacy-preserving GPT framework. PPGPT employs additive secret sharing to protect user input by enabling secure inference on secret shares rather than raw data. We design secure versions of key transformer components, including GELU and Softmax layers using Beaver’s triples and Taylor series, and introduce an optimized secure layer normalization protocol to reduce overhead. Experimental results show that PPGPT achieves comparable generation quality to the base model, with a negligible logits difference of 10−5 and an average inference time of 1.98 s. The framework is lightweight, generalizable to transformer-based LLMs, and suitable for deployment in real-world online services requiring strong privacy guarantees.
+ER  - 
+
+TY  - JOUR
+T1  - A novel privacy-preserving deep learning scheme without a cryptography component
+AU  - Sun, Chin-Yu
+AU  - Wu, Allen C.-H.
+AU  - Hwang, TingTing
+JO  - Computers & Electrical Engineering
+VL  - 94
+SP  - 107325
+PY  - 2021
+DA  - 2021/09/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2021.107325
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790621002974
+KW  - Deep learning
+KW  - Convolutional neural networks
+KW  - Privacy-preserving
+KW  - Model protection
+KW  - Security
+AB  - Recently, deep learning using Convolutional Neural Networks has played an essential role in many fields. Traditional cryptography, such as the technologies of the garbled circuit and the homomorphic encryption, may provide both parties with a private and secure computation in the neural networks as well as a secure inference scheme. However, it suffers heavy computation in practical designs especially for the training of a CNN model. Hence, the scalability of the model is restricted by these components. In this paper, we propose a novel deep learning model and a secure inferencing scheme in an application of a neural network. We utilize the inherent properties of a convolutional neural network to design a secure mechanism without using any complicated cryptography component. The security analysis shows our proposed scheme is secure, and the experimental results demonstrate that our method is very efficient and suitable for practical applications.
+ER  - 
+
+TY  - JOUR
+T1  - Private-preserving language model inference based on secure multi-party computation
+AU  - Song, Chen
+AU  - Huang, Ruwei
+AU  - Hu, Sai
+JO  - Neurocomputing
+VL  - 592
+SP  - 127794
+PY  - 2024
+DA  - 2024/08/01/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2024.127794
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231224005654
+KW  - Privacy-preserving inference
+KW  - Natural language processing
+KW  - Secret sharing
+KW  - Secure multi-party computation
+AB  - With the exponential expansion of Internet information, technology that combines big data and artificial intelligence has gradually developed. Pre-trained large-scale language models with the transformer architecture as the core have begun to be used in daily life, resulting in the huge market of MLaaS. leading to the significant market of Machine Learning as a Service (MLaaS). Although MLaaS brings huge benefits to users, it requires receiving users’ data for processing, which includes many sensitive data. While MLaaS offers considerable benefits, it necessitates processing users’ data, which includes much sensitive data.Therefore, the problem of privacy data leakage has also been exposed. In this article paper, we propose a novel language model secure inference scheme based on secure multi-party computation (MPC) technology. This solution involves three non-colluding parties: the data provider, the model provider, and the computing power provider. Compared with direct inference on pre-trained large models, the proposed security inference framework improves the inference speed by 1.55–6.25 times. Our findings demonstrate that, when compared to conventional inference methods on pre-trained large-scale models, our approach significantly enhances inference efficiency, achieving speed improvements ranging from 1.55 to 6.25 times.
+ER  - 
+
+TY  - JOUR
+T1  - PODI: A Private Object Detection Inference framework for autonomous vehicles
+AU  - Ma, Min
+AU  - Fu, Yu
+AU  - Dong, Ye
+AU  - Liu, Ximeng
+AU  - Huang, Kai
+JO  - Knowledge-Based Systems
+VL  - 301
+SP  - 112267
+PY  - 2024
+DA  - 2024/10/09/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2024.112267
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705124009018
+KW  - Privacy-preserving
+KW  - Faster R-CNN
+KW  - Object detection
+KW  - Additive secret sharing
+KW  - Autonomous vehicles
+AB  - Object detection is essential for autonomous vehicles to perceive and understand their environment. The restricted storage and processing capacities of vehicles necessitate the outsourcing of object detection services. However, this may raise concerns regarding the privacy of the uploaded images. Although there have been some studies on privacy-preserving object detection networks, they either lack location privacy protection or involve excessive computational and communication overheads. To address this issue, we propose a private object detection inference framework (PODI), which is based on a Faster R-CNN and aims to protect both classification and location privacy. PODI employs additive secret sharing protocols to support collaborative computation between two edge servers. By using efficient protocols such as secure Maxpool, secure array access, and secure exponent, PODI significantly reduces computational and communication overheads. A theoretical analysis has confirmed the security, correctness, and efficiency of PODI. Extensive experiments were used to demonstrate its security, inference accuracy comparable to plaintext approaches, and lower cost of secure inference.
+ER  - 
+
+TY  - JOUR
+T1  - Parallel and memory-efficient homomorphically encrypted CNNs using vector and tensor representations
+AU  - Moreno-Chamorro, Núria
+AU  - Castillo, Maribel
+AU  - Aliaga, José I.
+AU  - Dolz, Manuel F.
+JO  - Journal of Computational and Applied Mathematics
+VL  - 488
+SP  - 117797
+PY  - 2026
+DA  - 2026/12/15/
+SN  - 0377-0427
+DO  - https://doi.org/10.1016/j.cam.2026.117797
+UR  - https://www.sciencedirect.com/science/article/pii/S0377042726004395
+KW  - Homomorphic encryption
+KW  - Deep neural networks
+KW  - High-performance encrypted inference
+KW  - CKKS scheme
+KW  - SIMD
+AB  - Homomorphic Encryption (HE) enables computation on encrypted data, providing strong privacy guarantees for sensitive applications such as healthcare, finance, and cloud computing. However, integrating HE into Convolutional Neural Networks (CNNs) introduces substantial computational challenges, including high memory usage, multiplicative depth limits, and error accumulation. This work presents a set of parallel and memory-efficient algorithms for encrypted CNN inference using the Residue Number System Cheon-Kim-Kim-Song (RNS-CKKS) scheme. We extend the TenSEAL library with four optimized convolution strategies (Direct, Toeplitz, Lowering, and Rotation). Three methods rely on the CKKSTensor representation, while a novel CKKSVector-based method encodes the entire input in a single ciphertext to reduce memory overhead. All implementations exploit multithreading and SIMD-style slot parallelism, and include optimized matrix multiplication primitives for encrypted linear algebra. These techniques are integrated into privacy-preserving versions of CryptoNets and LoLa, enabling end-to-end encrypted inference for convolutional and fully connected layers. Experimental evaluation on two CPU processors, an Intel Xeon Sapphire, a high-performance server processor, and an ARM Cortex-A78AE embedded in an NVIDIA Jetson Orin, an edge device processor, shows that Rotation excels in single-sample inference, Direct performs best for larger batch sizes, and Toeplitz minimizes memory usage. A detailed error analysis quantifies trade-offs among accuracy, efficiency, and memory, demonstrating the influence of polynomial modulus degree on numerical precision. Overall, vector-based representations combined with parallelism provide a practical and high-performance solution for secure CNN inference on both servers and resource-constrained edge devices.
+ER  - 
+
+TY  - JOUR
+T1  - Mapp: A model-agnostic privacy-preserving framework for two-party graph neural network inference
+AU  - Zeng, Juxiang
+AU  - Wang, Pinghui
+AU  - Qian, Yangchao
+AU  - Liu, Tingqin
+AU  - Tao, Jing
+AU  - Guan, Xiaohong
+JO  - Neural Networks
+VL  - 203
+SP  - 109133
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 0893-6080
+DO  - https://doi.org/10.1016/j.neunet.2026.109133
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608026005940
+KW  - Graph neural network
+KW  - Privacy-preserving computation
+KW  - Neural network inference
+KW  - Machine learning as a service
+AB  - Graph neural networks (GNNs) have achieved remarkable success in critical domains such as healthcare and finance, yet deploying GNN-based prediction services raises privacy concerns for both clients’ sensitive graph data and servers’ proprietary models. Existing secure inference protocols for neural networks face significant challenges when applied to GNNs: CNN-oriented approaches cannot efficiently handle graph-specific operations, while GNN-specific protocols either make restrictive assumptions (e.g., public topology) or employ architecture-specific designs, necessitating substantial redesign for each new GNN variant and hindering broad deployment. We present MAPP, a model-agnostic privacy-preserving framework addressing these challenges through two innovations. First, we employ knowledge distillation to train lightweight proxy GNNs that replicate diverse target architectures. This enables a single optimized secure protocol to serve multiple GNN variants, eliminating architecture-specific redesign while reducing protocol complexity through lightweight proxy models. Second, we introduce graph-aware protocol optimizations that exploit sparsity to eliminate encrypted multiplications in neighborhood aggregation and move encrypted weight multiplications to the offline phase. Evaluation across 7 datasets and 4 target architectures demonstrates that 79% of proxy models match or exceed target accuracy, with improvements up to 5 percentage points. Our optimized protocol achieves 8.8-14.2 ×  online latency reduction and 4.8-7.6 ×  communication reduction, enabling efficient secure GNN inference.
+ER  - 
+
+TY  - JOUR
+T1  - Optimized homomorphic linear computation in privacy-preserving CNN inference
+AU  - Li, Chenglong
+AU  - Ma, Xirong
+AU  - Wang, Xiuhao
+AU  - Kong, Fanyu
+AU  - Tao, Yunting
+AU  - Ge, Chunpeng
+JO  - Expert Systems with Applications
+VL  - 298
+SP  - 129767
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2025.129767
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417425033822
+KW  - MLaaS
+KW  - Homomorphic encryption
+KW  - Privacy-preserving machine learning
+KW  - Secure hybrid inference
+AB  - Machine Learning as a Service (MLaaS) provides robust solutions for deploying deep learning inference in cloud environments. However, it also raises serious privacy concerns regarding user data and proprietary model parameters. Numerous hybrid cryptographic protocols that integrate homomorphic encryption (HE) and garbled circuits (GC) have been proposed to enable secure inference with low latency. In these protocols, the homomorphic evaluation of linear operations remains the primary performance bottleneck and warrants further optimization. In this work, we propose novel optimizations for HE-based linear computations within the hybrid cryptographic framework for secure neural network inference. Specifically, we devise two efficient strategies for homomorphic matrix-vector multiplication and convolution. For matrix-vector multiplication, we introduce a grouped diagonal extraction technique that encodes the weight matrix more compactly and enables configurable ciphertext rotation reuse, while for homomorphic convolution, we present a group-wise combine-and-merge evaluation method. Both methods significantly reduce the number of required ciphertext rotations. Our approach achieves up to a 3.9× speedup in matrix-vector multiplication and a 2.9× improvement in convolution over state-of-the-art (SOTA) solutions. The HE-GC hybrid secure convolutional neural networks (CNN) inference framework incorporating these enhancements yields speedups of 2.5× on widely used ResNets deep learning architectures.
+ER  - 
+
+TY  - JOUR
+T1  - Secure Multi-Party Computation for Magnetic Resonance Imaging Classification
+AU  - Lytvyn, Oleksandr
+AU  - Nguyen, Giang
+JO  - Procedia Computer Science
+VL  - 220
+SP  - 24
+EP  - 31
+PY  - 2023
+DA  - 2023/01/01/
+T2  - The 14th International Conference on Ambient Systems, Networks and Technologies Networks (ANT) and The 6th International Conference on Emerging Data and Industry 4.0 (EDI40)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2023.03.006
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050923005410
+KW  - privacy-preserving
+KW  - distributed secure computation
+KW  - homomorphic encryption
+KW  - deep learning
+KW  - medical image classification
+AB  - Accessing private data always requires a complex negotiation process. This process becomes even more challenging under privacy regulations such as the General Data Protection Regulation and the California Consumer Privacy Act. However, in most cases, the availability of greater amounts of data leads to significant technological breakthroughs. The perfect example is the ImageNet classification challenge, which leads to significant improvements in the image recognition area. The combination of these concerns raises the question of performing computations on data that cannot be seen, and a whole new research field that consolidates privacy-preserving concepts and modern data mining techniques comes into place. This is also the purpose of the work presented in this paper, the discovery of Secure Multi-Party Computation (SMPC) capabilities on protecting privacy during the machine learning process. The main attention is paid towards the combination of SMPC and image classification approach based on the convolutional neural network, especially the secure inference process on the encrypted magnetic resonance images.
+ER  - 
+
+TY  - JOUR
+T1  - A practical multi-layered framework for post-quantum secure machine learning
+AU  - Hamza, Rafik
+AU  - Alotaibi, Aziz
+AU  - Muhammad, Khan
+JO  - Engineering Applications of Artificial Intelligence
+VL  - 163
+SP  - 113044
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 0952-1976
+DO  - https://doi.org/10.1016/j.engappai.2025.113044
+UR  - https://www.sciencedirect.com/science/article/pii/S0952197625030751
+KW  - Post-quantum cryptography
+KW  - Secure machine learning
+KW  - Fully homomorphic encryption
+KW  - Zero-knowledge proofs
+KW  - Threshold cryptography
+KW  - Blockchain
+KW  - Quantum threats
+AB  - This paper addresses the challenge of securing machine learning (ML) model weights against both classical and quantum threats. Current cryptographic protections risk obsolescence in the quantum era and centralized trust creates single points of failure. We present a practical end-to-end system that integrates multiple post-quantum cryptographic primitives to secure deep learning in distributed environments. The system implements a customized Convolutional Neural Network (CNN) for privacy-preserving image classification and integrates five primitives: a Key Encapsulation Mechanism (KEM) for threshold-based distributed key management; Fully Homomorphic Encryption (FHE) for private inference; a Zero-Knowledge Scalable Transparent Argument of Knowledge (zk-STARK) for verifiable computation; Authenticated Encryption with Associated Data using Galois/Counter Mode (AEAD-GCM) for authenticated model wrapping; and Hyperledger Fabric for governance and audit logging. Measured performance shows the first private-inference invocation completes subsequent steady-state runs take 1.4 s end-to-end on a single image from the Modified National Institute of Standards and Technology (MNIST) dataset. The system provides at least 128-bit quantum security across layers and scales threshold key generation from three to fifteen parties in under 200 ms. These results demonstrate the feasibility of multi-layered post-quantum defenses for implemented Artificial Intelligence (AI) systems and its applications.
+ER  - 
+
+TY  - JOUR
+T1  - Edge AI for Internet of Energy: Challenges and perspectives
+AU  - Himeur, Yassine
+AU  - Sayed, Aya Nabil
+AU  - Alsalemi, Abdullah
+AU  - Bensaali, Faycal
+AU  - Amira, Abbes
+JO  - Internet of Things
+VL  - 25
+SP  - 101035
+PY  - 2024
+DA  - 2024/04/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2023.101035
+UR  - https://www.sciencedirect.com/science/article/pii/S254266052300358X
+KW  - Edge AI
+KW  - Internet of energy (IoE)
+KW  - Energy efficiency in buildings
+KW  - Federated learning
+KW  - Blockchain
+KW  - Large language models (LLMs)
+AB  - The digital landscape of the Internet of Energy (IoE) is on the brink of a revolutionary transformation with the integration of edge Artificial Intelligence (AI). This comprehensive review elucidates the promise and potential that edge AI holds for reshaping the IoE ecosystem. Commencing with a meticulously curated research methodology, the article delves into the myriad of edge AI techniques specifically tailored for IoE. The myriad benefits, spanning from reduced latency and real-time analytics to the pivotal aspects of information security, scalability, and cost-efficiency, underscore the indispensability of edge AI in modern IoE frameworks. As the narrative progresses, readers are acquainted with pragmatic applications and techniques, highlighting on-device computation, secure private inference methods, and the avant-garde paradigms of AI training on the edge. A critical analysis follows, offering a deep dive into the present challenges including security concerns, computational hurdles, and standardization issues. However, as the horizon of technology ever expands, the review culminates in a forward-looking perspective, envisaging the future symbiosis of 5G networks, federated edge AI, deep reinforcement learning, and more, painting a vibrant panorama of what the future beholds. For anyone vested in the domains of IoE and AI, this review offers both a foundation and a visionary lens, bridging the present realities with future possibilities.
+ER  - 
+
+TY  - JOUR
+T1  - Ophiuchus: Privacy-preserving training service with user-controlled pseudo-noise information generation
+AU  - Sun, Longlong
+AU  - Li, Hui
+AU  - Luo, Qingcai
+AU  - Peng, Yanguo
+AU  - Cui, Jiangtao
+JO  - Information Processing & Management
+VL  - 63
+IS  - 2, Part B
+SP  - 104443
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 0306-4573
+DO  - https://doi.org/10.1016/j.ipm.2025.104443
+UR  - https://www.sciencedirect.com/science/article/pii/S030645732500384X
+KW  - Privacy protection
+KW  - Cloud-based information management
+KW  - Deep learning
+KW  - Training service
+KW  - Pseudo-noise
+AB  - Cloud-based learning services face the risk of privacy information leakage. Thus, many cryptography-based inference schemes have been proposed. However, the requirement for protecting backpropagation and gradient updates makes training much more complex and costly than inference. To fill the gap between inference and training, we optimize the amount of cryptographic computation during the backpropagation. Specifically, we demonstrate that parameter gradients are separable, thus extending an existing private inference scheme to private training. Furthermore, we pioneer the integration of normalizer-free learning into private training, circumventing the normalization layers, which are cryptography-unfriendly. Moreover, to defend against reconstruction attacks, we construct pseudo-noise information by introducing contrastive loss, which is based on the confidentiality of labels and the randomness of positive–negative pairs. Putting it all together, we propose Ophiuchus, a private CNN training framework for image recognition. Empirical results on several benchmark datasets demonstrate that Ophiuchus achieves accuracy comparable to plain training and the backpropagation only incurs an additional overhead of 2.3%–5.6%. Our scheme can improve the performance between 1.6×–4.1× compared to the current private training schemes. Notably, the constructed pseudo-noise outperforms random noise in both aspects of privacy and utility.
+ER  - 
+
+TY  - JOUR
+T1  - FPCNN: A fast privacy-preserving outsourced convolutional neural network with low-bandwidth
+AU  - Li, Jinguo
+AU  - Yan, Yan
+AU  - Zhang, Kai
+AU  - Li, Chunlin
+AU  - Yuan, Peichun
+JO  - Knowledge-Based Systems
+VL  - 283
+SP  - 111181
+PY  - 2024
+DA  - 2024/01/11/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2023.111181
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705123009310
+KW  - Deep learning
+KW  - Data privacy
+KW  - Model privacy
+KW  - Convolutional neural network
+AB  - Convolutional neural networks (CNNs) have been widely employed in image and video recognition tasks due to their superior performance. With the increasing popularity of machine learning as a service, CNN model owners often outsource their models to the cloud to provide inference services. However, the user data and outsourced models processed by cloud-based CNN inference applications suffer from privacy leakage issues. Therefore, several studies have proposed different privacy-preserving CNN architectures. Most of these approaches are based on heavyweight cryptographic methods, which require significant computational resources. In this study, we propose a novel scheme, a Fast Privacy-Preserving Outsourced Convolutional Neural Network with Low Bandwidth (FPCNN), to provide secure inference services on the cloud using outsourced data and models. Specifically, for linear CNN layers, FPCNN significantly reduces the bandwidth requirements between servers by applying scaled noise models and scaled secret sharing. For nonlinear CNN layers, we first optimize the multiplication operation under secret sharing to save bandwidth. Subsequently, based on the nonlinear input characteristics of CNNs, we introduce a secure parallel rectified linear unit (ReLU) computation protocol that significantly reduces the number of communication rounds. Finally, the experimental results demonstrate that FPCNN achieves a speedup of 2.66× and a 32.8× reduction in bandwidth compared with state-of-the-art methods.
+ER  - 

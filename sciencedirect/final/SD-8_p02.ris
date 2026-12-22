@@ -1,0 +1,382 @@
+TY  - JOUR
+T1  - A secure reversible image hiding approach combining block based intelligence with dual stego matrix encoding
+AU  - Sarkar, Minakshi
+AU  - Datta, Kankana
+AU  - Chakraborty, Bidesh
+AU  - Banerjee, Indrajit
+JO  - Computer Standards & Interfaces
+VL  - 97
+SP  - 104131
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 0920-5489
+DO  - https://doi.org/10.1016/j.csi.2026.104131
+UR  - https://www.sciencedirect.com/science/article/pii/S092054892600005X
+KW  - Matrix-based data hiding
+KW  - Encryption
+KW  - Dual-image
+KW  - Steganographic attack
+KW  - Reversibility
+AB  - With the rapid growth of communication technologies, securing private data during transmission over public networks has become a significant challenge. Traditional data hiding methods, such as modifying the least significant bits (LSBs) of image pixels, often lead to visible distortion, especially when embedding large amounts of data. To address this issue, we propose a novel image steganography method that combines AES encryption, a Fine Tuning Transformer (FTT) classifier, and LSB embedding integrated with a Binary Lower Triangular Matrix (BLTM) for secure data hiding. In the proposed approach, the secret image is first encrypted using AES to ensure data confidentiality. The FTT classifier then predicts three block labels that determine the amount of data to be embedded in each block. Using the BLTM concept along with LSB substitution, the encrypted data is embedded into both cover images. Finally, to further enhance security, the two stego images are encrypted using a master key. Experimental results show that the proposed scheme provides high imperceptibility. Even at the maximum embedding rate of 0.93 bpp, the PSNR values remain above 56 dB, while the Mean Square Error (MSE) is low and the Structural Similarity Index (SSIM) stays above 0.97. The proposed dual-image steganographic framework advances secure multimedia communication by supporting image authentication, tamper detection, and forgery prevention benefiting domains such as healthcare, defense, and digital rights protection. It also offers adaptive payload allocation and strong robustness against noise, salt-and-pepper, opaque masking, and grid occlusion attacks, making the system both reliable and attack resilient.
+ER  - 
+
+TY  - JOUR
+T1  - VPN and Non-VPN Network Traffic Classification Using Time-Related Features
+AU  - Al-Fayoumi, Mustafa
+AU  - Al-Fawa’reh, Mohammad
+AU  - Nashwan, Shadi
+JO  - Computers, Materials and Continua
+VL  - 72
+IS  - 2
+SP  - 3091
+EP  - 3111
+PY  - 2022
+DA  - 2022/03/26/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2022.025103
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221822014989
+KW  - Network traffic-flow
+KW  - traffic classification
+KW  - time-based features
+KW  - machine learning
+KW  - VPN traffic analysis
+AB  - The continual growth of the use of technological appliances during the COVID-19 pandemic has resulted in a massive volume of data flow on the Internet, as many employees have transitioned to working from home. Furthermore, with the increase in the adoption of encrypted data transmission by many people who tend to use a Virtual Private Network (VPN) or Tor Browser (dark web) to keep their data privacy and hidden, network traffic encryption is rapidly becoming a universal approach. This affects and complicates the quality of service (QoS), traffic monitoring, and network security provided by Internet Service Providers (ISPs), particularly for analysis and anomaly detection approaches based on the network traffic’s nature. The method of categorizing encrypted traffic is one of the most challenging issues introduced by a VPN as a way to bypass censorship as well as gain access to geo-locked services. Therefore, an efficient approach is especially needed that enables the identification of encrypted network traffic data to extract and select valuable features which improve the quality of service and network management as well as to oversee the overall performance. In this paper, the classification of network traffic data in terms of VPN and non-VPN traffic is studied based on the efficiency of time-based features extracted from network packets. Therefore, this paper suggests two machine learning models that categorize network traffic into encrypted and non-encrypted traffic. The proposed models utilize statistical features (SF), Pearson Correlation (PC), and a Genetic Algorithm (GA), preprocessing the traffic samples into net flow traffic to accomplish the experiment’s objectives. The GA-based method utilizes a stochastic method based on natural genetics and biological evolution to extract essential features. The PC-based method performs well in removing different features of network traffic. With a microsecond per-packet prediction time, the best model achieved an accuracy of more than 95.02 percent in the most demanding traffic classification task, a drop in accuracy of only 2.37 percent in comparison to the entire statistical-based machine learning approach. This is extremely promising for the development of real-time traffic analyzers.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient machine learning over encrypted data with non-interactive communication
+AU  - Park, Heejin
+AU  - Kim, Pyung
+AU  - Kim, Heeyoul
+AU  - Park, Ki-Woong
+AU  - Lee, Younho
+JO  - Computer Standards & Interfaces
+VL  - 58
+SP  - 87
+EP  - 108
+PY  - 2018
+DA  - 2018/05/01/
+SN  - 0920-5489
+DO  - https://doi.org/10.1016/j.csi.2017.12.004
+UR  - https://www.sciencedirect.com/science/article/pii/S0920548917302714
+KW  - Privacy-preserving classification
+KW  - Fully homomorphic encryption
+KW  - Applied cryptography
+KW  - Security
+AB  - In this paper, we describe a protocol framework that can perform classification tasks in a privacy-preserving manner. To demonstrate the feasibility of the proposed framework, we implement two protocols supporting Naive Bayes classification. We overcome the heavy computational load of conventional fully homomorphic encryption-based privacy-preserving protocols by using various optimization techniques. The proposed method differs from previous techniques insofar as it requires no intermediate interactions between the server and the client while executing the protocol, except for the mandatory interaction to obtain the decryption result of the encrypted classification output. As a result of this minimal interaction, the proposed method is relatively stable. Furthermore, the decryption key is used only once during the execution of the protocol, overcoming a potential security issue caused by the frequent exposure of the decryption key in memory. The proposed implementation uses a cryptographic primitive that is secure against attacks with quantum computers. Therefore, the framework described in this paper is expected to be robust against future quantum computer attacks.
+ER  - 
+
+TY  - JOUR
+T1  - SEMMI: Multi-party security decision-making scheme for linear functions in the internet of medical things
+AU  - Li, Cheng
+AU  - Yang, Li
+AU  - Yu, Shui
+AU  - Qin, Wenjing
+AU  - Ma, Jianfeng
+JO  - Information Sciences
+VL  - 612
+SP  - 151
+EP  - 167
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2022.08.102
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025522010131
+KW  - Internet of medical things
+KW  - Data security
+KW  - Intelligent decision system
+KW  - Homomorphic encryption
+AB  - In the Internet of Medical Things(IoMT), developing models using machine learning algorithms can detect and assist users effectively in identifying health issues. Due to the risk of private user information being leaked during the machine learning application process, the widespread application and development of IoMT applications are hampered. Encrypting data is a good way to protect user privacy. However, given the participants’ limited resources, processing and analyzing ciphertext data presents a significant challenge. As a result, this paper proposes a secure and efficient assisted decision-making scheme (SEMMI) that is appropriate for the IoMT applications. SEMMI performs a thorough analysis of each participant’s resource constraints, divides the data circulation process into four stages, and constructs a data circulation and ciphertext calculation protocol. Data transmission security is ensured through the use of stream encryption and homomorphic encryption. Each participant sends the ciphertext to the cloud, and the cloud calculates the ciphertext data, effectively relieving each participant’s computational load. The security of the final result is guaranteed by matching the result with pre-decryption. The scheme’s security and efficiency are demonstrated experimentally. The results indicate that the accuracy loss of each data set under the ciphertext is no more than 3% at most and that the cloud performs most of the calculations for each participant. Finally, SEMMI is applied to the FedAvg algorithm, demonstrating the scheme’s universality.
+ER  - 
+
+TY  - JOUR
+T1  - A privacy-preserving resource trading scheme for Cloud Manufacturing with edge-PLCs in IIoT
+AU  - Liu, Peng
+AU  - Liu, Kun
+AU  - Fu, Tingting
+AU  - Zhang, Yifan
+AU  - Hu, Jia
+JO  - Journal of Systems Architecture
+VL  - 117
+SP  - 102104
+PY  - 2021
+DA  - 2021/08/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2021.102104
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762121000825
+KW  - Cloud Manufacturing
+KW  - Industrial Internet of things
+KW  - Privacy-preserving
+KW  - Edge-PLCs
+KW  - Artificial intelligence
+KW  - Random forest
+AB  - With the development of industrial Internet of things (IIoT), Cloud Manufacturing has been increasingly popular to the manufacturing industry. It can provide resource-sharing and on-demand manufacturing services as well as automatic collaborative manufacturing with the help of edge Programmable Logic Controllers (edge-PLCs). In such a system, there is a high risk of exposing user privacy and trading secret, due to exposure of sensitive transaction data to public servers. We propose a new privacy-preserving resource-trading scheme (PRTS), which leverages the concept of homomorphic cryptography and asymmetric searchable encryption, to simultaneously protect the privacy of the equipment factory and parts factories, while supporting best matching results in terms of parts parameters and price. Furthermore, a random forest-based method is applied to identify abnormal participants. The experimental results and security analysis show that the proposed scheme is accurate, effective, and secure, even under Off-line Keyword Guessing Attacks. Finally, encrypted data can resist analysis from mainstream machine learning techniques.
+ER  - 
+
+TY  - JOUR
+T1  - A blockchain-based audit approach for encrypted data in federated learning
+AU  - Sun, Zhe
+AU  - Wan, Junping
+AU  - Yin, Lihua
+AU  - Cao, Zhiqiang
+AU  - Luo, Tianjie
+AU  - Wang, Bin
+JO  - Digital Communications and Networks
+VL  - 8
+IS  - 5
+SP  - 614
+EP  - 624
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 2352-8648
+DO  - https://doi.org/10.1016/j.dcan.2022.05.006
+UR  - https://www.sciencedirect.com/science/article/pii/S2352864822000979
+KW  - Audit
+KW  - Data quality
+KW  - Blockchain
+KW  - Secure aggregation
+KW  - Federated learning
+AB  - The development of data-driven artificial intelligence technology has given birth to a variety of big data applications. Data has become an essential factor to improve these applications. Federated learning, a privacy-preserving machine learning method, is proposed to leverage data from different data owners. It is typically used in conjunction with cryptographic methods, in which data owners train the global model by sharing encrypted model updates. However, data encryption makes it difficult to identify the quality of these model updates. Malicious data owners may launch attacks such as data poisoning and free-riding. To defend against such attacks, it is necessary to find an approach to audit encrypted model updates. In this paper, we propose a blockchain-based audit approach for encrypted gradients. It uses a behavior chain to record the encrypted gradients from data owners, and an audit chain to evaluate the gradients’ quality. Specifically, we propose a privacy-preserving homomorphic noise mechanism in which the noise of each gradient sums to zero after aggregation, ensuring the availability of aggregated gradient. In addition, we design a joint audit algorithm that can locate malicious data owners without decrypting individual gradients. Through security analysis and experimental evaluation, we demonstrate that our approach can defend against malicious gradient attacks in federated learning.
+ER  - 
+
+TY  - JOUR
+T1  - Collaborative IoT learning with secure peer-to-peer federated approach
+AU  - Hijazi, Neveen Mohammad
+AU  - Aloqaily, Moayad
+AU  - Guizani, Mohsen
+JO  - Computer Communications
+VL  - 228
+SP  - 107948
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2024.107948
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366424002950
+KW  - Federated learning
+KW  - IoT
+KW  - Security
+KW  - Homomorphic encryption
+KW  - Peer to peer
+KW  - Cosine similarity
+AB  - Federated Learning (FL) has emerged as a powerful model for training collaborative machine learning (ML) models while maintaining the privacy of participants’ data. However, traditional FL methods can exhibit limitations such as increased communication overhead, vulnerability to poisoning attacks, and reliance on a central server, which can impede their practicality in certain IoT applications. In such cases, the necessity of a central server to oversee the learning process may be infeasible, particularly in situations with limited connectivity and energy management. To address these challenges, peer-to-peer FL (P2PFL) offers an alternative approach, providing greater adaptability by enabling participants to collaboratively train their own models alongside their peers. This paper introduces an original framework that combines P2PFL and Homomorphic Encryption (HE), enabling secure computations on encrypted data. Furthermore, a defense approach against poisoning attacks based on cosine similarity is introduced These techniques enable users to collectively learn while preserving data privacy and accounting for ideal energy optimization. The proposed approach has demonstrated superior performance metrics in terms of accuracy, F-scores, and loss when compared to other similar approaches. Furthermore, it offers robust privacy and security measures, leading to an enhanced security level, with improvements ranging from 5.5% to 14.6%. Moreover, we demonstrate that the proposed approach effectively reduces the communication overhead. The proposed approach resulted in impressive reductions in communication overhead ranging from 63.8% to 79.6%. The implementation of these security models was cumbersome, but we have made the code publicly available for your reference 11https://github.com/Artifitialleap-MBZUAI/Collaborative-Learning-with-Secure-Peer-to-Peer-Federated-Approach..
+ER  - 
+
+TY  - JOUR
+T1  - An image encryption scheme based on chaotic system and compressed sensing for multiple application scenarios
+AU  - Wang, Chao
+AU  - Song, Ling
+JO  - Information Sciences
+VL  - 642
+SP  - 119166
+PY  - 2023
+DA  - 2023/09/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2023.119166
+UR  - https://www.sciencedirect.com/science/article/pii/S002002552300751X
+KW  - Image encryption
+KW  - DCT
+KW  - Data segmentation
+KW  - Chaotic system
+KW  - Compressed sensing
+AB  - In this paper, we propose a novel image encryption scheme based on a chaotic system and compressed sensing for multiple application scenarios. It is a dedicated scheme for JPEG format that makes full use of the characteristics of DCT data. The proposed scheme generates a key from a plain image with random noise, which is then used to generate the parameters needed in the scheme through using a new chaotic system structure. This structure employs data segmentation for the DCT data of a plain image and processes sparse data and non-sparse data separately: it permutes non-sparse data, and applies permutation and compressed sensing to sparse data. By merging the processed data and performing efficient confusion, we obtain the final encrypted data. The reverse operation is image decryption, and partial decryption can be performed quickly since sparse data is not required. Such partial decryption can be used for multiple applications, such as copyright protection platforms and machine learning based on private data. Simulation experiments and a performance analysis show that the key generation method and efficient confusion of our scheme can improve the security of image encryption. Furthermore, the data segmentation and reconstruction algorithm based on a cyclic matrix can greatly improve decryption efficiency.
+ER  - 
+
+TY  - JOUR
+T1  - Quantum-Resistant Secure Aggregation for Healthcare Federated Learning
+AU  - Liu, Chia-Hui
+AU  - Wu, Zhen-Yu
+JO  - Computers, Materials and Continua
+VL  - 87
+IS  - 2
+PY  - 2026
+DA  - 2026/03/12/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2026.075495
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221826002390
+KW  - Federated learning (FL)
+KW  - homomorphic encryption
+KW  - NTRU cryptography
+KW  - healthcare data privacy
+KW  - quantum-resistant security
+AB  - Federated Learning (FL) enables collaborative medical model training without sharing sensitive patient data. However, existing FL systems face increasing security risks from post quantum adversaries and often incur non-negligible computational and communication overhead when encryption is applied. At the same time, training high performance AI models requires large volumes of high quality data, while medical data such as patient information, clinical records, and diagnostic reports are highly sensitive and subject to strict privacy regulations, including HIPAA and GDPR. Traditional centralized machine learning approaches therefore pose significant challenges for cross institutional collaboration in healthcare. To address these limitations, Federated Learning was introduced to allow multiple institutions to jointly train a global model while keeping local data private. Nevertheless, conventional cryptographic mechanisms, such as RSA, are increasingly inadequate for privacy sensitive FL deployments, particularly in the presence of emerging quantum computing threats. Homomorphic encryption, which enables computations to be performed directly on encrypted data, provides an effective solution for preserving data privacy in federated learning systems. This capability allows healthcare institutions to securely perform collaborative model training while remaining compliant with regulatory requirements. Among homomorphic encryption techniques, NTRU, a lattice based cryptographic scheme defined over polynomial rings, offers strong resistance against quantum attacks by relying on the hardness of the Shortest Vector Problem (SVP). Moreover, NTRU supports limited homomorphic operations that are sufficient for secure aggregation in federated learning. In this work, we propose an NTRU enhanced federated learning framework specifically designed for medical and healthcare applications. Experimental results demonstrate that the proposed approach achieves classification performance comparable to standard federated learning, with final accuracy consistently exceeding 0.93. The framework introduces predictable encryption latency on the order of hundreds of milliseconds per training round and a fixed ciphertext communication overhead per client under practical deployment settings. In addition, the proposed system effectively mitigates multiple security threats, including quantum computing attacks, by ensuring robust encryption throughout the training process. By integrating the security and homomorphic properties of NTRU, this study establishes a privacy preserving and quantum resistant federated learning framework that supports the secure, legal, and efficient deployment of AI technologies in healthcare, thereby laying a solid foundation for future intelligent healthcare systems.
+ER  - 
+
+TY  - JOUR
+T1  - Machine Learning–Based Analysis of Encrypted Medical Data in the Cloud: Qualitative Study of Expert Stakeholders’ Perspectives
+AU  - Alaqra, Ala Sarah
+AU  - Kane, Bridget
+AU  - Fischer-Hübner, Simone
+JO  - JMIR Human Factors
+VL  - 8
+IS  - 3
+PY  - 2021
+DA  - 2021/01/01/
+SN  - 2292-9495
+DO  - https://doi.org/10.2196/21810
+UR  - https://www.sciencedirect.com/science/article/pii/S229294952100050X
+KW  - medical data analysis
+KW  - encryption
+KW  - privacy-enhancing technologies
+KW  - machine learning
+KW  - stakeholders
+KW  - tradeoffs
+KW  - perspectives
+KW  - eHealth
+KW  - interviews
+AB  - Background
+Third-party cloud-based data analysis applications are proliferating in electronic health (eHealth) because of the expertise offered and their monetary advantage. However, privacy and security are critical concerns when handling sensitive medical data in the cloud. Technical advances based on “crypto magic” in privacy-preserving machine learning (ML) enable data analysis in encrypted form for maintaining confidentiality. Such privacy-enhancing technologies (PETs) could be counterintuitive to relevant stakeholders in eHealth, which could in turn hinder adoption; thus, more attention is needed on human factors for establishing trust and transparency.
+Objective
+The aim of this study was to analyze eHealth expert stakeholders’ perspectives and the perceived tradeoffs in regard to data analysis on encrypted medical data in the cloud, and to derive user requirements for development of a privacy-preserving data analysis tool.
+Methods
+We used semistructured interviews and report on 14 interviews with individuals having medical, technical, or research expertise in eHealth. We used thematic analysis for analyzing interview data. In addition, we conducted a workshop for eliciting requirements.
+Results
+Our results show differences in the understanding of and in trusting the technology; caution is advised by technical experts, whereas patient safety assurances are required by medical experts. Themes were identified with general perspectives on data privacy and practices (eg, acceptance of using external services), as well as themes highlighting specific perspectives (eg, data protection drawbacks and concerns of the data analysis on encrypted data). The latter themes result in requiring assurances and conformance testing for trusting tools such as the proposed ML-based tool. Communicating privacy, and utility benefits and tradeoffs with stakeholders is essential for trust. Furthermore, stakeholders and their organizations share accountability of patient data. Finally, stakeholders stressed the importance of informing patients about the privacy of their data.
+Conclusions
+Understanding the benefits and risks of using eHealth PETs is crucial, and collaboration among diverse stakeholders is essential. Assurances of the tool’s privacy, accuracy, and patient safety should be in place for establishing trust of ML-based PETs, especially if used in the cloud.
+ER  - 
+
+TY  - JOUR
+T1  - Private blockchain-based encryption framework using computational intelligence approach
+AU  - Ghazal, Taher M.
+AU  - Hasan, Mohammad Kamrul
+AU  - Abdullah, Siti Norul Huda Sheikh
+AU  - Bakar, Khairul Azmi Abu
+AU  - Al Hamadi, Hussam
+JO  - Egyptian Informatics Journal
+VL  - 23
+IS  - 4
+SP  - 69
+EP  - 75
+PY  - 2022
+DA  - 2022/12/01/
+SN  - 1110-8665
+DO  - https://doi.org/10.1016/j.eij.2022.06.007
+UR  - https://www.sciencedirect.com/science/article/pii/S1110866522000494
+KW  - Private blockchain
+KW  - Computational Intelligence
+KW  - Machine Learning
+AB  - Electronic Health monitoring system has performed an essential role in managing healthcare monitoring. E-health can provide effective and valuable facilities for the patients to monitor. Though, there are protection disputes in the current E-Health system. The current e-health system, on the other hand, has security issues. Malevolent doctors may work together with cloud Storage Service Providers (CSPs) to interfere with patients' electronic health records (EHRs) or promptly leak EHR matter to other enemies for income. (EHRs). The malevolent doctors may conspire with the Patient Healthcare Monitoring Service Provider (PHMSP) to manipulate with the patients'. For profit, EHRs or directly divulge the EHR content of EHRs to other opponents. Block-chain has recently appeared as one of the most powerful methods in the protection and secrecy fields. It is assumed to be the promised security approach that will eventually replace the security challenges in existing e-health monitoring systems. Encryption in blockchain refers to technical methods that make accessing encrypted data difficult for unauthorized resources. This research proposed a blockchain-based encryption framework to provide security-based solutions using a computational intelligence methodology. The proposed approach provides better results in terms of 0.93 in the training phase and 0.91 in the validation accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - Toward practical privacy-preserving linear regression
+AU  - Xu, Wenju
+AU  - Wang, Baocang
+AU  - Liu, Jiasen
+AU  - Chen, Yange
+AU  - Duan, Pu
+AU  - Hong, Zhiyong
+JO  - Information Sciences
+VL  - 596
+SP  - 119
+EP  - 136
+PY  - 2022
+DA  - 2022/06/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2022.03.023
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025522002225
+KW  - Linear regression
+KW  - Rational numbers
+KW  - Linearly homomorphic encryption
+KW  - Multi-key
+KW  - Fully homomorphic encryption
+AB  - Linear regression is an ordinary machine learning algorithm that models the relation between the input values and the output ones with underlying linear functions. Giacomelli et al. (ACNS 2018) proposed the first system training the linear regression model over the rational numbers using only linearly homomorphic encryption. However, we find their system model is not applicable. A third authority generates the public key and secret key, which are used to encrypt and decrypt all the data sets. Then the privacy of data sets is in the risk of leakage even if the third authority is assumed to have no access to encrypted data sets. In this paper, we improve the system model in order to design a more practical linear regression algorithm over the rational numbers from the view of security. Concretely, every data owner generates his own public key and secret key, independent on a third authority. An improved multi-key fully homomorphic encryption over complex numbers is utilized to construct our linear regression algorithm with a preprocessing phase, which can directly encrypt rational numbers, support computations over ciphertexts under multi keys and obviate the rational reconstruction technique as Giacomelli et al.. Furthermore, performance analyses demonstrate that our algorithm is more feasible and practical.
+ER  - 
+
+TY  - JOUR
+T1  - Verifiable inner product computation on outsourced database for authenticated multi-user data sharing
+AU  - Yang, Haining
+AU  - Su, Ye
+AU  - Qin, Jing
+AU  - Wang, Huaxiong
+AU  - Song, Yongcheng
+JO  - Information Sciences
+VL  - 539
+SP  - 295
+EP  - 311
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2020.05.118
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025520305430
+KW  - Outsourced computation
+KW  - Outsourced encrypted data
+KW  - Inner product
+KW  - Machine learning
+AB  - With the rapid development of cloud computing, the practical applications such as the machine learning based on the outsourced data have been investigated in the data sharing setting. In machine learning, the inner product is a necessary primitive to analyze the description statistics. However, the inner product computation in selective data sharing setting has not been fully considered. For this fact, we propose a verifiable inner product computation scheme based on Inner Product Functional Encryption (IPFE). IPFE is employed to preserve the outsourced data privacy and restrict the computation on the outsourced data to be inner product. To achieve the key privacy and result privacy, we transform the secret key into blinded form, which in turn results in a blinded result. With the aim of implementing access control over the data user and outsourced data, we design to let cloud server perform the authentication procedures before computing inner product. This can also eliminate most computational overhead resulting from the unauthorized data user and undesired data. As a result, only the authorized data user can obtain the inner product computed on the designated outsourced data. The proposed scheme is proved to be secure under the authentication model and the result unforgeability model. The performance evaluation shows that the proposed scheme is feasible. To achieve a better security level, the proposed scheme is extended to be secure against the corrupted cloud server.
+ER  - 
+
+TY  - JOUR
+T1  - Identifying IoT devices and events based on packet length from encrypted traffic
+AU  - Pinheiro, Antônio J.
+AU  - de M. Bezerra, Jeandro
+AU  - Burgardt, Caio A.P.
+AU  - Campelo, Divanilson R.
+JO  - Computer Communications
+VL  - 144
+SP  - 8
+EP  - 17
+PY  - 2019
+DA  - 2019/08/15/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2019.05.012
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366419300052
+KW  - Traffic classification
+KW  - Internet of Things
+KW  - Encrypted data
+KW  - Event identification
+AB  - Recently, machine learning algorithms have been used to identify Internet of Things (IoT) devices and events. However, existing proposals may inspect the packet payload, what creates risks to IoT users’ privacy, and may use several features, increasing the computational complexity for traffic classification. In addition, existing techniques may also use complex mechanisms for extracting traffic characteristics, including the creation of vectors containing data from the Transmission Control Protocol (TCP) sessions. This paper proposes a solution that uses packet length statistics from encrypted traffic to characterize the behavior of IoT devices and events in a smart home scenario. The solution uses only the statistical mean, the standard deviation and the number of bytes transmitted over a one-second window, which can be extracted from the encrypted traffic, making the use of TCP vectors unnecessary. The solution identifies IoT devices and events, such as voice commands to smart assistants, and also distinguishes between IoT and non-IoT devices. The solution to characterize IoT devices and events is evaluated with traffic from two real-world testbeds and five classifiers. The evaluation included the algorithms k-Nearest Neighbors (k-NN), Decision Tree, Random Forest, Support Vector Machine (SVM) and Majority Voting, some of the most popular algorithms for traffic classification. The results show that the Random Forest algorithm can achieve up to 96% of accuracy in the identification of devices, 99% of precision in distinguishing between IoT and non-IoT devices and 99% of accuracy in the identification of IoT device events. Hypothesis testing is used to validate the obtained results. Also, the results show that the Decision Tree presented the lowest latency among the five classifiers evaluated in the identification of the devices, followed by k-NN, Random Forest, SVM and Majority Voting.
+ER  - 
+
+TY  - JOUR
+T1  - Applying Intrusion Detection and Response systems for securing the Client Data Signals in the Egyptian Optical Network
+AU  - Rahouma, Kamel
+AU  - Ali, Ayman
+JO  - Procedia Computer Science
+VL  - 163
+SP  - 538
+EP  - 549
+PY  - 2019
+DA  - 2019/01/01/
+T2  - 16th Learning and Technology Conference 2019Artificial Intelligence and Machine Learning: Embedding the Intelligence
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2019.12.136
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050919321751
+KW  - Machine Learning Technology
+KW  - Optical Signal to Noise Ratio
+KW  - Intrusion Detection
+KW  - Intrusion Response
+KW  - Encryption key
+KW  - Wiretapping
+AB  - The physical layer of the Optical Transport Network (OTN) is the weakest layer in the network, as anyone can access the optical cables from any unauthorized location of the network and stat his attack by using any type of the vulnerabilities. The paper discusses the future role of the machine learning technology in the detection of the security threats and the automatic response to overcome the security challenges in the Egyptian optical network and it presents a new proposed model for the threats detection and the response to protect the client’s data on the physical layer of the optical network. The detections of the threats in the optical network will be done in our model by proposing learning algorithms from the continuous variations in the optical signal to noise ratio (OSNR) over the entire network and at the same time according to the past experiences of the proposed model it will decide if this variations are threats or normal attenuations on the optical cables. The response will be done by distributing the triggers for the encryption keys between the network elements according to the decisions of the intrusion detection system of the machine learning techniques. A new security layer will be established to the OTN frames in the infected sections only. The design of the proposed security model is done by using a structure of XOR, a Linear Feedback Shift Register (LFSR), Random Number Generator (RNG) associated with different techniques of learning algorithms, and expert system for the threats in the optical network. We propose the security model for different rates in the OTN and wavelength division multiplexing (WDM) system. The proposed model is implemented on the basis of protecting the infected sections in the physical layer only over the optical network by passing these signals into extra layer called security layer, and before forming the final frame of the OTN system, this done according to the decisions of our proposed security learning algorithms in the management layer of the optical network. The results show that using machine learning techniques in the proposed model of the OTN encryption scheme is providing a high security against any wiretapping attack and reduces the huge cost of implementing complete security algorithms over all the network sections without any benefits. Although the proposed model of the intrusion detection and response systems in the optical network will be implemented on the infected sections only the attacker who has the ability to access the fiber cables from any unauthorized location, will affect the OSNR value and as a consequences the system will detect this difference in the value of the OSNR and according to the past experience the system will response to this threat, the attacker will find encrypted data only and will take many years to find one right key to perform the decryption process
+ER  - 
+
+TY  - JOUR
+T1  - Fluorescent hydrogel platform for 3D information storage and encryption anti-counterfeiting
+AU  - Zhou, Shitong
+AU  - Lin, Fengyu
+AU  - Guan, Qingwen
+AU  - Ding, Lan
+AU  - Saiz, Eduardo
+AU  - Li, Ming
+JO  - Device
+VL  - 3
+IS  - 6
+SP  - 100722
+PY  - 2025
+DA  - 2025/06/20/
+SN  - 2666-9986
+DO  - https://doi.org/10.1016/j.device.2025.100722
+UR  - https://www.sciencedirect.com/science/article/pii/S2666998625000353
+KW  - embedded 3D printing
+KW  - hydrogel ink
+KW  - encrypted anti-counterfeiting
+KW  - fluorescent responsiveness
+KW  - information storage
+KW  - physical unclonable function
+KW  - PUF
+KW  - machine learning
+KW  - artificial intelligence
+AB  - Summary
+Information security and anti-counterfeiting are crucial across diverse sectors. We propose a method that integrates fluorescent-responsive materials with advances in additive manufacturing and artificial intelligence (AI) to enhance encryption technologies. Our approach employs 3D fluorescent hydrogel structures embedded within a protective polymer matrix using printing techniques, enhancing stability and damage resistance. This allows for constructing complex hierarchical patterns in both two and three dimensions—pixels and voxels—beyond traditional methods dependent on preformed templates. By incorporating materials that adjust visibility under different lighting, combined with additive fabrication, our method supports dual encryption through visible/UV light switching and uses a physical unclonable function (PUF) for secure 3D encrypted data. A machine learning AI model efficiently decrypts these PUF patterns, promoting advanced material-machine interaction. This work offers new avenues in encryption processing by merging nanotechnology with structural manipulations up to the macrolevel, setting the stage for developing practical 3D fluorescent anti-counterfeiting hydrogels.
+ER  - 

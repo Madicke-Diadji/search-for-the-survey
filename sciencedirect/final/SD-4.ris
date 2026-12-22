@@ -1,0 +1,175 @@
+TY  - JOUR
+T1  - PrivCore: Multiplication-activation co-reduction for efficient private inference
+AU  - Pang, Zhi
+AU  - Wang, Lina
+AU  - Yu, Fangchao
+AU  - Zhao, Kai
+AU  - Zeng, Bo
+AU  - Xu, Shuwang
+JO  - Neural Networks
+VL  - 187
+SP  - 107307
+PY  - 2025
+DA  - 2025/07/01/
+SN  - 0893-6080
+DO  - https://doi.org/10.1016/j.neunet.2025.107307
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608025001868
+KW  - Deep neural network
+KW  - Secure 2-party computation
+KW  - Private inference
+KW  - Winograd convolution
+KW  - Network pruning
+KW  - ReLU optimization
+AB  - The marriage of deep neural network (DNN) and secure 2-party computation (2PC) enables private inference (PI) on the encrypted client-side data and server-side models with both privacy and accuracy guarantees, coming at the cost of orders of magnitude communication and latency penalties. Prior works on designing PI-friendly network architectures are confined to mitigating the overheads associated with non-linear (e.g., ReLU) operations, assuming other linear computations are free. Recent works have shown that linear convolutions can no longer be ignored and are responsible for the majority of communication in PI protocols. In this work, we present PrivCore, a framework that jointly optimizes the alternating linear and non-linear DNN operators via a careful co-design of sparse Winograd convolution and fine-grained activation reduction, to improve high-efficiency ciphertext computation without impacting the inference precision. Specifically, being aware of the incompatibility between the spatial pruning and Winograd convolution, we propose a two-tiered Winograd-aware structured pruning method that removes spatial filters and Winograd vectors from coarse to fine-grained for multiplication reduction, both of which are specifically optimized for Winograd convolution in a structured pattern. PrivCore further develops a novel sensitivity-based differentiable activation approximation to automate the selection of ineffectual ReLUs and polynomial options. PrivCore also supports the dynamic determination of coefficient-adaptive polynomial replacement to mitigate the accuracy degradation. Extensive experiments on various models and datasets consistently validate the effectiveness of PrivCore, achieving 2.2× communication reduction with 1.8% higher accuracy compared with SENet (ICLR 2023) on CIFAR-100, and 2.0× total communication reduction with iso-accuracy compared with CoPriv (NeurIPS 2023) on ImageNet.
+ER  - 
+
+TY  - JOUR
+T1  - Malicious 3PC secure neural network inference system with efficient communication and low round complexity via dynamic ring and bit-injection
+AU  - Bie, Xin
+AU  - Liu, Zhenhua
+JO  - Neurocomputing
+VL  - 706
+SP  - 135038
+PY  - 2026
+DA  - 2026/12/28/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2026.135038
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231226024367
+KW  - Privacy preserving inference
+KW  - Secure multi-party computation
+KW  - Secret sharing
+KW  - Neural network inference
+AB  - Secure machine-learning inference via maliciously secure three-party computation (3PC) with a helper, under both known-corrupted and fully malicious adversarial models, is a foundational building block for privacy-preserving neural computing and machine learning inference. However, secure evaluation of nonlinear functions such as activation functions, which are essential components of neural networks, typically incurs prohibitive communication cost and round complexity. In this work, we present two core contributions: an efficient dynamic ring technique that reduces the ring size for secure inference in neural networks, and an efficient Bit-Injection (BitInj) protocol that combines bit-to-arithmetic (B2 A) conversion and multiplication operations into a single unified primitive within the secure ReLU protocol framework. Both constructions achieve lower communication cost and round complexity than prior approaches. Existing dynamic ring protocols require generating ⟨r⟩ and ⟨msb(r)⟩ during the offline phase, while naively combining B2 A with multiplication increases multiplicative depth; both issues introduce substantial offline overhead in communication and rounds. To mitigate these excessive offline costs, we employ [⋅]-sharing rather than ⟨⋅⟩-sharing in the offline phase. Although [⋅]-sharing may marginally raise online communication in certain scenarios, it allows generating [r] and [msb(r)] in a single round and supports arbitrary-depth multiplications within one round. This guarantees that our dynamic ring and BitInj protocols achieve high efficiency in both offline and online phases in terms of communication and round complexity. To adapt to [⋅]-sharing and further reduce communication overhead, we introduce a lightweight primitive called FSSMV to efficiently verify quadratic relations contributed by a single party. By pre-generating the necessary randomness offline, we shift all FSSMV computations to the offline phase, enabling highly efficient online execution. Our dynamic ring and BitInj protocols outperform state-of-the-art schemes including Mosformer and Swift in both communication cost and round complexity. Experiments over various neural networks and datasets for inference tasks show up to a 92.36% reduction in communication and up to a 5.31× runtime speedup compared to state-of-the-art schemes Auxiliator, Socium, and Swift.
+ER  - 
+
+TY  - JOUR
+T1  - Multi-key fully homomorphic encryption from NTRU and (R)LWE with faster bootstrapping
+AU  - Xu, Kexin
+AU  - Tan, Benjamin Hong Meng
+AU  - Wang, Li-Ping
+AU  - Aung, Khin Mi Mi
+AU  - Wang, Huaxiong
+JO  - Theoretical Computer Science
+VL  - 968
+SP  - 114026
+PY  - 2023
+DA  - 2023/08/11/
+SN  - 0304-3975
+DO  - https://doi.org/10.1016/j.tcs.2023.114026
+UR  - https://www.sciencedirect.com/science/article/pii/S0304397523003390
+KW  - Multi-key fully homomorphic encryption
+KW  - NTRU problem
+KW  - Bootstrapping
+KW  - Sublattice attack
+KW  - Multi-party computation
+AB  - Multi-Key Fully Homomorphic Encryption (MKFHE) supports homomorphic evaluation on ciphertexts encrypted under different keys, guaranteeing data privacy in the case of multiple mutually untrusted parties. In ASIACRYPT 2019, Chen et al. designed an LWE-based MKFHE scheme, which evaluates a boolean gate on ciphertexts followed by a bootstrapping procedure in the dynamic multi-key setting. In this paper, we propose a new MKFHE scheme from NTRU and (R)LWE, achieving better bootstrapping performance. To that end, we adapt Chen et al.'s bootstrapping algorithm to the NTRU setting and construct an efficient conversion from multi-key NTRU to multi-key RLWE ciphertexts. With appropriate parameter choice, our scheme avoids the sublattice attacks that broke previous NTRU-based MKFHE schemes. Finally, we implement a proof-of-concept of our construction and conduct experiments to test its performance. Our experiments indicate that gate bootstrapping in our scheme for 2 parties takes 0.18 seconds, which is faster than with Chen et al. by around 5.3 times, but unfortunately does not scale beyond that. It is however practical for uses such as oblivious neural network inference.
+ER  - 
+
+TY  - JOUR
+T1  - Enhancing interpretability and automation in data-driven energy modelling: An analytical approach to change-point regression models
+AU  - Manfren, Massimiliano
+AU  - Liao, Rundong
+AU  - Nastasi, Benedetto
+JO  - Applied Energy
+VL  - 404
+SP  - 127150
+PY  - 2026
+DA  - 2026/02/01/
+SN  - 0306-2619
+DO  - https://doi.org/10.1016/j.apenergy.2025.127150
+UR  - https://www.sciencedirect.com/science/article/pii/S030626192501880X
+KW  - Measurement and verification
+KW  - Data-driven energy modelling
+KW  - Interpretable machine-learning
+KW  - Regression-based approaches
+KW  - Energy analytics
+AB  - Reliable, automated Measurement & Verification (M&V) and portfolio-scale energy analytics need models that are both accurate and interpretable. Current practice often relies on change-point regressions whose balance points are found via grid search or optimisation. As an alternative, an analytical formulation for simplified and automated identification of three-parameter heating (3pH), three-parameter cooling (3PC), and five-parameter (5P) models as defined in ASHRAE Guideline 14:2023 is proposed in this paper, with the goal of preserving interpretability also in more sophisticated workflows at the state of the art, which can use this novel formulation at different temporal scales (monthly, daily, and hourly). Standardised test datasets (39 in total) for 3pH, 3PC, and 5P models' testing and the Inverse Modelling Toolkit (IMT) have been used, showing comparable results in the large majority of cases and minor discrepancies in the others. The total batch runtime has been markedly reduced compared to the original implementation. Moreover, datasets from prior studies have been employed to evaluate applicability in real-world scenarios, demonstrating analogous results in this instance as well. While the current formulation is tested with monthly and daily interval data, its incorporation in hourly and sub-hourly resolution modelling workflows can promote further research developments in the area of interpretable data-driven analytics towards the “digital twins” paradigm, where interpretability of machine learning techniques and physical interpretation of underlying parameters is relevant to deliver effective and trusted solutions. Open-source code and datasets are made available to encourage further research on robust, transparent, and scalable data-driven energy modelling methodologies based on M&V principles. In this regard, additional efforts may be pursued to expand the concepts presented for the analytical formulation's development to encompass various automated processes with different objective functions (e.g., lasso, elastic net regression, etc.), model formulations, and constraints (e.g., physics-based interpretation of slopes and change points).
+ER  - 
+
+TY  - JOUR
+T1  - EVA-S3PC: Efficient, verifiable, accurate secure matrix multiplication protocol assembly and its application in regression
+AU  - Peng, Shizhao
+AU  - Tao, Tianle
+AU  - Zhao, Derun
+AU  - Liu, Tianrui
+AU  - Li, Shoumo
+AU  - Sheng, Hao
+AU  - Zhu, Haogang
+JO  - Information Fusion
+VL  - 127
+SP  - 103803
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 1566-2535
+DO  - https://doi.org/10.1016/j.inffus.2025.103803
+UR  - https://www.sciencedirect.com/science/article/pii/S1566253525008656
+KW  - Privacy preserving
+KW  - Verifiable
+KW  - Data security
+KW  - Matrix multiplication
+KW  - Data disguising
+KW  - Linear regression
+AB  - Efficient multi-party secure matrix multiplication (SMM) is crucial for privacy-preserving machine learning (PPML), but existing mixed-protocol frameworks often face challenges in balancing security, efficiency, and accuracy. This paper presents an efficient, verifiable and accurate secure three-party computing (EVA-S3PC) framework that addresses these challenges by proposing elementary two-party and three-party matrix operations based on data obfuscation techniques. Our approach includes basic protocols for secure matrix multiplication, inversion, and hybrid multiplication, ensuring computational security and result verifiability. EVA-S3PC leverages Monte Carlo methods for robust anomaly detection, achieving a negligible error rate with a verification overhead that drops below 10 % for large-scale tasks. Experimental results demonstrate that EVA-S3PC achieves up to 14 significant decimal digits of precision in Float64 calculations, while reducing communication overhead by up to 54.8% compared to state-of-the-art methods. Furthermore, regression models trained using EVA-S3PC on vertically partitioned data achieve accuracy nearly identical to plaintext training. The framework’s practical application in secure three-party linear regression illustrates its potential in distributed PPML scenarios, offering a scalable, efficient, and precise solution for secure collaborative modeling across various domains such as healthcare and finance.
+ER  - 
+
+TY  - JOUR
+T1  - LEGO: A hybrid toolkit for efficient 2PC-based privacy-preserving machine learning
+AU  - Zhou, Zhipeng
+AU  - Fu, Qiang
+AU  - Wei, Qianjun
+AU  - Li, Qiang
+JO  - Computers & Security
+VL  - 120
+SP  - 102782
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102782
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822001778
+KW  - Secure multi-party computation
+KW  - Privacy-preserving machine learning
+KW  - Oblivious transfer
+KW  - Secret sharing
+KW  - Garbled circuits
+AB  - Recently, privacy-preserving machine learning (PPML) has received a lot of research attention, due to the increasing demand for multiple data owners in training machine learning models. Thus, many works have been proposed for privacy-preserving machine learning, in which many breakthroughs have been made. However, However, there is still much room for improvement in terms of efficiency and accuracy. In this paper, we design a toolkit called LEGO that efficiently combines garbled circuits, secret sharing, oblivious transfer, and homomorphic encryption to reduce time and improve accuracy. Our work focuses on the two-server model where the two servers train the models on the different owners’ private data. For fully connected layers and convolutional layers, we utilize the associated multiplication triplets to reduce the communication. For the offline phase, we design a novel protocol based on oblivious transfer and improved the previous protocol based on homomorphic encryption. We use the MPC-friendly activation function to improve the performance. Besides, we accelerate the local computation by adding GPU support. Our work is implemented in C++, and it can securely train machine learning models, including linear regression, logistic regression, neural networks, and convolutional neural networks. The experimental results show that our work is significantly faster than the state-of-the-art works.
+ER  - 
+
+TY  - JOUR
+T1  - Scalable multiparty threshold private set intersection based on additive secret sharing
+AU  - Zhang, En
+AU  - Jia, Zhengkun
+AU  - Huang, Yuchen
+JO  - Journal of Information Security and Applications
+VL  - 102
+SP  - 104598
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2026.104598
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212626002280
+KW  - Multi-party computation
+KW  - Threshold private set intersection
+KW  - Oblivious key-value stores
+KW  - Additive secret sharing
+AB  - MTPSI is a special case of secure multiparty computation, where each party has a set and computes the intersection of these sets if the intersection cardinality is greater than a threshold. If the intersection cardinality is less than the threshold, the parties do not get any information about it. Although the TPSI protocol has many real-world applications, such as online carpooling, contact discovery, machine learning, etc., most of the current research concentrates on two-party setting and pay less attention to multi-party setting. In addition, the existing TPSI protocols have the problems of high computational overhead, leaking intersection cardinality, inefficiency in running on large sets (e.g., 220) and inability to scale to more parties (e.g., 15 parties). In order to solve these problems, this paper proposes a new Multiparty Private Membership Test (MPMT) protocol based on multi-point oblivious PRF, oblivious key-value stores, Cuckoo hash, and additive secret sharing. Then, we implement MTPSI protocol using Vector Oblivious Match Test (VOMT) and the MPMT protocol, which outperforms previous work in runtime and proves its security under a semi-honest model. We implemented our protocol in C++ and evaluated it under different settings of set size and the number of parties. Our experimental results demonstrate that the running time of our protocol is 0.766 seconds when the set size is 211 and 2 parties (the threshold t=0.5×211), whereas the previous state-of-the-art TPSI protocol takes 700 seconds. Additionally, our protocol has a running time of 268.788 seconds under the setting of 220 set size and 15 parties (the threshold t=0.5×220). Our MTPSI protocol is a practical solution that can perform efficiently in scenarios with large datasets and multiple parties.
+ER  - 
+
+TY  - JOUR
+T1  - 3-party game: A practical clean-label backdoor attack via adversarial game for image classification
+AU  - Wang, Jinbo
+AU  - Wang, Ruijin
+AU  - Zhang, Fengli
+JO  - Neurocomputing
+VL  - 706
+SP  - 134936
+PY  - 2026
+DA  - 2026/12/28/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2026.134936
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231226023349
+KW  - Image classification
+KW  - Neural network
+KW  - Clean-label backdoor
+KW  - Adaptive trigger
+AB  - Backdoor attacks manipulate a subset of training data and labels to embed backdoors into a model, causing it to misbehave when a test input contains a predefined trigger pattern. To improve stealthiness, the attacker preserves the correct labels of poisoned data—known as clean-label attacks—and injects backdoors by using many poisoned samples from the target label. However, in practice, training data is often collected from multiple third-party sources, making effective clean-label attacks challenging for a single malicious data holder. In this paper, we recognize the importance of adaptive triggers and propose 3-Party Game. By patching adaptive triggers to a small amount of target-label data (0.05% of the total), the model can deeply “remember” the mapping between triggers and the target label. Specifically, 3-Party Game consists of a trigger generator, a discriminator, and a surrogate model. It alternately trains these three parties using local target-label data and a surrogate dataset collected from the Web, enabling the trigger generator to produce highly aggressive adaptive triggers through adversarial game training. Extensive experiments on five datasets demonstrate that 3-Party Game achieves state-of-the-art (SOTA) attack performance and exhibits stronger robustness against SOTA defenses than competing attacks.
+ER  - 

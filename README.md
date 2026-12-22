@@ -103,3 +103,42 @@ input file.
   from the top 200, 53 claimed improvements below the top 200, and 48 DBLP
   records without an abstract), and `journal_verification.txt` (counts and
   SHA-256 hashes of the inputs and outputs).
+
+## 4. ScienceDirect records and author keywords
+
+```
+python sciencedirect/verification_mots_cles_sd.py
+```
+
+The ScienceDirect queries searched the field "Title, abstract or
+author-specified keywords" (2015–2026). On 29/11/2026, `sd_traite.py` read the
+RIS exports and applied the exact QV check to the title, abstract and author
+keywords (RIS field `KW`) of each record. `build_tri_sd.py` then removed
+duplicates and wrote `registre_sd.csv` (529 records) and `tri_sd.xlsx`.
+`comptes_sd.txt` gives the counts. The 474 ScienceDirect records of
+`notices_qv.csv` are the rows of `registre_sd.csv` marked "à trier" or "date à
+vérifier".
+
+These scripts ran in the environment of Claude on claude.ai, so they contain
+paths of that environment and are provided as they were run. Of the 25 RIS
+files listed in `empreintes_exports_sd.txt`, 22 were recovered with the same
+SHA-256 (`final/`). SD-1_p01, SD-22 and SD-24 were lost. The records of SD-22
+and SD-24 also appear in other files; SD-1_p01 held 43 records found in no
+other file.
+
+`verification_mots_cles_sd.py` reuses the term lists and functions of
+`sd_traite.py` and changes no input file.
+
+- It re-runs the check on the 22 files: the terms of all 486 records found
+  there are identical to those of `registre_sd.csv`.
+- 52 ScienceDirect records of `notices_qv.csv` fail QV on title and abstract
+  alone. For each of them, `registre_sd.csv` holds a term that is absent from
+  the title and abstract.
+- 49 of the 52 satisfy QV once the author keywords of the RIS files are added.
+  The other 3 come from SD-1_p01. They satisfy QV with the keywords copied from
+  their article pages on 20/12/2026 (`mots_cles_pages_sd_20261220.tsv`).
+- Outputs: `controle_qv_mots_cles_52.csv` (the 52 records, their keywords and
+  the terms found) and `journal_verification_sd.txt`.
+- Some keyword matches are unrelated to the survey topic (for example
+  "homomorphic filtering", an image processing technique). The filter then
+  handles these records like any other record.

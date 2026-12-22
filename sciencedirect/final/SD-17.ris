@@ -1,0 +1,117 @@
+TY  - JOUR
+T1  - AdvOT: Oblivious transfer based on generative adversarial networks against multiple attackers
+AU  - Wang, Yuke
+AU  - Zhong, Zhentian
+AU  - Liu, Ninghao
+AU  - Li, Xiaohui
+AU  - Wang, Junfeng
+JO  - Neurocomputing
+VL  - 657
+SP  - 131449
+PY  - 2025
+DA  - 2025/12/07/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.131449
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225021216
+KW  - Oblivious transfer
+KW  - Generative adversarial networks
+KW  - Privacy protection
+KW  - Multiple attackers
+KW  - Homomorphic encryption
+AB  - Oblivious Transfer (OT) is crucial in various security protocols, as it serves as a privacy-preserving and secure communication protocol. However, traditional OT protocols often necessitate complex encryption algorithms and involve intricate steps. Given the rapid advancements in artificial intelligence, it is imperative to explore the potential of artificial neural networks in simplifying OT protocols while still meeting stringent security and privacy requirements. To this need, we introduce the Adversarial Oblivious Transfer (AdvOT) protocol, which integrates OT with the adversarial learning mechanism of Generative Adversarial Network (GAN). Our approach involves training a neural network model to learn encryption techniques through end-to-end adversarial training, thereby eliminating the reliance on specific algorithms. The AdvOT protocol comprises two phases. Firstly, a Random Oblivious Transfer (ROT) protocol is employed to generate and distribute keys based on the CKKS homomorphic encryption algorithm. Subsequently, neural networks are introduced to replace specific symmetric encryption algorithms and encrypt the messages to be transferred. These neural networks undergo training using the adversarial learning mechanism to develop a symmetric encryption algorithm. Furthermore, to enhance the model, attack networks with varying capabilities are created, resulting in a more secure encryption algorithm capable of withstanding multiple attackers. Experimental results demonstrate that the execution speed of the CKKS-based ROT algorithm is significantly faster compared to the BFV and Paillier algorithms. Moreover, in adversarial network models with multiple attackers, the decryption accuracy for the recipient approaches 100 %, while the accuracy or classification error rate for attackers is approximately 50 %. These findings indicate that the proposed method effectively safeguarded communication between parties from interception.
+ER  - 
+
+TY  - JOUR
+T1  - DBAC-DSR-BT: A secure and reliable deep speech recognition based-distributed biometric access control scheme over blockchain technology
+AU  - Mounnan, Oussama
+AU  - Boubchir, Larbi
+AU  - Manad, Otman
+AU  - El Mouatasim, Abdelkrim
+AU  - Daachi, Boubaker
+JO  - Computer Standards & Interfaces
+VL  - 92
+SP  - 103929
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 0920-5489
+DO  - https://doi.org/10.1016/j.csi.2024.103929
+UR  - https://www.sciencedirect.com/science/article/pii/S0920548924000989
+KW  - Blockchain
+KW  - Biometrics
+KW  - Cybersecurity
+KW  - Speech recognition
+KW  - Deep learning
+KW  - Access control
+AB  - Speech recognition systems have been widely employed in several fields including biometric access control. In such systems, handling sensitive data represents a real threat and risk to security and privacy, namely in the central environment. This paper proposes an innovative solution that integrates speech recognition power as a biometric modality with the decentralized and tamper-resistant nature of blockchain technology aims at designing, implementing, and evaluating an access control system that not only leverages the unique characteristics of speech recognition through the AutoEncoding Generative Adversarial Network (AE-GAN) model for user authentication but also ensures the enforcement of access policies and voice templates storage through two distinct Smart Contracts. The first smart contract aims at storing the ID of encrypted templates matched to the hash of the public address and encrypted attributes. While the second smart contract incorporates the security policy and takes charge of generating an access token if the conditions have been satisfied. Which makes it easier to upgrade specific components without affecting the entire system. Moreover, this architecture delegates the extraction features, conversion into template, encryption, and similarity calculation functions of encrypted templates using homomorphic encryption to an API to provide more security, privacy, scalability and interoperability and reduce the overhead within the blockchain. This API interacts with the smart contract using Oracle services that ensure the interaction between on-chain and off-chain, which provide a reliable, fine-grained, and robust scheme. The simulation of this proposed scheme proves its robustness, efficiency, and performance in terms of security, reliability, and resistance to several attacks.
+ER  - 
+
+TY  - JOUR
+T1  - A hybrid and efficient Federated Learning for privacy preservation in IoT devices
+AU  - Cao, Shaohua
+AU  - Liu, Shangru
+AU  - Yang, Yansheng
+AU  - Du, Wenjie
+AU  - Zhan, Zijun
+AU  - Wang, Danxin
+AU  - Zhang, Weishan
+JO  - Ad Hoc Networks
+VL  - 170
+SP  - 103761
+PY  - 2025
+DA  - 2025/04/01/
+SN  - 1570-8705
+DO  - https://doi.org/10.1016/j.adhoc.2025.103761
+UR  - https://www.sciencedirect.com/science/article/pii/S1570870525000095
+KW  - Federated learning
+KW  - Differential privacy
+KW  - Internet of Things
+KW  - Threshold homomorphic encryption
+AB  - Federated learning (FL) allows multiple participants to collaborate to train a machine learning model while ensuring that the data remain local. This approach has seen extensive application in the Internet of Things (IoT). Compared to traditional centralized training methods, FL indeed protects the raw data, but it is difficult to defend against inference attacks and other data reconstruction methods. To address this issue, existing research has introduced a variety of cryptographic techniques, mainly encompassing secure multi-party Computation (SMC), homomorphic encryption (HE), and differential privacy (DP). However, approaches reliant on HE and SMC do not provide sufficient protection for the model data itself and often lead to significant communication and computation overhead; exclusively employing DP necessitates the incorporation of substantial noise, which harms model performance. In this paper, we propose an efficient and privacy-preserving dual-key black-box aggregation method that uses Paillier threshold homomorphic encryption (TPHE), which ensures the protection of the model parameters during the transmission and aggregation phases via a two-step decryption process. To defend various data reconstruction attacks, we also achieve a node-level DP to effectively eliminate the possibility of recovering raw data from the aggregated parameters. Through experiments on MNIST, CIFAR-10, and SVHN, we have shown that our method has up to a 11% smaller reduction in model accuracy compared to other schemes. Furthermore, compared to SMC-based FL schemes, our scheme significantly reduces communication overhead from 60% to 80%, depending on the number of participating nodes. We also conduct comparative experiments on the defense against GAN attacks and membership inference attacks, proving that our method provides effective protection for data privacy.
+ER  - 
+
+TY  - JOUR
+T1  - Group behavior dissemination model of social hotspots based on data enhancement and data representation
+AU  - Li, Qian
+AU  - Chen, Hui
+AU  - Li, Wen
+AU  - Xiao, Yunpeng
+JO  - Information Sciences
+VL  - 617
+SP  - 293
+EP  - 309
+PY  - 2022
+DA  - 2022/12/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2022.10.092
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025522012129
+KW  - Social networks
+KW  - Hotspots
+KW  - Information dissemination
+KW  - Group behavior
+KW  - Representation learning
+KW  - Data enhancement
+AB  - The emergence and dissemination of hotspots in social networks mainly depend on the participation of group users. In this paper, considering the sparsity and complexity of effective data, we propose a group behavior dissemination model on the basis of data enhancement and data representation. First, given the inaccurate prediction results caused by the sparsity of valid data and the advantages of Generative Adversarial Networks (GAN) in learning data distribution and enhancing data, GAN is introduced to generate homomorphic data. We found that the accuracy improved by at least 6%. Second, with the diversity and complexity of the hotspot feature space and the ability of representation learning to mine hidden features of the hotspot, we designed a new method, called HP2vec, convert the feature space to a low rank and dense vector. Finally, considering the dynamic time limit of hotspot spreading, we create time slices to discretize the life of a hotspot and propose a dynamic dissemination method based on CNN. The experimental section shows that the accuracy of this method is as high as 86% in Weibo dataset and as high as 93% in twitter dataset. The model alleviates data sparseness and effectively predicts the group behavior in hotspots.
+ER  - 
+
+TY  - JOUR
+T1  - Certifiably robust and privacy-preserving federated learning against backdoor attacks
+AU  - Li, Mengyuan
+AU  - Ma, Xu
+AU  - Teng, Zhenzhi
+AU  - Zhou, Hongwei
+AU  - Wei, Lifei
+JO  - Computer Networks
+VL  - 278
+SP  - 112063
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2026.112063
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128626000757
+KW  - Certified robustness
+KW  - Federated learning
+KW  - Backdoor attack
+KW  - Privacy preserving
+KW  - Homomorphic encryption
+AB  - Federated learning is a distributed machine learning paradigm enabling multiple participants to collaboratively train models without sharing their data. Although federated learning offers significant privacy benefits, it also encounters several privacy and security challenges. These challenges include safeguarding model and data privacy while defending against malicious attacks, such as poisoning and backdoor attacks. Previous work has primarily focused on either privacy preservation or model robustness, with limited attention to addressing privacy and security simultaneously. Furthermore, existing privacy protection and robustness enhancement schemes often necessitate multiple client-server interactions, leading to significant communication costs. To address these issues, we propose CPFL, a federated learning scheme that is robust against backdoor attacks while preserving model privacy. Specifically, CPFL incorporates random smoothing into the federated learning framework to ensure certifiable robustness, while employing GAN to protect local data and model privacy. To enhance privacy and protect generator parameters from leakage, CPFL employs a two-trapdoor homomorphic encryption algorithm. Experiments on the MNIST, FMNIST, EMNIST, and SVHN datasets show that CPFL maintains strong performance irrespective of the proportion of backdoor attackers. Notably, CPFL achieves nearly a 10% increase in certified accuracy even when backdoor attackers constitute more than 50% of the participants.
+ER  - 

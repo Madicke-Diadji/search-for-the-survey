@@ -1,0 +1,17 @@
+1. RIS files
+   listed in empreintes_exports_sd.txt: 25
+   present with the same SHA-256:       22
+   missing: SD-1_p01.ris, SD-22.ris, SD-24.ris
+2. Term test of sd_traite.py re-run on these files
+   records in registre_sd.csv:            529
+   records found in the recovered files:  486
+   same terms as registre_sd.csv:         486
+   different:                             0 []
+3. ScienceDirect records of notices_qv.csv
+   records: 474 | equal to the 'à trier' + 'date à vérifier' rows of registre_sd.csv: yes
+   fail Vn on title + abstract alone:     52
+   requete_Vn = oui in registre_sd.csv:   52
+   keywords from the RIS files:           49, of which satisfy Vn with keywords: 49
+   RIS lost, keywords from the page:      3, of which satisfy Vn with keywords: 3
+   For every record, registre_sd.csv holds at least one term absent from the title
+   and abstract (column termes_absents_titre_resume): yes

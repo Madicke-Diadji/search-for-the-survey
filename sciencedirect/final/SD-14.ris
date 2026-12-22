@@ -1,0 +1,153 @@
+TY  - JOUR
+T1  - AdvOT: Oblivious transfer based on generative adversarial networks against multiple attackers
+AU  - Wang, Yuke
+AU  - Zhong, Zhentian
+AU  - Liu, Ninghao
+AU  - Li, Xiaohui
+AU  - Wang, Junfeng
+JO  - Neurocomputing
+VL  - 657
+SP  - 131449
+PY  - 2025
+DA  - 2025/12/07/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.131449
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225021216
+KW  - Oblivious transfer
+KW  - Generative adversarial networks
+KW  - Privacy protection
+KW  - Multiple attackers
+KW  - Homomorphic encryption
+AB  - Oblivious Transfer (OT) is crucial in various security protocols, as it serves as a privacy-preserving and secure communication protocol. However, traditional OT protocols often necessitate complex encryption algorithms and involve intricate steps. Given the rapid advancements in artificial intelligence, it is imperative to explore the potential of artificial neural networks in simplifying OT protocols while still meeting stringent security and privacy requirements. To this need, we introduce the Adversarial Oblivious Transfer (AdvOT) protocol, which integrates OT with the adversarial learning mechanism of Generative Adversarial Network (GAN). Our approach involves training a neural network model to learn encryption techniques through end-to-end adversarial training, thereby eliminating the reliance on specific algorithms. The AdvOT protocol comprises two phases. Firstly, a Random Oblivious Transfer (ROT) protocol is employed to generate and distribute keys based on the CKKS homomorphic encryption algorithm. Subsequently, neural networks are introduced to replace specific symmetric encryption algorithms and encrypt the messages to be transferred. These neural networks undergo training using the adversarial learning mechanism to develop a symmetric encryption algorithm. Furthermore, to enhance the model, attack networks with varying capabilities are created, resulting in a more secure encryption algorithm capable of withstanding multiple attackers. Experimental results demonstrate that the execution speed of the CKKS-based ROT algorithm is significantly faster compared to the BFV and Paillier algorithms. Moreover, in adversarial network models with multiple attackers, the decryption accuracy for the recipient approaches 100 %, while the accuracy or classification error rate for attackers is approximately 50 %. These findings indicate that the proposed method effectively safeguarded communication between parties from interception.
+ER  - 
+
+TY  - JOUR
+T1  - Optimized homomorphic linear computation in privacy-preserving CNN inference
+AU  - Li, Chenglong
+AU  - Ma, Xirong
+AU  - Wang, Xiuhao
+AU  - Kong, Fanyu
+AU  - Tao, Yunting
+AU  - Ge, Chunpeng
+JO  - Expert Systems with Applications
+VL  - 298
+SP  - 129767
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2025.129767
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417425033822
+KW  - MLaaS
+KW  - Homomorphic encryption
+KW  - Privacy-preserving machine learning
+KW  - Secure hybrid inference
+AB  - Machine Learning as a Service (MLaaS) provides robust solutions for deploying deep learning inference in cloud environments. However, it also raises serious privacy concerns regarding user data and proprietary model parameters. Numerous hybrid cryptographic protocols that integrate homomorphic encryption (HE) and garbled circuits (GC) have been proposed to enable secure inference with low latency. In these protocols, the homomorphic evaluation of linear operations remains the primary performance bottleneck and warrants further optimization. In this work, we propose novel optimizations for HE-based linear computations within the hybrid cryptographic framework for secure neural network inference. Specifically, we devise two efficient strategies for homomorphic matrix-vector multiplication and convolution. For matrix-vector multiplication, we introduce a grouped diagonal extraction technique that encodes the weight matrix more compactly and enables configurable ciphertext rotation reuse, while for homomorphic convolution, we present a group-wise combine-and-merge evaluation method. Both methods significantly reduce the number of required ciphertext rotations. Our approach achieves up to a 3.9× speedup in matrix-vector multiplication and a 2.9× improvement in convolution over state-of-the-art (SOTA) solutions. The HE-GC hybrid secure convolutional neural networks (CNN) inference framework incorporating these enhancements yields speedups of 2.5× on widely used ResNets deep learning architectures.
+ER  - 
+
+TY  - JOUR
+T1  - Secure multi-party computations for privacy-preserving machine learning
+AU  - Zapechnikov, Sergey
+JO  - Procedia Computer Science
+VL  - 213
+SP  - 523
+EP  - 527
+PY  - 2022
+DA  - 2022/01/01/
+T2  - 2022 Annual International Conference on Brain-Inspired Cognitive Architectures for Artificial Intelligence: The 13th Annual Meeting of the BICA Society
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2022.11.100
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050922017914
+KW  - machine learning
+KW  - privacy
+KW  - secure multi-party computations
+KW  - secret sharing scheme
+KW  - homomorphic encryption
+AB  - The paper is devoted to the analysis of privacy-preserving machine learning (PPML) systems based on secure multi-party computations. It reviews PPML systems, analyses the goals and objectives of its application. A generalized model of PPML architecture is proposed, reflecting the main functional blocks of such systems. The formulation of the problem of secure multi-party computation is considered. The descriptions of cryptographic primitives and protocols used to implement multi-party secure computation protocols, including garbled circuits, secret sharing schemes, and homomorphic encryption are given. The current PPML systems based on two-, three-, and four-party secure computations are analyzed. The main attention is paid to algorithmic aspects of systems, methods and protocols of securing information. Systems secure against semi-honest and active adversaries are considered, both based on universal modules for secure multi-party computations, and specialized ones designed to ensure the privacy of specific machine learning technologies, such as convolutional neural networks. We consider examples of implemented prototypes of several PPML systems. Based on the results of the analysis, conclusions are formulated about the features of the future PPML systems.
+ER  - 
+
+TY  - JOUR
+T1  - A novel privacy-preserving deep learning scheme without a cryptography component
+AU  - Sun, Chin-Yu
+AU  - Wu, Allen C.-H.
+AU  - Hwang, TingTing
+JO  - Computers & Electrical Engineering
+VL  - 94
+SP  - 107325
+PY  - 2021
+DA  - 2021/09/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2021.107325
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790621002974
+KW  - Deep learning
+KW  - Convolutional neural networks
+KW  - Privacy-preserving
+KW  - Model protection
+KW  - Security
+AB  - Recently, deep learning using Convolutional Neural Networks has played an essential role in many fields. Traditional cryptography, such as the technologies of the garbled circuit and the homomorphic encryption, may provide both parties with a private and secure computation in the neural networks as well as a secure inference scheme. However, it suffers heavy computation in practical designs especially for the training of a CNN model. Hence, the scalability of the model is restricted by these components. In this paper, we propose a novel deep learning model and a secure inferencing scheme in an application of a neural network. We utilize the inherent properties of a convolutional neural network to design a secure mechanism without using any complicated cryptography component. The security analysis shows our proposed scheme is secure, and the experimental results demonstrate that our method is very efficient and suitable for practical applications.
+ER  - 
+
+TY  - JOUR
+T1  - LEGO: A hybrid toolkit for efficient 2PC-based privacy-preserving machine learning
+AU  - Zhou, Zhipeng
+AU  - Fu, Qiang
+AU  - Wei, Qianjun
+AU  - Li, Qiang
+JO  - Computers & Security
+VL  - 120
+SP  - 102782
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102782
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822001778
+KW  - Secure multi-party computation
+KW  - Privacy-preserving machine learning
+KW  - Oblivious transfer
+KW  - Secret sharing
+KW  - Garbled circuits
+AB  - Recently, privacy-preserving machine learning (PPML) has received a lot of research attention, due to the increasing demand for multiple data owners in training machine learning models. Thus, many works have been proposed for privacy-preserving machine learning, in which many breakthroughs have been made. However, However, there is still much room for improvement in terms of efficiency and accuracy. In this paper, we design a toolkit called LEGO that efficiently combines garbled circuits, secret sharing, oblivious transfer, and homomorphic encryption to reduce time and improve accuracy. Our work focuses on the two-server model where the two servers train the models on the different owners’ private data. For fully connected layers and convolutional layers, we utilize the associated multiplication triplets to reduce the communication. For the offline phase, we design a novel protocol based on oblivious transfer and improved the previous protocol based on homomorphic encryption. We use the MPC-friendly activation function to improve the performance. Besides, we accelerate the local computation by adding GPU support. Our work is implemented in C++, and it can securely train machine learning models, including linear regression, logistic regression, neural networks, and convolutional neural networks. The experimental results show that our work is significantly faster than the state-of-the-art works.
+ER  - 
+
+TY  - JOUR
+T1  - PQHealthcare: An efficient cloud data sharing system via Functional Encryption from lattices
+AU  - Lai, Qiqi
+AU  - Chen, Chongshen
+AU  - Liu, Momeng
+AU  - Yang, Yang
+AU  - Yu, Yong
+JO  - Computer Standards & Interfaces
+VL  - 94
+SP  - 103993
+PY  - 2025
+DA  - 2025/08/01/
+SN  - 0920-5489
+DO  - https://doi.org/10.1016/j.csi.2025.103993
+UR  - https://www.sciencedirect.com/science/article/pii/S0920548925000224
+KW  - Lattice
+KW  - Functional Encryption
+KW  - Cloud data
+KW  - Searchable encryption
+KW  - Rejection sampling
+AB  - With the rapid development of the large language models (LLM) service on the cloud, especially in the healthcare sector, the usage of large models is becoming increasingly popular. However, training these models always involves sensitive information containing lots of personal medical data. And thus, such training processes might result in the exposure of privacy information. In order to help the users eliminate their concerns and share their data in a secure way, we need to find a privacy-preserving method for data sharing in the public cloud service environment. While traditional public-key encryption (PKE) schemes can effectively encrypt healthcare data, they typically offer protection in an “all-or-nothing” manner, lacking flexibility and imposing a significant computational burden on public cloud servers. In contrast, Functional Encryption (FE) offers a more flexible way of encryption with access control, making it ideal for the cloud data sharing environment. Furthermore, we observe that the majority of computations involved in training large models can be represented by inner product functions. To establish a secure public cloud data sharing system, we propose an efficient FE scheme for inner product function class, making it well-suited for various real-world applications. We will demonstrate that our scheme achieves post-quantum security based on lattice assumptions.
+ER  - 
+
+TY  - JOUR
+T1  - Secure and efficient V2ES authentication protocol and faster-RCNN based object detection scheme for connected autonomous vehicles
+AU  - Ying, Shucheng
+AU  - Li, Xiumei
+AU  - Xie, Qi
+JO  - Vehicular Communications
+VL  - 58
+SP  - 100997
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 2214-2096
+DO  - https://doi.org/10.1016/j.vehcom.2025.100997
+UR  - https://www.sciencedirect.com/science/article/pii/S221420962500124X
+KW  - Connected autonomous vehicles
+KW  - Object detection
+KW  - Authentication protocol
+KW  - Faster region-convolutional neural network (CNN)
+KW  - Privacy-preserving deep learning,
+AB  - Connected Autonomous Vehicles (CAVs) can significantly enhance perception accuracy, optimize driving routes, and improve traffic efficiency and safety through collaborative road environment sensing. However, sharing image data among vehicles raises serious privacy concerns. Although various privacy-preserving computation techniques, such as homomorphic encryption, garbled circuits, and additive secret sharing, have been proposed to address this issue, most existing methods lack secure communication protocols between vehicles and edge servers (Vehicle-to-Edge Server, V2ES) as well as between edge servers. As a result, they remain vulnerable to collusion attacks, device capture attacks, and side-channel attacks, as well as incur high computational overhead. To address these challenges, an efficient and privacy-preserving computation scheme designed specifically for the faster region-convolutional neural network (R-CNN) object detection of CAVs is proposed, which has several advantages: (1) The first safe and practical object detection system model for CAVs is established; (2) The first secure and lightweight road side unit(RSU)-assisted V2ES authentication protocol and secure communication mechanism between edge servers are proposed to effectively resist collusion attacks and side channel attacks in the object detection scheme for CAVs; and (3) The multiplication and division protocols of Bi et al.’s scheme are optimized, significantly improving both computational and communication efficiency. The proposed RSU-assisted V2ES authentication protocol is provably secure under the Canetti-Krawczyk (CK) model and the extended security model. The experimental results further confirm that the proposed scheme significantly improves computational performance while ensuring data privacy, with multiplication efficiency improved by about 3.13 times and its communication overhead reduced by 50%, and division efficiency improved by 2.26 times and its communication overhead reduced by 60%.
+ER  - 

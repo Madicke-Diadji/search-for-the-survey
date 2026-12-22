@@ -1,0 +1,311 @@
+TY  - JOUR
+T1  - PINE: Efficient Privacy-Preserving Fine-Tuning and Inference for Pre-Trained Language Models
+AU  - Gao, Junting
+AU  - He, Kun
+AU  - Li, Yuqing
+AU  - Chen, Gang
+AU  - Yang, Xuanang
+AU  - Bai, Hao
+AU  - Chen, Jing
+AU  - Du, Ruiying
+JO  - Expert Systems with Applications
+SP  - 135220
+PY  - 2026
+DA  - 2026/11/25/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2026.135220
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417426041229
+KW  - Privacy-preserving fine-tuning
+KW  - Pre-trained language models
+KW  - Intelligent systems applications
+KW  - Secure two-party computation
+AB  - Pre-trained language models (PLMs) underpin a growing class of intelligent systems. A specialized model is obtained by fine-tuning PLMs on domain data, then queried through inference. It raises concerns about sensitive information leakage. Yet existing privacy-preserving solutions incur prohibitive computational and communication costs from linear operations and the Gaussian Error Linear Unit (GeLU). We propose PINE, a two-party privacy-preserving framework for PLM fine-tuning and inference. For linear operations, we design a freeze-exploiting matrix multiplication protocol that pre-composes consecutive frozen linear operations into a quadratic form. This reduces encrypt-compute-decrypt cycles from per-layer to per-block. A tailored encoding scheme for this quadratic form reuses intermediate ciphertexts, further cutting per-block cost. For GeLU, we develop a derivative-friendly protocol that embeds gradient information as latent intermediates of the forward pass. Its piecewise-linear slopes serve as derivatives, so backpropagation incurs negligible additional cost. A curvature-adaptive lookup table then allocates budget proportionally to local curvature, reducing overhead while preserving accuracy. Experiments show that PINEreduces fine-tuning runtime by 1.59 × –3.34 ×  and inference runtime by 1.78 × –5.87 × . It also cuts communication by up to 8.90 ×  and 22.51 × . It retains 99.1%–99.4% of the plaintext accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - Vertin: Fast, Communication-friendly and Key-compact secure inference system for NNs and LLMs
+AU  - Bie, Xin
+AU  - Liu, Zhenhua
+AU  - Liang, Han
+JO  - Journal of Information Security and Applications
+VL  - 91
+SP  - 104060
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2025.104060
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212625000973
+KW  - Secure multi-party computation
+KW  - Secure machine learning inference
+KW  - Neural network
+KW  - Large language models
+KW  - Vector oblivious linear evaluation
+KW  - Function secret sharing
+AB  - Existing secure inference schemes based on function secret sharing (FSS) allow the client to obtain inference results while protecting the client’s inputs, the server’s neural networks (NNs), and large language models (LLMs), ensuring high online efficiency. However, there is still room for improvement in terms of storage, communication, and inference speed for linear layers in these schemes. In this work, we introduce a novel semi-honest secure two-party inference system tailored for NNs and LLMs, which surpasses state-of-the-art solutions in speed, communication efficiency, and key storage. Our system leverages plaintext weight matrices for the server, introducing FMLO, a secure two-party computation protocol supporting linear operations. By using precomputed random matrices correlated with weight matrices, FMLO minimizes key storage, online computation, and communication demands. We also develop two efficient protocols, πMulPre for matrix multiplication and πConvPre for matrix convolution, by using vector oblivious linear evaluation. Both protocols batch-generate required random numbers securely in the offline phase, reducing preprocessing overhead in FMLO. Compared to the leading FSS-based scheme Orca, Vertin reduces key storage by 5.37%, online communication by 16.46%, and online inference time by 10.71% in secure inference with ResNet-50. When compared to the state-of-the-art SIGMA on BERT-large model with the sequence length of 64, Vertin achieves reductions in key storage, online communication, and online runtime by 9.81%, 9.17%, and 8.9% respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Third-party private set intersection with application to privacy-preserving training of large language models
+AU  - Liu, Zhenhua
+AU  - Liang, Han
+AU  - Wang, Jinhua
+AU  - Wang, Baocang
+JO  - Journal of Information Security and Applications
+VL  - 91
+SP  - 104061
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2025.104061
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212625000985
+KW  - Large language models
+KW  - Private set intersection
+KW  - Third-party PSI
+KW  - Fully homomorphic encryption
+KW  - Semi-honest security
+AB  - In the training of large language models (LLMs), the protection of private dataset is especially crucial. The private set intersection (PSI) mechanism acts as a potent privacy-preserving collaborative learning technique, allowing participants to collaborate in model training without revealing their own data, and thereby meeting the training requirements of LLMs. In this paper, we consider a variant of PSI, namely third-party PSI, where a third-party with no input privately receives the intersection of the other two parties’ sets, while the two parties output nothing. We propose a general construction of third-party PSI protocol from leveled fully homomorphic encryption, which ensures privacy-preserving training of large language models. The proposed construction can support intersection of arbitrary-length items by using polynomial links, and its security can be proven in the presence of semi-honest adversaries. Compared with existing protocols, the instantiation of the proposed general construction achieves higher computational efficiency while maintaining equivalent level of communication complexity. More importantly, the proposed protocol offers better utility, effectively safeguarding the privacy of the data without compromising model accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - A novel privacy-preserving deep learning scheme without a cryptography component
+AU  - Sun, Chin-Yu
+AU  - Wu, Allen C.-H.
+AU  - Hwang, TingTing
+JO  - Computers & Electrical Engineering
+VL  - 94
+SP  - 107325
+PY  - 2021
+DA  - 2021/09/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2021.107325
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790621002974
+KW  - Deep learning
+KW  - Convolutional neural networks
+KW  - Privacy-preserving
+KW  - Model protection
+KW  - Security
+AB  - Recently, deep learning using Convolutional Neural Networks has played an essential role in many fields. Traditional cryptography, such as the technologies of the garbled circuit and the homomorphic encryption, may provide both parties with a private and secure computation in the neural networks as well as a secure inference scheme. However, it suffers heavy computation in practical designs especially for the training of a CNN model. Hence, the scalability of the model is restricted by these components. In this paper, we propose a novel deep learning model and a secure inferencing scheme in an application of a neural network. We utilize the inherent properties of a convolutional neural network to design a secure mechanism without using any complicated cryptography component. The security analysis shows our proposed scheme is secure, and the experimental results demonstrate that our method is very efficient and suitable for practical applications.
+ER  - 
+
+TY  - JOUR
+T1  - PPLLA: Privacy-preserving attribute-based LLM authorization
+AU  - Li, Zhicheng
+AU  - Xu, Jian
+AU  - He, Huiyang
+AU  - Li, Haoran
+AU  - Wang, Qiang
+AU  - Zhou, Fucai
+JO  - Information Sciences
+VL  - 753
+SP  - 123623
+PY  - 2026
+DA  - 2026/10/15/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2026.123623
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025526005542
+KW  - Large language model gateway
+KW  - Privacy-preserving authorization
+KW  - Attribute-based access control
+KW  - Labeled PSI
+KW  - Secure two-party computation
+KW  - Distributed point function
+AB  - Large language model (LLM) services are increasingly deployed behind intelligent gateways that enforce access policies and route user requests to heterogeneous backend models. In enterprise and multi-tenant settings, authorization decisions often depend on sensitive user and contextual attributes, such as roles, credentials, and device posture. Revealing these attributes to the gateway may enable user profiling and policy inference. This paper presents PPLLA, a privacy-preserving attribute-based authorization framework tailored to LLM gateways with asymmetric outputs. The client learns only the authorization label(s) needed to unlock corresponding model capabilities, while the gateway learns only the match cardinality to support routing optimization, and the auxiliary server learns no additional information about the client query beyond the prescribed public leakage in the replicated-database model. PPLLA combines a DH-based oblivious PRF to derive pseudorandom item representations, cuckoo hashing to organize a large labeled policy repository, two-server distributed point functions (DPF) to enable private retrieval of a constant number of candidate bins per queried attribute, and a lightweight two-party computation (2PC) to compute the intersection count from XOR-shared tags without revealing which attributes matched.
+ER  - 
+
+TY  - JOUR
+T1  - A privacy-preserving heterogeneous federated learning framework with class imbalance learning for electricity theft detection
+AU  - Wen, Hanguan
+AU  - Liu, Xiufeng
+AU  - Lei, Bo
+AU  - Yang, Ming
+AU  - Cheng, Xu
+AU  - Chen, Zhe
+JO  - Applied Energy
+VL  - 378
+SP  - 124789
+PY  - 2025
+DA  - 2025/01/15/
+SN  - 0306-2619
+DO  - https://doi.org/10.1016/j.apenergy.2024.124789
+UR  - https://www.sciencedirect.com/science/article/pii/S030626192402172X
+KW  - Electricity theft detection
+KW  - Feature extraction
+KW  - Heterogeneous federated learning
+KW  - Protection mechanism
+KW  - Sensitivity analysis
+AB  - Electricity theft is a critical issue in smart grids, leading to significant financial losses for utilities and compromising the stability and reliability of the power system. Existing centralized methods for electricity theft detection raise privacy and security concerns due to the need for sharing sensitive customer data. To address these challenges, we propose HeteroFL, a novel heterogeneous federated learning framework for privacy-preserving electricity theft detection in smart grids. HeteroFL enables retailers to collaboratively train a global model without sharing their private data, while accounting for the class imbalance problem prevalent in electricity theft datasets. We introduce a data partitioning and aggregation scheme that assigns different weights to classes, ensuring a balanced contribution and representation of each class in the global model. In addition, our framework leverages the CKKS homomorphic encryption scheme to perform secure computations on encrypted parameters and employs a CNN-LSTM model to capture the spatial and temporal dependencies in electricity consumption patterns. We evaluate HeteroFL using a real-world smart grid dataset and demonstrate its effectiveness and efficiency in detecting energy theft. Furthermore, we analyze the robustness and perform ablation studies to validate the framework’s stability and identify the contributions of its key components. Although the impact of approximation errors introduced by the CKKS scheme on the CNN-LSTM model’s performance requires further investigation, our framework presents a promising solution for privacy-preserving and accurate electricity theft detection in smart grids using heterogeneous federated learning.
+ER  - 
+
+TY  - JOUR
+T1  - Secure content based image retrieval for mobile users with deep neural networks in the cloud
+AU  - Hassan, Abdelrhman
+AU  - Liu, Fei
+AU  - Wang, Fanchuan
+AU  - Wang, Yong
+JO  - Journal of Systems Architecture
+VL  - 116
+SP  - 102043
+PY  - 2021
+DA  - 2021/06/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2021.102043
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762121000412
+KW  - Content-based image retrieval
+KW  - Convolutional neural network (CNN)
+KW  - Lattice-based homomorphic scheme
+KW  - Secure multiparty computation
+AB  - With the tremendous growth of smart mobile devices, the Content-Based Image Retrieval (CBIR) becomes popular and has great market potentials. Secure image retrieval has attracted considerable interests recently due to the outsourcing of CBIR onto the cloud. In this paper, we propose and implement a secure CBIR framework that performs image retrieval on the cloud without the user’s interaction. A pre-trained generic DNN model (e.g., VGG-16) is used to extract the feature vectors of an image on the user side. The cloud servers perform secure image inference with a private pre-trained DNN model and execute Approximate Nearest Neighbor (ANN) image retrieval protocols without the user’s anymore interaction. We design and implement a set of protocols for the secure evaluation of the non-linear functions in DNNs. The information about the image contents, the private DNN model parameters, the intermediate and the retrieval results is strictly concealed by the conjunctive use of the lattice-based homomorphic scheme and two-party computation (2-PC) techniques. We further propose a secure image similarity scoring and a result sorting protocols, which enable the cloud servers to compare and sort images without knowing any information about their features or contents. The comprehensive experimental results show that our framework is efficient, accurate and secure.
+ER  - 
+
+TY  - JOUR
+T1  - A Road Segmentation Model Based on Mixture of the Convolutional Neural Network and the Transformer Network
+AU  - Xu, Fenglei
+AU  - Zhao, Haokai
+AU  - Hu, Fuyuan
+AU  - Shen, Mingfei
+AU  - Wu, Yifei
+JO  - CMES - Computer Modeling in Engineering and Sciences
+VL  - 135
+IS  - 2
+SP  - 1559
+EP  - 1570
+PY  - 2022
+DA  - 2022/10/21/
+SN  - 1526-1492
+DO  - https://doi.org/10.32604/cmes.2022.023217
+UR  - https://www.sciencedirect.com/science/article/pii/S1526149222003034
+KW  - Image segmentation
+KW  - transformer
+KW  - mix block
+KW  - U-shaped structures
+AB  - Convolutional neural networks (CNN) based on U-shaped structures and skip connections play a pivotal role in various image segmentation tasks. Recently, Transformer starts to lead new trends in the image segmentation task. Transformer layer can construct the relationship between all pixels, and the two parties can complement each other well. On the basis of these characteristics, we try to combine Transformer pipeline and convolutional neural network pipeline to gain the advantages of both. The image is put into the U-shaped encoder-decoder architecture based on empirical combination of self-attention and convolution, in which skip connections are utilized for local-global semantic feature learning. At the same time, the image is also put into the convolutional neural network architecture. The final segmentation result will be formed by Mix block which combines both. The mixture model of the convolutional neural network and the Transformer network for road segmentation (MCTNet) can achieve effective segmentation results on KITTI dataset and Unstructured Road Scene (URS) dataset built by ourselves. Codes, self-built datasets and trainable models will be available on https://github.com/xflxfl1992/MCTNet.
+ER  - 
+
+TY  - JOUR
+T1  - When machines judge humanness: findings from an interactive reverse turing test by large language models
+AU  - Raynaud, Marc
+AU  - Raynaud, Loïc
+AU  - Truchot, Agathe
+AU  - Loupy, Alexandre
+JO  - Computers in Human Behavior Reports
+VL  - 24
+SP  - 101303
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 2451-9588
+DO  - https://doi.org/10.1016/j.chbr.2026.101303
+UR  - https://www.sciencedirect.com/science/article/pii/S2451958826003775
+KW  - Turing test
+KW  - Large language models
+KW  - Artificial intelligence
+KW  - Human-computer interaction
+KW  - Thematic analysis
+AB  - While modern large language models (LLMs) increasingly pass short-form Turing tests and are sometimes rated as more human than humans, whether LLMs themselves can act as evaluators in this setting remains poorly investigated. We designed an interactive reverse Turing test in which seven LLMs (ChatGPT 4.5, Claude 3.7 Sonnet, Gemini 2.5 Pro, Mistral Large 2.1, Grok 3, DeepSeek V3, and Llama 4 Maverick) served as evaluators. In this two-party design, each LLM autonomously posed up to ten questions to hidden participants, who were either humans or other LLMs provided with minimal or structured prompts. Thematic analysis was applied to both the questions and the reasons underlying final verdicts. Across 238 reverse Turing tests comprising 1714 questions, AI evaluators identified AI participants as AI in only three tests. AI participants were judged as more human than humans (mean probability of being human: 0.88 in AI participants vs 0.78 in humans; p < 0.001). Thematic analysis of questioning strategies revealed an emphasis on emotions and feelings (14%), memory (13%) and behaviours (11%), with distinct model-specific patterns: e.g., Claude 3.7 Sonnet emphasised mind and reasoning, Gemini 2.5 Pro focused on abstraction and creativity and ChatGPT 4.5 focused on socio-emotional dimensions. Reasons cited for the final verdict most often referred to authenticity of personality (26%) and veracity of emotions (25%). Among tests with human participants, questions were rated by participants as moderately difficult to answer (mean 4.65 out of 10), question relevance was rated higher (mean 6.84), and mean duration was 18.7 min (SD 12.4). In conclusion, current AI-based conversational screening appears insufficient for ensuring authenticity in dialogue. Future studies may explore longer, multimodal interactions, richer evaluator prompts co-designed with cognitive experts, and hybrid committees of human and AI evaluators.
+ER  - 
+
+TY  - JOUR
+T1  - Mapp: A model-agnostic privacy-preserving framework for two-party graph neural network inference
+AU  - Zeng, Juxiang
+AU  - Wang, Pinghui
+AU  - Qian, Yangchao
+AU  - Liu, Tingqin
+AU  - Tao, Jing
+AU  - Guan, Xiaohong
+JO  - Neural Networks
+VL  - 203
+SP  - 109133
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 0893-6080
+DO  - https://doi.org/10.1016/j.neunet.2026.109133
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608026005940
+KW  - Graph neural network
+KW  - Privacy-preserving computation
+KW  - Neural network inference
+KW  - Machine learning as a service
+AB  - Graph neural networks (GNNs) have achieved remarkable success in critical domains such as healthcare and finance, yet deploying GNN-based prediction services raises privacy concerns for both clients’ sensitive graph data and servers’ proprietary models. Existing secure inference protocols for neural networks face significant challenges when applied to GNNs: CNN-oriented approaches cannot efficiently handle graph-specific operations, while GNN-specific protocols either make restrictive assumptions (e.g., public topology) or employ architecture-specific designs, necessitating substantial redesign for each new GNN variant and hindering broad deployment. We present MAPP, a model-agnostic privacy-preserving framework addressing these challenges through two innovations. First, we employ knowledge distillation to train lightweight proxy GNNs that replicate diverse target architectures. This enables a single optimized secure protocol to serve multiple GNN variants, eliminating architecture-specific redesign while reducing protocol complexity through lightweight proxy models. Second, we introduce graph-aware protocol optimizations that exploit sparsity to eliminate encrypted multiplications in neighborhood aggregation and move encrypted weight multiplications to the offline phase. Evaluation across 7 datasets and 4 target architectures demonstrates that 79% of proxy models match or exceed target accuracy, with improvements up to 5 percentage points. Our optimized protocol achieves 8.8-14.2 ×  online latency reduction and 4.8-7.6 ×  communication reduction, enabling efficient secure GNN inference.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient optimisation framework for convolutional neural networks with secure multiparty computation
+AU  - Berry, Cate
+AU  - Komninos, Nikos
+JO  - Computers & Security
+VL  - 117
+SP  - 102679
+PY  - 2022
+DA  - 2022/06/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102679
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822000773
+KW  - Secure multiparty computation
+KW  - Convolutional neural network
+KW  - Polynomial approximation
+KW  - Parametric polynomial
+KW  - Secret sharing
+AB  - In recent years, deep learning has become an increasingly popular approach to modelling data due to its ability to detect abstract underlying patterns in data. Its practical applications have been limited, however, by data privacy concerns, restricting its use in major sectors such as healthcare and banking. Secure multiparty computation (MPC) is a scheme which allows multiple parties to perform joint computations over private data, while keeping the content of their data secret. MPC can enable privacy-preserving machine learning, however current implementations are rarely applied in practice due to the prohibitively high cost of performing thousands of computations and transmitting data between parties. In this paper we propose a framework incorporating various optimisation approaches from the wider field of privacy-preserving deep learning, including privacy-preserving batch normalisation and polynomial approximation of activation functions, and evaluate their performance when applied to a privacy-preserving convolutional neural network (CNN), discussing the trade-off each offers in terms of their accuracy and efficiency. We experiment with parametric polynomial (PPoly) activations by deriving polynomial approximations to activation functions and allowing the network to tune the coefficients as learning weights. We will show that, in shallow CNNs, the application of batch normalisation in combination with a PPoly activation layer can result in faster convergence, with testing accuracy exceeding that achieved with an unencrypted network, at the cost of longer running times.
+ER  - 
+
+TY  - JOUR
+T1  - Secure Multi-Party Computation for Magnetic Resonance Imaging Classification
+AU  - Lytvyn, Oleksandr
+AU  - Nguyen, Giang
+JO  - Procedia Computer Science
+VL  - 220
+SP  - 24
+EP  - 31
+PY  - 2023
+DA  - 2023/01/01/
+T2  - The 14th International Conference on Ambient Systems, Networks and Technologies Networks (ANT) and The 6th International Conference on Emerging Data and Industry 4.0 (EDI40)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2023.03.006
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050923005410
+KW  - privacy-preserving
+KW  - distributed secure computation
+KW  - homomorphic encryption
+KW  - deep learning
+KW  - medical image classification
+AB  - Accessing private data always requires a complex negotiation process. This process becomes even more challenging under privacy regulations such as the General Data Protection Regulation and the California Consumer Privacy Act. However, in most cases, the availability of greater amounts of data leads to significant technological breakthroughs. The perfect example is the ImageNet classification challenge, which leads to significant improvements in the image recognition area. The combination of these concerns raises the question of performing computations on data that cannot be seen, and a whole new research field that consolidates privacy-preserving concepts and modern data mining techniques comes into place. This is also the purpose of the work presented in this paper, the discovery of Secure Multi-Party Computation (SMPC) capabilities on protecting privacy during the machine learning process. The main attention is paid towards the combination of SMPC and image classification approach based on the convolutional neural network, especially the secure inference process on the encrypted magnetic resonance images.
+ER  - 
+
+TY  - JOUR
+T1  - Secure multi-party computations for privacy-preserving machine learning
+AU  - Zapechnikov, Sergey
+JO  - Procedia Computer Science
+VL  - 213
+SP  - 523
+EP  - 527
+PY  - 2022
+DA  - 2022/01/01/
+T2  - 2022 Annual International Conference on Brain-Inspired Cognitive Architectures for Artificial Intelligence: The 13th Annual Meeting of the BICA Society
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2022.11.100
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050922017914
+KW  - machine learning
+KW  - privacy
+KW  - secure multi-party computations
+KW  - secret sharing scheme
+KW  - homomorphic encryption
+AB  - The paper is devoted to the analysis of privacy-preserving machine learning (PPML) systems based on secure multi-party computations. It reviews PPML systems, analyses the goals and objectives of its application. A generalized model of PPML architecture is proposed, reflecting the main functional blocks of such systems. The formulation of the problem of secure multi-party computation is considered. The descriptions of cryptographic primitives and protocols used to implement multi-party secure computation protocols, including garbled circuits, secret sharing schemes, and homomorphic encryption are given. The current PPML systems based on two-, three-, and four-party secure computations are analyzed. The main attention is paid to algorithmic aspects of systems, methods and protocols of securing information. Systems secure against semi-honest and active adversaries are considered, both based on universal modules for secure multi-party computations, and specialized ones designed to ensure the privacy of specific machine learning technologies, such as convolutional neural networks. We consider examples of implemented prototypes of several PPML systems. Based on the results of the analysis, conclusions are formulated about the features of the future PPML systems.
+ER  - 
+
+TY  - JOUR
+T1  - Secure and efficient V2ES authentication protocol and faster-RCNN based object detection scheme for connected autonomous vehicles
+AU  - Ying, Shucheng
+AU  - Li, Xiumei
+AU  - Xie, Qi
+JO  - Vehicular Communications
+VL  - 58
+SP  - 100997
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 2214-2096
+DO  - https://doi.org/10.1016/j.vehcom.2025.100997
+UR  - https://www.sciencedirect.com/science/article/pii/S221420962500124X
+KW  - Connected autonomous vehicles
+KW  - Object detection
+KW  - Authentication protocol
+KW  - Faster region-convolutional neural network (CNN)
+KW  - Privacy-preserving deep learning,
+AB  - Connected Autonomous Vehicles (CAVs) can significantly enhance perception accuracy, optimize driving routes, and improve traffic efficiency and safety through collaborative road environment sensing. However, sharing image data among vehicles raises serious privacy concerns. Although various privacy-preserving computation techniques, such as homomorphic encryption, garbled circuits, and additive secret sharing, have been proposed to address this issue, most existing methods lack secure communication protocols between vehicles and edge servers (Vehicle-to-Edge Server, V2ES) as well as between edge servers. As a result, they remain vulnerable to collusion attacks, device capture attacks, and side-channel attacks, as well as incur high computational overhead. To address these challenges, an efficient and privacy-preserving computation scheme designed specifically for the faster region-convolutional neural network (R-CNN) object detection of CAVs is proposed, which has several advantages: (1) The first safe and practical object detection system model for CAVs is established; (2) The first secure and lightweight road side unit(RSU)-assisted V2ES authentication protocol and secure communication mechanism between edge servers are proposed to effectively resist collusion attacks and side channel attacks in the object detection scheme for CAVs; and (3) The multiplication and division protocols of Bi et al.’s scheme are optimized, significantly improving both computational and communication efficiency. The proposed RSU-assisted V2ES authentication protocol is provably secure under the Canetti-Krawczyk (CK) model and the extended security model. The experimental results further confirm that the proposed scheme significantly improves computational performance while ensuring data privacy, with multiplication efficiency improved by about 3.13 times and its communication overhead reduced by 50%, and division efficiency improved by 2.26 times and its communication overhead reduced by 60%.
+ER  - 

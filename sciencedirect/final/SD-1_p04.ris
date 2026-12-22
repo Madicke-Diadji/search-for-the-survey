@@ -1,0 +1,587 @@
+TY  - JOUR
+T1  - Computation and communication efficient approach for federated learning based urban sensing applications against inference attacks
+AU  - Kapoor, Ayshika
+AU  - Kumar, Dheeraj
+JO  - Pervasive and Mobile Computing
+VL  - 98
+SP  - 101875
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 1574-1192
+DO  - https://doi.org/10.1016/j.pmcj.2024.101875
+UR  - https://www.sciencedirect.com/science/article/pii/S1574119224000014
+KW  - Urban sensing
+KW  - Federated learning
+KW  - Spatial–temporal entropy
+KW  - Secure multiparty computation
+KW  - Privacy
+KW  - Kullback–Leibler divergence
+AB  - Federated learning based participatory sensing has gained much attention lately for the vital task of urban sensing due to privacy and security issues in conventional machine learning. However, inference attacks by the honest-but-curious application server or a malicious adversary can leak the personal attributes of the participants, such as their home and workplace locations, routines, and habits. Approaches proposed in the literature to prevent such information leakage, such as secure multi-party computation and homomorphic encryption, are infeasible for urban sensing applications owing to high communication and computation costs due to multiple rounds of communication between the user and the server. Moreover, for effective modeling of urban sensing phenomenon, the application model needs to be updated frequently — every few minutes or hours, resulting in periodic data-intensive updates by the participants, which severely strains the already limited resources of their mobile devices. This paper proposes a novel low-cost privacy-preserving framework for enhanced protection against the inference of participants’ personal and private attributes from the data leaked through inference attacks. We propose a novel approach of strategically leaking selected location traces by providing computation and communication-light direct (local) model updates, whereas the rest of the model updates (when the user is at sensitive locations) are provided using secure multi-party computation. We propose two new methods based on spatiotemporal entropy and Kullback–Leibler divergence for automatically deciding which model updates need to be sent through secure multi-party computation and which can be sent directly. The proposed approach significantly reduces the computation and communication overhead for participants compared to the fully secure multi-party computation protocols. It provides enhanced protection against the deduction of personal attributes from inferred location traces compared to the direct model updates by confusing the application server or malicious adversary while inferring personal attributes from location traces. Numerical experiments on the popular Geolife GPS trajectories dataset validate our proposed approach by reducing the computation and communication requirements by the participants significantly and, at the same time, enhancing privacy by decreasing the number of inferred sensitive and private locations of participants.
+ER  - 
+
+TY  - JOUR
+T1  - A privacy-preserving resource trading scheme for Cloud Manufacturing with edge-PLCs in IIoT
+AU  - Liu, Peng
+AU  - Liu, Kun
+AU  - Fu, Tingting
+AU  - Zhang, Yifan
+AU  - Hu, Jia
+JO  - Journal of Systems Architecture
+VL  - 117
+SP  - 102104
+PY  - 2021
+DA  - 2021/08/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2021.102104
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762121000825
+KW  - Cloud Manufacturing
+KW  - Industrial Internet of things
+KW  - Privacy-preserving
+KW  - Edge-PLCs
+KW  - Artificial intelligence
+KW  - Random forest
+AB  - With the development of industrial Internet of things (IIoT), Cloud Manufacturing has been increasingly popular to the manufacturing industry. It can provide resource-sharing and on-demand manufacturing services as well as automatic collaborative manufacturing with the help of edge Programmable Logic Controllers (edge-PLCs). In such a system, there is a high risk of exposing user privacy and trading secret, due to exposure of sensitive transaction data to public servers. We propose a new privacy-preserving resource-trading scheme (PRTS), which leverages the concept of homomorphic cryptography and asymmetric searchable encryption, to simultaneously protect the privacy of the equipment factory and parts factories, while supporting best matching results in terms of parts parameters and price. Furthermore, a random forest-based method is applied to identify abnormal participants. The experimental results and security analysis show that the proposed scheme is accurate, effective, and secure, even under Off-line Keyword Guessing Attacks. Finally, encrypted data can resist analysis from mainstream machine learning techniques.
+ER  - 
+
+TY  - JOUR
+T1  - LLM-augmented semantic edge intelligence in wireless sensor networks and IoT: a review-led evidence synthesis and conceptual framework
+AU  - Khan, Koffka
+JO  - Internet of Things
+VL  - 40
+SP  - 102137
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2026.102137
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660526002672
+KW  - Wireless sensor networks
+KW  - Internet of Things
+KW  - Semantic communication
+KW  - Edge intelligence
+KW  - Large language models
+KW  - Digital twins
+KW  - Security
+KW  - Permissioned blockchain
+KW  - Device identity
+KW  - Homomorphic encryption
+AB  - Wireless sensor networks (WSNs) increasingly support sensing-to-decision loops in which the value of a transmission depends on task utility, freshness, uncertainty, privacy, and safety rather than on bit fidelity alone. This article presents a review-led evidence synthesis and, as a secondary contribution, an author-proposed conceptual framework; it does not report a validated control algorithm. The review analyzes a 178-record evidence corpus, complemented by seven separately logged mathematical-outlook references, across WSN and IoT foundations, semantic communication, TinyML and split inference, federated learning, generative AI, retrieval-augmented generation (RAG), digital twins, wireless foundation models, and language-model-assisted operations. The supplementary materials release a machine-readable extraction sheet with one row per record, a field codebook, a reference and screening ledger, qualification and completeness audits, and an integrity manifest. A work qualifies as LLM-augmented semantic edge intelligence only when an identifiable large language model (LLM) consumes task-relevant WSN/IoT state or operator intent and can affect sensing, communication, diagnosis, resource allocation, or control through a typed and auditable path. Under this boundary, only one retained work supplies direct E2 simulation evidence of an LLM-mediated communication or control path. Most LLM/RAG evidence is bridging or adjacent and remains at E0–E2. The synthesis therefore distinguishes the roles and maturity of the component technologies instead of treating them as an interchangeable stack. It identifies bounded examples of LLM/RAG utility in communication-policy generation, cross-task networking adaptation, global evidence synthesis, tool orchestration, and natural-language formulation for an external solver. It does not support a general claim of superiority over rules, exact optimization, structured retrieval, or task-specific machine learning and reinforcement learning. To translate the documented gaps into testable requirements, the article proposes an IoT-native reference architecture, a seven-axis taxonomy, a threat model, a formal synthesis and selection/cost model, typed cross-layer interface contracts, and an eight-phase benchmark protocol. These normative artifacts are proposed by the author. They are not established methods extracted from the corpus, consensus standards, a deployable solver or controller, or experimentally validated results. An explicitly hypothetical wildfire-monitoring case makes the formalism inspectable: it defines semantic distortion, normalizes and elicits the penalty weights, evaluates a finite candidate set under hard constraints, applies the non-dominance and LLM-admission rules, reports switch-point sensitivity, and exercises one LLM-to-optimizer interface contract. Its values are tutorial inputs, not measurements. A provenance audit separates cited evidence, author-defined review and coding constructs, conventional notation, and proposed framework artifacts. Each contribution is linked to measurable outcomes and a minimum support condition, but these quantities define future tests rather than imply new performance gains. An LLM is retained only when it closes a declared open-vocabulary or heterogeneous-knowledge capability gap, satisfies hard energy, deadline, privacy, safety, and verifier constraints, and provides positive incremental value over the strongest feasible simpler baseline. Resource-constrained nodes continue to handle sensing, routing, medium access control, and lightweight inference. Grounded LLM/RAG components operate at gateway, edge, cloud, or digital-twin tiers, and their outputs are limited to evidence-linked, tool-checked, reversible proposals. The review remains the evidentiary core; the conceptual framework converts its gaps into falsifiable design and evaluation requirements for future semantic IoT systems.
+ER  - 
+
+TY  - JOUR
+T1  - Lightweight model-contrastive federated learning with multi-center clustering for IoT intrusion detection
+AU  - Zhou, Renqiang
+AU  - Wang, Zhendong
+AU  - Yang, Shuxin
+AU  - He, Daojing
+AU  - Chan, Sammy
+JO  - Knowledge-Based Systems
+VL  - 331
+SP  - 114804
+PY  - 2026
+DA  - 2026/01/03/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2025.114804
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705125018428
+KW  - Intrusion detection
+KW  - Internet of things
+KW  - Federated learning
+KW  - Data heterogeneity
+KW  - Privacy preservation
+AB  - With the rapid development of the Internet of Things (IoT), the data privacy and security issues arising from its widespread application are becoming increasingly prominent. Traditional centralized intrusion detection systems (IDSs) face the challenges of data privacy leakage and high communication overhead. Federated learning (FL), as a distributed machine learning paradigm, effectively protects data privacy through the mechanism of “data doesn’t move, model moves”, but still suffers from the problems of data heterogeneity, inefficient communication, and insufficient privacy protection in practical applications. To address the above shortcomings, this paper proposes a lightweight multicenter clustering model comparison federation learning framework (MCFL-MC) to trade-off robustness and privacy in non-independently identically distributed (non-IID) environments. MCFL-MC achieves adaptive modeling of data distribution and dynamic migration of clients through a two-phase dynamic clustering algorithm based on the spectral clustering gap statistics and mitigates the problem of data heterogeneity at the same time. On this basis, we introduce a multi-source temporal model comparison learning method and add historical global models as negative samples, which significantly improves the model convergence speed and generalization performance. To reduce the communication overhead, we design an adaptive gradient compression strategy based on cosine annealing mechanism. In addition, MCFL-MC combines both differential privacy and homomorphic encryption techniques to construct a secure and reliable multicenter aggregation mechanism. The experimental results show that MCFL-MC achieves 97.29 % and 99.64 % accuracy on ToN-IoT and Edge-IIoT datasets, respectively, which outperforms the existing federated learning methods, and excels in communication efficiency and privacy protection.
+ER  - 
+
+TY  - JOUR
+T1  - A blockchain-based audit approach for encrypted data in federated learning
+AU  - Sun, Zhe
+AU  - Wan, Junping
+AU  - Yin, Lihua
+AU  - Cao, Zhiqiang
+AU  - Luo, Tianjie
+AU  - Wang, Bin
+JO  - Digital Communications and Networks
+VL  - 8
+IS  - 5
+SP  - 614
+EP  - 624
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 2352-8648
+DO  - https://doi.org/10.1016/j.dcan.2022.05.006
+UR  - https://www.sciencedirect.com/science/article/pii/S2352864822000979
+KW  - Audit
+KW  - Data quality
+KW  - Blockchain
+KW  - Secure aggregation
+KW  - Federated learning
+AB  - The development of data-driven artificial intelligence technology has given birth to a variety of big data applications. Data has become an essential factor to improve these applications. Federated learning, a privacy-preserving machine learning method, is proposed to leverage data from different data owners. It is typically used in conjunction with cryptographic methods, in which data owners train the global model by sharing encrypted model updates. However, data encryption makes it difficult to identify the quality of these model updates. Malicious data owners may launch attacks such as data poisoning and free-riding. To defend against such attacks, it is necessary to find an approach to audit encrypted model updates. In this paper, we propose a blockchain-based audit approach for encrypted gradients. It uses a behavior chain to record the encrypted gradients from data owners, and an audit chain to evaluate the gradients’ quality. Specifically, we propose a privacy-preserving homomorphic noise mechanism in which the noise of each gradient sums to zero after aggregation, ensuring the availability of aggregated gradient. In addition, we design a joint audit algorithm that can locate malicious data owners without decrypting individual gradients. Through security analysis and experimental evaluation, we demonstrate that our approach can defend against malicious gradient attacks in federated learning.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy preserved data sharing using blockchain and support vector machine for industrial IOT applications
+AU  - Pandey, Arvind Kumar
+AU  - Saxena, Rini
+AU  - Awasthi, Aishwary
+AU  - Sunil, M.P.
+JO  - Measurement: Sensors
+VL  - 29
+SP  - 100891
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 2665-9174
+DO  - https://doi.org/10.1016/j.measen.2023.100891
+UR  - https://www.sciencedirect.com/science/article/pii/S2665917423002271
+KW  - Support vector machine
+KW  - Machine learning
+KW  - Block chain
+KW  - Industrial IoT
+KW  - Privacy
+KW  - Data security
+KW  - Data sharing
+AB  - The Industrial Internet of Things (IIoT) paradigm's fast expansion in the amount of information created from linked devices creates new opportunities for improving the service quality and applications through sharing of data. Data security is a significant problem since training and Support Vector Machine (SVM) classifier often involves compiling tagged IoT data from several organizations. Beyond causing the suppliers to lose money, disclosing sensitive information might cause significant problems. To solve these issues, introduced a secure SVM, which is a Privacy-Preserving SVM (PP-SVM) training method using block chain-based encoded IoT data, to fill the void between ideal assumptions and practical restrictions. IoT messages are encrypted before being stored on a decentralized system because Block chain offers safe and dependable data exchange platforms across several data sources. Using a homomorphic cryptographic algorithm, Paillier, reliable modules have been developed, such as protected algebraic multiplying and protected comparison. Furthermore, a protected SVM learning algorithm that only needs two conversations during a single step has been created. According to stringent security assessment, proposed approach guarantees SVM model parameters for data professionals and secrecy of sensitive information for each data source. Extensive testing backs up effectiveness of the suggested plan.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 15 - Secure federated learning in the Internet of Health Things for improved patient privacy and data security
+AU  - Kalinaki, Kassim
+AU  - Alli, Adam A.
+AU  - Asuman, Baguma
+AU  - Zakari, Rufai Yusuf
+A2  - Imoize, Agbotiname Lucky
+A2  - Obaidat, Mohammad S.
+A2  - Song, Houbing Herbert
+BT  - Federated Learning for Digital Healthcare Systems
+PB  - Academic Press
+SP  - 387
+EP  - 408
+PY  - 2024
+DA  - 2024/01/01/
+T2  - Intelligent Data-Centric Systems
+SN  - 978-0-443-13897-3
+DO  - https://doi.org/10.1016/B978-0-443-13897-3.00003-5
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443138973000035
+KW  - Federated learning
+KW  - IoHT
+KW  - healthcare
+KW  - security
+KW  - privacy
+AB  - The field of smart healthcare has witnessed a remarkable revolution propelled by recent advancements in communication technologies and complemented by pivotal support techniques, including artificial intelligence (AI) and the Internet of Health Things (IoHT). Traditional AI approaches, which relied on centralized data gathering and processing, have proven impractical and unattainable within the healthcare domain due to the expanding scale of healthcare domain networks and escalating privacy concerns. Addressing these challenges, federated learning (FL), an emerging distributed and collaborative technique, appears as a potential solution to resolve security and privacy concerns associated with conventional AI methodologies. By enabling the training of machine learning (ML) models on decentralized data stored across a myriad of devices, such as smartphones and IoT devices, FL schemes facilitate the analysis and interpretation of data originating from diverse wearable devices, including fitness trackers, smartwatches, and implantable healthcare devices, such as pacemakers, while upholding the privacy and security of the underlying devices and raw data. Consequently, this study focuses on elucidating the prevailing security and privacy challenges encountered when deploying FL in the context of IoHT while delving into various techniques for implementing and enhancing the security and privacy of FL within the healthcare realm. We extensively explore privacy-preserving techniques such as differential privacy, homomorphic encryption, secure multiparty computation, and other methodologies that bolster the security and privacy of FL in the healthcare sector. Furthermore, we shed light on promising avenues for future research in secure FL within the IoHT landscape. This comprehensive analysis promises valuable insights for researchers, students, and stakeholders deeply invested in this burgeoning field.
+ER  - 
+
+TY  - JOUR
+T1  - Achieving federated logistic regression training towards model confidentiality with semi-honest TEE
+AU  - Wang, Fengwei
+AU  - Zhu, Hui
+AU  - Liu, Xingdong
+AU  - Zheng, Yandong
+AU  - Li, Hui
+AU  - Hua, Jiafeng
+JO  - Information Sciences
+VL  - 679
+SP  - 121115
+PY  - 2024
+DA  - 2024/09/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2024.121115
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025524010296
+KW  - Privacy protection
+KW  - Federated learning
+KW  - Logistic regression
+KW  - Trusted execution environment
+KW  - Confidential computing
+AB  - In the distributed machine learning field, federated learning (FL) serves as a highly effective framework for dismantling data silos and integrating data from multiple sources. However, the flourishing of FL still encounters significant challenges, particularly in the realms of data security and information privacy. In recent years, plenty of privacy-preserving FL schemes have been proposed, yet few of them support global model confidentiality protection for the training server. In this paper, by combining Trusted Execution Environment (TEE) and homomorphic encryption, we propose a TEE-assisted federated logistic regression training scheme with model confidentiality protection, named TFLR. Specifically, we first formalize a cryptography-TEE hybrid security model under the multi-party cooperative computation scenario. Subsequently, within this hybrid security model, we design a series of secure computation protocols with semi-honest TEE to execute non-linear operations while maintaining the encryption form of global model parameters. Therefore, the global model of the training server can be well protected. In addition, TFLR incorporates a double masking technique, further fortifying the privacy of data owners' local updates. Detailed security analysis shows that TFLR is able to protect all sensitive information of data owners and the training server. Furthermore, we evaluate the performance of TFLR with real machine learning datasets, and the results substantiate that TFLR is indeed efficient.
+ER  - 
+
+TY  - JOUR
+T1  - Integration of Federated Learning and Blockchain in Health Care: Tutorial on Medical Data, Architectures, Privacy, Security, and Regulatory Compliance
+AU  - Shahsavari, Yahya
+AU  - Baseri, Yaser
+AU  - Hafid, Abdelhakim
+AU  - Dambri, Oussama Abderrahmane
+AU  - Makrakis, Dimitrios
+JO  - Journal of Medical Internet Research
+VL  - 28
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 1438-8871
+DO  - https://doi.org/10.2196/80178
+UR  - https://www.sciencedirect.com/science/article/pii/S1438887126006345
+KW  - blockchain technology
+KW  - health care security
+KW  - medical data privacy
+KW  - IoT health care
+KW  - machine learning
+KW  - HIPAA compliance
+AB  - The convergence of artificial intelligence (AI), blockchain technology, and health care represents one of the most transformative yet technically challenging frontiers in computational medicine. As health care systems adopt data-driven paradigms for precision medicine and clinical decision support, the need for secure, privacy-preserving, and collaborative learning frameworks has become critical. This tutorial introduces a comprehensive, clinically oriented, and compliance-aware framework integrating federated learning (FL) and blockchain for secure and privacy-preserving health care analytics. FL enables collaborative training across distributed institutions without raw data sharing, in alignment with privacy regulations such as the Health Insurance Portability and Accountability Act (HIPAA) and the General Data Protection Regulation (GDPR). However, FL remains vulnerable to model poisoning and gradient leakage. To address these risks, we introduce blockchain-based FL (BCFL), which leverages blockchain’s immutable ledger and decentralized consensus to enhance trust, verifiability, and auditability. The tutorial’s main contributions include (1) a taxonomy of diverse medical data types and their FL requirements; (2) three integration architectures (fully coupled, semicoupled, and loosely coupled) analyzed for security, scalability, and regulatory compliance; (3) a security analysis of health care–specific vulnerabilities and mitigation strategies using advanced cryptography, such as zero-knowledge proofs, homomorphic encryption, and differential privacy; and (4) a regulatory compliance framework addressing HIPAA, GDPR, and United States Food and Drug Administration guidelines for AI-enabled medical devices. We demonstrate BCFL’s relevance across major health care applications, including disease prediction, medical imaging, patient monitoring, and drug discovery, and highlight emerging research directions such as quantum-resilient cryptography, scalable interoperability, and automated compliance. This tutorial serves as a foundational resource for advancing secure, compliant, and collaborative AI in health care; fostering privacy-preserving analytics; and improving patient outcomes.
+ER  - 
+
+TY  - JOUR
+T1  - A survey on metaverse-empowered 6G wireless systems: A security perspective
+AU  - Khan, Latif U.
+AU  - Guizani, Mohsen
+AU  - Yaqoob, Ibrar
+AU  - Niyato, Dusit
+AU  - Al-Fuqaha, Ala
+AU  - Hong, Choong Seon
+JO  - Internet of Things
+VL  - 28
+SP  - 101325
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2024.101325
+UR  - https://www.sciencedirect.com/science/article/pii/S254266052400266X
+KW  - 6G
+KW  - Metaverse
+KW  - Machine learning
+KW  - Blockchain
+KW  - Eavesdropping
+KW  - Homomorphic encryption
+AB  - Recent trends in emerging applications have motivated researchers to design advanced wireless systems to meet their evolving requirements. These emerging applications include digital healthcare, intelligent transportation systems, Industry 5.0, and more. To address the evolving requirements, leveraging a metaverse to empower 6G wireless systems is a viable solution. A metaverse-empowered 6G wireless system can offer numerous benefits, but it may also be vulnerable to a wide variety of security attacks. In this survey, we discuss potential security attacks in metaverse-empowered 6G wireless systems. We introduce an architecture designed to enhance security within metaverse-empowered 6G wireless systems. This architecture comprises two key spaces: the meta space and the physical space. We present physical space attacks and outline effective solutions to secure metaverse-empowered 6G wireless systems. We provide invaluable insights and discussions on meta space attacks, along with promising solutions. Finally, we discuss open challenges and provide future recommendations.
+ER  - 
+
+TY  - JOUR
+T1  - Security Enhancement in Healthcare Cloud using Machine Learning
+AU  - Marwan, Mbarek
+AU  - Kartit, Ali
+AU  - Ouahmane, Hassan
+JO  - Procedia Computer Science
+VL  - 127
+SP  - 388
+EP  - 397
+PY  - 2018
+DA  - 2018/01/01/
+T2  - PROCEEDINGS OF THE FIRST INTERNATIONAL CONFERENCE ON INTELLIGENT COMPUTING IN DATA SCIENCES, ICDS2017
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2018.01.136
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050918301480
+KW  - Cloud computing
+KW  - image processing
+KW  - security
+KW  - machine learning
+KW  - SVM
+KW  - FCM
+AB  - Image processing requires sophisticated platform because it is usually very expensive in terms of memory space and computational time. Consequentely, it is important to adopt economical solutions to replace traditional systems. These considerations led us to use cloud computing to meet large-scale data processing requirements. Meanwhile, this approach provides rapid access to on-demand services with high availability and scalability. Therefore, using cloud services instead of in-house applications would undoubtedly help healthcare organizations outsource computations to an external party, thereby minimizing operating expenses. Nevertheless, strong data protection against both untrusted clouds and unauthorized users is required to prevent malicious data disclosure. Today, various frameworks are developed to enable users to store and process their data using cloud computing. In genaral, they are built up using cryptosystems, distributed systems and sometimes a combination of both. In particular, homomorphic cryptosystems, Service-Oriented Architecture (SOA), Secure Multi-party Computation (SMC) and Secret Share Schemes (SSS) are the major security mechanisms for almost all existing implementations. The main problem in the process of massive data analysis over cloud using these techniques is the computational costs associated with image processing tasks. The first and foremost challenge is to prevent unauthorized access to medical records and personal health information. In this regard, we propose a novel approach based on machnine learing techniques to secure data processing in cloud environement. Typically, we use Support Vector Machines (SVM) and Fuzzy C-means Clustering (FCM) to classify image pixels more efficiently. Additionally, we incorporate a further level, the CloudSec module, into the conventional two layered architecture to reduce the risk of the potential disclosure of medical information. We perform two sets of experiments to evaluate the proposed technique. The simulation results demonstrate that the use of Support Vector Machines (SVM) is an efficient concept for simultaneous image segmentation and data protection. In fact, we obtain some encouraging findings which reveal new insights so as to promote cloud services in the healthcare domain.
+ER  - 
+
+TY  - JOUR
+T1  - CEEP-FL: A comprehensive approach for communication efficiency and enhanced privacy in federated learning
+AU  - Asad, Muhammad
+AU  - Moustafa, Ahmed
+AU  - Aslam, Muhammad
+JO  - Applied Soft Computing
+VL  - 104
+SP  - 107235
+PY  - 2021
+DA  - 2021/06/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2021.107235
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494621001587
+KW  - Federated learning
+KW  - Communication efficient
+KW  - Privacy preserving
+KW  - Zero-knowledge proof
+AB  - Federated Learning (FL) is an emerging technique for collaboratively training machine learning models on distributed data under privacy constraints. However, recent studies have shown that FL significantly consumes plenty of communication resources during the global model update. In addition, participants’ private data can also be compromised by exploiting the shared parameters when uploading the local gradient updates to the central cloud server, which hinders FL to be implemented widely. To address these challenges, in this paper, we propose a novel comprehensive FL approach, namely, Communication Efficient and Enhanced Privacy (CEEP-FL). In particular, the proposed approach simultaneously aims to; (1) minimize the communication cost, (2) protect data from being compromised, and (3) maximize the global learning accuracy. To minimize the communication cost, we first apply a novel filtering mechanism on each local gradient update and upload only the important gradients. Then, we apply Non-Interactive Zero-Knowledge Proofs based Homomorphic-Cryptosystem (NIZKP-HC) in order to protect those local gradient updates while maintaining robustness in the network. Finally, we use Distributed Selective Stochastic Gradient Descent (DSSGD) optimization to minimize the computational cost and maximize the global learning accuracy. The experimental results on commonly used FL datasets demonstrate that CEEP-FL distinctively outperforms the existing approaches.
+ER  - 
+
+TY  - JOUR
+T1  - VPPFL: A verifiable privacy-preserving federated learning scheme against poisoning attacks
+AU  - Huang, Yuxian
+AU  - Yang, Geng
+AU  - Zhou, Hao
+AU  - Dai, Hua
+AU  - Yuan, Dong
+AU  - Yu, Shui
+JO  - Computers & Security
+VL  - 136
+SP  - 103562
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2023.103562
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404823004728
+KW  - Federated learning
+KW  - Poisoning attacks
+KW  - Differential privacy
+KW  - Privacy-preserving
+KW  - Defense strategy
+AB  - Federated Learning (FL) allows users to train a global model without sharing original data, enabling data to be available and invisible. However, not all users are benign and malicious users can corrupt the global model by uploading poisonous parameters. Compared with other machine learning schemes, two reasons make it easier for poisoning attacks to succeed in FL: 1) Malicious users can directly poison the parameters, which is more efficient than data poisoning; 2) Privacy preserving techniques, such as homomorphic encryption (HE) or differential privacy (DP), give poisonous parameters a cover, which makes it difficult for the server to detect outliers. To solve such a dilemma, in this paper, we propose VPPFL, a verifiable privacy-preserving federated learning scheme (VPPFL) with DP as the underlying technology. The VPPFL can defend against poisoning attacks and protect users' privacy with small computation and communication cost. Specifically, we design a verification mechanism, which can verify parameters that are perturbed by DP Noise, thus finding out poisonous parameters. In addition, we provide comprehensive analysis from the perspectives of security, convergence and complexity. Extensive experiments show that our scheme maintains the detection capability compared to prior works, but it only needs 15%-30% computation cost and 7%-14% communication cost.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving model training architecture for intelligent edge computing
+AU  - Qu, Xidi
+AU  - Hu, Qin
+AU  - Wang, Shengling
+JO  - Computer Communications
+VL  - 162
+SP  - 94
+EP  - 101
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2020.07.045
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366420318582
+KW  - Intelligent edge
+KW  - Federated learning
+KW  - Incentive mechanism
+KW  - Privacy preservation
+AB  - With the rapid development of artificial intelligence and increasing data generated by end devices, the traditional cloud-centric data processing is gradually replaced by intelligent edge computing to achieve faster and nearer service via breaking the limit of network bandwidth and communication delay. However, training machine learning (ML) models on end devices is severely resource-constrained; besides, the privacy protection and continuous improvement of ML models are challenging. To address these problems, we propose an ML model training architecture to achieve intelligent edge computing in a novel cloud-edge-device cooperative manner, which is consisted of two phases: (1) the cooperative federated pre-training phase between the cloud and edge server is inspired by federated learning, coming with an incentive mechanism for fair reward allocation according to the contribution of edge servers for pre-training the model; (2) the privacy-preserving model segmentation training phase between the edge server and device leverages homomorphic encryption to realize model improvement and protection on end devices while transferring a large amount of computation to edge servers. Extensive simulations based on synthetic and real-world data demonstrate the effectiveness and feasibility of our proposed framework.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 16 - Privacy-preserving federated learning in IoT for smart and sustainable healthcare
+AU  - Rajagopal, Shinu M.
+AU  - M, Supriya
+AU  - Buyya, Rajkumar
+A2  - Buyya, Rajkumar
+A2  - Mukherjee, Anwesha
+A2  - Das, Sajal K.
+BT  - Federated Learning
+PB  - Morgan Kaufmann
+SP  - 275
+EP  - 283
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 978-0-443-44433-3
+DO  - https://doi.org/10.1016/B978-0-44-344433-3.00021-6
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443444333000216
+KW  - Federated learning
+KW  - Internet of Things in healthcare
+KW  - Privacy-preserving machine learning
+KW  - Smart and sustainable healthcare systems
+KW  - Secure distributed intelligence
+AB  - The increasing integration of Internet of Things (IoT) technologies in healthcare has enabled continuous patient monitoring, intelligent diagnostics, and personalized medical services. However, the large-scale collection and processing of sensitive medical data raise critical concerns related to privacy, security, regulatory compliance, and sustainability. Traditional centralized machine learning approaches often struggle to address these challenges due to risks of data leakage, high energy consumption, and limited scalability. Federated Learning (FL) has emerged as an effective decentralized paradigm that enables collaborative model training across distributed healthcare entities without requiring raw data sharing. This book chapter presents a comprehensive overview of privacy-preserving federated learning frameworks for IoT-enabled smart healthcare systems. It examines the role of advanced privacy-enhancing techniques, including differential privacy, homomorphic encryption, secure multiparty computation, blockchain-based secure aggregation, and lightweight cryptography tailored for resource-constrained IoT devices. Furthermore, the chapter explores edge-assisted, fog-cloud hybrid, and cross-device and cross-silo federated learning architectures, highlighting their impact on system performance, energy efficiency, and sustainability. Through representative healthcare applications such as wearable-based patient monitoring, medical imaging, chronic disease prediction, and pandemic management, the chapter demonstrates how federated learning supports secure, scalable, and patient-centric healthcare solutions. The discussion also outlines current challenges and future research directions, emphasizing the importance of sustainable and privacy-aware intelligence for next-generation digital healthcare ecosystems.
+ER  - 
+
+TY  - JOUR
+T1  - ELEVATE-LNP: Empty lipid nanoparticle enabled validation and AI-guided therapeutic evaluation for efficient formulation optimization for mRNA delivery
+AU  - Yu, Mingzhi
+AU  - Wang, Luhan
+AU  - Elliott, Timothy
+AU  - Wang, Xianqing
+AU  - Mathew, Allen
+AU  - Qiu, Bei
+AU  - Yao, Liang
+AU  - Wang, Wenxin
+AU  - Zhang, Nan
+JO  - Chemical Engineering Journal
+VL  - 546
+SP  - 180282
+PY  - 2026
+DA  - 2026/10/15/
+SN  - 1385-8947
+DO  - https://doi.org/10.1016/j.cej.2026.180282
+UR  - https://www.sciencedirect.com/science/article/pii/S1385894726077430
+KW  - Lipid nanoparticles
+KW  - Microfluidics
+KW  - Machine learning
+KW  - mRNA delivery
+KW  - High-throughput optimization
+AB  - Lipid nanoparticles (LNPs) have emerged as a leading platform for mRNA delivery, particularly following the success of SARS-CoV-2 mRNA vaccines. However, identifying effective LNP formulations remains time-consuming because of the large and complex multicomponent formulation space. Here, we present ELEVATE-LNP an Empty-LNP-Enabled Validation and AI-Guided Therapeutic Evaluation platform by integrating a high-throughput parallelized microfluidic preparation with physicochemical characterization and machine learning for mid-stream and downstream LNP formulation optimization when ionizable lipids are shortlisted. A broad formulation space comprising four ionizable lipids, different helper lipids, lipid ratios, and process conditions was first screened using empty LNPs to identify formulations with desirable particle size and polydispersity index (PDI). Machine-learning analysis was then used to determine the formulation and process parameters associated with empty-LNP properties. Selected candidates were subsequently evaluated following mRNA encapsulation by assessing particle size, PDI, encapsulation efficiency, cell viability, and transfection performance. The results revealed lipid-dependent relationships between formulation parameters and the physicochemical properties of empty LNPs. Six features were strongly associated with particle size, while eleven features contributed to variations in PDI. GFP expression in CFBE cells demonstrated that SM-102-based LNPs achieved higher transfection efficiency than CKK-E12-based formulations. In a separate CFTR mRNA evaluation, DOPC-containing LNPs produced higher CFTR protein expression than their DSPC-containing counterparts. By integrating empty-LNP prescreening with subsequent payload-based validation, the ELEVATE-LNP workflow reduces the number of candidates and the amount of nucleic acid required for functional testing. The platform therefore provides a practical approach for narrowing lipid-ratio and formulation-condition spaces within preselected ionizable lipid systems.
+ER  - 
+
+TY  - JOUR
+T1  - A flexible and privacy-preserving federated learning framework based on logistic regression
+AU  - Wang, Junkai
+AU  - Xiong, Ling
+AU  - Liu, Zhicai
+AU  - Wang, Huan
+AU  - Li, Chunlin
+JO  - Computers and Electrical Engineering
+VL  - 116
+SP  - 109189
+PY  - 2024
+DA  - 2024/05/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2024.109189
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790624001174
+KW  - Federated Learning
+KW  - Privacy-preserving
+KW  - Logistic regression
+KW  - Re-Encryption
+KW  - CKKS homomorphism
+AB  - Machine Learning as a Service (MLaaS) has been widely used, such as logistic regression models trained in the cloud to provide people with classification predictions. However, these services allow the cloud to collect data from a large number of users, which could raise privacy concerns. With sharing of local models rather than user data, Federated Learning (FL) alleviates data privacy. But, in FL setting the difference between the predictive value provided by the optimal model and the shared global model (called maturing model) that approximates it is not significant, which still raises a security risk. In this paper, we design a flexible and privacy-preserving FL system to tackle these issues. This system makes the training process divide into two stages by analyzing whether the metrics of the iterative global gradient reach a set threshold or not. The two stages are implemented with Re-Encryption and CKKS homomorphism, which not only enables a secure aggregation in the cloud, but also maintains the security of the maturing model. Through detailed analysis, we prove the security of our protocol. Moreover, quantitative comparisons in the final experiments demonstrates that our scheme can achieve trade-off between accuracy, training time cost and communication overhead.
+ER  - 
+
+TY  - JOUR
+T1  - Confidential outsourced support vector machine learning based on well-separated structure
+AU  - Deng, Guoqiang
+AU  - Tang, Min
+AU  - Huang, Zengyi
+AU  - Zhang, Yuhao
+AU  - Xi, Yuxing
+JO  - Future Generation Computer Systems
+VL  - 164
+SP  - 107564
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2024.107564
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X24005284
+KW  - Support vector machine
+KW  - Privacy-preserving
+KW  - Non-interactive
+KW  - Well-separated structure
+KW  - Compression and parsing
+KW  - Functional encryption
+AB  - Support Vector Machine (SVM) has revolutionized various domains and achieved remarkable successes. This progress relies on subtle algorithms and more on large training samples. However, the massive data collection introduces security concerns. To facilitate secure integration of data efficiently for building an accurate SVM classifier, we present a non-interactive protocol for privacy-preserving SVM, named NPSVMT. Specifically, we define a new well-separated structure for computing gradients that can decouple the fusion matter between user data and model parameters, allowing data providers to outsource the collaborative learning task to the cloud. As a result, NPSVMT is capable of removing the multiple communications and eliminating the straggler’s effect (waiting for the last), thereby going beyond those developed with interactive methods, e.g., federated learning. To further decrease the data traffic, we introduce a high-efficient coding method to compress and parse training data. In addition, unlike outsourced schemes based on homomorphic encryption or secret sharing, NPSVMT exploits functional encryption to maintain the data confidentiality, achieving dropout-tolerant secure aggregation. The implementations verify that NPSVMT is faster by orders of magnitude than the existing privacy-preserving SVM schemes on benchmark datasets.
+ER  - 
+
+TY  - JOUR
+T1  - Machine learning in precision medicine to preserve privacy via encryption
+AU  - Briguglio, William
+AU  - Moghaddam, Parisa
+AU  - Yousef, Waleed A.
+AU  - Traoré, Issa
+AU  - Mamun, Mohammad
+JO  - Pattern Recognition Letters
+VL  - 151
+SP  - 148
+EP  - 154
+PY  - 2021
+DA  - 2021/11/01/
+SN  - 0167-8655
+DO  - https://doi.org/10.1016/j.patrec.2021.07.004
+UR  - https://www.sciencedirect.com/science/article/pii/S0167865521002403
+KW  - Machine learning
+KW  - Encryption
+KW  - Homomorphic encryption
+KW  - Precision medicine
+KW  - Privacy
+AB  - Precision medicine is an emerging approach for disease treatment and prevention that delivers personalized care to individual patients by considering their genetic makeups, medical histories, environments, and lifestyles. Despite the rapid advancement of precision medicine and its considerable promise, several underlying technological challenges remain unsolved. One such challenge of great importance is the security and privacy of precision health-related data, such as genomic data and electronic health records, which stifle collaboration and hamper the full potential of machine-learning (ML) algorithms. To preserve data privacy while providing ML solutions, this article makes three contributions. First, we propose a generic machine learning with encryption (MLE) framework, which we used to build an ML model that predicts cancer from one of the most recent comprehensive genomics datasets in the field. Second, our framework’s prediction accuracy is slightly higher than that of the most recent studies conducted on the same dataset, yet it maintains the privacy of the patients’ genomic data. Third, to facilitate the validation, reproduction, and extension of this work, we provide an open-source repository that contains the design and implementation of the framework, all the ML experiments and code, and the final predictive model deployed to a free cloud service.
+ER  - 
+
+TY  - JOUR
+T1  - Data Obfuscation Through Latent Space Projection for Privacy-Preserving AI Governance: Case Studies in Medical Diagnosis and Finance Fraud Detection
+AU  - Vaijainthymala Krishnamoorthy, Mahesh
+JO  - JMIRx Med
+VL  - 6
+PY  - 2025
+DA  - 2025/01/01/
+SN  - 2563-6316
+DO  - https://doi.org/10.2196/70100
+UR  - https://www.sciencedirect.com/science/article/pii/S2563631625000433
+KW  - privacy-preserving AI
+KW  - latent space projection
+KW  - data obfuscation
+KW  - AI governance
+KW  - machine learning privacy
+KW  - differential privacy
+KW  - k-anonymity
+KW  - HIPAA
+KW  - GDPR
+KW  - compliance
+KW  - data utility
+KW  - privacy-utility trade-off
+KW  - responsible AI
+KW  - medical imaging privacy
+KW  - secure data sharing
+KW  - artificial intelligence
+KW  - General Data Protection Regulation
+KW  - Health Insurance Portability and Accountability Act
+AB  - Background
+The increasing integration of artificial intelligence (AI) systems into critical societal sectors has created an urgent demand for robust privacy-preserving methods. Traditional approaches such as differential privacy and homomorphic encryption often struggle to maintain an effective balance between protecting sensitive information and preserving data utility for AI applications. This challenge has become particularly acute as organizations must comply with evolving AI governance frameworks while maintaining the effectiveness of their AI systems.
+Objective
+This paper aims to introduce and validate data obfuscation through latent space projection (LSP), a novel privacy-preserving technique designed to enhance AI governance and ensure responsible AI compliance. The primary goal is to develop a method that can effectively protect sensitive data while maintaining essential features necessary for AI model training and inference, thereby addressing the limitations of existing privacy-preserving approaches.
+Methods
+We developed LSP using a combination of advanced machine learning techniques, specifically leveraging autoencoder architectures and adversarial training. The method projects sensitive data into a lower-dimensional latent space, where it separates sensitive from nonsensitive information. This separation enables precise control over privacy-utility trade-offs. We validated LSP through comprehensive experiments on benchmark datasets and implemented 2 real-world case studies: a health care application focusing on cancer diagnosis and a financial services application analyzing fraud detection.
+Results
+LSP demonstrated superior performance across multiple evaluation metrics. In image classification tasks, the method achieved 98.7% accuracy while maintaining strong privacy protection, providing 97.3% effectiveness against sensitive attribute inference attacks. This performance significantly exceeded that of traditional anonymization and privacy-preserving methods. The real-world case studies further validated LSP’s effectiveness, showing robust performance in both health care and financial applications. Additionally, LSP demonstrated strong alignment with global AI governance frameworks, including the General Data Protection Regulation, the California Consumer Privacy Act, and the Health Insurance Portability and Accountability Act.
+Conclusions
+LSP represents a significant advancement in privacy-preserving AI, offering a promising approach to developing AI systems that respect individual privacy while delivering valuable insights. By embedding privacy protection directly within the machine learning pipeline, LSP contributes to key principles of fairness, transparency, and accountability. Future research directions include developing theoretical privacy guarantees, exploring integration with federated learning systems, and enhancing latent space interpretability. These developments position LSP as a crucial tool for advancing ethical AI practices and ensuring responsible technology deployment in privacy-sensitive domains.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-enhanced and non-interactive linear regression with dropout-resilience
+AU  - He, Gang
+AU  - Ren, Yanli
+AU  - Bian, Mingyun
+AU  - Feng, Guorui
+AU  - Zhang, Xinpeng
+JO  - Information Sciences
+VL  - 632
+SP  - 69
+EP  - 86
+PY  - 2023
+DA  - 2023/06/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2023.02.080
+UR  - https://www.sciencedirect.com/science/article/pii/S002002552300275X
+KW  - Privacy-enhanced
+KW  - Linear regression
+KW  - Functional encryption
+KW  - Gradient descent
+KW  - Secure data aggregation
+AB  - Linear regression, the most basic and widely used machine learning algorithm, has played an essential role in many areas such as healthcare, economics, and weather prediction. However, in practice, regression training requires a large dataset, usually stored in a distributed form from multiple data owners. Moreover, it is difficult to federate data among users to train a global model because of privacy issues and communication limitations. To address these challenges, we propose a non-interactive privacy-enhanced training scheme for linear regression based on functional encryption - FELR. In particular, based on the secure aggregation scheme and Paillier inner-product functional encryption, two cloud servers can train the model on the ciphertext. The solution does not require any interaction between the cloud servers and data owners. Throughout the training period, the cloud servers do not know any local private data. A detailed security analysis demonstrates that FELR can provide high security for data owners. The experimental conclusions also demonstrate that the performance of the training scheme on the data owners' side is approximately 25% higher than that of the existing solution, which significantly decreases the computational costs.
+ER  - 
+
+TY  - JOUR
+T1  - Privacy-preserving machine learning with multiple data providers
+AU  - Li, Ping
+AU  - Li, Tong
+AU  - Ye, Heng
+AU  - Li, Jin
+AU  - Chen, Xiaofeng
+AU  - Xiang, Yang
+JO  - Future Generation Computer Systems
+VL  - 87
+SP  - 341
+EP  - 350
+PY  - 2018
+DA  - 2018/10/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2018.04.076
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X17327036
+KW  - Differential privacy
+KW  - Homomorphic encryption
+KW  - Outsourcing computation
+KW  - Machine learning
+AB  - With the fast development of cloud computing, more and more data storage and computation are moved from the local to the cloud, especially the applications of machine learning and data analytics. However, the cloud servers are run by a third party and cannot be fully trusted by users. As a result, how to perform privacy-preserving machine learning over cloud data from different data providers becomes a challenge. Therefore, in this paper, we propose a novel scheme that protects the data sets of different providers and the data sets of cloud. To protect the privacy requirement of different providers, we use public-key encryption with a double decryption algorithm (DD-PKE) to encrypt their data sets with different public keys. To protect the privacy of data sets on the cloud, we use ϵ-differential privacy. Furthermore, the noises for the ϵ-differential privacy are added by the cloud server, instead of data providers, for different data analytics. Our scheme is proven to be secure in the security model. The experiments also demonstrate the efficiency of our protocol with different classical machine learning algorithms.
+ER  - 
+
+TY  - JOUR
+T1  - A novel texture-based damage detection method for wire ropes
+AU  - Zhou, Ping
+AU  - Zhou, Gongbo
+AU  - He, Zhenzhi
+AU  - Tang, Chaoquan
+AU  - Zhu, Zhencai
+AU  - Li, Wei
+JO  - Measurement
+VL  - 148
+SP  - 106954
+PY  - 2019
+DA  - 2019/12/01/
+SN  - 0263-2241
+DO  - https://doi.org/10.1016/j.measurement.2019.106954
+UR  - https://www.sciencedirect.com/science/article/pii/S0263224119308206
+KW  - Damage detection
+KW  - Wire rope
+KW  - Texture feature
+KW  - Image filtering
+KW  - Uniform local binary patterns
+KW  - Machine learning
+AB  - Visual method is a potential way to intuitively grasp the surface damage state of wire ropes to guarantee its reliability and safety. However, the various appearance characteristics of ropes are seriously affected by noise and effective inspection methods are lacking; therefore, efficient preprocessing and damage detection methods are urgently needed. Aiming at the influence of illumination, feature dimension, and the performance of different classification algorithms, this paper presents a novel method for the damage detection of wire ropes based on texture features, called WR-LBPML. To uniform illuminate and highlight textures of the rope images, different homomorphic filtering algorithms were compared and applied. A total of 59 texture features were extracted from rope surface images using uniform local binary patterns (u-LBP) operators. Due to the redundancy of the dataset, the features were processed using principal component analysis. Finally, we conducted a comparative study of three machine learning algorithms. Extensive experiments and comparisons of rope damage detection indicated that the proposed method can achieve optimal performance (accuracy: 93.3%, efficiency: 0.04 ms per sample) using a support vector machine with 10 features extracted by u-LBP operator, in which the images were filtered by a Gaussian low-pass filter with a block size of 1.
+ER  - 
+
+TY  - JOUR
+T1  - Outsourced privacy-preserving decision tree classification service over encrypted data
+AU  - Wang, Chen
+AU  - Wang, Andi
+AU  - Xu, Jian
+AU  - Wang, Qiang
+AU  - Zhou, Fucai
+JO  - Journal of Information Security and Applications
+VL  - 53
+SP  - 102517
+PY  - 2020
+DA  - 2020/08/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2020.102517
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212620300247
+KW  - Privacy preserving
+KW  - Machine learning
+KW  - Decision tree
+KW  - Cloud service
+AB  - The classification is one of the important machine learning technologies, which plays an important role in the fields of medical treatment, image processing, and cyberspace security. In recent years, the popularity of cloud computing has caused many data owners to seek outsourced storage computing, which has become a new trend in the development of classification. Although it can be used in several research areas, such as medical and financial, this paradigm introduces new security and privacy problems. In response to the ciphertext classification requirements in different scenarios in outsourcing environments, this paper proposed an outsourced privacy-preserving decision tree classification model based on homomorphic encryption, which can hide sensitive inputs (model and query) and outputs (analytic result) from a counterparty. A secure exclusive OR (XOR) protocol is created; it intelligently computes the XOR of two bit-encrypted data to obtain another bit-encrypted result. The experimental results show that the proposed protocols are particularly efficient for outsourced decision trees, which are encrypted and stored in the cloud. These decision trees are typical of classification models trained from real datasets, ranging from heart disease to cancer classification.
+ER  - 

@@ -1,0 +1,71 @@
+TY  - JOUR
+T1  - PrivCore: Multiplication-activation co-reduction for efficient private inference
+AU  - Pang, Zhi
+AU  - Wang, Lina
+AU  - Yu, Fangchao
+AU  - Zhao, Kai
+AU  - Zeng, Bo
+AU  - Xu, Shuwang
+JO  - Neural Networks
+VL  - 187
+SP  - 107307
+PY  - 2025
+DA  - 2025/07/01/
+SN  - 0893-6080
+DO  - https://doi.org/10.1016/j.neunet.2025.107307
+UR  - https://www.sciencedirect.com/science/article/pii/S0893608025001868
+KW  - Deep neural network
+KW  - Secure 2-party computation
+KW  - Private inference
+KW  - Winograd convolution
+KW  - Network pruning
+KW  - ReLU optimization
+AB  - The marriage of deep neural network (DNN) and secure 2-party computation (2PC) enables private inference (PI) on the encrypted client-side data and server-side models with both privacy and accuracy guarantees, coming at the cost of orders of magnitude communication and latency penalties. Prior works on designing PI-friendly network architectures are confined to mitigating the overheads associated with non-linear (e.g., ReLU) operations, assuming other linear computations are free. Recent works have shown that linear convolutions can no longer be ignored and are responsible for the majority of communication in PI protocols. In this work, we present PrivCore, a framework that jointly optimizes the alternating linear and non-linear DNN operators via a careful co-design of sparse Winograd convolution and fine-grained activation reduction, to improve high-efficiency ciphertext computation without impacting the inference precision. Specifically, being aware of the incompatibility between the spatial pruning and Winograd convolution, we propose a two-tiered Winograd-aware structured pruning method that removes spatial filters and Winograd vectors from coarse to fine-grained for multiplication reduction, both of which are specifically optimized for Winograd convolution in a structured pattern. PrivCore further develops a novel sensitivity-based differentiable activation approximation to automate the selection of ineffectual ReLUs and polynomial options. PrivCore also supports the dynamic determination of coefficient-adaptive polynomial replacement to mitigate the accuracy degradation. Extensive experiments on various models and datasets consistently validate the effectiveness of PrivCore, achieving 2.2× communication reduction with 1.8% higher accuracy compared with SENet (ICLR 2023) on CIFAR-100, and 2.0× total communication reduction with iso-accuracy compared with CoPriv (NeurIPS 2023) on ImageNet.
+ER  - 
+
+TY  - JOUR
+T1  - LEGO: A hybrid toolkit for efficient 2PC-based privacy-preserving machine learning
+AU  - Zhou, Zhipeng
+AU  - Fu, Qiang
+AU  - Wei, Qianjun
+AU  - Li, Qiang
+JO  - Computers & Security
+VL  - 120
+SP  - 102782
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102782
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822001778
+KW  - Secure multi-party computation
+KW  - Privacy-preserving machine learning
+KW  - Oblivious transfer
+KW  - Secret sharing
+KW  - Garbled circuits
+AB  - Recently, privacy-preserving machine learning (PPML) has received a lot of research attention, due to the increasing demand for multiple data owners in training machine learning models. Thus, many works have been proposed for privacy-preserving machine learning, in which many breakthroughs have been made. However, However, there is still much room for improvement in terms of efficiency and accuracy. In this paper, we design a toolkit called LEGO that efficiently combines garbled circuits, secret sharing, oblivious transfer, and homomorphic encryption to reduce time and improve accuracy. Our work focuses on the two-server model where the two servers train the models on the different owners’ private data. For fully connected layers and convolutional layers, we utilize the associated multiplication triplets to reduce the communication. For the offline phase, we design a novel protocol based on oblivious transfer and improved the previous protocol based on homomorphic encryption. We use the MPC-friendly activation function to improve the performance. Besides, we accelerate the local computation by adding GPU support. Our work is implemented in C++, and it can securely train machine learning models, including linear regression, logistic regression, neural networks, and convolutional neural networks. The experimental results show that our work is significantly faster than the state-of-the-art works.
+ER  - 
+
+TY  - JOUR
+T1  - PPLLA: Privacy-preserving attribute-based LLM authorization
+AU  - Li, Zhicheng
+AU  - Xu, Jian
+AU  - He, Huiyang
+AU  - Li, Haoran
+AU  - Wang, Qiang
+AU  - Zhou, Fucai
+JO  - Information Sciences
+VL  - 753
+SP  - 123623
+PY  - 2026
+DA  - 2026/10/15/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2026.123623
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025526005542
+KW  - Large language model gateway
+KW  - Privacy-preserving authorization
+KW  - Attribute-based access control
+KW  - Labeled PSI
+KW  - Secure two-party computation
+KW  - Distributed point function
+AB  - Large language model (LLM) services are increasingly deployed behind intelligent gateways that enforce access policies and route user requests to heterogeneous backend models. In enterprise and multi-tenant settings, authorization decisions often depend on sensitive user and contextual attributes, such as roles, credentials, and device posture. Revealing these attributes to the gateway may enable user profiling and policy inference. This paper presents PPLLA, a privacy-preserving attribute-based authorization framework tailored to LLM gateways with asymmetric outputs. The client learns only the authorization label(s) needed to unlock corresponding model capabilities, while the gateway learns only the match cardinality to support routing optimization, and the auxiliary server learns no additional information about the client query beyond the prescribed public leakage in the replicated-database model. PPLLA combines a DH-based oblivious PRF to derive pseudorandom item representations, cuckoo hashing to organize a large labeled policy repository, two-server distributed point functions (DPF) to enable private retrieval of a constant number of candidate bins per queried attribute, and a lightweight two-party computation (2PC) to compute the intersection count from XOR-shared tags without revealing which attributes matched.
+ER  - 

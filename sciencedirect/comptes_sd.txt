@@ -1,0 +1,13 @@
+ScienceDirect – recherche de vérification Vn (exports RIS du 29/11/2026, champ Title, abstract, keywords, années 2015-2026)
+25 fichiers RIS (SD-1 à SD-24 ; SD-19, SD-20 et SD-23 sans résultat), empreintes dans empreintes_exports_sd.txt
+
+Notices exportées (somme des 24 requêtes)          918   = nombres affichés le 28-29/11, requête par requête
+Notices uniques (PII), recouvrements retirés        529   (389 recouvrements entre requêtes)
+Retirées par le contrôle exact Vn                    32
+Doublons de notices arXiv/ePrint déjà à trier        23   (DOI 8, titre normalisé 14, similarité 1 vérifiée sur les auteurs)
+Date du numéro > 31/08/2026 : date en ligne à relever 35  (onglet « Dates à vérifier »)
+À trier                                             439
+Paire écartée comme doublon après vérification des auteurs : S0020025520302553 (Duan et al.) ≠ ePrint 2019/1334 (Dong et al.)
+Notices sans résumé : 1 (S1389945723007487), gardée et triée sur le titre (§3.3 du protocole)
+
+Total à trier, toutes sources script + ScienceDirect : 1 336 (tri_vn.xlsx) + 439 (tri_sd.xlsx) + jusqu'à 35 = 1 775 à 1 810

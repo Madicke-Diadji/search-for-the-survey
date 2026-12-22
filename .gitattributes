@@ -4,3 +4,9 @@
 *.csv  -text
 *.txt  -text
 *.json -text
+*.tsv  -text
+# RIS exports must keep the bytes hashed in empreintes_exports_sd.txt.
+*.ris  -text
+# Scripts of the 29/11/2026 ScienceDirect run, kept as they were run.
+sciencedirect/sd_traite.py    -text
+sciencedirect/build_tri_sd.py -text
