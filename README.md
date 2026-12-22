@@ -213,10 +213,15 @@ collection and `verification_sources.py` checks the union. The check needs
     (`ieee/ieee_hors_notices_qv.csv`): 242 exact duplicates of an arXiv or
     ePrint record (same normalized title or DOI), 18 near duplicates (title
     similarity of at least 0.90) and 44 issues dated after 31 August 2026.
-  - The rule applied to dates is not known. One record excluded (11494442, an
-    issue of July–September 2026) and 6 records kept with an issue starting
-    after August 2026 are not explained by the issue date alone. The check
-    lists them.
+  - Dates: according to the protocol of 29/11/2026, IEEE Xplore records were
+    placed in the window by their publication date, and records dated by the
+    year only were kept. The check lists 7 records that this rule does not
+    explain at first sight. Two (11514511, 11657262) are 2025 conferences and
+    lie within the window. Four (11571796, 11589253, 11626118, 11703571) have a
+    publication date written in a non-standard form ("1 Sept.1, 2026") and were
+    probably read as dated by the year only. One (11494442, July–September
+    2026, a federated-learning paper) was removed. None of the 7 is among the
+    260 candidates.
   - All 1,991 records satisfy Vn on title and abstract, except EDPPACKT178,
     exported without an abstract.
 - ScienceDirect: see Section 4. The 474 records of `notices_qv.csv` are those
